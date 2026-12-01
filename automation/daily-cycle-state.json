@@ -49,21 +49,33 @@
         "title": "CU*Answers warns of possible lending and deposit interruptions on December 2",
         "url": "https://creditunionainews.com/alerts/#cuanswers-december-2-lending-deposit-service-window",
         "sourceUrl": "https://www.cuanswers.com/2026/11/reminder-ha-rollover-for-integrationsweb-occurring-12-2-26/",
-        "sourceDate": "Nov 30, 2026"
+        "sourceDate": "Nov 30, 2026",
+        "publishedAt": "2026-12-01T03:26:01.404Z",
+        "productionCommit": "c23da37a8aa53386fa11913c9e6c24c9e776049f",
+        "productionDeployment": "dpl_Dcei855kNoXaYnVJTM2JjsFgzrFq",
+        "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7299050539"
       },
       {
         "type": "alert",
         "title": "December 4 is the setup deadline for Sage Direct audit mailings",
         "url": "https://creditunionainews.com/alerts/#sage-direct-december-4-audit-mailing-setup",
         "sourceUrl": "https://www.cuanswers.com/wp-content/uploads/YearEndGuideSelfProcessing.pdf#page=25",
-        "sourceDate": "Nov 3, 2026"
+        "sourceDate": "Nov 3, 2026",
+        "publishedAt": "2026-12-01T03:26:01.404Z",
+        "productionCommit": "c23da37a8aa53386fa11913c9e6c24c9e776049f",
+        "productionDeployment": "dpl_Dcei855kNoXaYnVJTM2JjsFgzrFq",
+        "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7299050539"
       },
       {
         "type": "alert",
         "title": "December 9 test may briefly interrupt RTP and FedNow connections for CU*Answers clients",
         "url": "https://creditunionainews.com/alerts/#cuanswers-december-9-rtp-fednow-connectivity-test",
         "sourceUrl": "https://www.cuanswers.com/2026/11/mark-your-calendar-ha-rollover-for-rtp-and-fednow-instant-payments-occurring-12-9-26/",
-        "sourceDate": "Nov 30, 2026"
+        "sourceDate": "Nov 30, 2026",
+        "publishedAt": "2026-12-01T03:26:01.404Z",
+        "productionCommit": "c23da37a8aa53386fa11913c9e6c24c9e776049f",
+        "productionDeployment": "dpl_Dcei855kNoXaYnVJTM2JjsFgzrFq",
+        "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7299050539"
       }
     ],
     "evaluatedCandidateCount": 32,
@@ -736,14 +748,24 @@
     },
     "alertCycle": {
       "owner": "cuai-operating-system",
-      "status": "released-awaiting-exact-deployment-receipt",
+      "status": "original-deployment-verified-awaiting-public-readback",
       "sourceReviewAt": "2026-12-01T02:52:15.372Z",
       "dedupeKey": "cuai-os:2026-11-30:evening-alerts",
       "originalReview": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7291095966",
       "authorization": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7299050539",
       "candidatesEvaluated": 3,
       "alertsSelected": 3,
-      "note": "Three independently actionable notices: opening-shift support on December 2, the December 4 audit-mailing setup deadline and the distinct December 9 support window for two instant-payment rails. The original review remains closed at zero. Verify the first exact production deployment before adding timestamps or counting verified releases."
+      "note": "Original production deployment verified by exact introducing commit. Check all three direct archive links, the ticker, homepage and Published dates after these receipt fields deploy.",
+      "alertsPublished": 3,
+      "publishedAt": "2026-12-01T03:26:01.404Z",
+      "productionCommit": "c23da37a8aa53386fa11913c9e6c24c9e776049f",
+      "productionDeployment": "dpl_Dcei855kNoXaYnVJTM2JjsFgzrFq",
+      "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7299050539",
+      "validation": {
+        "pullRequest": 480,
+        "sourceHead": "46d0e54a8e533aadd5cd997943b20e038ad56f34",
+        "hostedCheck": "https://github.com/thomaschurchadams-eng/work-feel/actions/runs/46564500677/job/142367421799"
+      }
     },
     "socialDecision": {
       "status": "held-no-reservation",
@@ -1474,7 +1496,7 @@
         "verifiedAt": "2026-12-01T02:22:48.519Z"
       }
     ],
-    "updatedAt": "2026-12-01T02:52:15.372Z"
+    "updatedAt": "2026-12-01T03:26:12.729Z"
   },
   "history": [
     {
