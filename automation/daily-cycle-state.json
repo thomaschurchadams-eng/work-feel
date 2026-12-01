@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-01",
     "status": "in-progress",
-    "outcomeSlot": 7,
+    "outcomeSlot": 8,
     "fullArticleCount": 4,
     "alertCount": 0,
     "publications": [
@@ -324,8 +324,9 @@
         "sourceUrl": "https://banno.com/statements/",
         "sourcePublishedAt": "2026-12-01",
         "score": 74.7,
-        "status": "qualified-pending-editorial-review",
-        "reasons": []
+        "status": "editorial-hold",
+        "reasons": [],
+        "blockedReason": "Prepared review observed a November 30 Banno announcement for a December 1 launch, but the frozen source is the changelog index recorded December 1. Direct dated release did not open in the public reader; do not relabel frozen inventory."
       },
       {
         "candidateId": "fcfcu-people-culture-20261201",
@@ -333,8 +334,9 @@
         "sourceUrl": "https://www.cuinsight.com/press-release/financial-center-first-credit-union-names-mechelle-callen-vice-president-of-people-culture/",
         "sourcePublishedAt": "2026-11-30",
         "score": 73,
-        "status": "qualified-pending-editorial-review",
-        "reasons": []
+        "status": "editorial-hold",
+        "reasons": [],
+        "blockedReason": "Verified November 30 personnel announcement; it lists routine responsibilities and supplies no new operating practice, program or outcome that clears mission fit."
       },
       {
         "candidateId": "veridian-food-banks-20261201",
@@ -351,8 +353,9 @@
         "sourceUrl": "https://wisevoter.com/world/us/wi/2026/12/01/summit-credit-union-returns-3-2-million-members",
         "sourcePublishedAt": "2026-12-01",
         "score": 72.6,
-        "status": "qualified-pending-editorial-review",
-        "reasons": []
+        "status": "editorial-hold",
+        "reasons": [],
+        "blockedReason": "The frozen December 1 source is secondary. Issuer release remained inaccessible on direct recheck and is indexed to November 30; frozen source/date cannot be silently corrected."
       },
       {
         "candidateId": "dcuc-ftc-impersonation-ads-20261201",
@@ -369,8 +372,9 @@
         "sourceUrl": "https://www.ftc.gov/news-events/news/press-releases/2026/09/ftc-seeks-public-comment-whether-update-rule-impersonation-government-businesses-address-platforms",
         "sourcePublishedAt": "2026-11-30",
         "score": 72.4,
-        "status": "backup-qualified",
-        "reasons": []
+        "status": "editorial-hold",
+        "reasons": [],
+        "blockedReason": "Overlaps the same FTC proceeding, November 30 DCUC filing and ad-response angle already prepared for slot 7; no distinct new development."
       },
       {
         "candidateId": "dcuc-veterans-mbl-act-20261201",
@@ -926,9 +930,38 @@
             "sourceReview": "Compared DCUC's November 30 account of its own comments with the FTC public docket. The agency sought input on paid ad impersonation and never established a new duty in this proceeding. New filing distinct from the House hearing, general federal scam education and prior transfer-response coverage; hold the competing synthesis as the same underlying development."
           }
         }
+      },
+      {
+        "slot": 8,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "DCUC Seeks a Vote on the Veterans Member Business Loan Act",
+        "url": "https://creditunionainews.com/news/dcuc-veterans-member-business-lending-vote.html",
+        "outcomeScope": "cycle",
+        "nextReviewAt": "2026-12-01T18:33:36.802Z",
+        "nextAction": "Build the exact individual article package; retain the other December 1 receipts.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "dcuc-veterans-mbl-act-20261201",
+            "eventKey": "dcuc-veterans-member-business-loan-act-letter-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-congress-to-pass-veterans-member-business-loan-act-before-years-end/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-01T17:53:36.802Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union commercial lending and government affairs leaders",
+            "sourceReview": "DCUC’s dated November 30 letter seeks a vote in a separate House small-business context. GovInfo's official H.R. 507 and S. 110 status feeds list referral as latest. The proposed exclusions would affect aggregate cap treatment, not present underwriting. Distinct from slot 4's representation and witness-list event."
+          },
+          "backupSubstitution": {
+            "heldCandidateId": "banno-tap2local-search-20261201",
+            "trigger": "Prepared review observed a November 30 Banno announcement for a December 1 launch, but the frozen source is the changelog index recorded December 1. Direct dated release did not open in the public reader; do not relabel frozen inventory.",
+            "dedupedFrozenInventory": true
+          }
+        }
       }
     ],
-    "updatedAt": "2026-12-01T17:50:38.308Z"
+    "updatedAt": "2026-12-01T17:53:36.802Z"
   },
   "history": [
     {
