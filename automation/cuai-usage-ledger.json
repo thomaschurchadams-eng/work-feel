@@ -6835,6 +6835,40 @@
       },
       "summary": "Recovered the missed owner handoff far enough to re-run the existing Daily Publisher and verify its exact checkpoint, but the platform safety layer denied the required artifact transfer before any bytes were written. Six November 30 articles remain live and healthy; slot 7 and later work remain blocked, with no state, social, provider or production write from the failed action.",
       "usageAttribution": "operational-proxy"
+    },
+    {
+      "eventId": "cuai-publisher-2026-11-30-two-reserves-verified",
+      "timestamp": "2026-12-01T02:23:28.479Z",
+      "actor": "daily-publisher",
+      "runType": "recovery",
+      "trigger": "Use the two remaining regular places in the existing owner-authorized November 30 website edition, preserving Michigan and prior publications.",
+      "status": "recovered",
+      "incidentKey": "cuai-publishing:daily-cycle:2026-11-30",
+      "workUnits": {
+        "candidateEvaluations": 2,
+        "editoriallyQualified": 2,
+        "articlePackagesPrepared": 2,
+        "articlePullRequestsOpened": 2,
+        "publishedArticles": 2,
+        "readerVerifiedEditionTotal": 9,
+        "hostedDesignArtifactsReviewed": 3,
+        "hostedDesignArtifactsAccepted": 2,
+        "publishedArticleProductionDeploymentsVerified": 2,
+        "publicationHistoryEntriesPreserved": 97,
+        "socialSchedulingAttempts": 0,
+        "alertsPublished": 0,
+        "specialistSubagentsSpawned": 0
+      },
+      "externalSystemsTouched": [
+        "GitHub",
+        "Vercel",
+        "CUAI public production",
+        "public editorial sources",
+        "existing workspace image generation"
+      ],
+      "operationalLearning": "Independent preparation allowed two publishable places to advance without changing Michigan's unresolved exact-head checkpoint. Keep exact artifact review, the sequential canonical lease, and article/hero/listing/home readback separate.",
+      "summary": "November 30 Eastern: treasury Insight PR #476 https://creditunionainews.com/insight-nyfed-month-end-repo-credit-union-liquidity.html verified 2026-12-01T01:43:06.615Z; Arizona News PR #478 https://creditunionainews.com/news/arizona-financial-100-club-debit-grant.html verified 2026-12-01T02:22:48.519Z. Existing authorized website edition stands at nine of ten; Michigan #471 and its denied transfer were untouched. No social or Alerts changes.",
+      "usageAttribution": "operational-proxy"
     }
   ]
 }
