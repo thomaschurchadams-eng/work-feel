@@ -733,8 +733,8 @@
         "candidateTitle": "DCUC Seeks a Credit Union Voice at House Future-of-Finance Hearing",
         "url": "https://creditunionainews.com/news/dcuc-house-future-finance-hearing.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T17:26:06.650Z",
-        "nextAction": "Await exact replacement-head CI; on terminal success inspect that exact artifact at 390 and 1440 pixels, then persist validated state before article merge.",
+        "nextReviewAt": "2026-12-01T17:27:52.651Z",
+        "nextAction": "Await exact replacement-head attempt 2; accept only a terminal successful artifact for this run/job/attempt, then inspect 390 and 1440 pixels before release.",
         "evidence": {
           "articleSelection": {
             "candidateId": "dcuc-future-finance-hearing-20261201",
@@ -752,10 +752,10 @@
             "prNumber": 503,
             "head": "e839b39acb0509fe64daeea028c787f28a65bdaf",
             "run": 46697072855,
-            "job": 142819913282,
-            "runAttempt": 1,
+            "job": 142821261997,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-01T17:26:06.650Z"
+            "nextReviewAt": "2026-12-01T17:27:52.651Z"
           },
           "validationHistory": [
             {
@@ -791,12 +791,34 @@
                 "mobileWidth": 390,
                 "independentReview": "Codex review completed with no findings on exact head 85f6e7f9fccb39c5a3642b235c73791f81e6d05c"
               }
+            },
+            {
+              "prNumber": 503,
+              "head": "e839b39acb0509fe64daeea028c787f28a65bdaf",
+              "run": 46697072855,
+              "job": 142819913282,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-01T17:26:06.650Z",
+              "status": "superseded",
+              "observedAt": "2026-12-01T16:57:52.651Z",
+              "reason": "canonical-checkpoint-did-not-exist-at-job-start",
+              "terminalValidation": {
+                "head": "e839b39acb0509fe64daeea028c787f28a65bdaf",
+                "run": 46697072855,
+                "job": 142819913282,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-01T16:56:33.580Z"
+              }
             }
           ]
         }
       }
     ],
-    "updatedAt": "2026-12-01T16:56:06.650Z"
+    "updatedAt": "2026-12-01T16:57:52.651Z"
   },
   "history": [
     {
