@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-01",
     "status": "in-progress",
-    "outcomeSlot": 10,
+    "outcomeSlot": 5,
     "fullArticleCount": 4,
     "alertCount": 0,
     "publications": [
@@ -852,13 +852,13 @@
       },
       {
         "slot": 5,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Rio Grande Credit Union Adds Money Lessons for Children and Teens",
         "url": "https://creditunionainews.com/news/rio-grande-my-first-nest-egg-family-money-lessons.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T18:01:28.462Z",
-        "nextAction": "Inspect the exact hosted checks and both article viewports; do not release until the exact head is accepted.",
+        "nextReviewAt": "2026-12-01T18:25:16.270Z",
+        "nextAction": "Limited to exact accepted review head; reconcile fresh canonical readback, merge and verify the public route, image and listings.",
         "evidence": {
           "articleSelection": {
             "candidateId": "rio-grande-first-nest-egg-20261201",
@@ -880,6 +880,28 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-01T18:01:28.462Z"
+          },
+          "terminalValidation": {
+            "head": "f7e21704b4337ebdbc013c06093bbbb53742d3db",
+            "run": 46707526323,
+            "job": 142857677931,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-01T18:09:23.832Z"
+          },
+          "terminalAcceptance": {
+            "head": "f7e21704b4337ebdbc013c06093bbbb53742d3db",
+            "run": 46707526323,
+            "job": 142857677931,
+            "runAttempt": 1,
+            "artifactId": 15522657132,
+            "artifactSha256": "3bd52151eb150089c1eb77a44e7ef71feefa311e7db49ac04427345e0dfce0b1",
+            "desktopWidth": 1440,
+            "mobileWidth": 390,
+            "visualReviewedAt": "2026-12-01T18:10:16.270Z",
+            "observations": "Used the verified exact-attempt ZIP; 50 rendered checks, no failures. Inspected full 390px and 1440px captures: headline, story text, bespoke hero, source links, related cards, footer and CTA are readable without overlap or broken artwork."
           }
         }
       },
@@ -1028,7 +1050,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-01T17:59:45.268Z"
+    "updatedAt": "2026-12-01T18:10:16.270Z"
   },
   "history": [
     {
