@@ -118,7 +118,7 @@
       "impact": "Ask the auditor and statement team whether a December mailing is planned. If it is, contact Sage Direct this week and confirm any special handling. Credit unions using another printer should check that vendor’s instructions.",
       "sourceName": "CU*Answers year-end guide for self-processing credit unions, p. 23",
       "sourceUrl": "https://www.cuanswers.com/wp-content/uploads/YearEndGuideSelfProcessing.pdf#page=25",
-      "date": "Nov 6, 2026",
+      "date": "Nov 3, 2026",
       "slug": "sage-direct-december-4-audit-mailing-setup"
     },
     {
