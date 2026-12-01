@@ -1033,13 +1033,13 @@
       },
       {
         "slot": 7,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Asks FTC to Put More Responsibility on Platforms for Imposter Ads",
         "url": "https://creditunionainews.com/news/dcuc-ftc-comments-credit-union-impersonation-ad-buyers.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T23:28:10.912Z",
-        "nextAction": "Inspect the exact hosted checks and both article viewports; do not release until the exact head is accepted.",
+        "nextReviewAt": "2026-12-01T23:44:30.572Z",
+        "nextAction": "Release only exact accepted head after fresh checks; verify production, article, image, News and homepage.",
         "evidence": {
           "articleSelection": {
             "candidateId": "dcuc-ftc-impersonation-ads-20261201",
@@ -1107,7 +1107,29 @@
                 "observedAt": "2026-12-01T23:19:32.426Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "0fa9bc1a490a5d9834df4bb68d49e2255537d274",
+            "run": 46768741382,
+            "job": 143076344376,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-01T23:38:51.159Z"
+          },
+          "terminalAcceptance": {
+            "head": "0fa9bc1a490a5d9834df4bb68d49e2255537d274",
+            "run": 46768741382,
+            "job": 143076344376,
+            "runAttempt": 1,
+            "artifactId": 15550979054,
+            "artifactSha256": "e008dd3eeeaa9301815046cf9df3cf0128698bd2d57e63f377986a132e8b650d",
+            "desktopWidth": 1440,
+            "mobileWidth": 390,
+            "visualReviewedAt": "2026-12-01T23:39:30.572Z",
+            "observations": "Verified exact final ZIP and all 50 rendered checks. Inspected the full 390/1440 article and both widths of News/home cards: intact bespoke illustration, clear distinction between an advocacy filing and a rule, working-source-link presentation, clean heading/body/CTA and retained previous cards. Automated accessibility, artwork recovery and journeys passed."
+          }
         }
       },
       {
@@ -1297,7 +1319,7 @@
         "verifiedAt": "2026-12-01T23:18:59.289Z"
       }
     ],
-    "updatedAt": "2026-12-01T23:20:10.912Z"
+    "updatedAt": "2026-12-01T23:39:30.572Z"
   },
   "history": [
     {
