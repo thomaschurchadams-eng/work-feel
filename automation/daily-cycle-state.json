@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-01",
     "status": "in-progress",
-    "outcomeSlot": 9,
+    "outcomeSlot": 6,
     "fullArticleCount": 4,
     "alertCount": 0,
     "publications": [
@@ -885,13 +885,13 @@
       },
       {
         "slot": 6,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Veridian Directs $50,000 to Ten Food Banks and Pantries",
         "url": "https://creditunionainews.com/news/veridian-giving-tuesday-ten-food-assistance-organizations.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T18:20:13.481Z",
-        "nextAction": "Build the exact individual article package; retain the other December 1 receipts.",
+        "nextReviewAt": "2026-12-01T18:14:04.000Z",
+        "nextAction": "Inspect the exact hosted checks and both article viewports; do not release until the exact head is accepted.",
         "evidence": {
           "articleSelection": {
             "candidateId": "veridian-food-banks-20261201",
@@ -904,6 +904,15 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union community investment and foundation teams",
             "sourceReview": "November 30 issuer announcement names ten recipients across three areas and a $50,000 aggregate gift. Recipients estimate 119,000 meals. Results, distribution by recipient, and equal shares were not reported. Different beneficiaries, event and mechanism from the recent Arizona debit-linked grant and Indiana household relief."
+          },
+          "pending": {
+            "prNumber": 509,
+            "head": "d1bbd1ff89d980812a54eb3cb2da85f77c2e0d10",
+            "run": 46709418228,
+            "job": 142864491451,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-01T18:14:04.000Z"
           }
         }
       },
@@ -990,7 +999,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-01T17:54:02.057Z"
+    "updatedAt": "2026-12-01T17:59:04.000Z"
   },
   "history": [
     {
