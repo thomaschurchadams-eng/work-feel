@@ -1169,13 +1169,13 @@
       },
       {
         "slot": 8,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "ISU Federal Credit Union Awards $20,000 in Disaster Relief to Six Families",
         "url": "https://creditunionainews.com/news/isu-federal-credit-union-six-indiana-disaster-grants.html",
         "outcomeScope": "cycle",
         "nextReviewAt": "2026-12-01T01:03:24.315Z",
-        "nextAction": "Read exact hosted validation, verify artifact and review Indiana's rendered desktop and mobile pages.",
+        "nextAction": "Release the exact accepted article and verify the public article, hero, News listing and homepage against the production commit.",
         "evidence": {
           "articleSelection": {
             "candidateId": "isu-fcu-indiana-six-families-drp-awards",
@@ -1197,6 +1197,27 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-01T01:03:24.315Z"
+          },
+          "terminalValidation": {
+            "head": "ea424732e30f0e9e2bd355b0affd164744ba2410",
+            "run": 46548021293,
+            "job": 142303796441,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-01T01:00:06.937Z"
+          },
+          "terminalAcceptance": {
+            "head": "ea424732e30f0e9e2bd355b0affd164744ba2410",
+            "run": 46548021293,
+            "job": 142303796441,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-01T01:01:20.781Z",
+            "artifactId": 15439369895,
+            "artifactSha256": "a1106aa9a3d7e4d140c55780146a0c240e8b9d4a15d8d72d7c73a225c2bdd59a",
+            "desktopWidth": 1440,
+            "mobileWidth": 390
           }
         }
       }
