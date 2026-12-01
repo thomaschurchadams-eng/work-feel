@@ -139,3 +139,25 @@ test('prospective held morning closeout accounts for ten slots without publishin
   }
   assert.equal(complete.fullArticleCount, 4);
 });
+
+test('the December 1 Alert trial allows six only on its Eastern edition date', () => {
+  const { validateAlertCadence } = require('../lib/daily-cycle-guards.cjs');
+  const rules = require('../automation/publishing-rules.json');
+  const record = (date, count) => ({
+    date,
+    alertCount: count,
+    publications: Array.from({ length: count }, (_, i) => ({ type: 'alert', url: '/alerts.html#trial-' + i }))
+  });
+  const check = (date, before, after) => validateAlertCadence(record(date, before), record(date, after), rules);
+  for (const count of [0, 1, 2, 3, 4, 5, 6]) check('2026-12-01', 0, count);
+  check('2026-12-01', 3, 6);
+  assert.throws(() => check('2026-12-01', 6, 7), /Alert maximum/);
+  for (const date of ['2026-11-30', '2026-12-02']) {
+    check(date, 0, 3);
+    assert.throws(() => check(date, 0, 4), /Alert maximum/);
+  }
+  assert.throws(() => check('2026-12-05', 0, 1), /weekend Alert/);
+  const mismatch = record('2026-12-01', 5);
+  mismatch.alertCount = 6;
+  assert.throws(() => validateAlertCadence(record('2026-12-01', 0), mismatch, rules), /identities/);
+});

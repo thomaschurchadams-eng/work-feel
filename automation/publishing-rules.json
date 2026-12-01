@@ -56,12 +56,16 @@
   },
   "cycleOwnership": {
     "articleCycle": "Owns News and Insights only in the existing configured Eastern morning cycle. Apply the dated morningArticleCycle profile prospectively after authorized release, never by reopening a started or completed cycle. Continuing past five needs no separate optional-selection checkpoint in a morningArticleCycle. Preserve one publisher, serial writes, and all evidence, access, cost, quality and release gates. Alerts are separate.",
-    "alertCycle": "Owns Alerts separately under automation/scheduled-tasks/cuai-operating-system.md. It may publish at most three genuinely new, time-sensitive, qualified Alerts per weekday and has no quota or minimum target. November 12 authorizes up to three additional qualified Alerts above its frozen zero baseline. Any legacy alert target count in daily-cycle-state.json is non-authoritative metadata and must not drive publication behavior."
+    "alertCycle": "Owns Alerts separately under automation/scheduled-tasks/cuai-operating-system.md. It may publish at most three genuinely new, time-sensitive, qualified Alerts per weekday and has no quota or minimum target. On December 1, 2026 only, publish up to six qualified Alerts. November 12 authorizes up to three additional qualified Alerts above its frozen zero baseline. Any legacy alert target count in daily-cycle-state.json is non-authoritative metadata and must not drive publication behavior."
   },
   "standardCycle": {
     "fullArticleTarget": 5,
     "alertTarget": null,
     "alertMaximumPerWeekday": 3,
+    "alertReviewTrial": {
+      "date": "2026-12-01",
+      "maximum": 6
+    },
     "alertQuotaEnabled": false,
     "minimumCandidatesToEvaluate": 12,
     "minimumDistinctBeatsToSearch": 6,
