@@ -6869,6 +6869,55 @@
       "operationalLearning": "Independent preparation allowed two publishable places to advance without changing Michigan's unresolved exact-head checkpoint. Keep exact artifact review, the sequential canonical lease, and article/hero/listing/home readback separate.",
       "summary": "November 30 Eastern: treasury Insight PR #476 https://creditunionainews.com/insight-nyfed-month-end-repo-credit-union-liquidity.html verified 2026-12-01T01:43:06.615Z; Arizona News PR #478 https://creditunionainews.com/news/arizona-financial-100-club-debit-grant.html verified 2026-12-01T02:22:48.519Z. Existing authorized website edition stands at nine of ten; Michigan #471 and its denied transfer were untouched. No social or Alerts changes.",
       "usageAttribution": "operational-proxy"
+    },
+    {
+      "eventId": "cuai-20261201-publisher-runtime-deployment-handoff-recovery",
+      "timestamp": "2026-12-01T15:09:20Z",
+      "actor": "reliability-watch",
+      "runType": "recovery",
+      "trigger": "Reliability Watch reconciled the December 1 publisher runtime failures, resumed the existing owner twice, and recovered the missing production deployment and slot-three state handoff after the publisher expired immediately after merge.",
+      "status": "degraded",
+      "incidentKey": "cuai-publishing:daily-edition:2026-12-01",
+      "workUnits": {
+        "publisherTaskOutcomesReconciled": 4,
+        "publisherSchedulerRecoveryRequests": 2,
+        "automaticContinuationRunsObserved": 1,
+        "statePreparationPullRequestsMerged": 1,
+        "validationCheckpointPullRequestsMerged": 2,
+        "articlePullRequestsReleased": 1,
+        "exactHeadValidationRunsObserved": 4,
+        "exactHeadValidationSuccessesObserved": 4,
+        "productionDeploymentRetries": 1,
+        "productionDeploymentsVerified": 1,
+        "publicArticleRoutesVerified": 1,
+        "publicArtworkRoutesVerified": 1,
+        "publicNewsIndexesVerified": 1,
+        "socialQueueItemsReviewed": 58,
+        "queuedSocialItemsObserved": 0,
+        "duplicateSocialReservationsObserved": 0,
+        "providerWritesObserved": 0,
+        "socialQueueWritesObserved": 0,
+        "missingVerifiedOperationsRunsObserved": 1,
+        "canonicalStateRepairs": 1,
+        "ledgerEntriesAppended": 1,
+        "specialistSubagentsSpawned": 0
+      },
+      "externalSystemsTouched": [
+        "GitHub",
+        "Vercel",
+        "CreditUnionAI News production",
+        "ChatGPT task outcome"
+      ],
+      "operationalLearning": {
+        "issue": "The December 1 publisher task recorded failure while the ten-slot edition remained in progress. Recovery reached slot 3, but sequential state-only validation PRs consumed the worker window; the final worker expired immediately after merging the accepted article, before production verification and canonical live receipt.",
+        "rootCause": "This was a runtime/handoff capacity failure compounded by a missed GitHub-to-Vercel deployment trigger, not an editorial, source, article, social-provider or production-code defect. Full repository validation on each state-only handoff repeatedly exceeded the publisher's bounded worker window.",
+        "correction": "Reused the existing publisher and incident key, reconciled every exact external state before two bounded scheduler requests, preserved all gates, accepted the exact reviewed article head, issued one exact-main Vercel deployment retry after the natural trigger remained absent, verified public postconditions, and repaired only the unfinished slot-3 live receipt. No provider, social, Alert, schedule, model, credential or permission change occurred.",
+        "test": "PR #494 exact head bad9e02f3015075bfeee84b76636245bc8db1776 passed run 46664858787 / job 142712454117; artifact 15501495211 has SHA-256 917b5523fcbc67dbe3583fc0a1e4b9377ecd4d33718461e0e6de140e4008889a and accepted 1440/390 visuals. Merge 9ce9e3f64139c4f788e54c036e7214f0412ed63d is current main. Deployment dpl_3YxY6nXG6mmMdGkFvBBh6uzYqdW6 is READY on that exact commit; article, artwork and News index returned HTTP 200 and the index contains the article.",
+        "actualResult": "The third December 1 article and its production/state handoff are recovered. The edition remains in progress at 3 of 10. No qualifying LinkedIn item was queued and no social/provider write occurred. A natural verified-operations run did not appear for the article merge or deployment retry, so its digest-bound zero-action receipt remains unresolved.",
+        "nextTrigger": "Do not retry the completed publication or deployment. The existing daily publisher may continue only from current main and slot 4 under the same edition. Durable prevention should collapse redundant state-only handoffs or give them a validation path that preserves all state-history and release gates without consuming a full article-design worker window; also add an authoritative post-merge deployment/operations checkpoint that a continuation can consume once."
+      },
+      "summary": "Recovered the December 1 slot-3 article, exact-main production deployment and canonical live receipt after repeated publisher runtime expiry. Production is READY and the article is live; the edition remains 3 of 10, and the natural verified-operations receipt is still missing. Social and provider state were unchanged.",
+      "usageAttribution": "operational-proxy"
     }
   ]
 }
