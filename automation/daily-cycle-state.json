@@ -1210,13 +1210,13 @@
       },
       {
         "slot": 10,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Asks Treasury for More Time on CDFI Recertification",
         "url": "https://creditunionainews.com/news/dcuc-cdfi-certification-transition-time.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T23:05:23.331Z",
-        "nextAction": "Inspect the exact hosted checks and both article viewports; do not release until the exact head is accepted.",
+        "nextReviewAt": "2026-12-01T23:22:48.381Z",
+        "nextAction": "Release only exact accepted head after fresh checks; verify production, article, image, News and homepage.",
         "evidence": {
           "articleSelection": {
             "candidateId": "dcuc-cdfi-certification-20261201",
@@ -1243,11 +1243,33 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-01T23:05:23.331Z"
+          },
+          "terminalValidation": {
+            "head": "a8a16aae9c145a85b7c586d49e93847187f3824d",
+            "run": 46765187315,
+            "job": 143063903127,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-01T23:17:04.792Z"
+          },
+          "terminalAcceptance": {
+            "head": "a8a16aae9c145a85b7c586d49e93847187f3824d",
+            "run": 46765187315,
+            "job": 143063903127,
+            "runAttempt": 1,
+            "artifactId": 15550367840,
+            "artifactSha256": "e136823e65ee0b39c865bdf3e91285b6f9256919a01fc89dd66e14e617493ff7",
+            "desktopWidth": 1440,
+            "mobileWidth": 390,
+            "visualReviewedAt": "2026-12-01T23:17:48.381Z",
+            "observations": "Exact ZIP digest and 50 rendered checks passed. Inspected full 390/1440 article and both widths of homepage and News cards; headline, source links, proposal-versus-adopted distinction, related stories and original map art are readable without layout defects; previous Joplin and veterans cards remain visible. Automated accessibility, artwork recovery and interaction checks passed."
           }
         }
       }
     ],
-    "updatedAt": "2026-12-01T22:58:23.331Z"
+    "updatedAt": "2026-12-01T23:17:48.381Z"
   },
   "history": [
     {
