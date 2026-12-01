@@ -913,13 +913,13 @@
       },
       {
         "slot": 6,
-        "status": "technical-failure",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Veridian Directs $50,000 to Ten Food Banks and Pantries",
         "url": "https://creditunionainews.com/news/veridian-giving-tuesday-ten-food-assistance-organizations.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T21:57:13.998Z",
-        "nextAction": "CI attempted the previous canonical checkpoint before the refreshed head was stored: canonical-checkpoint-does-not-match-review-head. Re-run only this design job on the same head; archive this attempt.",
+        "nextReviewAt": "2026-12-01T21:58:59.477Z",
+        "nextAction": "Inspect the exact hosted checks and both article viewports; do not release until the exact head is accepted.",
         "evidence": {
           "articleSelection": {
             "candidateId": "veridian-food-banks-20261201",
@@ -937,10 +937,10 @@
             "prNumber": 509,
             "head": "1358dd52f60fef1a2064a7b9ee7b400a109bee04",
             "run": 46753069523,
-            "job": 143021137876,
-            "runAttempt": 1,
+            "job": 143022915079,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-01T21:57:55.888Z"
+            "nextReviewAt": "2026-12-01T21:58:59.477Z"
           },
           "validationHistory": [
             {
@@ -965,18 +965,30 @@
                 "jobConclusion": "success",
                 "observedAt": "2026-12-01T21:49:55.888Z"
               }
+            },
+            {
+              "prNumber": 509,
+              "head": "1358dd52f60fef1a2064a7b9ee7b400a109bee04",
+              "run": 46753069523,
+              "job": 143021137876,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-01T21:57:55.888Z",
+              "status": "superseded",
+              "observedAt": "2026-12-01T21:51:59.477Z",
+              "reason": "Attempt 1 used pre-refresh canonical checkpoint; exact same-head design job re-run on repaired checkpoint",
+              "terminalValidation": {
+                "head": "1358dd52f60fef1a2064a7b9ee7b400a109bee04",
+                "run": 46753069523,
+                "job": 143021137876,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-01T21:50:35.763Z"
+              }
             }
-          ],
-          "terminalValidation": {
-            "head": "1358dd52f60fef1a2064a7b9ee7b400a109bee04",
-            "run": 46753069523,
-            "job": 143021137876,
-            "runAttempt": 1,
-            "conclusion": "failure",
-            "runConclusion": "failure",
-            "jobConclusion": "failure",
-            "observedAt": "2026-12-01T21:50:35.763Z"
-          }
+          ]
         }
       },
       {
@@ -1091,7 +1103,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-01T21:51:13.998Z"
+    "updatedAt": "2026-12-01T21:51:59.477Z"
   },
   "history": [
     {
