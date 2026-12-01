@@ -1346,8 +1346,8 @@
         "candidateTitle": "Arizona Financial Awards More Than $80,000 Through Debit Card Giving",
         "url": "https://creditunionainews.com/news/arizona-financial-100-club-debit-grant.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T02:00:09.237Z",
-        "nextAction": "Verify this exact hosted run and article-specific desktop and mobile evidence before release.",
+        "nextReviewAt": "2026-12-01T02:25:58.111Z",
+        "nextAction": "Current-main source changed by PR #477; verify only this replacement run and its own desktop/mobile evidence before release.",
         "evidence": {
           "articleSelection": {
             "candidateId": "arizona-financial-100-club-debit-grant",
@@ -1363,13 +1363,37 @@
           },
           "pending": {
             "prNumber": 478,
-            "head": "9d3527ec7d7d21594b35269ab9470abe6a14d123",
-            "run": 46555779848,
-            "job": 142330349078,
+            "head": "296c88549bcf900b1e89d31736c3e4cb368525e3",
+            "run": 46558284603,
+            "job": 142338827943,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-01T02:00:09.237Z"
-          }
+            "nextReviewAt": "2026-12-01T02:25:58.111Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 478,
+              "head": "9d3527ec7d7d21594b35269ab9470abe6a14d123",
+              "run": 46555779848,
+              "job": 142330349078,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-01T02:00:09.237Z",
+              "status": "superseded",
+              "observedAt": "2026-12-01T02:04:58.111Z",
+              "reason": "main-source-changed-rebuild-and-review-candidate",
+              "terminalValidation": {
+                "head": "9d3527ec7d7d21594b35269ab9470abe6a14d123",
+                "run": 46555779848,
+                "job": 142330349078,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-01T02:01:29.456Z"
+              }
+            }
+          ]
         }
       }
     ],
