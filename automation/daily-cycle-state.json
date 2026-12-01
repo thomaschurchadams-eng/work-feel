@@ -1341,13 +1341,13 @@
       },
       {
         "slot": 10,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Arizona Financial Awards More Than $80,000 Through Debit Card Giving",
         "url": "https://creditunionainews.com/news/arizona-financial-100-club-debit-grant.html",
         "outcomeScope": "cycle",
         "nextReviewAt": "2026-12-01T02:28:16.966Z",
-        "nextAction": "Review exact attempt 2 and its individual hosted visual artifact before any merge.",
+        "nextAction": "Release only exact accepted head; verify production article, hero, section listing and homepage.",
         "evidence": {
           "articleSelection": {
             "candidateId": "arizona-financial-100-club-debit-grant",
@@ -1415,7 +1415,28 @@
                 "observedAt": "2026-12-01T02:06:16.663Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "296c88549bcf900b1e89d31736c3e4cb368525e3",
+            "run": 46558284603,
+            "job": 142339884324,
+            "runAttempt": 2,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-01T02:20:29.571Z"
+          },
+          "terminalAcceptance": {
+            "head": "296c88549bcf900b1e89d31736c3e4cb368525e3",
+            "run": 46558284603,
+            "job": 142339884324,
+            "runAttempt": 2,
+            "visualReviewedAt": "2026-12-01T02:20:57.785Z",
+            "artifactId": 15445856665,
+            "artifactSha256": "6ac1e87e73e484d0070a3f2dd203bfcab105ff9d6df9965740505543ab68d6b3",
+            "desktopWidth": 1440,
+            "mobileWidth": 390
+          }
         }
       }
     ],
