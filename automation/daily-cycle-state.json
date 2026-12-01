@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-01",
     "status": "in-progress",
-    "outcomeSlot": 8,
+    "outcomeSlot": 9,
     "fullArticleCount": 4,
     "alertCount": 0,
     "publications": [
@@ -959,9 +959,38 @@
             "dedupedFrozenInventory": true
           }
         }
+      },
+      {
+        "slot": 9,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "Joplin Metro Gives Its Marketing Team Control of Website Updates",
+        "url": "https://creditunionainews.com/news/joplin-metro-credit-union-mobile-rate-updates.html",
+        "outcomeScope": "cycle",
+        "nextReviewAt": "2026-12-01T18:34:02.057Z",
+        "nextAction": "Build the exact individual article package; retain the other December 1 receipts.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "joplin-mobile-website-20261201",
+            "eventKey": "joplin-metro-mobile-website-launch-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/joplin-metro-credit-union-launches-new-website-built-for-members-on-the-go/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-01T17:54:02.057Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union digital banking and marketing operations teams",
+            "sourceReview": "Direct November 30 joint announcement documents staff publishing control and a mobile rate path. The live member website exposes Rates and Apply routes. No measured time, conversion or usage improvement shown. Distinct from the older Corda calculator-rate extraction story."
+          },
+          "backupSubstitution": {
+            "heldCandidateId": "fcfcu-people-culture-20261201",
+            "trigger": "Verified November 30 personnel announcement; it lists routine responsibilities and supplies no new operating practice, program or outcome that clears mission fit.",
+            "dedupedFrozenInventory": true
+          }
+        }
       }
     ],
-    "updatedAt": "2026-12-01T17:53:36.802Z"
+    "updatedAt": "2026-12-01T17:54:02.057Z"
   },
   "history": [
     {
