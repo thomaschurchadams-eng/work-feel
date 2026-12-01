@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-11-30",
     "status": "in-progress",
-    "outcomeSlot": 10,
+    "outcomeSlot": 9,
     "fullArticleCount": 7,
     "alertCount": 0,
     "publications": [
@@ -1281,13 +1281,13 @@
       },
       {
         "slot": 9,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "What the Fed’s $41.7 Billion in Month-End Repo Does—and Doesn’t—Measure",
         "url": "https://creditunionainews.com/insight-nyfed-month-end-repo-credit-union-liquidity.html",
         "outcomeScope": "cycle",
         "nextReviewAt": "2026-12-01T01:41:09.530Z",
-        "nextAction": "Verify this exact hosted run and article-specific desktop and mobile evidence before release.",
+        "nextAction": "Release only exact accepted head; verify production article, hero, section listing and homepage.",
         "evidence": {
           "articleSelection": {
             "candidateId": "nyfed-month-end-overnight-repo-liquidity",
@@ -1309,6 +1309,27 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-01T01:41:09.530Z"
+          },
+          "terminalValidation": {
+            "head": "0ac113f99a065116fdf78edc56e047aa8749b40e",
+            "run": 46553249807,
+            "job": 142321774366,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-01T01:39:28.920Z"
+          },
+          "terminalAcceptance": {
+            "head": "0ac113f99a065116fdf78edc56e047aa8749b40e",
+            "run": 46553249807,
+            "job": 142321774366,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-01T01:41:12.753Z",
+            "artifactId": 15442937029,
+            "artifactSha256": "45eca1dc745b5801f2bff3b9eb7f75282bc3dc2454e4cf21fb44cae3b289fd1c",
+            "desktopWidth": 1440,
+            "mobileWidth": 390
           }
         }
       },
