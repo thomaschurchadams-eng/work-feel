@@ -913,13 +913,13 @@
       },
       {
         "slot": 6,
-        "status": "pending-validation",
+        "status": "technical-failure",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Veridian Directs $50,000 to Ten Food Banks and Pantries",
         "url": "https://creditunionainews.com/news/veridian-giving-tuesday-ten-food-assistance-organizations.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T21:57:55.888Z",
-        "nextAction": "Inspect the exact hosted checks and both article viewports; do not release until the exact head is accepted.",
+        "nextReviewAt": "2026-12-01T21:57:13.998Z",
+        "nextAction": "CI attempted the previous canonical checkpoint before the refreshed head was stored: canonical-checkpoint-does-not-match-review-head. Re-run only this design job on the same head; archive this attempt.",
         "evidence": {
           "articleSelection": {
             "candidateId": "veridian-food-banks-20261201",
@@ -966,7 +966,17 @@
                 "observedAt": "2026-12-01T21:49:55.888Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "1358dd52f60fef1a2064a7b9ee7b400a109bee04",
+            "run": 46753069523,
+            "job": 143021137876,
+            "runAttempt": 1,
+            "conclusion": "failure",
+            "runConclusion": "failure",
+            "jobConclusion": "failure",
+            "observedAt": "2026-12-01T21:50:35.763Z"
+          }
         }
       },
       {
@@ -1081,7 +1091,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-01T21:49:55.888Z"
+    "updatedAt": "2026-12-01T21:51:13.998Z"
   },
   "history": [
     {
