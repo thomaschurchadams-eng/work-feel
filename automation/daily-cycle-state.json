@@ -728,13 +728,13 @@
       },
       {
         "slot": 4,
-        "status": "validated",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Seeks a Credit Union Voice at House Future-of-Finance Hearing",
         "url": "https://creditunionainews.com/news/dcuc-house-future-finance-hearing.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T17:22:41.706Z",
-        "nextAction": "Release only exact accepted head after a fresh canonical readback; verify the exact production deployment, article, hero image, News listing and homepage placement.",
+        "nextReviewAt": "2026-12-01T17:26:06.650Z",
+        "nextAction": "Await exact replacement-head CI; on terminal success inspect that exact artifact at 390 and 1440 pixels, then persist validated state before article merge.",
         "evidence": {
           "articleSelection": {
             "candidateId": "dcuc-future-finance-hearing-20261201",
@@ -750,39 +750,53 @@
           },
           "pending": {
             "prNumber": 503,
-            "head": "85f6e7f9fccb39c5a3642b235c73791f81e6d05c",
-            "run": 46693060115,
-            "job": 142805444188,
+            "head": "e839b39acb0509fe64daeea028c787f28a65bdaf",
+            "run": 46697072855,
+            "job": 142819913282,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-01T17:12:52.282Z"
+            "nextReviewAt": "2026-12-01T17:26:06.650Z"
           },
-          "terminalValidation": {
-            "head": "85f6e7f9fccb39c5a3642b235c73791f81e6d05c",
-            "run": 46693060115,
-            "job": 142805444188,
-            "runAttempt": 1,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-12-01T16:52:41.706Z"
-          },
-          "terminalAcceptance": {
-            "head": "85f6e7f9fccb39c5a3642b235c73791f81e6d05c",
-            "run": 46693060115,
-            "job": 142805444188,
-            "runAttempt": 1,
-            "visualReviewedAt": "2026-12-01T16:52:41.706Z",
-            "artifactId": 15514190959,
-            "artifactSha256": "f8daefea0c151bc8ff65d33233ca0a0a118bc5390d52337d2ad64e3b05ea40c3",
-            "desktopWidth": 1440,
-            "mobileWidth": 390,
-            "independentReview": "Codex review completed with no findings on exact head 85f6e7f9fccb39c5a3642b235c73791f81e6d05c"
-          }
+          "validationHistory": [
+            {
+              "prNumber": 503,
+              "head": "85f6e7f9fccb39c5a3642b235c73791f81e6d05c",
+              "run": 46693060115,
+              "job": 142805444188,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-01T17:12:52.282Z",
+              "status": "superseded",
+              "observedAt": "2026-12-01T16:56:06.650Z",
+              "reason": "main-source-changed-rebuild-and-review-candidate",
+              "terminalValidation": {
+                "head": "85f6e7f9fccb39c5a3642b235c73791f81e6d05c",
+                "run": 46693060115,
+                "job": 142805444188,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-01T16:52:41.706Z"
+              },
+              "terminalAcceptance": {
+                "head": "85f6e7f9fccb39c5a3642b235c73791f81e6d05c",
+                "run": 46693060115,
+                "job": 142805444188,
+                "runAttempt": 1,
+                "visualReviewedAt": "2026-12-01T16:52:41.706Z",
+                "artifactId": 15514190959,
+                "artifactSha256": "f8daefea0c151bc8ff65d33233ca0a0a118bc5390d52337d2ad64e3b05ea40c3",
+                "desktopWidth": 1440,
+                "mobileWidth": 390,
+                "independentReview": "Codex review completed with no findings on exact head 85f6e7f9fccb39c5a3642b235c73791f81e6d05c"
+              }
+            }
+          ]
         }
       }
     ],
-    "updatedAt": "2026-12-01T16:52:41.706Z"
+    "updatedAt": "2026-12-01T16:56:06.650Z"
   },
   "history": [
     {
