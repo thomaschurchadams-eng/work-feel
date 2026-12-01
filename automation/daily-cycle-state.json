@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-01",
     "status": "in-progress",
-    "outcomeSlot": 6,
+    "outcomeSlot": 7,
     "fullArticleCount": 5,
     "alertCount": 0,
     "publications": [
@@ -993,13 +993,13 @@
       },
       {
         "slot": 7,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Asks FTC to Put More Responsibility on Platforms for Imposter Ads",
         "url": "https://creditunionainews.com/news/dcuc-ftc-comments-credit-union-impersonation-ad-buyers.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T18:20:38.308Z",
-        "nextAction": "Build the exact individual article package; retain the other December 1 receipts.",
+        "nextReviewAt": "2026-12-01T22:06:32.177Z",
+        "nextAction": "Inspect the exact hosted checks and both article viewports; do not release until the exact head is accepted.",
         "evidence": {
           "articleSelection": {
             "candidateId": "dcuc-ftc-impersonation-ads-20261201",
@@ -1012,6 +1012,15 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union fraud operations and member communications teams",
             "sourceReview": "Compared DCUC's November 30 account of its own comments with the FTC public docket. The agency sought input on paid ad impersonation and never established a new duty in this proceeding. New filing distinct from the House hearing, general federal scam education and prior transfer-response coverage; hold the competing synthesis as the same underlying development."
+          },
+          "pending": {
+            "prNumber": 511,
+            "head": "67474ad0829bccae652a2a888e3f234de1a8a3ed",
+            "run": 46754890006,
+            "job": 143027660873,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-01T22:06:32.177Z"
           }
         }
       },
@@ -1103,7 +1112,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-01T21:51:59.477Z"
+    "updatedAt": "2026-12-01T21:59:32.177Z"
   },
   "history": [
     {
