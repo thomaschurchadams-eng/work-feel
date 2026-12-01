@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-11-30",
     "status": "in-progress",
-    "outcomeSlot": 9,
+    "outcomeSlot": 10,
     "fullArticleCount": 7,
     "alertCount": 0,
     "publications": [
@@ -1309,6 +1309,30 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-01T01:41:09.530Z"
+          }
+        }
+      },
+      {
+        "slot": 10,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "Arizona Financial Awards More Than $80,000 Through Debit Card Giving",
+        "url": "https://creditunionainews.com/news/arizona-financial-100-club-debit-grant.html",
+        "outcomeScope": "cycle",
+        "nextReviewAt": "2026-12-01T01:46:47.906Z",
+        "nextAction": "Refresh the prepared Arizona article against canonical listings after treasury release; open own exact hosted review.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "arizona-financial-100-club-debit-grant",
+            "eventKey": "2026-11-30/arizona-financial-100-club-debit-grant",
+            "sourceUrl": "https://www.cuinsight.com/press-release/arizona-financials-latest-grant-brings-support-for-the-100-club-to-more-than-500000/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-01T01:26:47.906Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union debit portfolio and community partnership leads",
+            "sourceReview": "November 30 Arizona Financial release confirms latest grant above $80,000 and cumulative support above $500,000; product page confirms card-purchase mechanism; no interchange, incremental-spend or cardholder count claim."
           }
         }
       }
