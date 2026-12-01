@@ -1144,13 +1144,13 @@
       },
       {
         "slot": 9,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Joplin Metro Gives Its Marketing Team Control of Website Updates",
         "url": "https://creditunionainews.com/news/joplin-metro-credit-union-mobile-rate-updates.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T22:44:30.502Z",
-        "nextAction": "Inspect the exact hosted checks and both article viewports; do not release until the exact head is accepted.",
+        "nextReviewAt": "2026-12-01T23:00:55.462Z",
+        "nextAction": "Release only the exact accepted head after fresh checks; verify exact production and public article, image, News and homepage.",
         "evidence": {
           "articleSelection": {
             "candidateId": "joplin-mobile-website-20261201",
@@ -1177,6 +1177,28 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-01T22:44:30.502Z"
+          },
+          "terminalValidation": {
+            "head": "bdd32b20d7d040973bbaaef77616e12ec201ae91",
+            "run": 46761670601,
+            "job": 143051594000,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-01T22:55:15.509Z"
+          },
+          "terminalAcceptance": {
+            "head": "bdd32b20d7d040973bbaaef77616e12ec201ae91",
+            "run": 46761670601,
+            "job": 143051594000,
+            "runAttempt": 1,
+            "artifactId": 15549460884,
+            "artifactSha256": "c21a052dc8ebbf63f2124d36ed1d14a753c62fc5e42afdbbaa21a49e4b7d5fec",
+            "desktopWidth": 1440,
+            "mobileWidth": 390,
+            "visualReviewedAt": "2026-12-01T22:55:55.462Z",
+            "observations": "Verified exact successful hosted ZIP and all 50 rendered checks. Inspected the 390 and 1440 article, then both listing and homepage card regions: readable headings and source links, intact stone-phone artwork and navigation, no layout overlap, and previous cards remain present. Automated accessibility, artwork recovery and existing interactions passed."
           }
         }
       },
@@ -1210,7 +1232,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-01T22:37:30.502Z"
+    "updatedAt": "2026-12-01T22:55:55.462Z"
   },
   "history": [
     {
