@@ -44,4 +44,8 @@ if (files.some(isArticle)) {
   const result = spawnSync(process.execPath, [cli, statePath, base, head], { encoding: 'utf8' });
   process.stdout.write(result.stdout || ''); process.stderr.write(result.stderr || '');
   process.exitCode = result.status ?? 1;
+  if (result.status === 0 && files.some(file => file.path === statePath)) {
+    const currentAt = ref => JSON.parse(readGitBlob(`${ref}:${statePath}`).toString('utf8')).current;
+    planner.validateNewVisualSignoff(currentAt(base), currentAt(head));
+  }
 }
