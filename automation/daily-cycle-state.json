@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-01",
     "status": "in-progress",
-    "outcomeSlot": 6,
+    "outcomeSlot": 8,
     "fullArticleCount": 6,
     "alertCount": 0,
     "publications": [
@@ -1054,13 +1054,13 @@
       },
       {
         "slot": 8,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Seeks a Vote on the Veterans Member Business Loan Act",
         "url": "https://creditunionainews.com/news/dcuc-veterans-member-business-lending-vote.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T18:33:36.802Z",
-        "nextAction": "Build the exact individual article package; retain the other December 1 receipts.",
+        "nextReviewAt": "2026-12-01T22:22:42.634Z",
+        "nextAction": "Inspect the exact hosted checks and both article viewports; do not release until the exact head is accepted.",
         "evidence": {
           "articleSelection": {
             "candidateId": "dcuc-veterans-mbl-act-20261201",
@@ -1078,6 +1078,15 @@
             "heldCandidateId": "banno-tap2local-search-20261201",
             "trigger": "Prepared review observed a November 30 Banno announcement for a December 1 launch, but the frozen source is the changelog index recorded December 1. Direct dated release did not open in the public reader; do not relabel frozen inventory.",
             "dedupedFrozenInventory": true
+          },
+          "pending": {
+            "prNumber": 512,
+            "head": "7418f21ac649548f93d839efa0553256c8d4047e",
+            "run": 46757785772,
+            "job": 143037977223,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-01T22:22:42.634Z"
           }
         }
       },
@@ -1140,7 +1149,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-01T22:11:35.389Z"
+    "updatedAt": "2026-12-01T22:15:42.634Z"
   },
   "history": [
     {
