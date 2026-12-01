@@ -105,4 +105,23 @@ test('release the reviewed content revision while later publishing checkpoints a
   await assert.rejects(planSiteDeployment({deployed:live,candidate:news,read:truncated}), /incomplete/);
   const rule = commit('automation/publishing-rules.json', '{}');
   assert.equal((await planSiteDeployment({deployed:money,candidate:rule,read})).action, 'deploy');
+
+  // Two publishers can both merge before the first operations run observes main.
+  const lastCheckpoint = commit(progress, '4');
+  onMain = lastCheckpoint;
+  release = live;
+  moves.length = 0;
+  assert.equal((await run(live, onMain)).target, news);
+  assert.equal((await run(live, onMain)).action, 'waiting');
+  assert.equal((await run(news, onMain)).target, money);
+  assert.equal((await run(money, onMain)).target, rule);
+  assert.equal((await run(rule, onMain)).action, 'skip');
+  assert.deepEqual(moves, [news, money, rule]);
+
+  // Releasing an intermediate edit after its owner reverted it requires reconciliation.
+  const edit = commit('news/story.html', 'withdrawn edit');
+  onMain = commit('news/story.html', 'news');
+  release = rule;
+  assert.equal((await run(rule, onMain)).action, 'hold');
+  assert.equal(moves.includes(edit), false);
 });

@@ -168,7 +168,8 @@ async function reconcileSentQueue(bufferResponse){
    }
    const drift=health.status===200&&health.data?.ok===true?await reportOnlyDrift(health.data.commit,process.env.DEPLOYED_SHA):{allowed:false,files:[]};
    receipts.productionCheck={status:health.status,commit:health.data.commit,runCommit:process.env.DEPLOYED_SHA,environment:health.data.environment,error:health.data.error,reportOnlyDrift:drift.allowed,driftFiles:drift.files};
-   productionReady=health.status===200&&health.data.ok===true&&health.data.environment==='production'&&drift.allowed;
+   const releasesComplete=!selectiveDeployment || receipts.siteRelease?.action==='skip';
+   productionReady=health.status===200&&health.data.ok===true&&health.data.environment==='production'&&drift.allowed&&releasesComplete;
    if(productionReady)operationCommit=health.data.commit;
   }catch(error){receipts.productionCheck={error:error.message};}
   if(productionReady)break;
