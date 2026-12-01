@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-01",
     "status": "in-progress",
-    "outcomeSlot": 9,
+    "outcomeSlot": 10,
     "fullArticleCount": 8,
     "alertCount": 0,
     "publications": [
@@ -1210,13 +1210,13 @@
       },
       {
         "slot": 10,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Asks Treasury for More Time on CDFI Recertification",
         "url": "https://creditunionainews.com/news/dcuc-cdfi-certification-transition-time.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T18:49:45.268Z",
-        "nextAction": "Build the exact individual article package; retain the other December 1 receipts.",
+        "nextReviewAt": "2026-12-01T23:05:23.331Z",
+        "nextAction": "Inspect the exact hosted checks and both article viewports; do not release until the exact head is accepted.",
         "evidence": {
           "articleSelection": {
             "candidateId": "dcuc-cdfi-certification-20261201",
@@ -1234,11 +1234,20 @@
             "heldCandidateId": "summit-cash-boomerang-20261201",
             "trigger": "Frozen source is secondary and the issuer/date needed to establish the proposed story did not resolve in the authorized read.",
             "dedupedFrozenInventory": true
+          },
+          "pending": {
+            "prNumber": 514,
+            "head": "a8a16aae9c145a85b7c586d49e93847187f3824d",
+            "run": 46765187315,
+            "job": 143063903127,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-01T23:05:23.331Z"
           }
         }
       }
     ],
-    "updatedAt": "2026-12-01T22:55:55.462Z"
+    "updatedAt": "2026-12-01T22:58:23.331Z"
   },
   "history": [
     {
