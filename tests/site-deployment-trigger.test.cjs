@@ -88,6 +88,19 @@ test('release the reviewed content revision while later publishing checkpoints a
   assert.equal((await probe(news, news)).action, 'hold');
   assert.deepEqual(moves, [news, money, news]);
 
+  release = live;
+  let attempted = 0;
+  const lostAck = async (branch, target) => {
+    attempted++;
+    release = target;
+    throw new Error('reply lost');
+  };
+  assert.equal((await proveReleaseBranch({liveSha:news,mainSha:news,read,advance:lostAck})).target, news);
+  assert.equal(attempted, 1);
+  release = live;
+  await assert.rejects(proveReleaseBranch({liveSha:news,mainSha:news,read,advance:async()=>{throw new Error('forbidden');}}), /not confirmed/);
+  assert.equal(release, live);
+
   const truncated = async path => path.startsWith('git/trees/') ? {sha:path.split('/').pop(),truncated:true,tree:[]} : read(path);
   await assert.rejects(planSiteDeployment({deployed:live,candidate:news,read:truncated}), /incomplete/);
   const rule = commit('automation/publishing-rules.json', '{}');

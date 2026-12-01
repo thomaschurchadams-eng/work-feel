@@ -158,12 +158,13 @@ async function reconcileSentQueue(bufferResponse){
    const health=await invoke('operations-health',{});
    if (selectiveDeployment && health.status===200 && health.data?.ok===true &&
        health.data.environment==='production' && health.data.commit!==lastReleaseObservation) {
+     lastReleaseObservation=health.data.commit;
+     receipts.siteRelease={action:'hold',reason:'Release plan or ref write has not been confirmed',observedProduction:health.data.commit};save();
      const plan=await reconcileReleaseBranch({
        liveSha:health.data.commit,mainSha:process.env.DEPLOYED_SHA,read:readGit,
        advance:advanceSiteRelease
      });
      receipts.siteRelease=plan;save();
-     lastReleaseObservation=health.data.commit;
    }
    const drift=health.status===200&&health.data?.ok===true?await reportOnlyDrift(health.data.commit,process.env.DEPLOYED_SHA):{allowed:false,files:[]};
    receipts.productionCheck={status:health.status,commit:health.data.commit,runCommit:process.env.DEPLOYED_SHA,environment:health.data.environment,error:health.data.error,reportOnlyDrift:drift.allowed,driftFiles:drift.files};

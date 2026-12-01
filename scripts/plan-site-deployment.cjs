@@ -117,9 +117,15 @@ async function advanceIfFresh({mainSha, releaseSha, target, read, advance}) {
     return {action: 'hold', reason: 'Publishing advanced while planning'};
   }
   // A non-forced ref update also rejects a concurrent move to a different descendant.
-  const receipt = await advance(releaseBranch, target);
-  if (receipt.ref !== 'refs/heads/' + releaseBranch || receipt.object?.sha !== target) {
-    throw new Error('Release ref update was not acknowledged; reconcile the stored ref');
+  const matches = ref => ref?.ref === 'refs/heads/' + releaseBranch && ref.object?.sha === target;
+  let receipt;
+  try {
+    receipt = await advance(releaseBranch, target);
+  } catch {
+    // The ref may have moved even when the write acknowledgement was lost.
+  }
+  if (!matches(receipt) && !matches(await read(releasePath))) {
+    throw new Error('Release ref update was not confirmed; inspect the stored ref before another write');
   }
   return {action: 'requested', target, reason: 'Await actual production readback'};
 }
