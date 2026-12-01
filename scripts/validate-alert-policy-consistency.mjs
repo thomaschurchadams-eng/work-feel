@@ -24,10 +24,10 @@ if (!/at most three genuinely new, time-sensitive Alerts per weekday/i.test(oper
 }
 
 const trial = standard.alertReviewTrial;
-const trialInstruction = 'On December 1, 2026 only, publish up to six qualified Alerts.';
-if (trial?.date !== '2026-12-01' || trial.maximum !== 6 ||
+const trialInstruction = 'On December 1, 2026 only, the publication minimum is three and the maximum is six distinct, qualified, reader-verified Alerts.';
+if (trial?.date !== '2026-12-01' || trial.minimum !== 3 || trial.maximum !== 6 ||
     ![alertCycle, runbook, operating].every(text => text.includes(trialInstruction))) {
-  errors.push('December 1 Alert trial must specify the same dated limit of six in rules and instructions');
+  errors.push('December 1 Alert trial must specify the same dated minimum of three and maximum of six in rules and instructions');
 }
 
 if (state?.dailyTargets?.alerts != null) {
