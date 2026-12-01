@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-01",
     "status": "in-progress",
-    "outcomeSlot": 5,
+    "outcomeSlot": 6,
     "fullArticleCount": 5,
     "alertCount": 0,
     "publications": [
@@ -918,7 +918,7 @@
         "candidateTitle": "Veridian Directs $50,000 to Ten Food Banks and Pantries",
         "url": "https://creditunionainews.com/news/veridian-giving-tuesday-ten-food-assistance-organizations.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T18:14:04.000Z",
+        "nextReviewAt": "2026-12-01T21:57:55.888Z",
         "nextAction": "Inspect the exact hosted checks and both article viewports; do not release until the exact head is accepted.",
         "evidence": {
           "articleSelection": {
@@ -935,13 +935,38 @@
           },
           "pending": {
             "prNumber": 509,
-            "head": "d1bbd1ff89d980812a54eb3cb2da85f77c2e0d10",
-            "run": 46709418228,
-            "job": 142864491451,
+            "head": "1358dd52f60fef1a2064a7b9ee7b400a109bee04",
+            "run": 46753069523,
+            "job": 143021137876,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-01T18:14:04.000Z"
-          }
+            "nextReviewAt": "2026-12-01T21:57:55.888Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 509,
+              "head": "d1bbd1ff89d980812a54eb3cb2da85f77c2e0d10",
+              "run": 46709418228,
+              "job": 142864491451,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-01T18:14:04.000Z",
+              "status": "superseded",
+              "observedAt": "2026-12-01T21:49:55.888Z",
+              "reason": "Shared listings changed on exact Rio Grande production merge",
+              "terminalValidation": {
+                "prNumber": 509,
+                "head": "d1bbd1ff89d980812a54eb3cb2da85f77c2e0d10",
+                "run": 46709418228,
+                "job": 142864491451,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-01T21:49:55.888Z"
+              }
+            }
+          ]
         }
       },
       {
@@ -1056,7 +1081,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-01T18:10:16.270Z"
+    "updatedAt": "2026-12-01T21:49:55.888Z"
   },
   "history": [
     {
