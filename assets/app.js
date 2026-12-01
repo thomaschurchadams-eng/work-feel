@@ -102,6 +102,36 @@
 
   const alertsData = [
     {
+      "label": "Member service / Digital operations",
+      "headline": "CU*Answers warns of possible lending and deposit interruptions on December 2",
+      "summary": "Credit unions on the CU*Answers Online, Self-Processor, CUaxis and Site-Four networks may see brief interruptions during an integrations test from 7:30 to 8:30 a.m. Eastern on Wednesday, December 2. The affected services include lending, remote deposit capture and instant card issuance.",
+      "impact": "Brief opening-shift staff on which services to check. If a member reports an interruption during the window, confirm the service status and escalate persistent issues to CU*Answers Client Services.",
+      "sourceName": "CU*Answers",
+      "sourceUrl": "https://www.cuanswers.com/2026/11/reminder-ha-rollover-for-integrationsweb-occurring-12-2-26/",
+      "date": "Nov 30, 2026",
+      "slug": "cuanswers-december-2-lending-deposit-service-window"
+    },
+    {
+      "label": "Audit / Member statements",
+      "headline": "December 4 is the setup deadline for Sage Direct audit mailings",
+      "summary": "Self-processing credit unions that use Sage Direct to print statements and plan an auditor’s member-account verification mailing with December statements must contact the printer by Friday, December 4, to start setup. CU*Answers gives the instructions on page 23 of its year-end guide.",
+      "impact": "Ask the auditor and statement team whether a December mailing is planned. If it is, contact Sage Direct this week and confirm any special handling. Credit unions using another printer should check that vendor’s instructions.",
+      "sourceName": "CU*Answers year-end guide for self-processing credit unions, p. 23",
+      "sourceUrl": "https://www.cuanswers.com/wp-content/uploads/YearEndGuideSelfProcessing.pdf#page=25",
+      "date": "Nov 3, 2026",
+      "slug": "sage-direct-december-4-audit-mailing-setup"
+    },
+    {
+      "label": "Payments / Service availability",
+      "headline": "December 9 test may briefly interrupt RTP and FedNow connections for CU*Answers clients",
+      "summary": "CU*Answers plans to switch its instant-payments connections to secondary systems from 7 to 8 a.m. Eastern on Wednesday, December 9. Credit unions using the affected connections may experience brief interruptions during the switch. The notice concerns the processor’s connections to RTP and FedNow.",
+      "impact": "Put this window on the payments team’s support calendar and assign someone to monitor both connections that morning. Before retrying a transfer with an uncertain status, follow the credit union’s payment-status procedure.",
+      "sourceName": "CU*Answers",
+      "sourceUrl": "https://www.cuanswers.com/2026/11/mark-your-calendar-ha-rollover-for-rtp-and-fednow-instant-payments-occurring-12-9-26/",
+      "date": "Nov 30, 2026",
+      "slug": "cuanswers-december-9-rtp-fednow-connectivity-test"
+    },
+    {
       label: 'BSA / Filing Operations',
       headline: 'FinCEN Extends SDTM Filing Deadlines After Service Disruption',
       summary:
