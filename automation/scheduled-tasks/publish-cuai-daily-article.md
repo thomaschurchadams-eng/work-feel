@@ -186,7 +186,7 @@ async function loadPublisherWritePlanner(tools, sourceCommit) {
   if (!/^[a-f0-9]{40}$/.test(sourceCommit)) throw Error('exact-source-commit-required');
   const pins = {
     'lib/daily-cycle-guards.cjs': '465f113464d9e8bdf95d366acfaa8144753c02ec',
-    'lib/publisher-write-plan.cjs': 'cf3e0be497369f385762971ca033bc14ba19e09f'
+    'lib/publisher-write-plan.cjs': 'd23e5d89094675f39cfda7d2c56e4976ab896624'
   };
   const modules = {};
   for (const [path, expectedBlob] of Object.entries(pins)) {
