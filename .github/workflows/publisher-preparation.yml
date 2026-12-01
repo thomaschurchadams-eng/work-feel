@@ -1,0 +1,56 @@
+name: CUAI parallel article preparation
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'automation/daily-cycle-state.json'
+      - 'automation/publisher-preparation/**'
+      - 'scripts/publisher-preparation/**'
+      - '.github/workflows/publisher-preparation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: cuai-publisher-preparation
+  cancel-in-progress: false
+jobs:
+  prepare:
+    if: github.repository == 'thomaschurchadams-eng/work-feel' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - name: Read current Eastern edition and inventory
+        id: edition
+        run: node scripts/publisher-preparation/hosted.cjs identify
+      - name: Restore the edition's research receipts
+        if: steps.edition.outputs.ready == 'true'
+        id: restore
+        uses: actions/cache/restore@5a3ec84eff668545956fd18022155c47e93e2684
+        with:
+          path: .publisher-preparation/queue.sqlite
+          key: cuai-preparation-v1-${{ steps.edition.outputs.edition }}-${{ steps.edition.outputs.key }}
+      - name: Prepare and reconcile source packets
+        if: steps.edition.outputs.ready == 'true'
+        run: node scripts/publisher-preparation/hosted.cjs
+      - name: Save completed research
+        if: steps.edition.outputs.ready == 'true' && steps.restore.outputs.cache-hit != 'true'
+        uses: actions/cache/save@5a3ec84eff668545956fd18022155c47e93e2684
+        with:
+          path: .publisher-preparation/queue.sqlite
+          key: cuai-preparation-v1-${{ steps.edition.outputs.edition }}-${{ steps.edition.outputs.key }}
+      - name: Preserve the publisher handoff
+        if: steps.edition.outputs.ready == 'true'
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: cuai-publisher-preparation-${{ steps.edition.outputs.edition }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: .publisher-preparation/manifest.json
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 3
