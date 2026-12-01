@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-01",
     "status": "in-progress",
-    "outcomeSlot": 8,
+    "outcomeSlot": 9,
     "fullArticleCount": 7,
     "alertCount": 0,
     "publications": [
@@ -1144,13 +1144,13 @@
       },
       {
         "slot": 9,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Joplin Metro Gives Its Marketing Team Control of Website Updates",
         "url": "https://creditunionainews.com/news/joplin-metro-credit-union-mobile-rate-updates.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T18:34:02.057Z",
-        "nextAction": "Build the exact individual article package; retain the other December 1 receipts.",
+        "nextReviewAt": "2026-12-01T22:44:30.502Z",
+        "nextAction": "Inspect the exact hosted checks and both article viewports; do not release until the exact head is accepted.",
         "evidence": {
           "articleSelection": {
             "candidateId": "joplin-mobile-website-20261201",
@@ -1168,6 +1168,15 @@
             "heldCandidateId": "fcfcu-people-culture-20261201",
             "trigger": "Verified November 30 personnel announcement; it lists routine responsibilities and supplies no new operating practice, program or outcome that clears mission fit.",
             "dedupedFrozenInventory": true
+          },
+          "pending": {
+            "prNumber": 513,
+            "head": "bdd32b20d7d040973bbaaef77616e12ec201ae91",
+            "run": 46761670601,
+            "job": 143051594000,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-01T22:44:30.502Z"
           }
         }
       },
@@ -1201,7 +1210,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-01T22:34:53.634Z"
+    "updatedAt": "2026-12-01T22:37:30.502Z"
   },
   "history": [
     {
