@@ -109,6 +109,9 @@
       "sourceName": "CU*Answers",
       "sourceUrl": "https://www.cuanswers.com/2026/11/reminder-ha-rollover-for-integrationsweb-occurring-12-2-26/",
       "date": "Nov 30, 2026",
+      "publishedAt": "2026-12-01T03:26:01.404Z",
+      "publicationDeployment": "dpl_Dcei855kNoXaYnVJTM2JjsFgzrFq",
+      "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7299050539",
       "slug": "cuanswers-december-2-lending-deposit-service-window"
     },
     {
@@ -119,6 +122,9 @@
       "sourceName": "CU*Answers year-end guide for self-processing credit unions, p. 23",
       "sourceUrl": "https://www.cuanswers.com/wp-content/uploads/YearEndGuideSelfProcessing.pdf#page=25",
       "date": "Nov 3, 2026",
+      "publishedAt": "2026-12-01T03:26:01.404Z",
+      "publicationDeployment": "dpl_Dcei855kNoXaYnVJTM2JjsFgzrFq",
+      "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7299050539",
       "slug": "sage-direct-december-4-audit-mailing-setup"
     },
     {
@@ -129,6 +135,9 @@
       "sourceName": "CU*Answers",
       "sourceUrl": "https://www.cuanswers.com/2026/11/mark-your-calendar-ha-rollover-for-rtp-and-fednow-instant-payments-occurring-12-9-26/",
       "date": "Nov 30, 2026",
+      "publishedAt": "2026-12-01T03:26:01.404Z",
+      "publicationDeployment": "dpl_Dcei855kNoXaYnVJTM2JjsFgzrFq",
+      "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7299050539",
       "slug": "cuanswers-december-9-rtp-fednow-connectivity-test"
     },
     {
