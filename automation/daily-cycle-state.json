@@ -5,7 +5,7 @@
     "date": "2026-12-01",
     "status": "in-progress",
     "outcomeSlot": 4,
-    "fullArticleCount": 3,
+    "fullArticleCount": 4,
     "alertCount": 0,
     "publications": [
       {
@@ -19,6 +19,10 @@
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/white-clay-harris-relationship-survey.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/dcuc-house-future-finance-hearing.html"
       }
     ],
     "evaluatedCandidateCount": 26,
@@ -728,13 +732,13 @@
       },
       {
         "slot": 4,
-        "status": "validated",
+        "status": "live-verified",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Seeks a Credit Union Voice at House Future-of-Finance Hearing",
         "url": "https://creditunionainews.com/news/dcuc-house-future-finance-hearing.html",
         "outcomeScope": "cycle",
         "nextReviewAt": "2026-12-01T17:46:28.046Z",
-        "nextAction": "Release only exact accepted head after fresh canonical readback; verify exact production deployment, article, hero image, News listing and homepage placement.",
+        "nextAction": "Proceed with the next qualified candidate under the same December 1 edition after reconciling current main; preserve this live slot 4 receipt.",
         "evidence": {
           "articleSelection": {
             "candidateId": "dcuc-future-finance-hearing-20261201",
@@ -838,10 +842,12 @@
             "independentReview": "Codex review completed with no findings on exact head e839b39acb0509fe64daeea028c787f28a65bdaf",
             "observations": "Exact artifact revision and digest verified; 50 rendered checks passed with zero failures. Full article, hero, body, calls to action, related coverage and footer visually accepted at 390 and 1440 pixels with no clipping, overlap, broken artwork or unreadable content."
           }
-        }
+        },
+        "productionCommit": "8941ca0ba54f74e2750dcf0913cbc0e80e73fa3a",
+        "verifiedAt": "2026-12-01T17:21:26.323Z"
       }
     ],
-    "updatedAt": "2026-12-01T17:16:28.046Z"
+    "updatedAt": "2026-12-01T17:21:26.323Z"
   },
   "history": [
     {
