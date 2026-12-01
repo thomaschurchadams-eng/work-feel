@@ -2,6 +2,9 @@ const fs=require('node:fs');
 const {validateSchedule}=require('../lib/media-slots.cjs');
 const {firstRecoveryAttempt}=require('../lib/buffer-recovery-attempt.cjs');
 const { stripDiagnostics }=require('../lib/buffer-diagnostics.cjs');
+const {planSiteDeployment, reconcileReleaseBranch, selectiveDeploymentEnabled}=require('./plan-site-deployment.cjs');
+const selectiveDeployment=selectiveDeploymentEnabled(require('../vercel.json'));
+const readGit=path=>github('/'+path);
 const MEDIA_POLICY=require('../automation/media-policy.json');
 const REPO='thomaschurchadams-eng/work-feel';
 const API='https://api.github.com/repos/'+REPO;
@@ -48,7 +51,12 @@ async function reportOnlyDrift(productionSha,runSha){
  const files=changedFiles.map(file=>file.filename);
  const ancestor=comparison.status==='ahead'&&comparison.merge_base_commit?.sha===productionSha&&comparison.behind_by===0;
  const reportOnly=changedFiles.every(file=>REPORT_ONLY_FILES.has(file.filename)&&!file.previous_filename);
- return {allowed:ancestor&&files.length>0&&files.length<300&&reportOnly,files};
+ if (ancestor && files.length>0 && files.length<300 && reportOnly) return {allowed:true,files};
+ if (selectiveDeployment && ancestor && files.length===1 && files[0]==='automation/daily-cycle-state.json') {
+   const plan=await planSiteDeployment({deployed:productionSha,candidate:runSha,read:readGit});
+   return {allowed:plan.action==='skip',files};
+ }
+ return {allowed:false,files};
 }
 class ProductionIdentityRefreshError extends Error {
  constructor(message='production_identity_refresh_failed'){super(message);this.name='ProductionIdentityRefreshError';this.code='production_identity_refresh_failed';}
@@ -129,12 +137,23 @@ async function reconcileSentQueue(bufferResponse){
  // Main pushes can precede Vercel promotion. A report-only commit may also be
  // intentionally skipped by Vercel, so allow only the two canonical reporting
  // files to drift while all production-facing repository state remains exact.
- const deadline=Date.now()+180000;let productionReady=false;
+ const deadline=Date.now()+180000;let productionReady=false;let lastReleaseObservation;
  do {
   const latest=await github('/commits/main');
   if(latest.sha!==process.env.DEPLOYED_SHA){receipts.status='superseded';save();return;}
   try {
    const health=await invoke('operations-health',{});
+   if (selectiveDeployment && health.status===200 && health.data?.ok===true &&
+       health.data.environment==='production' && health.data.commit!==lastReleaseObservation) {
+     const plan=await reconcileReleaseBranch({
+       liveSha:health.data.commit,mainSha:process.env.DEPLOYED_SHA,read:readGit,
+       advance:(branch,sha)=>github('/git/refs/heads/'+branch,{
+         method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({sha,force:false})
+       })
+     });
+     receipts.siteRelease=plan;save();
+     lastReleaseObservation=health.data.commit;
+   }
    const drift=health.status===200&&health.data?.ok===true?await reportOnlyDrift(health.data.commit,process.env.DEPLOYED_SHA):{allowed:false,files:[]};
    receipts.productionCheck={status:health.status,commit:health.data.commit,runCommit:process.env.DEPLOYED_SHA,environment:health.data.environment,error:health.data.error,reportOnlyDrift:drift.allowed,driftFiles:drift.files};
    productionReady=health.status===200&&health.data.ok===true&&health.data.environment==='production'&&drift.allowed;

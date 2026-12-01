@@ -1,0 +1,85 @@
+'use strict';
+
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const {mkdtempSync, writeFileSync, mkdirSync, rmSync} = require('node:fs');
+const {tmpdir} = require('node:os');
+const {join, dirname} = require('node:path');
+const {execFileSync} = require('node:child_process');
+const {planSiteDeployment, reconcileReleaseBranch, selectiveDeploymentEnabled} = require('../scripts/plan-site-deployment.cjs');
+
+test('release the reviewed content revision while later publishing checkpoints advance main', async t => {
+  const dir = mkdtempSync(join(tmpdir(), 'cuai-release-'));
+  t.after(() => rmSync(dir, {recursive: true, force: true}));
+  const git = (...args) => execFileSync('git', ['-C', dir, ...args], {encoding: 'utf8'}).trimEnd();
+  git('init', '-q', '-b', 'main');
+  git('config', 'user.name', 'Release Test');
+  git('config', 'user.email', 'release@example.invalid');
+  const commit = (file, content) => {
+    mkdirSync(dirname(join(dir, file)), {recursive: true});
+    writeFileSync(join(dir, file), content);
+    git('add', '--', file);
+    git('commit', '-qm', file);
+    return git('rev-parse', 'HEAD');
+  };
+  const progress = 'automation/daily-cycle-state.json';
+  const live = commit(progress, '1');
+  const checkpoint = commit(progress, '2');
+  const news = commit('news/story.html', 'news');
+  const newer = commit(progress, '3');
+  const money = commit('money/edition/index.html', 'money');
+  const ref = (branch, sha) => ({ref: 'refs/heads/' + branch, object: {type: 'commit', sha}});
+  let onMain = newer;
+  let release = live;
+  const moves = [];
+  async function read(path) {
+    if (path === 'git/ref/heads/main') return ref('main', onMain);
+    if (path === 'git/ref/heads/cuai-site-release') return ref('cuai-site-release', release);
+    if (path.startsWith('compare/')) {
+      const [a,b] = path.slice(8).split('...');
+      const base = git('merge-base', a, b);
+      return {status: base === a ? 'ahead' : 'behind', merge_base_commit: {sha: base}};
+    }
+    const [kind, resource, sha] = path.split('/');
+    assert.equal(kind, 'git');
+    if (resource === 'commits') {
+      const parents = git('show', '-s', '--format=%P', sha);
+      return {sha, tree: {sha: git('rev-parse', sha + '^{tree}')}, parents: parents ? parents.split(' ').map(sha => ({sha})) : []};
+    }
+    assert.equal(resource, 'trees');
+    const tree = git('ls-tree', '-z', sha).split('\0').filter(Boolean).map(line => {
+      const [info, path] = line.split('\t');
+      const [mode, type, sha] = info.split(' ');
+      return {mode,type,sha,path};
+    });
+    return {sha, tree, truncated: false};
+  }
+  const advance = async (branch, target) => {
+    assert.equal(branch, 'cuai-site-release');
+    moves.push(target);
+    release = target;
+    return ref(branch, target);
+  };
+  const run = (liveSha, mainSha) => reconcileReleaseBranch({liveSha, mainSha, read, advance});
+
+  assert.equal(selectiveDeploymentEnabled({git:{deploymentEnabled:{'ops-review/selective-deployment':false}}}), false);
+  assert.equal(selectiveDeploymentEnabled({git:{deploymentEnabled:{main:false,'cuai-site-release':true}}}), true);
+  assert.equal((await run(live, checkpoint)).action, 'skip');
+  assert.deepEqual(await run(live, newer), {action:'requested', target:news, reason:'Await actual production readback'});
+  assert.equal((await run(live, newer)).action, 'waiting');
+  assert.equal((await run(news, newer)).action, 'skip');
+  onMain = money;
+  assert.equal((await run(live, money)).action, 'waiting');
+  assert.equal((await run(news, money)).target, money);
+  assert.deepEqual(moves, [news, money]);
+  assert.equal((await run(money, news)).action, 'hold');
+  release = news;
+  onMain = checkpoint;
+  assert.equal((await run(news, money)).action, 'hold');
+  assert.deepEqual(moves, [news, money]);
+
+  const truncated = async path => path.startsWith('git/trees/') ? {sha:path.split('/').pop(),truncated:true,tree:[]} : read(path);
+  await assert.rejects(planSiteDeployment({deployed:live,candidate:news,read:truncated}), /incomplete/);
+  const rule = commit('automation/publishing-rules.json', '{}');
+  assert.equal((await planSiteDeployment({deployed:money,candidate:rule,read})).action, 'deploy');
+});
