@@ -1281,13 +1281,13 @@
       },
       {
         "slot": 9,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "What the Fed’s $41.7 Billion in Month-End Repo Does—and Doesn’t—Measure",
         "url": "https://creditunionainews.com/insight-nyfed-month-end-repo-credit-union-liquidity.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T01:38:21.014Z",
-        "nextAction": "Build the qualified treasury Insight as its own article package; run exact hosted validation and visual review before release.",
+        "nextReviewAt": "2026-12-01T01:41:09.530Z",
+        "nextAction": "Verify this exact hosted run and article-specific desktop and mobile evidence before release.",
         "evidence": {
           "articleSelection": {
             "candidateId": "nyfed-month-end-overnight-repo-liquidity",
@@ -1300,6 +1300,15 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union treasury leaders and asset-liability committees",
             "sourceReview": "November 30 NY Fed primary operation rows RP 113026 25 and 26: $24.750bn and $16.918bn accepted, same-day settlement, December 1 maturity, 4.00% offering. Distinct market-metric interpretation, not the existing contingency drill."
+          },
+          "pending": {
+            "prNumber": 476,
+            "head": "0ac113f99a065116fdf78edc56e047aa8749b40e",
+            "run": 46553249807,
+            "job": 142321774366,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-01T01:41:09.530Z"
           }
         }
       }
