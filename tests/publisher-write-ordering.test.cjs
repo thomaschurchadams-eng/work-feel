@@ -273,6 +273,47 @@ test('unchanged-state article bypass, two articles and weekend package admission
   assert.throws(() => f.review(h2), /exactly-one/); assert.notEqual(f.ci(h2).status, 0);
   const inputs = f.snapshots(h); inputs.main.state.current.date = '2026-11-14'; assert.throws(() => planner.validateArticleReview(inputs), /weekday-slots/);
 });
+test('native PR review admits a separately prepared later article while its predecessor validates', async t => {
+  const f = fixture(t);
+  f.prepare(1);
+  const predecessorHead = f.article(1);
+  f.checkpoint(predecessorHead, 1);
+  const predecessor = clone(f.state().current.regularPublicationSlots[0]);
+  assert.equal(predecessor.status, 'pending-validation');
+  f.prepare(2);
+  const base = f.head(), h = f.article(2);
+  const before = f.state();
+  const result = f.run(process.execPath, [reviewCli, base, h, base]);
+  assert.equal(result.status, 0, result.stderr);
+  assert.match(result.stdout, /daily-cycle chain passed:/);
+  const plan = result.stdout.split('\n').filter(line => line.startsWith('{')).map(JSON.parse).at(-1);
+  assert.equal(plan.slot, 2);
+  assert.equal(plan.reviewHead, h);
+  assert.equal(plan.expectedStateBlob, f.blob(base));
+  assert.equal(plan.canonicalStateUnchangedByArticle, true);
+  assert.equal(plan.releaseReady, false);
+  assert.equal(plan.writesPerformed, 0);
+  assert.equal(f.head(), base);
+  assert.deepEqual(f.state(), before);
+  assert.throws(() => f.review(h, 'release'), /release-requires-persisted-pending-checkpoint/);
+  const noPredecessor = f.snapshots(h);
+  noPredecessor.main.state.current.regularPublicationSlots.shift();
+  assert.throws(() => planner.validateArticleReview(noPredecessor), /earlier-article-not-live/);
+  assert.equal(guards.predecessorAllowsProgress('2026-11-29', predecessor), false);
+  assert.equal(guards.predecessorAllowsProgress('2026-11-30', predecessor), true);
+
+  const pending = f.checkpoint(h, 2), done = await f.observe(pending);
+  assert.throws(() => f.review(h, 'release', done), /persisted-validated-stage/);
+  f.acceptance(done, 2);
+  const release = f.review(h, 'release', done), merge = f.merge(release);
+  assert.throws(() => f.close(release, merge, {listingVerified:false}), /production-verification/);
+  f.persist(f.close(release, merge).candidate, 'F2: simulated production verification for second article only');
+  const after = f.state();
+  assert.equal(after.current.fullArticleCount, 1);
+  assert.equal(after.current.publications[0].url, before.current.regularPublicationSlots[1].url);
+  assert.deepEqual(after.current.regularPublicationSlots[0], predecessor);
+  assert.equal(f.close(release, merge).kind, 'already-recorded');
+});
 test('portable code uses the SAME full-history validator without Node runtime or write capabilities', t => {
   const context = vm.createContext({});
   const guardSource = fs.readFileSync(path.join(root, 'lib/daily-cycle-guards.cjs'), 'utf8');
