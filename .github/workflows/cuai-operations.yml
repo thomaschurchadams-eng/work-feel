@@ -4,6 +4,9 @@ on:
     branches: [main]
   pull_request:
     paths:
+      - 'vercel.json'
+      - 'scripts/plan-site-deployment.cjs'
+      - 'scripts/run-secure-operations.cjs'
       - 'automation/daily-cycle-state.json'
       - 'automation/agent-system/CUAI_AGENT_PROTOCOL.md'
       - 'automation/scheduled-tasks/**'
