@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-01",
     "status": "in-progress",
-    "outcomeSlot": 6,
+    "outcomeSlot": 10,
     "fullArticleCount": 4,
     "alertCount": 0,
     "publications": [
@@ -997,9 +997,38 @@
             "dedupedFrozenInventory": true
           }
         }
+      },
+      {
+        "slot": 10,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "DCUC Asks Treasury for More Time on CDFI Recertification",
+        "url": "https://creditunionainews.com/news/dcuc-cdfi-certification-transition-time.html",
+        "outcomeScope": "cycle",
+        "nextReviewAt": "2026-12-01T18:49:45.268Z",
+        "nextAction": "Build the exact individual article package; retain the other December 1 receipts.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "dcuc-cdfi-certification-20261201",
+            "eventKey": "dcuc-treasury-cdfi-transition-comment-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-treasury-to-preserve-credit-unions-cdfi-certification-during-review/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-01T17:59:45.268Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union CDFI, compliance and community lending teams",
+            "sourceReview": "November 30 DCUC comments seek at least two years and continued certification during review. Verified one-year proposed transition in Federal Register FR Doc. 2026-20047 docket CDFI-2026-0200. Distinct from previous underlying accountability proposal and CDFI-2026-0199 transaction-level reporting; the operative new evidence is the transition and certification continuity request. Released preparation reader run 46708562732 found no other unassigned qualified packet; the competing FTC synthesis is same-event. No pilot last-slot comparison between alternatives was possible."
+          },
+          "backupSubstitution": {
+            "heldCandidateId": "summit-cash-boomerang-20261201",
+            "trigger": "Frozen source is secondary and the issuer/date needed to establish the proposed story did not resolve in the authorized read.",
+            "dedupedFrozenInventory": true
+          }
+        }
       }
     ],
-    "updatedAt": "2026-12-01T17:59:04.000Z"
+    "updatedAt": "2026-12-01T17:59:45.268Z"
   },
   "history": [
     {
