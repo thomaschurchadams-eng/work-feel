@@ -1346,8 +1346,8 @@
         "candidateTitle": "Arizona Financial Awards More Than $80,000 Through Debit Card Giving",
         "url": "https://creditunionainews.com/news/arizona-financial-100-club-debit-grant.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T02:25:58.111Z",
-        "nextAction": "Current-main source changed by PR #477; verify only this replacement run and its own desktop/mobile evidence before release.",
+        "nextReviewAt": "2026-12-01T02:28:16.966Z",
+        "nextAction": "Review exact attempt 2 and its individual hosted visual artifact before any merge.",
         "evidence": {
           "articleSelection": {
             "candidateId": "arizona-financial-100-club-debit-grant",
@@ -1365,10 +1365,10 @@
             "prNumber": 478,
             "head": "296c88549bcf900b1e89d31736c3e4cb368525e3",
             "run": 46558284603,
-            "job": 142338827943,
-            "runAttempt": 1,
+            "job": 142339884324,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-01T02:25:58.111Z"
+            "nextReviewAt": "2026-12-01T02:28:16.966Z"
           },
           "validationHistory": [
             {
@@ -1391,6 +1391,28 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-01T02:01:29.456Z"
+              }
+            },
+            {
+              "prNumber": 478,
+              "head": "296c88549bcf900b1e89d31736c3e4cb368525e3",
+              "run": 46558284603,
+              "job": 142338827943,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-01T02:25:58.111Z",
+              "status": "superseded",
+              "observedAt": "2026-12-01T02:07:16.966Z",
+              "reason": "exact attempt 1 started before updated main checkpoint; current exact native gate passes",
+              "terminalValidation": {
+                "head": "296c88549bcf900b1e89d31736c3e4cb368525e3",
+                "run": 46558284603,
+                "job": 142338827943,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-01T02:06:16.663Z"
               }
             }
           ]
