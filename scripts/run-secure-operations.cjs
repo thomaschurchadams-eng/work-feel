@@ -2,9 +2,12 @@ const fs=require('node:fs');
 const {validateSchedule}=require('../lib/media-slots.cjs');
 const {firstRecoveryAttempt}=require('../lib/buffer-recovery-attempt.cjs');
 const { stripDiagnostics }=require('../lib/buffer-diagnostics.cjs');
-const {planSiteDeployment, reconcileReleaseBranch, selectiveDeploymentEnabled}=require('./plan-site-deployment.cjs');
+const {planSiteDeployment, reconcileReleaseBranch, selectiveDeploymentEnabled, proveReleaseBranch}=require('./plan-site-deployment.cjs');
 const selectiveDeployment=selectiveDeploymentEnabled(require('../vercel.json'));
 const readGit=path=>github('/'+path);
+const advanceSiteRelease=(branch,sha)=>github('/git/refs/heads/'+branch,{
+ method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({sha,force:false})
+});
 const MEDIA_POLICY=require('../automation/media-policy.json');
 const REPO='thomaschurchadams-eng/work-feel';
 const API='https://api.github.com/repos/'+REPO;
@@ -134,6 +137,16 @@ async function reconcileSentQueue(bufferResponse){
 (async()=>{
  if(!/^[a-f0-9]{40}$/.test(process.env.DEPLOYED_SHA||''))throw Error('invalid_deployment_sha');
  const current=await github('/commits/main');if(current.sha!==process.env.DEPLOYED_SHA){receipts.status='superseded';save();console.log('A newer main commit exists; its production deployment owns the next run.');return;}
+ if(process.env.CUAI_PROVE_RELEASE_BRANCH==='true'){
+  if(process.env.GITHUB_EVENT_NAME!=='workflow_dispatch'||selectiveDeployment)throw Error('pre_cutover_manual_dispatch_required');
+  const health=await invoke('operations-health',{});
+  if(health.status!==200||health.data?.ok!==true||health.data.environment!=='production')throw Error('production_identity_check_failed');
+  const proof=await proveReleaseBranch({liveSha:health.data.commit,mainSha:current.sha,read:readGit,advance:advanceSiteRelease});
+  receipts.siteRelease=proof;receipts.status='pre_cutover_probe';save();
+  if(proof.action!=='requested')throw Error('no_pre_cutover_proof_push');
+  console.log('Release branch advanced to the independently served production revision. Verify its Vercel preview before cutover.');
+  return;
+ }
  // Main pushes can precede Vercel promotion. A report-only commit may also be
  // intentionally skipped by Vercel, so allow only the two canonical reporting
  // files to drift while all production-facing repository state remains exact.
@@ -147,9 +160,7 @@ async function reconcileSentQueue(bufferResponse){
        health.data.environment==='production' && health.data.commit!==lastReleaseObservation) {
      const plan=await reconcileReleaseBranch({
        liveSha:health.data.commit,mainSha:process.env.DEPLOYED_SHA,read:readGit,
-       advance:(branch,sha)=>github('/git/refs/heads/'+branch,{
-         method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({sha,force:false})
-       })
+       advance:advanceSiteRelease
      });
      receipts.siteRelease=plan;save();
      lastReleaseObservation=health.data.commit;

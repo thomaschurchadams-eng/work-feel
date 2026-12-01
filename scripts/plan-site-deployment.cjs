@@ -107,6 +107,11 @@ async function reconcileReleaseBranch({liveSha, mainSha, read, advance}) {
       return {action: 'waiting', target: releaseSha, reason: 'Previous release has not been verified live'};
     }
   }
+  return advanceIfFresh({mainSha, releaseSha, target, read, advance});
+}
+
+async function advanceIfFresh({mainSha, releaseSha, target, read, advance}) {
+  const releasePath = 'git/ref/heads/' + releaseBranch;
   const [main, freshRef] = await Promise.all([read('git/ref/heads/main'), read(releasePath)]);
   if (main.object?.sha !== mainSha || freshRef.object?.sha !== releaseSha) {
     return {action: 'hold', reason: 'Publishing advanced while planning'};
@@ -119,4 +124,22 @@ async function reconcileReleaseBranch({liveSha, mainSha, read, advance}) {
   return {action: 'requested', target, reason: 'Await actual production readback'};
 }
 
-module.exports = {planSiteDeployment, reconcileReleaseBranch, selectiveDeploymentEnabled};
+// An explicit pre-cutover dispatch exercises the actual Actions-to-Vercel trigger
+// using only a previously published commit. The ordinary main route remains active.
+async function proveReleaseBranch({liveSha, mainSha, read, advance}) {
+  const plan = await planSiteDeployment({deployed: liveSha, candidate: mainSha, read});
+  if (plan.action !== 'skip') return {action: 'hold', reason: 'A public release still needs reconciliation'};
+  const ref = await read('git/ref/heads/' + releaseBranch);
+  const previous = ref.object?.sha;
+  if (ref.ref !== 'refs/heads/' + releaseBranch || ref.object?.type !== 'commit' || !exactSha.test(previous)) {
+    throw new Error('Pre-cutover release branch is unavailable');
+  }
+  if (previous === liveSha) return {action: 'skip', reason: 'Branch already points at the live commit; no proof push occurred'};
+  const relation = await read('compare/' + previous + '...' + liveSha);
+  if (relation.status !== 'ahead' || relation.merge_base_commit?.sha !== previous) {
+    return {action: 'hold', reason: 'Proof would replace an outstanding release'};
+  }
+  return advanceIfFresh({mainSha, releaseSha: previous, target: liveSha, read, advance});
+}
+
+module.exports = {planSiteDeployment, reconcileReleaseBranch, selectiveDeploymentEnabled, proveReleaseBranch};

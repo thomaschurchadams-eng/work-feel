@@ -6,7 +6,7 @@ const {mkdtempSync, writeFileSync, mkdirSync, rmSync} = require('node:fs');
 const {tmpdir} = require('node:os');
 const {join, dirname} = require('node:path');
 const {execFileSync} = require('node:child_process');
-const {planSiteDeployment, reconcileReleaseBranch, selectiveDeploymentEnabled} = require('../scripts/plan-site-deployment.cjs');
+const {planSiteDeployment, reconcileReleaseBranch, selectiveDeploymentEnabled, proveReleaseBranch} = require('../scripts/plan-site-deployment.cjs');
 
 test('release the reviewed content revision while later publishing checkpoints advance main', async t => {
   const dir = mkdtempSync(join(tmpdir(), 'cuai-release-'));
@@ -77,6 +77,16 @@ test('release the reviewed content revision while later publishing checkpoints a
   onMain = checkpoint;
   assert.equal((await run(news, money)).action, 'hold');
   assert.deepEqual(moves, [news, money]);
+
+  const probe = (liveSha, mainSha) => proveReleaseBranch({liveSha, mainSha, read, advance});
+  release = live;
+  onMain = news;
+  assert.equal((await probe(live, news)).action, 'hold');
+  assert.equal((await probe(news, news)).target, news);
+  assert.equal((await probe(news, news)).action, 'skip');
+  release = money;
+  assert.equal((await probe(news, news)).action, 'hold');
+  assert.deepEqual(moves, [news, money, news]);
 
   const truncated = async path => path.startsWith('git/trees/') ? {sha:path.split('/').pop(),truncated:true,tree:[]} : read(path);
   await assert.rejects(planSiteDeployment({deployed:live,candidate:news,read:truncated}), /incomplete/);
