@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-11-30",
     "status": "in-progress",
-    "outcomeSlot": 8,
+    "outcomeSlot": 9,
     "fullArticleCount": 7,
     "alertCount": 0,
     "publications": [
@@ -37,7 +37,7 @@
         "url": "https://creditunionainews.com/news/isu-federal-credit-union-six-indiana-disaster-grants.html"
       }
     ],
-    "evaluatedCandidateCount": 30,
+    "evaluatedCandidateCount": 32,
     "beatsSearched": [
       "regulation-policy",
       "security-fraud",
@@ -51,7 +51,7 @@
     ],
     "discoveryCoverage": {
       "date": "2026-11-30",
-      "candidateCount": 30,
+      "candidateCount": 32,
       "beatsSearched": [
         "regulation-policy",
         "security-fraud",
@@ -308,6 +308,18 @@
           "eventKey": "mcul-navari-zealyst-publishes-leadership-partnership-scope-20261130",
           "sourceUrl": "https://www.mcul.org/newsroom/zealyst-and-the-michigan-credit-union-league-and-navari-announce-partnership-to-elevate-credit-union-leadership",
           "sourcePublishedAt": "2026-11-30"
+        },
+        {
+          "candidateId": "nyfed-month-end-overnight-repo-liquidity",
+          "eventKey": "2026-11-30/nyfed-month-end-overnight-repo-liquidity",
+          "sourceUrl": "https://www.newyorkfed.org/markets/desk-operations/repo",
+          "sourcePublishedAt": "2026-11-30"
+        },
+        {
+          "candidateId": "arizona-financial-100-club-debit-grant",
+          "eventKey": "2026-11-30/arizona-financial-100-club-debit-grant",
+          "sourceUrl": "https://www.cuinsight.com/press-release/arizona-financials-latest-grant-brings-support-for-the-100-club-to-more-than-500000/",
+          "sourcePublishedAt": "2026-11-30"
         }
       ],
       "candidateTarget": 24,
@@ -387,6 +399,32 @@
             }
           ],
           "ownerHandoff": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7289099414"
+        },
+        {
+          "scoredAt": "2026-12-01T01:23:03.926Z",
+          "policyCommit": "c913aebfb63dea1bdb177e733fe50a7984729a22",
+          "priorCount": 30,
+          "addedCount": 2,
+          "newCandidateIds": [
+            "nyfed-month-end-overnight-repo-liquidity",
+            "arizona-financial-100-club-debit-grant"
+          ],
+          "readSourceURLs": [
+            [
+              "https://www.newyorkfed.org/markets/desk-operations/repo",
+              "https://markets.newyorkfed.org/api/rp/repo/all/results/latest.json",
+              "https://www.newyorkfed.org/markets/repo-agreement-ops-faq.html"
+            ],
+            [
+              "https://www.cuinsight.com/press-release/arizona-financials-latest-grant-brings-support-for-the-100-club-to-more-than-500000/",
+              "https://www.arizonafinancial.org/100-club"
+            ]
+          ],
+          "sourceSelection": [
+            "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7297227013",
+            "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7294820141"
+          ],
+          "originalCoverageUnchanged": true
         }
       ]
     },
@@ -643,6 +681,20 @@
         "candidateId": "mcul-navari-zealyst-leadership-partnership",
         "title": "Michigan Credit Union League Announces Leadership Partnership With Zealyst",
         "score": 73.2,
+        "disposition": "qualified",
+        "reasons": []
+      },
+      {
+        "candidateId": "nyfed-month-end-overnight-repo-liquidity",
+        "title": "What the Fed’s $41.7 Billion in Month-End Repo Does—and Doesn’t—Measure",
+        "score": 72.5,
+        "disposition": "qualified",
+        "reasons": []
+      },
+      {
+        "candidateId": "arizona-financial-100-club-debit-grant",
+        "title": "Arizona Financial Awards More Than $80,000 Through Debit Card Giving",
+        "score": 69.4,
         "disposition": "qualified",
         "reasons": []
       }
@@ -1226,6 +1278,30 @@
         },
         "productionCommit": "a7bf162f19bce5c7c8e48803c8318b58497626bd",
         "verifiedAt": "2026-12-01T01:03:17.320Z"
+      },
+      {
+        "slot": 9,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "What the Fed’s $41.7 Billion in Month-End Repo Does—and Doesn’t—Measure",
+        "url": "https://creditunionainews.com/insight-nyfed-month-end-repo-credit-union-liquidity.html",
+        "outcomeScope": "cycle",
+        "nextReviewAt": "2026-12-01T01:38:21.014Z",
+        "nextAction": "Build the qualified treasury Insight as its own article package; run exact hosted validation and visual review before release.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "nyfed-month-end-overnight-repo-liquidity",
+            "eventKey": "2026-11-30/nyfed-month-end-overnight-repo-liquidity",
+            "sourceUrl": "https://www.newyorkfed.org/markets/desk-operations/repo",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-01T01:23:21.014Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union treasury leaders and asset-liability committees",
+            "sourceReview": "November 30 NY Fed primary operation rows RP 113026 25 and 26: $24.750bn and $16.918bn accepted, same-day settlement, December 1 maturity, 4.00% offering. Distinct market-metric interpretation, not the existing contingency drill."
+          }
+        }
       }
     ],
     "updatedAt": "2026-11-30T20:02:26.558Z"
