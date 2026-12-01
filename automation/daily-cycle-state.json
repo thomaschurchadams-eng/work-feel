@@ -5,7 +5,7 @@
     "date": "2026-12-01",
     "status": "in-progress",
     "outcomeSlot": 10,
-    "fullArticleCount": 8,
+    "fullArticleCount": 9,
     "alertCount": 0,
     "publications": [
       {
@@ -39,6 +39,10 @@
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/joplin-metro-credit-union-mobile-rate-updates.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/dcuc-cdfi-certification-transition-time.html"
       }
     ],
     "evaluatedCandidateCount": 26,
@@ -1210,7 +1214,7 @@
       },
       {
         "slot": 10,
-        "status": "validated",
+        "status": "live-verified",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Asks Treasury for More Time on CDFI Recertification",
         "url": "https://creditunionainews.com/news/dcuc-cdfi-certification-transition-time.html",
@@ -1266,7 +1270,9 @@
             "visualReviewedAt": "2026-12-01T23:17:48.381Z",
             "observations": "Exact ZIP digest and 50 rendered checks passed. Inspected full 390/1440 article and both widths of homepage and News cards; headline, source links, proposal-versus-adopted distinction, related stories and original map art are readable without layout defects; previous Joplin and veterans cards remain visible. Automated accessibility, artwork recovery and interaction checks passed."
           }
-        }
+        },
+        "productionCommit": "90227714a5874bf95409e32b266bd22fde2afc23",
+        "verifiedAt": "2026-12-01T23:18:59.289Z"
       }
     ],
     "updatedAt": "2026-12-01T23:17:48.381Z"
