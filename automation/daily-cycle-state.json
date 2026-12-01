@@ -728,13 +728,13 @@
       },
       {
         "slot": 4,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Seeks a Credit Union Voice at House Future-of-Finance Hearing",
         "url": "https://creditunionainews.com/news/dcuc-house-future-finance-hearing.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T17:27:52.651Z",
-        "nextAction": "Await exact replacement-head attempt 2; accept only a terminal successful artifact for this run/job/attempt, then inspect 390 and 1440 pixels before release.",
+        "nextReviewAt": "2026-12-01T17:46:28.046Z",
+        "nextAction": "Release only exact accepted head after fresh canonical readback; verify exact production deployment, article, hero image, News listing and homepage placement.",
         "evidence": {
           "articleSelection": {
             "candidateId": "dcuc-future-finance-hearing-20261201",
@@ -814,11 +814,34 @@
                 "observedAt": "2026-12-01T16:56:33.580Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "e839b39acb0509fe64daeea028c787f28a65bdaf",
+            "run": 46697072855,
+            "job": 142821261997,
+            "runAttempt": 2,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-01T17:16:28.046Z"
+          },
+          "terminalAcceptance": {
+            "head": "e839b39acb0509fe64daeea028c787f28a65bdaf",
+            "run": 46697072855,
+            "job": 142821261997,
+            "runAttempt": 2,
+            "visualReviewedAt": "2026-12-01T17:16:28.046Z",
+            "artifactId": 15516825907,
+            "artifactSha256": "839b67a612677e463c440ed6fafe51fe08eef353f60703f0319478218ccafa40",
+            "desktopWidth": 1440,
+            "mobileWidth": 390,
+            "independentReview": "Codex review completed with no findings on exact head e839b39acb0509fe64daeea028c787f28a65bdaf",
+            "observations": "Exact artifact revision and digest verified; 50 rendered checks passed with zero failures. Full article, hero, body, calls to action, related coverage and footer visually accepted at 390 and 1440 pixels with no clipping, overlap, broken artwork or unreadable content."
+          }
         }
       }
     ],
-    "updatedAt": "2026-12-01T16:57:52.651Z"
+    "updatedAt": "2026-12-01T17:16:28.046Z"
   },
   "history": [
     {
