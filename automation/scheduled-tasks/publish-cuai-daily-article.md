@@ -185,8 +185,8 @@ async function loadPublisherWritePlanner(tools, sourceCommit) {
   const repository = 'thomaschurchadams-eng/work-feel';
   if (!/^[a-f0-9]{40}$/.test(sourceCommit)) throw Error('exact-source-commit-required');
   const pins = {
-    'lib/daily-cycle-guards.cjs': 'e63ea921b7c59d4ca0ba6946e60479db5c06298f',
-    'lib/publisher-write-plan.cjs': '0527302479006a765f0ca03a6b95cdef230fe71b'
+    'lib/daily-cycle-guards.cjs': 'a822d29334e26ca7314e017daf1b26d15afe1d59',
+    'lib/publisher-write-plan.cjs': 'cf3e0be497369f385762971ca033bc14ba19e09f'
   };
   const modules = {};
   for (const [path, expectedBlob] of Object.entries(pins)) {
