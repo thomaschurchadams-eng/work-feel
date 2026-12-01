@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-01",
     "status": "in-progress",
-    "outcomeSlot": 10,
+    "outcomeSlot": 7,
     "fullArticleCount": 9,
     "alertCount": 0,
     "publications": [
@@ -1038,7 +1038,7 @@
         "candidateTitle": "DCUC Asks FTC to Put More Responsibility on Platforms for Imposter Ads",
         "url": "https://creditunionainews.com/news/dcuc-ftc-comments-credit-union-impersonation-ad-buyers.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T22:29:35.615Z",
+        "nextReviewAt": "2026-12-01T23:28:10.912Z",
         "nextAction": "Inspect the exact hosted checks and both article viewports; do not release until the exact head is accepted.",
         "evidence": {
           "articleSelection": {
@@ -1055,12 +1055,12 @@
           },
           "pending": {
             "prNumber": 511,
-            "head": "2735c91fe1f3610a0fd709933ba09196f1f783d8",
-            "run": 46757491273,
-            "job": 143041692372,
+            "head": "0fa9bc1a490a5d9834df4bb68d49e2255537d274",
+            "run": 46768741382,
+            "job": 143076344376,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-01T22:29:35.615Z"
+            "nextReviewAt": "2026-12-01T23:28:10.912Z"
           },
           "validationHistory": [
             {
@@ -1083,6 +1083,28 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-01T22:21:35.615Z"
+              }
+            },
+            {
+              "prNumber": 511,
+              "head": "2735c91fe1f3610a0fd709933ba09196f1f783d8",
+              "run": 46757491273,
+              "job": 143041692372,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-01T22:29:35.615Z",
+              "status": "superseded",
+              "observedAt": "2026-12-01T23:20:10.912Z",
+              "reason": "Final shared listings changed on verified Veterans, Joplin and CDFI releases; prior successful CI is not release evidence for this head.",
+              "terminalValidation": {
+                "head": "2735c91fe1f3610a0fd709933ba09196f1f783d8",
+                "run": 46757491273,
+                "job": 143041692372,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-01T23:19:32.426Z"
               }
             }
           ]
@@ -1275,7 +1297,7 @@
         "verifiedAt": "2026-12-01T23:18:59.289Z"
       }
     ],
-    "updatedAt": "2026-12-01T23:17:48.381Z"
+    "updatedAt": "2026-12-01T23:20:10.912Z"
   },
   "history": [
     {
