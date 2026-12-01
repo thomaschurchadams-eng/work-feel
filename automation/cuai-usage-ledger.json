@@ -6869,6 +6869,49 @@
       "operationalLearning": "Independent preparation allowed two publishable places to advance without changing Michigan's unresolved exact-head checkpoint. Keep exact artifact review, the sequential canonical lease, and article/hero/listing/home readback separate.",
       "summary": "November 30 Eastern: treasury Insight PR #476 https://creditunionainews.com/insight-nyfed-month-end-repo-credit-union-liquidity.html verified 2026-12-01T01:43:06.615Z; Arizona News PR #478 https://creditunionainews.com/news/arizona-financial-100-club-debit-grant.html verified 2026-12-01T02:22:48.519Z. Existing authorized website edition stands at nine of ten; Michigan #471 and its denied transfer were untouched. No social or Alerts changes.",
       "usageAttribution": "operational-proxy"
+    },
+    {
+      "eventId": "cuai-20261201-publisher-runtime-slot4-handoff-blocked",
+      "timestamp": "2026-12-01T16:50:30Z",
+      "actor": "reliability-watch",
+      "runType": "recovery",
+      "trigger": "Reliability Watch reconciled the failed December 1 publisher continuation, the superseded White Clay recovery branch, and the later slot-4 checkpoint/article validation.",
+      "status": "blocked",
+      "incidentKey": "cuai-publishing:daily-edition:2026-12-01",
+      "workUnits": {
+        "publisherTaskOutcomesReconciled": 2,
+        "failedWorkflowRunsReviewed": 1,
+        "failedArtifactsVerified": 1,
+        "supersededRecoveryPullRequestsClosed": 1,
+        "exactArticleValidationRunsObserved": 1,
+        "exactArticleValidationSuccessesObserved": 1,
+        "exactArticleArtifactsObserved": 1,
+        "productionDeploymentsVerified": 1,
+        "socialQueueItemsReviewed": 58,
+        "queuedSocialItemsObserved": 0,
+        "duplicateSocialReservationsObserved": 0,
+        "providerWritesObserved": 0,
+        "socialQueueWritesObserved": 0,
+        "publisherRetriesAttempted": 0,
+        "ledgerEntriesAppended": 1,
+        "specialistSubagentsSpawned": 0
+      },
+      "externalSystemsTouched": [
+        "GitHub",
+        "Vercel",
+        "CreditUnionAI News production",
+        "ChatGPT task outcome"
+      ],
+      "operationalLearning": {
+        "issue": "The December 1 Daily Publisher again reached its 30-minute runtime boundary and recorded failure. White Clay slot 3 was later closed correctly by PR #500 and the stage guard was released in PR #501, but slot 4 remains pending-validation with article PR #503 open.",
+        "rootCause": "This is a recurring cross-run handoff/lease failure, not an editorial, source, deployment, provider or social defect. The publisher can persist Git checkpoints and exact CI evidence, but there is no released shared checkpoint adapter providing an atomic incident-key lease and authoritative closure read for a later worker. The draft PR #260 path remains unauthorized and unused.",
+        "recoveryAttempt": "Closed stale PR #498 as superseded after verifying its failed run 46676265758 stopped at daily-cycle history validation, skipped operate, and produced only revision artifact 15502769098 with matching SHA-256 809eb68915f37b67b632d0051d5367b8baa6d069fcd510a1732e48401bb1c73c. Reconciled current slot 4, PR #503, exact run 46693060115 and artifact 15514190959 without dispatching another publisher or touching the article.",
+        "validation": "Current main d7e80c2302b803d3fe7eb78a3a713bf415859239 has READY production deployment dpl_Q6yHxeNA8pzpN3viXHrCWB9TDFXy. Canonical state records three live articles and slot 4 pending on PR #503 head 85f6e7f9fccb39c5a3642b235c73791f81e6d05c. Exact run 46693060115 succeeded and artifact 15514190959 is bound to that head with digest sha256:f8daefea0c151bc8ff65d33233ca0a0a118bc5390d52337d2ad64e3b05ea40c3, but no visual acceptance or release receipt is recorded. The social queue remains 58 rows: 57 sent, one planned, zero queued and no duplicate IDs, post IDs or Buffer IDs.",
+        "actualResult": "The stale conflicting recovery branch is closed and production/social state is healthy. Slot 4 is preserved and validated but not authorized for Reliability Watch release; no ambiguous external write exists. The December 1 edition remains in progress at three verified articles.",
+        "nextTrigger": "An existing authorized publisher/release owner may resume only after acquiring an authoritative per-key lease and rereading current main, then inspect the exact unchanged artifact, record visual acceptance, and complete the normal merge/deployment/readback flow. Do not automatically restart under the same missing-store conditions, activate PR #260, bypass visual review, or retry any provider action."
+      },
+      "summary": "Closed superseded PR #498 and reconciled the later December 1 slot-4 checkpoint. Exact article CI is green, but the publisher is terminal-failed and no released atomic cross-run checkpoint adapter exists; slot 4 remains safely blocked before visual acceptance. Production and social state are healthy and unchanged.",
+      "usageAttribution": "operational-proxy"
     }
   ]
 }
