@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-01",
     "status": "in-progress",
-    "outcomeSlot": 8,
+    "outcomeSlot": 7,
     "fullArticleCount": 6,
     "alertCount": 0,
     "publications": [
@@ -1026,7 +1026,7 @@
         "candidateTitle": "DCUC Asks FTC to Put More Responsibility on Platforms for Imposter Ads",
         "url": "https://creditunionainews.com/news/dcuc-ftc-comments-credit-union-impersonation-ad-buyers.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T22:06:32.177Z",
+        "nextReviewAt": "2026-12-01T22:29:35.615Z",
         "nextAction": "Inspect the exact hosted checks and both article viewports; do not release until the exact head is accepted.",
         "evidence": {
           "articleSelection": {
@@ -1043,13 +1043,37 @@
           },
           "pending": {
             "prNumber": 511,
-            "head": "67474ad0829bccae652a2a888e3f234de1a8a3ed",
-            "run": 46754890006,
-            "job": 143027660873,
+            "head": "2735c91fe1f3610a0fd709933ba09196f1f783d8",
+            "run": 46757491273,
+            "job": 143041692372,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-01T22:06:32.177Z"
-          }
+            "nextReviewAt": "2026-12-01T22:29:35.615Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 511,
+              "head": "67474ad0829bccae652a2a888e3f234de1a8a3ed",
+              "run": 46754890006,
+              "job": 143027660873,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-01T22:06:32.177Z",
+              "status": "superseded",
+              "observedAt": "2026-12-01T22:21:35.615Z",
+              "reason": "Shared listings moved on the verified Veridian release; preserve superseded exact review.",
+              "terminalValidation": {
+                "head": "67474ad0829bccae652a2a888e3f234de1a8a3ed",
+                "run": 46754890006,
+                "job": 143027660873,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-01T22:21:35.615Z"
+              }
+            }
+          ]
         }
       },
       {
@@ -1149,7 +1173,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-01T22:15:42.634Z"
+    "updatedAt": "2026-12-01T22:21:35.615Z"
   },
   "history": [
     {
