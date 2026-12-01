@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-01",
     "status": "in-progress",
-    "outcomeSlot": 7,
+    "outcomeSlot": 8,
     "fullArticleCount": 6,
     "alertCount": 0,
     "publications": [
@@ -1078,13 +1078,13 @@
       },
       {
         "slot": 8,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Seeks a Vote on the Veterans Member Business Loan Act",
         "url": "https://creditunionainews.com/news/dcuc-veterans-member-business-lending-vote.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T22:22:42.634Z",
-        "nextAction": "Inspect the exact hosted checks and both article viewports; do not release until the exact head is accepted.",
+        "nextReviewAt": "2026-12-01T22:39:53.634Z",
+        "nextAction": "Release only the exact accepted head after fresh checks; verify exact production and public article, image, News and homepage.",
         "evidence": {
           "articleSelection": {
             "candidateId": "dcuc-veterans-mbl-act-20261201",
@@ -1111,6 +1111,28 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-01T22:22:42.634Z"
+          },
+          "terminalValidation": {
+            "head": "7418f21ac649548f93d839efa0553256c8d4047e",
+            "run": 46757785772,
+            "job": 143037977223,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-01T22:34:11.402Z"
+          },
+          "terminalAcceptance": {
+            "head": "7418f21ac649548f93d839efa0553256c8d4047e",
+            "run": 46757785772,
+            "job": 143037977223,
+            "runAttempt": 1,
+            "artifactId": 15547371936,
+            "artifactSha256": "b6baf903d633c7c3d0e207a71ae0507e39ca730b92def050994b0cdfd7918532",
+            "desktopWidth": 1440,
+            "mobileWidth": 390,
+            "visualReviewedAt": "2026-12-01T22:34:53.634Z",
+            "observations": "Verified exact successful attempt ZIP, 50 rendered checks, and inspected the full 390/1440 article with separate homepage and News card checks at both widths. The lead illustration, committee-status and source links, proposal language, text and CTA read cleanly, with no overlap or broken artwork; Veridian and Rio Grande remain listed. Automated accessibility, interaction and card-art recovery checks passed."
           }
         }
       },
@@ -1173,7 +1195,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-01T22:21:35.615Z"
+    "updatedAt": "2026-12-01T22:34:53.634Z"
   },
   "history": [
     {
