@@ -6912,6 +6912,31 @@
       },
       "summary": "Closed superseded PR #498 and reconciled the later December 1 slot-4 checkpoint. Exact article CI is green, but the publisher is terminal-failed and no released atomic cross-run checkpoint adapter exists; slot 4 remains safely blocked before visual acceptance. Production and social state are healthy and unchanged.",
       "usageAttribution": "operational-proxy"
+    },
+    {
+      "eventId": "cuai-20261201-publisher-resumption-complete",
+      "timestamp": "2026-12-01T23:42:03.876Z",
+      "actor": "daily-publisher",
+      "runType": "recovery",
+      "trigger": "Resume December 1 after the normal production capacity block lifted and the exact Rio Grande deployment was confirmed in issue #160",
+      "status": "recovered",
+      "workUnits": {
+        "preservedPriorReaderVerifiedArticles": 4,
+        "existingLiveArticleCloseoutsReconciled": 1,
+        "remainingSavedCandidatesRechecked": 5,
+        "articlePackagesPublished": 5,
+        "finalReaderUrlsVerified": 10,
+        "finalPublishedArticles": 10,
+        "hostedDesignAttemptsStarted": 8,
+        "socialSchedulingAttempts": 0
+      },
+      "externalSystemsTouched": [
+        "GitHub",
+        "Vercel",
+        "CreditUnionAI News production"
+      ],
+      "summary": "Closed the existing December 1 News edition with ten distinct live articles. Reconciled Rio Grande without replaying it, released the five remaining saved packages on their exact revised heads, and preserved earlier output and the original frozen discovery inventory.",
+      "usageAttribution": "operational-proxy"
     }
   ]
 }
