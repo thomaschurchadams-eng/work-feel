@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-01",
     "status": "in-progress",
-    "outcomeSlot": 7,
+    "outcomeSlot": 6,
     "fullArticleCount": 5,
     "alertCount": 0,
     "publications": [
@@ -913,13 +913,13 @@
       },
       {
         "slot": 6,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Veridian Directs $50,000 to Ten Food Banks and Pantries",
         "url": "https://creditunionainews.com/news/veridian-giving-tuesday-ten-food-assistance-organizations.html",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T21:58:59.477Z",
-        "nextAction": "Inspect the exact hosted checks and both article viewports; do not release until the exact head is accepted.",
+        "nextReviewAt": "2026-12-01T22:16:35.389Z",
+        "nextAction": "Merge only this exact accepted PR after fresh state and preview checks, then verify exact production and public routes.",
         "evidence": {
           "articleSelection": {
             "candidateId": "veridian-food-banks-20261201",
@@ -988,7 +988,29 @@
                 "observedAt": "2026-12-01T21:50:35.763Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "1358dd52f60fef1a2064a7b9ee7b400a109bee04",
+            "run": 46753069523,
+            "job": 143022915079,
+            "runAttempt": 2,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-01T22:10:19.426Z"
+          },
+          "terminalAcceptance": {
+            "head": "1358dd52f60fef1a2064a7b9ee7b400a109bee04",
+            "run": 46753069523,
+            "job": 143022915079,
+            "runAttempt": 2,
+            "artifactId": 15545369389,
+            "artifactSha256": "674b220f7d55d14be214373d8cc2fe0a699fcbaffb8eda9ae271fa1b79cd568e",
+            "desktopWidth": 1440,
+            "mobileWidth": 390,
+            "visualReviewedAt": "2026-12-01T22:11:35.389Z",
+            "observations": "Verified exact successful attempt ZIP and all 50 rendered checks. Visually inspected full mobile and desktop story and the News/home top card regions: readable headline, dollar and estimated-meal language, source and related links, distinct hero, CTA and footer; Rio Grande remains in the listing. No visible reader-layout issue. Automated accessibility, card artwork/recovery and existing journeys passed."
+          }
         }
       },
       {
@@ -1112,7 +1134,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-01T21:59:32.177Z"
+    "updatedAt": "2026-12-01T22:11:35.389Z"
   },
   "history": [
     {
