@@ -1,5 +1,7 @@
 'use strict';
 
+const {execFileSync} = require('node:child_process');
+const {readGitBlob} = require('../lib/read-git-blob.cjs');
 const editionRecord = 'daily-cycle-state.json';
 const exactSha = /^[0-9a-f]{40}$/;
 
@@ -78,7 +80,23 @@ function selectiveDeploymentEnabled(config) {
   return branches?.main === false && branches?.[releaseBranch] === true;
 }
 
-async function reconcileReleaseBranch({liveSha, mainSha, read, advance}) {
+function pendingArticleReceipt(liveSha, mainSha, {cwd} = {}) {
+  if (!exactSha.test(liveSha) || !exactSha.test(mainSha)) throw new Error('Missing exact receipt revisions');
+  const stateAt = sha => JSON.parse(readGitBlob(sha + ':automation/' + editionRecord, {cwd}));
+  const edition = stateAt(liveSha).current;
+  const pending = (edition.regularPublicationSlots || []).filter(slot => slot.status === 'validated');
+  if (!pending.length) return false;
+  const changed = new Set(execFileSync('git', ['diff', '--name-only', '-z', liveSha + '^1', liveSha, '--'], {cwd, encoding:'utf8'}).split('\0'));
+  const published = pending.filter(slot => changed.has(new URL(slot.url).pathname.slice(1)));
+  if (!published.length) return false;
+  const latest = stateAt(mainSha);
+  const records = [latest.current, ...(latest.history || [])].filter(record => record.date === edition.date);
+  return published.some(slot => !records.some(record => record.regularPublicationSlots?.some(receipt =>
+    receipt.slot === slot.slot && receipt.url === slot.url && receipt.status === 'live-verified' &&
+    receipt.productionCommit === liveSha && Number.isFinite(Date.parse(receipt.verifiedAt)))));
+}
+
+async function reconcileReleaseBranch({liveSha, mainSha, read, advance, pendingReceipt = pendingArticleReceipt}) {
   const site = await planSiteDeployment({deployed: liveSha, candidate: mainSha, read});
   if (site.action === 'hold' || liveSha === mainSha) return site;
 
@@ -112,6 +130,9 @@ async function reconcileReleaseBranch({liveSha, mainSha, read, advance}) {
     const change = await compareCommitTrees(previous, commit, read);
     if (change.action === 'deploy') {
       if (site.action === 'skip') return {action:'hold', reason:'Pending site changes were reversed; reconcile with the publisher'};
+      if (await pendingReceipt(liveSha, mainSha)) {
+        return {action:'waiting', target:liveSha, reason:'Await publisher verification for the live article before replacing it'};
+      }
       return advanceIfFresh({mainSha, releaseSha, target:commit.sha, read, advance});
     }
     previous = commit;
@@ -157,4 +178,4 @@ async function proveReleaseBranch({liveSha, mainSha, read, advance}) {
   return advanceIfFresh({mainSha, releaseSha: previous, target: liveSha, read, advance});
 }
 
-module.exports = {planSiteDeployment, reconcileReleaseBranch, selectiveDeploymentEnabled, proveReleaseBranch};
+module.exports = {planSiteDeployment, reconcileReleaseBranch, selectiveDeploymentEnabled, proveReleaseBranch, pendingArticleReceipt};

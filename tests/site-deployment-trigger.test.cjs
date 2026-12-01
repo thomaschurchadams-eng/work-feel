@@ -6,7 +6,7 @@ const {mkdtempSync, writeFileSync, mkdirSync, rmSync} = require('node:fs');
 const {tmpdir} = require('node:os');
 const {join, dirname} = require('node:path');
 const {execFileSync} = require('node:child_process');
-const {planSiteDeployment, reconcileReleaseBranch, selectiveDeploymentEnabled, proveReleaseBranch} = require('../scripts/plan-site-deployment.cjs');
+const {planSiteDeployment, reconcileReleaseBranch, selectiveDeploymentEnabled, proveReleaseBranch, pendingArticleReceipt} = require('../scripts/plan-site-deployment.cjs');
 
 test('release the reviewed content revision while later publishing checkpoints advance main', async t => {
   const dir = mkdtempSync(join(tmpdir(), 'cuai-release-'));
@@ -23,11 +23,20 @@ test('release the reviewed content revision while later publishing checkpoints a
     return git('rev-parse', 'HEAD');
   };
   const progress = 'automation/daily-cycle-state.json';
-  const live = commit(progress, '1');
-  const checkpoint = commit(progress, '2');
-  const news = commit('news/story.html', 'news');
+  const newsSlot = {slot:1, url:'https://creditunionainews.com/news/story.html', status:'validated'};
+  const state = (slot, update) => JSON.stringify({current:{date:'2026-12-01',regularPublicationSlots:[slot],update},history:[]});
+  const live = commit(progress, state(newsSlot, 1));
+  const checkpoint = commit(progress, state(newsSlot, 2));
+  const merge = (branch, file, content) => {
+    git('switch', '-qc', branch);
+    commit(file, content);
+    git('switch', '-q', 'main');
+    git('merge', '--no-ff', '-qm', branch, branch);
+    return git('rev-parse', 'HEAD');
+  };
+  const news = merge('news-owner', 'news/story.html', 'news');
   const newer = commit(progress, '3');
-  const money = commit('money/edition/index.html', 'money');
+  const money = merge('money-owner', 'money/edition/index.html', 'money');
   const ref = (branch, sha) => ({ref: 'refs/heads/' + branch, object: {type: 'commit', sha}});
   let onMain = newer;
   let release = live;
@@ -60,7 +69,8 @@ test('release the reviewed content revision while later publishing checkpoints a
     release = target;
     return ref(branch, target);
   };
-  const run = (liveSha, mainSha) => reconcileReleaseBranch({liveSha, mainSha, read, advance});
+  const run = (liveSha, mainSha, pendingReceipt = () => false) =>
+    reconcileReleaseBranch({liveSha, mainSha, read, advance, pendingReceipt});
 
   assert.equal(selectiveDeploymentEnabled({git:{deploymentEnabled:{'ops-review/selective-deployment':false}}}), false);
   assert.equal(selectiveDeploymentEnabled({git:{deploymentEnabled:{main:false,'cuai-site-release':true}}}), true);
@@ -124,4 +134,19 @@ test('release the reviewed content revision while later publishing checkpoints a
   release = rule;
   assert.equal((await run(rule, onMain)).action, 'hold');
   assert.equal(moves.includes(edit), false);
+
+  // Exercise the production receipt reader on a real News merge. A closeout
+  // push wakes the existing main workflow even when Money merged in between.
+  const checkReceipt = (liveSha, mainSha) => pendingArticleReceipt(liveSha, mainSha, {cwd:dir});
+  release = news;
+  onMain = commit(progress, state(newsSlot, 5));
+  moves.length = 0;
+  assert.equal((await run(news, onMain, checkReceipt)).action, 'waiting');
+  const receipt = {...newsSlot, status:'live-verified', productionCommit:money, verifiedAt:'2026-12-01T12:00:00Z'};
+  onMain = commit(progress, state(receipt, 6));
+  assert.equal((await run(news, onMain, checkReceipt)).action, 'waiting');
+  assert.deepEqual(moves, []);
+  onMain = commit(progress, state({...receipt, productionCommit:news}, 7));
+  assert.equal((await run(news, onMain, checkReceipt)).target, money);
+  assert.deepEqual(moves, [money]);
 });
