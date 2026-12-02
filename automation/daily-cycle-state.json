@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 2,
+    "outcomeSlot": 4,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -700,12 +700,12 @@
       },
       {
         "slot": 4,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "LoanPro Previews an AI Agent for Hardship Repayments",
         "url": "https://creditunionainews.com/news/loanpro-ai-hardship-repayment-demo.html",
-        "nextReviewAt": "2026-12-02T10:45:38.178Z",
-        "nextAction": "Submit the separately sourced article and artwork for its own exact hosted validation against reconciled main.",
+        "nextReviewAt": "2026-12-02T10:57:02.536Z",
+        "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -719,11 +719,20 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union collections, loan servicing and compliance leads",
             "sourceReview": "Dec. 1 issuer announcement and November 17 AWS/LoanPro architecture note verified: Dec. 3 is a demonstration of approved hardship options plus confirmed payment, not evidence of a credit-union rollout or results. The direct implementation distinction is borrower payment authorization and recorded handoff, not a repeat of the earlier hardship-record Insight."
+          },
+          "pending": {
+            "prNumber": 520,
+            "head": "dc565fd1ca337a1db3766723fb4fdd0094afb22c",
+            "run": 46863479777,
+            "job": 143398594238,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-02T10:57:02.536Z"
           }
         }
       }
     ],
-    "updatedAt": "2026-12-02T10:40:14.082Z"
+    "updatedAt": "2026-12-02T10:41:02.536Z"
   },
   "history": [
     {
