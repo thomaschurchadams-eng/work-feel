@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 9,
+    "outcomeSlot": 8,
     "fullArticleCount": 7,
     "alertCount": 0,
     "publications": [
@@ -1413,7 +1413,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Nuuvia and Access Softek Announce Youth Banking Partnership",
         "url": "https://creditunionainews.com/news/nuuvia-access-softek-youth-banking-integration.html",
-        "nextReviewAt": "2026-12-02T12:15:17.362Z",
+        "nextReviewAt": "2026-12-02T13:29:14.704Z",
         "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -1431,13 +1431,37 @@
           },
           "pending": {
             "prNumber": 524,
-            "head": "8052f2ed2ad13e46b1b0b3d1eec98ddb83977d12",
-            "run": 46876369065,
-            "job": 143443503396,
+            "head": "c3e3efe3f8adcd0b1b52dcc1264b9d3b714a7c47",
+            "run": 46888932846,
+            "job": 143487440191,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-02T12:15:17.362Z"
-          }
+            "nextReviewAt": "2026-12-02T13:29:14.704Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 524,
+              "head": "8052f2ed2ad13e46b1b0b3d1eec98ddb83977d12",
+              "run": 46876369065,
+              "job": 143443503396,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-02T12:15:17.362Z",
+              "status": "superseded",
+              "observedAt": "2026-12-02T13:13:14.704Z",
+              "reason": "Fresh main contains a prior verified source release; same article rebuilt and reviewed against new exact listings.",
+              "terminalValidation": {
+                "head": "8052f2ed2ad13e46b1b0b3d1eec98ddb83977d12",
+                "run": 46876369065,
+                "job": 143443503396,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-02T13:11:49.050Z"
+              }
+            }
+          ]
         }
       },
       {
@@ -1522,7 +1546,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T13:12:24.452Z"
+    "updatedAt": "2026-12-02T13:13:14.704Z"
   },
   "history": [
     {
