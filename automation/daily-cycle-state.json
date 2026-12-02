@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 6,
+    "outcomeSlot": 7,
     "fullArticleCount": 5,
     "alertCount": 0,
     "publications": [
@@ -1224,7 +1224,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "MPD Community Credit Union Moves Its ATM to Dolphin Debit",
         "url": "https://creditunionainews.com/news/mpd-community-credit-union-dolphin-atm-service.html",
-        "nextReviewAt": "2026-12-02T12:38:34.497Z",
+        "nextReviewAt": "2026-12-02T12:40:52.942Z",
         "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -1244,10 +1244,10 @@
             "prNumber": 523,
             "head": "56e1fcadacdf7513e226e4e5db956ba5183e082b",
             "run": 46880284628,
-            "job": 143457185457,
-            "runAttempt": 1,
+            "job": 143458429099,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-02T12:38:34.497Z"
+            "nextReviewAt": "2026-12-02T12:40:52.942Z"
           },
           "validationHistory": [
             {
@@ -1270,6 +1270,28 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-02T12:21:23.336Z"
+              }
+            },
+            {
+              "prNumber": 523,
+              "head": "56e1fcadacdf7513e226e4e5db956ba5183e082b",
+              "run": 46880284628,
+              "job": 143457185457,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-02T12:38:34.497Z",
+              "status": "superseded",
+              "observedAt": "2026-12-02T12:24:52.942Z",
+              "reason": "Exact old run attempt superseded after identified hosted integration failure.",
+              "terminalValidation": {
+                "head": "56e1fcadacdf7513e226e4e5db956ba5183e082b",
+                "run": 46880284628,
+                "job": 143457185457,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-02T12:23:35.826Z"
               }
             }
           ]
@@ -1357,7 +1379,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T12:24:01.299Z"
+    "updatedAt": "2026-12-02T12:24:52.942Z"
   },
   "history": [
     {
