@@ -106,9 +106,9 @@
       "headline": "FedGlobal ACH return processing ends December 11",
       "summary": "Federal Reserve Financial Services stopped accepting FedGlobal ACH forward items to Mexico and Panama on November 20, 2026, and will process return items through December 11. The final notice says the listed dates are final; the IAT Output Sort function is not affected.",
       "impact": "Credit-union payments and treasury teams that used FedGlobal ACH should inventory unresolved return items now, confirm the final acceptance window with their processor or correspondent because the Federal Reserve notice gives no hour, and settle or escalate exceptions before the service closes.",
-      "sourceName": "Federal Reserve Financial Services — Operating Circular 4 amendments",
+      "sourceName": "Federal Reserve Financial Services — Operating Circular 4 amendments (effective Dec 11)",
       "sourceUrl": "https://www.frbservices.org/wp-content/uploads/12112026-operating-circular-4-summary-of-changes.pdf",
-      "date": "Effective Dec 11, 2026",
+      "date": "Dec 11, 2026",
       "slug": "fedglobal-ach-return-processing-december-11"
     },
     {
