@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 5,
+    "outcomeSlot": 4,
     "fullArticleCount": 4,
     "alertCount": 0,
     "publications": [
@@ -846,7 +846,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "LoanPro Previews an AI Agent for Hardship Repayments",
         "url": "https://creditunionainews.com/news/loanpro-ai-hardship-repayment-demo.html",
-        "nextReviewAt": "2026-12-02T11:49:29.461Z",
+        "nextReviewAt": "2026-12-02T12:14:30.450Z",
         "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -864,12 +864,12 @@
           },
           "pending": {
             "prNumber": 520,
-            "head": "4c3238de959448646d926e2a614c62b3311e6c63",
-            "run": 46872363010,
-            "job": 143429581882,
+            "head": "8d60445b053d5f8ff4ae8141d8c50dfded354bc6",
+            "run": 46876419023,
+            "job": 143443686594,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-02T11:49:29.461Z"
+            "nextReviewAt": "2026-12-02T12:14:30.450Z"
           },
           "terminalValidation": null,
           "validationHistory": [
@@ -943,6 +943,28 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-02T11:33:09.965Z"
+              }
+            },
+            {
+              "prNumber": 520,
+              "head": "4c3238de959448646d926e2a614c62b3311e6c63",
+              "run": 46872363010,
+              "job": 143429581882,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-02T11:49:29.461Z",
+              "status": "superseded",
+              "observedAt": "2026-12-02T11:58:30.450Z",
+              "reason": "Fresh main contains a prior verified source release; same article rebuilt and reviewed against new exact listings.",
+              "terminalValidation": {
+                "head": "4c3238de959448646d926e2a614c62b3311e6c63",
+                "run": 46872363010,
+                "job": 143429581882,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-02T11:57:59.913Z"
               }
             }
           ]
@@ -1202,7 +1224,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T11:53:55.861Z"
+    "updatedAt": "2026-12-02T11:58:30.450Z"
   },
   "history": [
     {
