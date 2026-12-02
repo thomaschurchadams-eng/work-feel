@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 4,
+    "outcomeSlot": 6,
     "fullArticleCount": 5,
     "alertCount": 0,
     "publications": [
@@ -1139,7 +1139,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Asks Congress to Protect the December 15 Military Paycheck",
         "url": "https://creditunionainews.com/news/dcuc-december-15-military-paycheck-request.html",
-        "nextReviewAt": "2026-12-02T11:59:06.594Z",
+        "nextReviewAt": "2026-12-02T12:37:44.768Z",
         "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -1157,19 +1157,43 @@
           },
           "pending": {
             "prNumber": 522,
-            "head": "708418a77f91c8be5ae94cf325dbe17c0aa8ec6c",
-            "run": 46873859020,
-            "job": 143434800582,
+            "head": "729952126c1b1f4a96ed822347d95789e910aaea",
+            "run": 46880291846,
+            "job": 143457214095,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-02T11:59:06.594Z"
+            "nextReviewAt": "2026-12-02T12:37:44.768Z"
           },
           "unassignedPriorReview": {
             "pr": 522,
             "head": "f04d9105e9921945be440874f08c68b30a3f4d46",
             "observedAt": "2026-12-02T11:42:24.811Z",
             "reason": "No exact PR workflow existed. Material source update adds P.L. 119-103 §106 and DFAS active-duty pay calendar; earlier package kept in Git, no test bypass."
-          }
+          },
+          "validationHistory": [
+            {
+              "prNumber": 522,
+              "head": "708418a77f91c8be5ae94cf325dbe17c0aa8ec6c",
+              "run": 46873859020,
+              "job": 143434800582,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-02T11:59:06.594Z",
+              "status": "superseded",
+              "observedAt": "2026-12-02T12:21:44.768Z",
+              "reason": "Fresh main contains a prior verified source release; same article rebuilt and reviewed against new exact listings.",
+              "terminalValidation": {
+                "head": "708418a77f91c8be5ae94cf325dbe17c0aa8ec6c",
+                "run": 46873859020,
+                "job": 143434800582,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-02T12:21:27.591Z"
+              }
+            }
+          ]
         }
       },
       {
@@ -1287,7 +1311,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T12:17:25.894Z"
+    "updatedAt": "2026-12-02T12:21:44.768Z"
   },
   "history": [
     {
