@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 5,
+    "outcomeSlot": 4,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -726,12 +726,12 @@
       },
       {
         "slot": 4,
-        "status": "pending-validation",
+        "status": "technical-failure",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "LoanPro Previews an AI Agent for Hardship Repayments",
         "url": "https://creditunionainews.com/news/loanpro-ai-hardship-repayment-demo.html",
-        "nextReviewAt": "2026-12-02T10:57:02.536Z",
-        "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
+        "nextReviewAt": "2026-12-02T11:12:26.758Z",
+        "nextAction": "Retain PR #520 and its owned checkpoint. Reconcile fresh source and resume only the read-only design job after the npm registry timeout.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -754,7 +754,23 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-02T10:57:02.536Z"
+          },
+          "terminalValidation": {
+            "head": "dc565fd1ca337a1db3766723fb4fdd0094afb22c",
+            "run": 46863479777,
+            "job": 143398594238,
+            "runAttempt": 1,
+            "conclusion": "failure",
+            "runConclusion": "failure",
+            "jobConclusion": "failure",
+            "observedAt": "2026-12-02T10:58:11.864Z"
           }
+        },
+        "blocker": {
+          "stage": "hosted-validation",
+          "observedAt": "2026-12-02T10:58:26.758Z",
+          "reason": "Install pinned free test dependencies: npm ci ETIMEDOUT; visual step did not run.",
+          "nextAction": "Refresh against current production source if needed, rebind only this exact PR design check, then verify both visual widths and normal release."
         }
       },
       {
@@ -911,7 +927,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T10:53:17.136Z"
+    "updatedAt": "2026-12-02T10:58:26.758Z"
   },
   "history": [
     {
