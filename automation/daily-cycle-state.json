@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 4,
+    "outcomeSlot": 2,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -624,7 +624,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Finance and Insurance Openings Rose in October, BLS Estimates",
         "url": "https://creditunionainews.com/news/bls-october-2026-finance-insurance-openings.html",
-        "nextReviewAt": "2026-12-02T10:56:14.082Z",
+        "nextReviewAt": "2026-12-02T10:58:23.344Z",
         "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -644,10 +644,10 @@
             "prNumber": 518,
             "head": "72d2663419d542aee25ae3bd2def70dd3ea059db",
             "run": 46863102485,
-            "job": 143397842634,
-            "runAttempt": 1,
+            "job": 143399454747,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-02T10:56:14.082Z"
+            "nextReviewAt": "2026-12-02T10:58:23.344Z"
           },
           "validationHistory": [
             {
@@ -661,6 +661,28 @@
               "status": "superseded",
               "observedAt": "2026-12-02T10:40:14.082Z",
               "reason": "Fresh main contains a prior verified source release; same article rebuilt and reviewed against new exact listings."
+            },
+            {
+              "prNumber": 518,
+              "head": "72d2663419d542aee25ae3bd2def70dd3ea059db",
+              "run": 46863102485,
+              "job": 143397842634,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-02T10:56:14.082Z",
+              "status": "superseded",
+              "observedAt": "2026-12-02T10:42:23.344Z",
+              "reason": "Exact old run attempt superseded after identified hosted integration failure.",
+              "terminalValidation": {
+                "head": "72d2663419d542aee25ae3bd2def70dd3ea059db",
+                "run": 46863102485,
+                "job": 143397842634,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-02T10:41:23.189Z"
+              }
             }
           ]
         }
@@ -732,7 +754,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T10:41:02.536Z"
+    "updatedAt": "2026-12-02T10:42:23.344Z"
   },
   "history": [
     {
