@@ -6937,6 +6937,35 @@
       ],
       "summary": "Closed the existing December 1 News edition with ten distinct live articles. Reconciled Rio Grande without replaying it, released the five remaining saved packages on their exact revised heads, and preserved earlier output and the original frozen discovery inventory.",
       "usageAttribution": "operational-proxy"
+    },
+    {
+      "eventId": "cuai-20261202-daily-publisher-outcome",
+      "timestamp": "2026-12-02T14:40:38.996Z",
+      "actor": "daily-publisher",
+      "runType": "scheduled",
+      "trigger": "December 2 Eastern ordinary News edition",
+      "status": "success",
+      "workUnits": {
+        "publisherCandidatesEvaluated": 26,
+        "publisherDiscoveryDirections": 5,
+        "publisherBeatsSearched": 9,
+        "articlesPublished": 10,
+        "liveArticleChecks": 10,
+        "productionDeploymentsVerified": 10,
+        "articleCheckpointsPrepared": 10,
+        "existingArticleReviewsOwned": 10,
+        "socialSchedulingAttempts": 0,
+        "socialSchedulingSuccesses": 0,
+        "specialistSubagentsSpawned": 0
+      },
+      "externalSystemsTouched": [
+        "GitHub",
+        "Vercel",
+        "CreditUnionAI News production",
+        "authorized natural Buffer inventory receipt"
+      ],
+      "summary": "December 2 closed at 10/10 individually published and reader-verified (2 High, 8 Standard). Screened 26 distinct candidates in five discovery directions across nine beats; four ranked reserves, one source-qualified substitution, no repeat scan. Every package passed exact hosted mobile/desktop checks and visual acceptance, READY production and public route/image/listing readback. No LinkedIn reservation or send; unresolved historical destination review held. Computation is an operational proxy; actual cost, token use and rate capacity not inferred.",
+      "usageAttribution": "operational-proxy"
     }
   ]
 }
