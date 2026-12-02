@@ -5,7 +5,7 @@
     "date": "2026-12-02",
     "status": "in-progress",
     "outcomeSlot": 3,
-    "fullArticleCount": 2,
+    "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
       {
@@ -15,6 +15,10 @@
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/bls-october-2026-finance-insurance-openings.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/credit-union-of-texas-crypto-backed-loans.html"
       }
     ],
     "evaluatedCandidateCount": 26,
@@ -726,7 +730,7 @@
       },
       {
         "slot": 3,
-        "status": "validated",
+        "status": "live-verified",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Credit Union of Texas Launches Crypto-Backed Loans",
         "url": "https://creditunionainews.com/news/credit-union-of-texas-crypto-backed-loans.html",
@@ -828,7 +832,9 @@
             "failedChecks": 0,
             "observation": "Inspected the complete 390 and 1440 article renders and mobile/desktop News cards: the yellow token and clasp remain visible, title and copy do not clip, one expected CTA and correct prior cards. The 50 rendered checks and normal/404/recovery/a11y evidence passed."
           }
-        }
+        },
+        "productionCommit": "1cdad1d36cd73ca9c985ccdc6e0e3230a42408d5",
+        "verifiedAt": "2026-12-02T11:30:25.644Z"
       },
       {
         "slot": 4,
