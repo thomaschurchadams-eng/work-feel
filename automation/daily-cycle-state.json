@@ -6,7 +6,7 @@
     "status": "completed",
     "outcomeSlot": 7,
     "fullArticleCount": 10,
-    "alertCount": 0,
+    "alertCount": 2,
     "publications": [
       {
         "type": "article",
@@ -47,6 +47,20 @@
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/dcuc-ftc-comments-credit-union-impersonation-ad-buyers.html"
+      },
+      {
+        "type": "alert",
+        "title": "December 4 is the final day for Foreign and Canadian Check forward items",
+        "url": "https://creditunionainews.com/alerts/#fed-foreign-canadian-check-forward-items-december-4",
+        "sourceUrl": "https://www.frbservices.org/news/communications/final-notice-fedglobal-ach-payments-foreign-canadian-check-services-discontinuing/",
+        "sourceDate": "Oct 27, 2026"
+      },
+      {
+        "type": "alert",
+        "title": "FedLine assurance materials are due December 31",
+        "url": "https://creditunionainews.com/alerts/#fedline-assurance-program-attestation-december-31",
+        "sourceUrl": "https://www.frbservices.org/news/fed360/issues/deadline-assurance-program-materials-due-dec-31/",
+        "sourceDate": "Nov 19, 2026"
       }
     ],
     "evaluatedCandidateCount": 26,
@@ -1325,7 +1339,22 @@
         "verifiedAt": "2026-12-01T23:18:59.289Z"
       }
     ],
-    "updatedAt": "2026-12-01T23:39:30.572Z"
+    "updatedAt": "2026-12-02T00:11:00.000Z",
+    "alertCycle": {
+      "owner": "cuai-operating-system",
+      "status": "released-awaiting-exact-deployment-receipt",
+      "sourceReviewAt": "2026-12-02T00:11:00.000Z",
+      "dedupeKey": "cuai-os:2026-12-01:alert-recovery",
+      "completedNewsHandoff": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7329678062",
+      "savedCandidateReceipt": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7324850825",
+      "recoveryTrial": "Saved candidates reused after ordinary deployment capacity and the News release lane cleared; source facts, remaining action time and archive duplicates were rechecked. Discovery was not repeated.",
+      "candidatesRechecked": 2,
+      "alertsSelected": 2,
+      "alertsPublished": 0,
+      "dailyMinimum": 3,
+      "remainingGap": 1,
+      "note": "Two independently qualified Federal Reserve advance notices are in the release package. Preserve the one-Alert shortfall; no third candidate was manufactured. Bind the first exact READY production deployment before adding publication timestamps or counting reader-verified releases."
+    }
   },
   "history": [
     {
