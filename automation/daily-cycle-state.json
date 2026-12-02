@@ -5,7 +5,7 @@
     "date": "2026-12-02",
     "status": "in-progress",
     "outcomeSlot": 4,
-    "fullArticleCount": 4,
+    "fullArticleCount": 5,
     "alertCount": 0,
     "publications": [
       {
@@ -23,6 +23,10 @@
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/americu-finalytics-website-personalization.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/loanpro-ai-hardship-repayment-demo.html"
       }
     ],
     "evaluatedCandidateCount": 26,
@@ -842,7 +846,7 @@
       },
       {
         "slot": 4,
-        "status": "validated",
+        "status": "live-verified",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "LoanPro Previews an AI Agent for Hardship Repayments",
         "url": "https://creditunionainews.com/news/loanpro-ai-hardship-repayment-demo.html",
@@ -1017,7 +1021,9 @@
             "observation": "Reviewed the complete article and News card at both 390 and 1440. The latch, speech graphic, type, paragraphs and single call-to-action remain legible; no article clipping. 50/50 rendered and normal/404/recovery and accessibility pass."
           }
         },
-        "blocker": null
+        "blocker": null,
+        "productionCommit": "7297a5cb6f61bb953b699fa6481c733f51da838d",
+        "verifiedAt": "2026-12-02T12:19:10.003Z"
       },
       {
         "slot": 5,
