@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 6,
+    "outcomeSlot": 5,
     "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
@@ -947,12 +947,12 @@
       },
       {
         "slot": 5,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "AmeriCU Selects Finalytics for Website Personalization",
         "url": "https://creditunionainews.com/news/americu-finalytics-website-personalization.html",
-        "nextReviewAt": "2026-12-02T11:52:23.729Z",
-        "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
+        "nextReviewAt": "2026-12-02T12:02:55.861Z",
+        "nextAction": "Reconcile current main, exact preview and release guards; merge the accepted article only, then verify production and public reading.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -1021,7 +1021,34 @@
                 "observedAt": "2026-12-02T11:35:53.347Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "e7d6a3320e1213fc03430f4ba7774537befdda88",
+            "run": 46872321362,
+            "job": 143431050407,
+            "runAttempt": 2,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-02T11:52:27.877Z"
+          },
+          "terminalAcceptance": {
+            "head": "e7d6a3320e1213fc03430f4ba7774537befdda88",
+            "run": 46872321362,
+            "job": 143431050407,
+            "runAttempt": 2,
+            "visualReviewedAt": "2026-12-02T11:53:55.861Z",
+            "artifactId": 15600727189,
+            "artifactSha256": "cea3a1f1fe0573d2be883f3470046960877873f12524a6e140affc05bacfd233",
+            "artifactSizeBytes": 129687502,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Reviewed article and News listing at 390 and 1440. Both visual paths, image focal relationship, title, body, links and expected CTA are legible; the side crop remains understandable. 50/50 rendered plus accessibility and normal/404/recovery checks pass."
+          }
         }
       },
       {
@@ -1169,7 +1196,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T11:43:06.594Z"
+    "updatedAt": "2026-12-02T11:53:55.861Z"
   },
   "history": [
     {
