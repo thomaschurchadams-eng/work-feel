@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 3,
+    "outcomeSlot": 4,
     "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
@@ -842,7 +842,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "LoanPro Previews an AI Agent for Hardship Repayments",
         "url": "https://creditunionainews.com/news/loanpro-ai-hardship-repayment-demo.html",
-        "nextReviewAt": "2026-12-02T11:24:50.712Z",
+        "nextReviewAt": "2026-12-02T11:49:29.461Z",
         "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -860,12 +860,12 @@
           },
           "pending": {
             "prNumber": 520,
-            "head": "40a4db0fb2e3d892d57afa61f4bb8365ea270859",
-            "run": 46867715246,
-            "job": 143414693396,
-            "runAttempt": 2,
+            "head": "4c3238de959448646d926e2a614c62b3311e6c63",
+            "run": 46872363010,
+            "job": 143429581882,
+            "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-02T11:24:50.712Z"
+            "nextReviewAt": "2026-12-02T11:49:29.461Z"
           },
           "terminalValidation": null,
           "validationHistory": [
@@ -917,6 +917,28 @@
                 "runConclusion": "failure",
                 "jobConclusion": "failure",
                 "observedAt": "2026-12-02T11:07:37.498Z"
+              }
+            },
+            {
+              "prNumber": 520,
+              "head": "40a4db0fb2e3d892d57afa61f4bb8365ea270859",
+              "run": 46867715246,
+              "job": 143414693396,
+              "runAttempt": 2,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-02T11:24:50.712Z",
+              "status": "superseded",
+              "observedAt": "2026-12-02T11:33:29.461Z",
+              "reason": "Fresh main contains a prior verified source release; same article rebuilt and reviewed against new exact listings.",
+              "terminalValidation": {
+                "head": "40a4db0fb2e3d892d57afa61f4bb8365ea270859",
+                "run": 46867715246,
+                "job": 143414693396,
+                "runAttempt": 2,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-02T11:33:09.965Z"
               }
             }
           ]
@@ -1077,7 +1099,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T11:28:48.503Z"
+    "updatedAt": "2026-12-02T11:33:29.461Z"
   },
   "history": [
     {
