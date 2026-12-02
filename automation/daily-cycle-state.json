@@ -52,8 +52,8 @@
         "type": "alert",
         "title": "FedGlobal ACH return processing ends December 11",
         "url": "https://creditunionainews.com/alerts/#fedglobal-ach-return-processing-december-11",
-        "sourceUrl": "https://www.frbservices.org/news/communications/final-notice-fedglobal-ach-payments-foreign-canadian-check-services-discontinuing/",
-        "sourceDate": "Oct 27, 2026"
+        "sourceUrl": "https://www.frbservices.org/wp-content/uploads/12112026-operating-circular-4-summary-of-changes.pdf",
+        "sourceDate": "Effective Dec 11, 2026"
       }
     ],
     "evaluatedCandidateCount": 26,
@@ -1793,11 +1793,11 @@
         "verifiedAt": "2026-12-02T14:05:47.491Z"
       }
     ],
-    "updatedAt": "2026-12-02T20:14:32.140Z",
+    "updatedAt": "2026-12-02T20:17:08.748Z",
     "alertCycle": {
       "owner": "cuai-operating-system",
       "status": "released-awaiting-exact-deployment-receipt",
-      "sourceReviewAt": "2026-12-02T20:14:32.140Z",
+      "sourceReviewAt": "2026-12-02T20:17:08.748Z",
       "dedupeKey": "cuai-os:2026-12-02:alert-cycle",
       "completedNewsHandoff": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7348987653",
       "recoveryTrial": {
@@ -1820,7 +1820,8 @@
       "releaseProvenance": [
         "https://www.frbservices.org/news/communications/final-notice-fedglobal-ach-payments-foreign-canadian-check-services-discontinuing/",
         "https://www.frbservices.org/wp-content/uploads/12112026-operating-circular-4-summary-of-changes.pdf"
-      ]
+      ],
+      "reviewCorrection": "Use the dated Operating Circular 4 amendment as the new card's visible source so the archive keeps the ACH and check-service Alerts distinct; the final notice remains in release provenance."
     }
   },
   "history": [
