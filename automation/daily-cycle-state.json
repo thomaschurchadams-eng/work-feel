@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 8,
+    "outcomeSlot": 4,
     "fullArticleCount": 4,
     "alertCount": 0,
     "publications": [
@@ -846,7 +846,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "LoanPro Previews an AI Agent for Hardship Repayments",
         "url": "https://creditunionainews.com/news/loanpro-ai-hardship-repayment-demo.html",
-        "nextReviewAt": "2026-12-02T12:14:30.450Z",
+        "nextReviewAt": "2026-12-02T12:16:42.505Z",
         "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -866,10 +866,10 @@
             "prNumber": 520,
             "head": "8d60445b053d5f8ff4ae8141d8c50dfded354bc6",
             "run": 46876419023,
-            "job": 143443686594,
-            "runAttempt": 1,
+            "job": 143444956955,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-02T12:14:30.450Z"
+            "nextReviewAt": "2026-12-02T12:16:42.505Z"
           },
           "terminalValidation": null,
           "validationHistory": [
@@ -965,6 +965,28 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-02T11:57:59.913Z"
+              }
+            },
+            {
+              "prNumber": 520,
+              "head": "8d60445b053d5f8ff4ae8141d8c50dfded354bc6",
+              "run": 46876419023,
+              "job": 143443686594,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-02T12:14:30.450Z",
+              "status": "superseded",
+              "observedAt": "2026-12-02T12:00:42.505Z",
+              "reason": "Exact old run attempt superseded after identified hosted integration failure.",
+              "terminalValidation": {
+                "head": "8d60445b053d5f8ff4ae8141d8c50dfded354bc6",
+                "run": 46876419023,
+                "job": 143443686594,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-02T12:00:24.528Z"
               }
             }
           ]
@@ -1233,7 +1255,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T11:59:17.362Z"
+    "updatedAt": "2026-12-02T12:00:42.505Z"
   },
   "history": [
     {
