@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 2,
+    "outcomeSlot": 5,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -553,7 +553,11 @@
     },
     "socialDecision": {
       "status": "held-no-reservation",
-      "reason": "No fresh complete authorized provider inventory or current eligible live article yet."
+      "reason": "Natural exact production run for FedNow read the complete approved-provider inventory; unresolved historical destinations still require review. No reservation, send, replay, or scheduling endpoint invoked.",
+      "inventoryArtifact": 15593587803,
+      "inventoryObservedAt": "2026-12-02T10:35:16.828Z",
+      "knownProviderRecords": 81,
+      "requiresReview": true
     },
     "regularPublicationSlots": [
       {
@@ -752,9 +756,33 @@
             "nextReviewAt": "2026-12-02T10:57:02.536Z"
           }
         }
+      },
+      {
+        "slot": 5,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "AmeriCU Selects Finalytics for Website Personalization",
+        "url": "https://creditunionainews.com/news/americu-finalytics-website-personalization.html",
+        "nextReviewAt": "2026-12-02T11:03:33.468Z",
+        "nextAction": "Submit the separately sourced article and artwork for its own exact hosted validation against reconciled main.",
+        "outcomeScope": "cycle",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "americu-web-personalization-20261202",
+            "eventKey": "americu-web-personalization-2026-12-01",
+            "sourceUrl": "https://www.cuinsight.com/press-release/americu-credit-union-selects-finalytics-ai-to-personalize-americu-org-for-members-and-prospects-in-real-time/",
+            "sourcePublishedAt": "2026-12-01"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-02T10:43:33.468Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union digital experience, growth and privacy leads",
+            "sourceReview": "December 1 issuer/partner statement with AmeriCU COO confirms selection and website-first scope. No rollout date, measured results, or evidence tailored application steps already operate. Distinct from yesterday’s Joplin website redesign: choose and test a visitor targeting policy, not site usability improvements."
+          }
+        }
       }
     ],
-    "updatedAt": "2026-12-02T10:42:23.344Z"
+    "updatedAt": "2026-12-02T10:43:33.468Z"
   },
   "history": [
     {
