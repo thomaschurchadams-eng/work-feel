@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 7,
+    "outcomeSlot": 6,
     "fullArticleCount": 6,
     "alertCount": 0,
     "publications": [
@@ -1143,7 +1143,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Asks Congress to Protect the December 15 Military Paycheck",
         "url": "https://creditunionainews.com/news/dcuc-december-15-military-paycheck-request.html",
-        "nextReviewAt": "2026-12-02T12:40:01.299Z",
+        "nextReviewAt": "2026-12-02T13:04:33.285Z",
         "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -1161,12 +1161,12 @@
           },
           "pending": {
             "prNumber": 522,
-            "head": "729952126c1b1f4a96ed822347d95789e910aaea",
-            "run": 46880291846,
-            "job": 143458439384,
-            "runAttempt": 2,
+            "head": "6a8f83bd75fbdc3332b67eb9d59e0315b6cdaa62",
+            "run": 46884768596,
+            "job": 143472888239,
+            "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-02T12:40:01.299Z"
+            "nextReviewAt": "2026-12-02T13:04:33.285Z"
           },
           "unassignedPriorReview": {
             "pr": 522,
@@ -1217,6 +1217,28 @@
                 "runConclusion": "failure",
                 "jobConclusion": "failure",
                 "observedAt": "2026-12-02T12:23:36.362Z"
+              }
+            },
+            {
+              "prNumber": 522,
+              "head": "729952126c1b1f4a96ed822347d95789e910aaea",
+              "run": 46880291846,
+              "job": 143458439384,
+              "runAttempt": 2,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-02T12:40:01.299Z",
+              "status": "superseded",
+              "observedAt": "2026-12-02T12:48:33.285Z",
+              "reason": "Fresh main contains a prior verified source release; same article rebuilt and reviewed against new exact listings.",
+              "terminalValidation": {
+                "head": "729952126c1b1f4a96ed822347d95789e910aaea",
+                "run": 46880291846,
+                "job": 143458439384,
+                "runAttempt": 2,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-02T12:47:53.918Z"
               }
             }
           ]
@@ -1412,7 +1434,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T12:43:55.480Z"
+    "updatedAt": "2026-12-02T12:48:33.285Z"
   },
   "history": [
     {
