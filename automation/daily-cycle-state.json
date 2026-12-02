@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 1,
+    "outcomeSlot": 2,
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
@@ -583,9 +583,33 @@
             "nextReviewAt": "2026-12-02T10:34:26.821Z"
           }
         }
+      },
+      {
+        "slot": 2,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "Finance and Insurance Openings Rose in October, BLS Estimates",
+        "url": "https://creditunionainews.com/news/bls-october-2026-finance-insurance-openings.html",
+        "nextReviewAt": "2026-12-02T10:34:31.084Z",
+        "nextAction": "Submit exact source-linked workforce data brief and artwork for individual validation.",
+        "outcomeScope": "cycle",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "bls-finance-hiring-20261202",
+            "eventKey": "bls-finance-hiring-2026-12-01",
+            "sourceUrl": "https://www.bls.gov/news.release/jolts.htm",
+            "sourcePublishedAt": "2026-12-01"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-02T10:17:31.084Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union human resources and workforce planning leads",
+            "sourceReview": "Publisher directly verified the December 1 BLS October JOLTS dated archive: finance and insurance openings +162,000; national openings little changed at 7.7 million; broad sector estimates do not measure credit-union hiring. Preparation workflow run 46857302649/job 143377085394 reported a publisher-source-read requirement; not counted as verification by itself."
+          }
+        }
       }
     ],
-    "updatedAt": "2026-12-02T10:16:26.821Z"
+    "updatedAt": "2026-12-02T10:17:31.084Z"
   },
   "history": [
     {
