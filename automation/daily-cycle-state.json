@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 10,
+    "outcomeSlot": 9,
     "fullArticleCount": 8,
     "alertCount": 0,
     "publications": [
@@ -1525,7 +1525,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Asks NCUA to Lengthen Exam Cycles for Top-Rated Credit Unions",
         "url": "https://creditunionainews.com/news/dcuc-ncua-exam-cycle-top-rated-credit-unions.html",
-        "nextReviewAt": "2026-12-02T13:30:39.703Z",
+        "nextReviewAt": "2026-12-02T13:56:55.555Z",
         "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -1543,12 +1543,12 @@
           },
           "pending": {
             "prNumber": 525,
-            "head": "652d228cbfa00001b311f4d8ef8be42538287ec7",
-            "run": 46888910841,
-            "job": 143488587994,
-            "runAttempt": 2,
+            "head": "08f7d36b8fdcbe708f5b923f6d0507d23425a40e",
+            "run": 46893867369,
+            "job": 143504904907,
+            "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-02T13:30:39.703Z"
+            "nextReviewAt": "2026-12-02T13:56:55.555Z"
           },
           "validationHistory": [
             {
@@ -1594,6 +1594,28 @@
                 "jobConclusion": "failure",
                 "observedAt": "2026-12-02T13:13:42.909Z"
               }
+            },
+            {
+              "prNumber": 525,
+              "head": "652d228cbfa00001b311f4d8ef8be42538287ec7",
+              "run": 46888910841,
+              "job": 143488587994,
+              "runAttempt": 2,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-02T13:30:39.703Z",
+              "status": "superseded",
+              "observedAt": "2026-12-02T13:40:55.555Z",
+              "reason": "Fresh main contains a prior verified source release; same article rebuilt and reviewed against new exact listings.",
+              "terminalValidation": {
+                "head": "652d228cbfa00001b311f4d8ef8be42538287ec7",
+                "run": 46888910841,
+                "job": 143488587994,
+                "runAttempt": 2,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-02T13:39:27.736Z"
+              }
             }
           ]
         }
@@ -1632,7 +1654,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T13:40:07.857Z"
+    "updatedAt": "2026-12-02T13:40:55.555Z"
   },
   "history": [
     {
