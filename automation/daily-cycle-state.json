@@ -5,9 +5,14 @@
     "date": "2026-12-02",
     "status": "in-progress",
     "outcomeSlot": 1,
-    "fullArticleCount": 0,
+    "fullArticleCount": 1,
     "alertCount": 0,
-    "publications": [],
+    "publications": [
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/fednow-regulation-j-intermediaries-final.html"
+      }
+    ],
     "evaluatedCandidateCount": 26,
     "beatsSearched": [
       "credit-union-industry",
@@ -553,7 +558,7 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "validated",
+        "status": "live-verified",
         "candidateTitle": "Fed Finalizes Rule Allowing Intermediaries on FedNow",
         "url": "https://creditunionainews.com/news/fednow-regulation-j-intermediaries-final.html",
         "accountableOwner": "daily-publisher",
@@ -609,7 +614,9 @@
             "failedChecks": 0,
             "observation": "Both full article layouts inspected at 390/1440: readable title and body, relevant hero, one maintained call-to-action, no clipping, and working News-card size/crop. Normal/isolated 404/recovery and a11y results passed at both widths."
           }
-        }
+        },
+        "productionCommit": "6e48b01c82844f6da90b9aac14d7ff6146d98f4e",
+        "verifiedAt": "2026-12-02T10:35:24.588Z"
       },
       {
         "slot": 2,
