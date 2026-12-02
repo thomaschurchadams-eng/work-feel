@@ -1529,7 +1529,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Asks NCUA to Lengthen Exam Cycles for Top-Rated Credit Unions",
         "url": "https://creditunionainews.com/news/dcuc-ncua-exam-cycle-top-rated-credit-unions.html",
-        "nextReviewAt": "2026-12-02T14:24:21.250Z",
+        "nextReviewAt": "2026-12-02T14:25:47.794Z",
         "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -1549,10 +1549,10 @@
             "prNumber": 525,
             "head": "10cbd5d61c847a40794baea888cc9772035aab82",
             "run": 46899082076,
-            "job": 143523376981,
-            "runAttempt": 1,
+            "job": 143524481045,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-02T14:24:21.250Z"
+            "nextReviewAt": "2026-12-02T14:25:47.794Z"
           },
           "validationHistory": [
             {
@@ -1664,6 +1664,28 @@
                 "jobConclusion": "success",
                 "observedAt": "2026-12-02T14:07:46.646Z"
               }
+            },
+            {
+              "prNumber": 525,
+              "head": "10cbd5d61c847a40794baea888cc9772035aab82",
+              "run": 46899082076,
+              "job": 143523376981,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-02T14:24:21.250Z",
+              "status": "superseded",
+              "observedAt": "2026-12-02T14:09:47.794Z",
+              "reason": "Exact old run attempt superseded after identified hosted integration failure.",
+              "terminalValidation": {
+                "head": "10cbd5d61c847a40794baea888cc9772035aab82",
+                "run": 46899082076,
+                "job": 143523376981,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-02T14:09:34.320Z"
+              }
             }
           ]
         }
@@ -1731,7 +1753,7 @@
         "verifiedAt": "2026-12-02T14:05:47.491Z"
       }
     ],
-    "updatedAt": "2026-12-02T14:08:21.250Z"
+    "updatedAt": "2026-12-02T14:09:47.794Z"
   },
   "history": [
     {
