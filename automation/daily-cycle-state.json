@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 10,
+    "outcomeSlot": 5,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -759,12 +759,12 @@
       },
       {
         "slot": 5,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "AmeriCU Selects Finalytics for Website Personalization",
         "url": "https://creditunionainews.com/news/americu-finalytics-website-personalization.html",
-        "nextReviewAt": "2026-12-02T11:03:33.468Z",
-        "nextAction": "Submit the separately sourced article and artwork for its own exact hosted validation against reconciled main.",
+        "nextReviewAt": "2026-12-02T11:09:17.136Z",
+        "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -778,6 +778,15 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union digital experience, growth and privacy leads",
             "sourceReview": "December 1 issuer/partner statement with AmeriCU COO confirms selection and website-first scope. No rollout date, measured results, or evidence tailored application steps already operate. Distinct from yesterday’s Joplin website redesign: choose and test a visitor targeting policy, not site usability improvements."
+          },
+          "pending": {
+            "prNumber": 521,
+            "head": "db6c0c56490dd1517bdffa21435689b19d06f724",
+            "run": 46865674283,
+            "job": 143406277540,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-02T11:09:17.136Z"
           }
         }
       },
@@ -902,7 +911,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T10:47:33.196Z"
+    "updatedAt": "2026-12-02T10:53:17.136Z"
   },
   "history": [
     {
