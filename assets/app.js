@@ -109,6 +109,9 @@
       "sourceName": "Federal Reserve Financial Services",
       "sourceUrl": "https://www.frbservices.org/news/communications/final-notice-fedglobal-ach-payments-foreign-canadian-check-services-discontinuing/",
       "date": "Oct 27, 2026",
+      "publishedAt": "2026-12-02T00:26:25.399Z",
+      "publicationDeployment": "dpl_3xKrYnkgprmSRiz5FL2so3tZ1tgr",
+      "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7330575976",
       "slug": "fed-foreign-canadian-check-forward-items-december-4"
     },
     {
@@ -119,6 +122,9 @@
       "sourceName": "Federal Reserve Financial Services",
       "sourceUrl": "https://www.frbservices.org/news/fed360/issues/deadline-assurance-program-materials-due-dec-31/",
       "date": "Nov 19, 2026",
+      "publishedAt": "2026-12-02T00:26:25.399Z",
+      "publicationDeployment": "dpl_3xKrYnkgprmSRiz5FL2so3tZ1tgr",
+      "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7330575976",
       "slug": "fedline-assurance-program-attestation-december-31"
     },
     {
