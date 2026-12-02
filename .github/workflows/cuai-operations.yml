@@ -20,6 +20,8 @@ on:
       - 'scripts/select-media-slot.cjs'
       - 'scripts/test-linkedin-selection-policy.mjs'
       - 'scripts/publisher-browser-preflight.cjs'
+      - 'money/**'
+      - 'automation/cuai-money/**'
       - '**.html'
       - 'assets/styles.css'
       - 'assets/intelligence.css'
@@ -94,6 +96,11 @@ jobs:
           npm test
       - name: Check rendered interactions, typography and accessibility
         run: npm run test:design
+      - name: Check CUAI Money reader and feed parity on desktop and mobile
+        run: |
+          if ! git diff --quiet "$CUAI_DESIGN_BASE_REF" HEAD -- money tests/design/verify-money.cjs; then
+            node tests/design/verify-money.cjs
+          fi
       - name: Preserve exact revision and review evidence
         if: always()
         run: |
