@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 7,
+    "outcomeSlot": 6,
     "fullArticleCount": 5,
     "alertCount": 0,
     "publications": [
@@ -1139,7 +1139,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Asks Congress to Protect the December 15 Military Paycheck",
         "url": "https://creditunionainews.com/news/dcuc-december-15-military-paycheck-request.html",
-        "nextReviewAt": "2026-12-02T12:37:44.768Z",
+        "nextReviewAt": "2026-12-02T12:40:01.299Z",
         "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -1159,10 +1159,10 @@
             "prNumber": 522,
             "head": "729952126c1b1f4a96ed822347d95789e910aaea",
             "run": 46880291846,
-            "job": 143457214095,
-            "runAttempt": 1,
+            "job": 143458439384,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-02T12:37:44.768Z"
+            "nextReviewAt": "2026-12-02T12:40:01.299Z"
           },
           "unassignedPriorReview": {
             "pr": 522,
@@ -1191,6 +1191,28 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-02T12:21:27.591Z"
+              }
+            },
+            {
+              "prNumber": 522,
+              "head": "729952126c1b1f4a96ed822347d95789e910aaea",
+              "run": 46880291846,
+              "job": 143457214095,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-02T12:37:44.768Z",
+              "status": "superseded",
+              "observedAt": "2026-12-02T12:24:01.299Z",
+              "reason": "Exact old run attempt superseded after identified hosted integration failure.",
+              "terminalValidation": {
+                "head": "729952126c1b1f4a96ed822347d95789e910aaea",
+                "run": 46880291846,
+                "job": 143457214095,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-02T12:23:36.362Z"
               }
             }
           ]
@@ -1335,7 +1357,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T12:22:34.497Z"
+    "updatedAt": "2026-12-02T12:24:01.299Z"
   },
   "history": [
     {
