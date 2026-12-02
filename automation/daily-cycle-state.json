@@ -1525,12 +1525,12 @@
       },
       {
         "slot": 9,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Asks NCUA to Lengthen Exam Cycles for Top-Rated Credit Unions",
         "url": "https://creditunionainews.com/news/dcuc-ncua-exam-cycle-top-rated-credit-unions.html",
-        "nextReviewAt": "2026-12-02T14:25:47.794Z",
-        "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
+        "nextReviewAt": "2026-12-02T14:45:36.254Z",
+        "nextAction": "Reconcile current main, exact preview and release guards; merge the accepted article only, then verify production and public reading.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -1687,7 +1687,34 @@
                 "observedAt": "2026-12-02T14:09:34.320Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "10cbd5d61c847a40794baea888cc9772035aab82",
+            "run": 46899082076,
+            "job": 143524481045,
+            "runAttempt": 2,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-02T14:34:42.389Z"
+          },
+          "terminalAcceptance": {
+            "head": "10cbd5d61c847a40794baea888cc9772035aab82",
+            "run": 46899082076,
+            "job": 143524481045,
+            "runAttempt": 2,
+            "visualReviewedAt": "2026-12-02T14:36:36.254Z",
+            "artifactId": 15617566050,
+            "artifactSha256": "7d6228edb84600b0a42d04d546f7c38ab31db5f815ffe2946251641487af5e2c",
+            "artifactSizeBytes": 131973827,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Reviewed exact 390px and 1440px article and News listing. Full headline/date/deck, proposal-not-rule caveat, geometric examination artwork, distinct source links, compliance guidance, related links and footer render legibly. Listing crop preserves its central orange tile and CTA without overlap. Exact 50/50 checks including accessibility and controlled broken art and recovery; transfer disconnected once, then exact ZIP digest, integrity and head verified on authorized read-only retry."
+          }
         }
       },
       {
@@ -1753,7 +1780,7 @@
         "verifiedAt": "2026-12-02T14:05:47.491Z"
       }
     ],
-    "updatedAt": "2026-12-02T14:09:47.794Z"
+    "updatedAt": "2026-12-02T14:36:36.254Z"
   },
   "history": [
     {
