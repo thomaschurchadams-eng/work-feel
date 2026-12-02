@@ -951,7 +951,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "AmeriCU Selects Finalytics for Website Personalization",
         "url": "https://creditunionainews.com/news/americu-finalytics-website-personalization.html",
-        "nextReviewAt": "2026-12-02T11:50:17.582Z",
+        "nextReviewAt": "2026-12-02T11:52:23.729Z",
         "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -971,10 +971,10 @@
             "prNumber": 521,
             "head": "e7d6a3320e1213fc03430f4ba7774537befdda88",
             "run": 46872321362,
-            "job": 143429439850,
-            "runAttempt": 1,
+            "job": 143431050407,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-02T11:50:17.582Z"
+            "nextReviewAt": "2026-12-02T11:52:23.729Z"
           },
           "validationHistory": [
             {
@@ -997,6 +997,28 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-02T11:32:56.080Z"
+              }
+            },
+            {
+              "prNumber": 521,
+              "head": "e7d6a3320e1213fc03430f4ba7774537befdda88",
+              "run": 46872321362,
+              "job": 143429439850,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-02T11:50:17.582Z",
+              "status": "superseded",
+              "observedAt": "2026-12-02T11:36:23.729Z",
+              "reason": "Exact old run attempt superseded after identified hosted integration failure.",
+              "terminalValidation": {
+                "head": "e7d6a3320e1213fc03430f4ba7774537befdda88",
+                "run": 46872321362,
+                "job": 143429439850,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-02T11:35:53.347Z"
               }
             }
           ]
@@ -1123,7 +1145,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T11:34:17.582Z"
+    "updatedAt": "2026-12-02T11:36:23.729Z"
   },
   "history": [
     {
