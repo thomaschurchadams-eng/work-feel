@@ -2,1377 +2,581 @@
   "version": 1,
   "timezone": "America/New_York",
   "current": {
-    "date": "2026-12-01",
-    "status": "completed",
-    "outcomeSlot": 7,
-    "fullArticleCount": 10,
-    "alertCount": 2,
-    "publications": [
-      {
-        "type": "article",
-        "url": "https://creditunionainews.com/news/curql-runbuggy-collateral-transport.html"
-      },
-      {
-        "type": "article",
-        "url": "https://creditunionainews.com/news/michigan-credit-union-league-zealyst-leadership-program.html"
-      },
-      {
-        "type": "article",
-        "url": "https://creditunionainews.com/news/white-clay-harris-relationship-survey.html"
-      },
-      {
-        "type": "article",
-        "url": "https://creditunionainews.com/news/dcuc-house-future-finance-hearing.html"
-      },
-      {
-        "type": "article",
-        "url": "https://creditunionainews.com/news/rio-grande-my-first-nest-egg-family-money-lessons.html"
-      },
-      {
-        "type": "article",
-        "url": "https://creditunionainews.com/news/veridian-giving-tuesday-ten-food-assistance-organizations.html"
-      },
-      {
-        "type": "article",
-        "url": "https://creditunionainews.com/news/dcuc-veterans-member-business-lending-vote.html"
-      },
-      {
-        "type": "article",
-        "url": "https://creditunionainews.com/news/joplin-metro-credit-union-mobile-rate-updates.html"
-      },
-      {
-        "type": "article",
-        "url": "https://creditunionainews.com/news/dcuc-cdfi-certification-transition-time.html"
-      },
-      {
-        "type": "article",
-        "url": "https://creditunionainews.com/news/dcuc-ftc-comments-credit-union-impersonation-ad-buyers.html"
-      },
-      {
-        "type": "alert",
-        "title": "December 4 is the final day for Foreign and Canadian Check forward items",
-        "url": "https://creditunionainews.com/alerts/#fed-foreign-canadian-check-forward-items-december-4",
-        "sourceUrl": "https://www.frbservices.org/news/communications/final-notice-fedglobal-ach-payments-foreign-canadian-check-services-discontinuing/",
-        "sourceDate": "Oct 27, 2026",
-        "publishedAt": "2026-12-02T00:26:25.399Z",
-        "productionCommit": "8a57d7697267ea42bd80f02778787ae48108c894",
-        "productionDeployment": "dpl_3xKrYnkgprmSRiz5FL2so3tZ1tgr",
-        "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7330575976"
-      },
-      {
-        "type": "alert",
-        "title": "FedLine assurance materials are due December 31",
-        "url": "https://creditunionainews.com/alerts/#fedline-assurance-program-attestation-december-31",
-        "sourceUrl": "https://www.frbservices.org/news/fed360/issues/deadline-assurance-program-materials-due-dec-31/",
-        "sourceDate": "Nov 19, 2026",
-        "publishedAt": "2026-12-02T00:26:25.399Z",
-        "productionCommit": "8a57d7697267ea42bd80f02778787ae48108c894",
-        "productionDeployment": "dpl_3xKrYnkgprmSRiz5FL2so3tZ1tgr",
-        "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7330575976"
-      }
-    ],
+    "date": "2026-12-02",
+    "status": "in-progress",
+    "outcomeSlot": 1,
+    "fullArticleCount": 0,
+    "alertCount": 0,
+    "publications": [],
     "evaluatedCandidateCount": 26,
     "beatsSearched": [
-      "regulation-policy",
-      "security-fraud",
       "credit-union-industry",
+      "regulation-policy",
+      "regional-cu-primary",
       "financial-reporting",
       "payments-core-fintech",
-      "ai-research-platforms",
-      "regional-cu-primary",
+      "security-fraud",
       "workforce-household-data",
+      "ai-research-platforms",
       "international-comparisons"
     ],
     "discoveryCoverage": {
-      "date": "2026-12-01",
+      "verifiedStructure": true,
+      "completeCoverage": true,
+      "accessBlocked": [],
+      "date": "2026-12-02",
       "candidateCount": 26,
+      "candidateInventory": [
+        {
+          "candidateId": "fednow-intermediaries-20261202",
+          "eventKey": "fednow-intermediaries-2026-12-01",
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "cutx-crypto-collateral-20261202",
+          "eventKey": "cutx-crypto-collateral-2026-12-01",
+          "sourceUrl": "https://www.newswire.com/newsroom/en/banking-and-financial-services/credit-union-of-texas-partners-with-banksocial-to-launch-cutx-unloc-crypto-1547497",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "loanpro-hardship-demo-20261202",
+          "eventKey": "loanpro-hardship-demo-2026-12-01",
+          "sourceUrl": "https://www.cuinsight.com/press-release/loanpro-builds-ai-agent-that-helps-past-due-borrowers-get-current-built-on-amazon-bedrock-agentcore-payments/",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "americu-web-personalization-20261202",
+          "eventKey": "americu-web-personalization-2026-12-01",
+          "sourceUrl": "https://www.cuinsight.com/press-release/americu-credit-union-selects-finalytics-ai-to-personalize-americu-org-for-members-and-prospects-in-real-time/",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "nuuvia-access-youth-banking-20261202",
+          "eventKey": "nuuvia-access-youth-banking-2026-12-01",
+          "sourceUrl": "https://www.cuinsight.com/press-release/nuuvia-and-access-softek-partner-to-help-community-financial-institutions-win-next-generation-of-members-build-lifelong-relationships/",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "bitcoin-pivot-probridge-20261202",
+          "eventKey": "bitcoin-pivot-probridge-2026-12-01",
+          "sourceUrl": "https://www.cuinsight.com/press-release/the-bitcoin-pivot-and-probridge-announce-strategic-partnership/",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "rize-cmxo-20261202",
+          "eventKey": "rize-cmxo-2026-12-01",
+          "sourceUrl": "https://www.cuinsight.com/press-release/rize-credit-union-lands-industry-powerhouse-brian-hamilton-as-cmxo/",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "knoxville-mahalo-award-20261202",
+          "eventKey": "knoxville-mahalo-award-2026-12-01",
+          "sourceUrl": "https://www.cuinsight.com/press-release/knoxville-tva-employees-credit-union-wins-2026-credit-union-times-luminaries-award-for-successful-digital-banking-rollout-with-mahalo-banking/",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "equipifi-jack-henry-program-20261202",
+          "eventKey": "equipifi-jack-henry-program-2026-12-01",
+          "sourceUrl": "https://www.cuinsight.com/press-release/equipifi-joins-jack-henry-strategic-partner-program/",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "dark-matter-cotality-20261202",
+          "eventKey": "dark-matter-cotality-2026-12-01",
+          "sourceUrl": "https://www.cuinsight.com/press-release/dark-matter-brings-cotalitys-smartfees-and-property-tax-estimator-to-empower-los/",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "visa-opportunity-knocks-award-20261202",
+          "eventKey": "visa-opportunity-knocks-award-2026-12-01",
+          "sourceUrl": "https://www.cuinsight.com/press-release/opportunity-knocks-and-visa-recognized-for-advancing-financial-inclusion-through-work-with-credit-unions/",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "mpd-atm-dolphin-20261202",
+          "eventKey": "mpd-atm-dolphin-2026-12-01",
+          "sourceUrl": "https://www.cuinsight.com/press-release/mpd-community-credit-union-finds-way-out-of-its-atm-woes-with-dolphin-debit/",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "cu-impact-2027-grants-20261202",
+          "eventKey": "cu-impact-2027-grants-2026-12-01",
+          "sourceUrl": "https://www.cuinsight.com/press-release/credit-union-impact-foundation-announces-expanded-funding-opportunities-for-2027/",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "dcuc-ncua-exam-cycle-20261202",
+          "eventKey": "dcuc-ncua-exam-cycle-2026-11-30",
+          "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-ncua-to-extend-exam-cycles-for-highly-rated-credit-unions/",
+          "sourcePublishedAt": "2026-11-30"
+        },
+        {
+          "candidateId": "peach-state-scholarships-20261202",
+          "eventKey": "peach-state-scholarships-2026-12-01",
+          "sourceUrl": "https://www.cuinsight.com/press-release/peach-state-fcu-c-a-r-e-s-foundation-opens-scholarship-program-awarding-286000/",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "dcuc-december-military-pay-20261202",
+          "eventKey": "dcuc-december-military-pay-2026-12-01",
+          "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-congress-to-guarantee-the-december-15-military-paycheck/",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "ffcu-educator-grants-20261202",
+          "eventKey": "ffcu-educator-grants-2026-12-01",
+          "sourceUrl": "https://www.cuinsight.com/press-release/first-financial-federal-credit-union-awards-10000-in-grants-to-support-baltimore-county-educators/",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "alloya-story-collection-20261202",
+          "eventKey": "alloya-story-collection-2026-12-01",
+          "sourceUrl": "https://www.cuinsight.com/press-release/alloya-releases-first-celebrate-your-story-collection-financial-empowerment-member-support/",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "redwood-holiday-giving-20261202",
+          "eventKey": "redwood-holiday-giving-2026-12-01",
+          "sourceUrl": "https://www.cuinsight.com/press-release/redwood-credit-union-launches-2026-holiday-giving-program-with-three-ways-to-donate-across-the-north-bay-and-san-francisco/",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "bls-finance-hiring-20261202",
+          "eventKey": "bls-finance-hiring-2026-12-01",
+          "sourceUrl": "https://www.bls.gov/news.release/jolts.htm",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "census-construction-20261202",
+          "eventKey": "census-construction-2026-12-01",
+          "sourceUrl": "https://www.census.gov/construction/c30/current/",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "dallas-fed-service-sector-20261202",
+          "eventKey": "dallas-fed-service-sector-2026-12-01",
+          "sourceUrl": "https://www.dallasfed.org/research/surveys/tssos/2026/2611",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "ism-november-manufacturing-20261202",
+          "eventKey": "ism-november-manufacturing-2026-12-01",
+          "sourceUrl": "https://www.ismworld.org/supply-management-news-and-reports/news-publications/inside-supply-management-magazine/blog/2026/2026-12/ism-pmi-reports-roundup-november-2026-manufacturing/",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "boe-chaps-settlement-20261202",
+          "eventKey": "boe-chaps-settlement-2026-12-01",
+          "sourceUrl": "https://www.bankofengland.co.uk/report/2026/annual-update-2026",
+          "sourcePublishedAt": "2026-12-01"
+        },
+        {
+          "candidateId": "fincen-nov24-order-20261202",
+          "eventKey": "fincen-nov24-order-2026-11-24",
+          "sourceUrl": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf",
+          "sourcePublishedAt": "2026-11-24"
+        },
+        {
+          "candidateId": "fednow-return-accounting-20261202",
+          "eventKey": "fednow-return-accounting-2026-02-13",
+          "sourceUrl": "https://www.frbservices.org/binaries/content/assets/crsocms/resources/rules-regulations/021326-fednow-service-operating-procedures.pdf",
+          "sourcePublishedAt": "2026-02-13"
+        }
+      ],
+      "candidateTarget": 24,
+      "candidateShortfallReason": null,
+      "releaseReady": false,
       "beatsSearched": [
-        "regulation-policy",
-        "security-fraud",
         "credit-union-industry",
+        "regulation-policy",
+        "regional-cu-primary",
         "financial-reporting",
         "payments-core-fintech",
-        "ai-research-platforms",
-        "regional-cu-primary",
+        "security-fraud",
         "workforce-household-data",
+        "ai-research-platforms",
         "international-comparisons"
       ],
       "directions": [
         {
           "id": "regional-cu-leagues-regulators",
+          "queryOrRead": "Read dated credit union and CUSO releases, league/NCUA listings and advocacy letters for specific member and supervisory consequences.",
+          "observedAt": "2026-12-02T10:02:06.554Z",
           "status": "searched",
-          "queryOrRead": "Read the current CUInsight credit-union press archive plus current regulator and league-focused results; normalized distinct Nov. 30-Dec. 1 primary or directly attributable releases.",
-          "observedAt": "2026-12-01T10:06:30Z",
           "sourceUrls": [
-            "https://www.cuinsight.com/press-releases/",
+            "https://www.newswire.com/newsroom/en/banking-and-financial-services/credit-union-of-texas-partners-with-banksocial-to-launch-cutx-unloc-crypto-1547497",
+            "https://www.cuinsight.com/press-release/americu-credit-union-selects-finalytics-ai-to-personalize-americu-org-for-members-and-prospects-in-real-time/",
+            "https://www.cuinsight.com/press-release/rize-credit-union-lands-industry-powerhouse-brian-hamilton-as-cmxo/",
+            "https://www.cuinsight.com/press-release/knoxville-tva-employees-credit-union-wins-2026-credit-union-times-luminaries-award-for-successful-digital-banking-rollout-with-mahalo-banking/",
+            "https://www.cuinsight.com/press-release/opportunity-knocks-and-visa-recognized-for-advancing-financial-inclusion-through-work-with-credit-unions/",
+            "https://www.cuinsight.com/press-release/mpd-community-credit-union-finds-way-out-of-its-atm-woes-with-dolphin-debit/",
+            "https://www.cuinsight.com/press-release/credit-union-impact-foundation-announces-expanded-funding-opportunities-for-2027/",
             "https://www.cuinsight.com/press-release/dcuc-urges-ncua-to-extend-exam-cycles-for-highly-rated-credit-unions/",
-            "https://www.cuinsight.com/press-release/dcuc-urges-treasury-to-preserve-credit-unions-cdfi-certification-during-review/"
+            "https://www.cuinsight.com/press-release/peach-state-fcu-c-a-r-e-s-foundation-opens-scholarship-program-awarding-286000/",
+            "https://www.cuinsight.com/press-release/dcuc-urges-congress-to-guarantee-the-december-15-military-paycheck/",
+            "https://www.cuinsight.com/press-release/first-financial-federal-credit-union-awards-10000-in-grants-to-support-baltimore-county-educators/",
+            "https://www.cuinsight.com/press-release/alloya-releases-first-celebrate-your-story-collection-financial-empowerment-member-support/",
+            "https://www.cuinsight.com/press-release/redwood-credit-union-launches-2026-holiday-giving-program-with-three-ways-to-donate-across-the-north-bay-and-san-francisco/"
           ]
         },
         {
           "id": "function-problem",
+          "queryOrRead": "Read the Fed final rule, issuer disclosures on collections and fintech integration, and FinCEN’s original filing-relief order.",
+          "observedAt": "2026-12-02T10:02:06.554Z",
           "status": "searched",
-          "queryOrRead": "Searched current operating, lending, digital-service, fraud and payment problems; read attributable institution and CUSO releases rather than treating assignments as approvals.",
-          "observedAt": "2026-12-01T10:06:30Z",
           "sourceUrls": [
-            "https://www.cuinsight.com/press-release/curql-invests-in-runbuggy-to-bring-nationwide-vehicle-and-asset-transport-to-credit-unions/",
-            "https://banno.com/statements/",
-            "https://www.cuinsight.com/press-release/joplin-metro-credit-union-launches-new-website-built-for-members-on-the-go/"
+            "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+            "https://www.cuinsight.com/press-release/loanpro-builds-ai-agent-that-helps-past-due-borrowers-get-current-built-on-amazon-bedrock-agentcore-payments/",
+            "https://www.cuinsight.com/press-release/nuuvia-and-access-softek-partner-to-help-community-financial-institutions-win-next-generation-of-members-build-lifelong-relationships/",
+            "https://www.cuinsight.com/press-release/the-bitcoin-pivot-and-probridge-announce-strategic-partnership/",
+            "https://www.cuinsight.com/press-release/equipifi-joins-jack-henry-strategic-partner-program/",
+            "https://www.cuinsight.com/press-release/dark-matter-brings-cotalitys-smartfees-and-property-tax-estimator-to-empower-los/",
+            "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf"
           ]
         },
         {
           "id": "independent-data-research",
+          "queryOrRead": "Read BLS JOLTS, Census construction, Dallas Fed services and ISM manufacturing for operating implications, not forecasts.",
+          "observedAt": "2026-12-02T10:02:06.554Z",
           "status": "searched",
-          "queryOrRead": "Searched current consumer, member-value and institution research and read the directly attributable Harris Poll summary plus current patronage reporting.",
-          "observedAt": "2026-12-01T10:06:30Z",
           "sourceUrls": [
-            "https://www.cuinsight.com/press-release/white-clay-survey-finds-banks-may-care-about-their-customers-but-many-still-dont-truly-know-them/",
-            "https://wisevoter.com/world/us/wi/2026/12/01/summit-credit-union-returns-3-2-million-members"
+            "https://www.bls.gov/news.release/jolts.htm",
+            "https://www.census.gov/construction/c30/current/",
+            "https://www.dallasfed.org/research/surveys/tssos/2026/2611",
+            "https://www.ismworld.org/supply-management-news-and-reports/news-publications/inside-supply-management-magazine/blog/2026/2026-12/ism-pmi-reports-roundup-november-2026-manufacturing/"
           ]
         },
         {
           "id": "international-comparisons",
+          "queryOrRead": "Reviewed dated Bank of England CHAPS/RTGS, with central-bank settlement-hour and operating comparisons.",
+          "observedAt": "2026-12-02T10:02:06.554Z",
           "status": "searched",
-          "queryOrRead": "Read the current Bank of England stability material for a bounded U.S. credit-union operating comparison; retained it as a duplicate-check candidate rather than assuming a new story.",
-          "observedAt": "2026-12-01T10:06:30Z",
           "sourceUrls": [
-            "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
+            "https://www.bankofengland.co.uk/report/2026/annual-update-2026"
           ]
         },
         {
           "id": "practical-synthesis",
+          "queryOrRead": "Read Reserve Banks FedNow operating procedures and NCUA examiner reconciliation procedures for the return-exception handoff.",
+          "observedAt": "2026-12-02T10:02:06.554Z",
           "status": "searched",
-          "queryOrRead": "Compared the FTC impersonation-platform rulemaking record with the current credit-union comment to frame a concrete control-map candidate with two public sources.",
-          "observedAt": "2026-12-01T10:06:30Z",
           "sourceUrls": [
-            "https://www.ftc.gov/news-events/news/press-releases/2026/09/ftc-seeks-public-comment-whether-update-rule-impersonation-government-businesses-address-platforms",
-            "https://www.cuinsight.com/press-release/dcuc-urges-ftc-to-hold-platforms-accountable-for-ads-impersonating-credit-unions/"
+            "https://www.frbservices.org/binaries/content/assets/crsocms/resources/rules-regulations/021326-fednow-service-operating-procedures.pdf",
+            "https://publishedguides.ncua.gov/examiner/Content/ExaminersGuide/CashOperations/Exam%20Procedures.htm"
           ]
         }
       ],
       "practicalSynthesis": {
-        "question": "Which controls should a credit union own when paid ads impersonate its brand?",
-        "candidateId": "impersonation-ad-control-synthesis-20261201"
-      },
-      "verifiedStructure": true,
-      "completeCoverage": true,
-      "accessBlocked": [],
-      "candidateInventory": [
-        {
-          "candidateId": "dcuc-ncua-exam-cycles-20261201",
-          "eventKey": "dcuc-ncua-budget-exam-cycle-comment-20261130",
-          "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-ncua-to-extend-exam-cycles-for-highly-rated-credit-unions/",
-          "sourcePublishedAt": "2026-11-30"
-        },
-        {
-          "candidateId": "dcuc-cdfi-certification-20261201",
-          "eventKey": "dcuc-treasury-cdfi-transition-comment-20261130",
-          "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-treasury-to-preserve-credit-unions-cdfi-certification-during-review/",
-          "sourcePublishedAt": "2026-11-30"
-        },
-        {
-          "candidateId": "dcuc-ftc-impersonation-ads-20261201",
-          "eventKey": "dcuc-ftc-platform-impersonation-ad-comment-20261130",
-          "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-ftc-to-hold-platforms-accountable-for-ads-impersonating-credit-unions/",
-          "sourcePublishedAt": "2026-11-30"
-        },
-        {
-          "candidateId": "dcuc-veterans-mbl-act-20261201",
-          "eventKey": "dcuc-veterans-member-business-loan-act-letter-20261130",
-          "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-congress-to-pass-veterans-member-business-loan-act-before-years-end/",
-          "sourcePublishedAt": "2026-11-30"
-        },
-        {
-          "candidateId": "dcuc-future-finance-hearing-20261201",
-          "eventKey": "dcuc-house-future-finance-hearing-credit-union-seat-20261130",
-          "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-calls-for-a-defense-credit-unions-to-be-part-of-the-future-of-financial-services/",
-          "sourcePublishedAt": "2026-11-30"
-        },
-        {
-          "candidateId": "joplin-mobile-website-20261201",
-          "eventKey": "joplin-metro-mobile-website-launch-20261130",
-          "sourceUrl": "https://www.cuinsight.com/press-release/joplin-metro-credit-union-launches-new-website-built-for-members-on-the-go/",
-          "sourcePublishedAt": "2026-11-30"
-        },
-        {
-          "candidateId": "members1st-hummingbird-20261201",
-          "eventKey": "members1st-hummingbird-ornament-campaign-20261130",
-          "sourceUrl": "https://www.cuinsight.com/press-release/members-1st-federal-credit-union-continues-holiday-tradition-with-15th-annual-hummingbird-ornament-campaign/",
-          "sourcePublishedAt": "2026-11-30"
-        },
-        {
-          "candidateId": "fcfcu-people-culture-20261201",
-          "eventKey": "financial-center-people-culture-vp-appointment-20261130",
-          "sourceUrl": "https://www.cuinsight.com/press-release/financial-center-first-credit-union-names-mechelle-callen-vice-president-of-people-culture/",
-          "sourcePublishedAt": "2026-11-30"
-        },
-        {
-          "candidateId": "maine-state-board-treat-20261201",
-          "eventKey": "maine-state-credit-union-sharon-treat-board-20261130",
-          "sourceUrl": "https://www.cuinsight.com/press-release/maine-state-credit-union-welcomes-sharon-treat-to-board-of-directors/",
-          "sourcePublishedAt": "2026-11-30"
-        },
-        {
-          "candidateId": "family-trust-scholarships-20261201",
-          "eventKey": "family-trust-expanded-scholarships-20261130",
-          "sourceUrl": "https://www.cuinsight.com/press-release/family-trust-federal-credit-union-expands-scholarship-program-seeks-applicants/",
-          "sourcePublishedAt": "2026-11-30"
-        },
-        {
-          "candidateId": "msgcu-chesterfield-branch-20261201",
-          "eventKey": "msgcu-chesterfield-township-branch-opening-20261130",
-          "sourceUrl": "https://www.cuinsight.com/press-release/msgcu-opens-chesterfield-township-branch-office-for-member-service/",
-          "sourcePublishedAt": "2026-11-30"
-        },
-        {
-          "candidateId": "llcu-compliance-chief-20261201",
-          "eventKey": "llcu-brittni-stout-chief-compliance-officer-20261130",
-          "sourceUrl": "https://www.cuinsight.com/press-release/llcu-promotes-brittni-stout-to-senior-vice-president-and-chief-compliance-officer-cco/",
-          "sourcePublishedAt": "2026-11-30"
-        },
-        {
-          "candidateId": "llcu-digital-experience-20261201",
-          "eventKey": "llcu-tim-french-digital-experience-vp-20261130",
-          "sourceUrl": "https://www.cuinsight.com/press-release/llcu-promotes-tim-french-to-the-role-of-vice-president-of-digital-experience/",
-          "sourcePublishedAt": "2026-11-30"
-        },
-        {
-          "candidateId": "texas-trust-dream-builder-20261201",
-          "eventKey": "texas-trust-dream-builder-award-20261130",
-          "sourceUrl": "https://www.cuinsight.com/press-release/texas-trust-credit-union-presents-dream-builder-award-at-downtown-arlingtons-20th-anniversary-annual-meeting/",
-          "sourcePublishedAt": "2026-11-30"
-        },
-        {
-          "candidateId": "veridian-food-banks-20261201",
-          "eventKey": "veridian-giving-tuesday-food-bank-donations-20261130",
-          "sourceUrl": "https://www.cuinsight.com/press-release/veridian-credit-union-marks-giving-tuesday-with-50k-to-area-food-banks-and-pantries/",
-          "sourcePublishedAt": "2026-11-30"
-        },
-        {
-          "candidateId": "white-clay-harris-survey-20261201",
-          "eventKey": "white-clay-harris-financial-institution-relationship-survey-20261130",
-          "sourceUrl": "https://www.cuinsight.com/press-release/white-clay-survey-finds-banks-may-care-about-their-customers-but-many-still-dont-truly-know-them/",
-          "sourcePublishedAt": "2026-11-30"
-        },
-        {
-          "candidateId": "zealyst-mcul-leadership-20261201",
-          "eventKey": "zealyst-mcul-navari-leadership-partnership-20261130",
-          "sourceUrl": "https://www.cuinsight.com/press-release/zealyst-and-the-michigan-credit-union-league-navari-announce-partnership-to-elevate-credit-union-leadership/",
-          "sourcePublishedAt": "2026-11-30"
-        },
-        {
-          "candidateId": "curql-runbuggy-20261201",
-          "eventKey": "curql-runbuggy-investment-transport-partnership-20261130",
-          "sourceUrl": "https://www.cuinsight.com/press-release/curql-invests-in-runbuggy-to-bring-nationwide-vehicle-and-asset-transport-to-credit-unions/",
-          "sourcePublishedAt": "2026-11-30"
-        },
-        {
-          "candidateId": "rio-grande-first-nest-egg-20261201",
-          "eventKey": "rio-grande-my-first-nest-egg-partnership-20261130",
-          "sourceUrl": "https://www.cuinsight.com/press-release/rio-grande-credit-union-expands-family-financial-education-with-my-first-nest-egg-partnership/",
-          "sourcePublishedAt": "2026-11-30"
-        },
-        {
-          "candidateId": "plexcity-ceo-transition-20261201",
-          "eventKey": "plexcity-beth-ellis-ceo-effective-20261201",
-          "sourceUrl": "https://www.cuinsight.com/press-release/plexcity-names-beth-ellis-as-president-ceo-succeeding-retiring-leader-tony-kitt/",
-          "sourcePublishedAt": "2026-12-01"
-        },
-        {
-          "candidateId": "summit-cash-boomerang-20261201",
-          "eventKey": "summit-cash-boomerang-3-2-million-20261201",
-          "sourceUrl": "https://wisevoter.com/world/us/wi/2026/12/01/summit-credit-union-returns-3-2-million-members",
-          "sourcePublishedAt": "2026-12-01"
-        },
-        {
-          "candidateId": "sunmark-directors-choice-merger-20261201",
-          "eventKey": "sunmark-directors-choice-member-vote-20261221",
-          "sourceUrl": "https://capitalregionchamber.com/news/sunmark-credit-union-announces-proposed-merger-with-directors-choice-credit-union/",
-          "sourcePublishedAt": "2026-11-13"
-        },
-        {
-          "candidateId": "banno-tap2local-search-20261201",
-          "eventKey": "banno-tap2local-institution-search-launch-20261201",
-          "sourceUrl": "https://banno.com/statements/",
-          "sourcePublishedAt": "2026-12-01"
-        },
-        {
-          "candidateId": "covantage-giving-tuesday-20261201",
-          "eventKey": "covantage-cares-giving-tuesday-campaign-20261201",
-          "sourceUrl": "https://www.cuinsight.com/press-release/covantage-cares-foundation-announces-annual-giving-tuesday-campaign/",
-          "sourcePublishedAt": "2026-11-18"
-        },
-        {
-          "candidateId": "boe-payment-continuity-recheck-20261201",
-          "eventKey": "boe-nov26-2026-fsr-minimum-payments-continuity",
-          "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-          "sourcePublishedAt": "2026-11-26"
-        },
-        {
-          "candidateId": "impersonation-ad-control-synthesis-20261201",
-          "eventKey": "cu-ad-impersonation-platform-control-synthesis-20261201",
-          "sourceUrl": "https://www.ftc.gov/news-events/news/press-releases/2026/09/ftc-seeks-public-comment-whether-update-rule-impersonation-government-businesses-address-platforms",
-          "sourcePublishedAt": "2026-11-30"
-        }
-      ],
-      "candidateTarget": 24,
-      "releaseReady": false
+        "question": "When a FedNow return is requested, which evidence closes the case between payments operations and accounting?",
+        "candidateId": "fednow-return-accounting-20261202"
+      }
     },
     "candidateEvaluations": [
       {
-        "candidateId": "curql-runbuggy-20261201",
-        "title": "Curql Invests in RunBuggy for Nationwide Collateral Transport",
-        "sourceUrl": "https://www.cuinsight.com/press-release/curql-invests-in-runbuggy-to-bring-nationwide-vehicle-and-asset-transport-to-credit-unions/",
-        "sourcePublishedAt": "2026-11-30",
-        "score": 76.5,
+        "candidateId": "fednow-intermediaries-20261202",
+        "title": "Fed Finalizes Rule Allowing Intermediaries on FedNow",
+        "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+        "sourcePublishedAt": "2026-12-01",
+        "score": 77.4,
         "status": "selected",
         "reasons": []
       },
       {
-        "candidateId": "zealyst-mcul-leadership-20261201",
-        "title": "Michigan League Partnership Expands Credit Union Leadership Programs",
-        "sourceUrl": "https://www.cuinsight.com/press-release/zealyst-and-the-michigan-credit-union-league-navari-announce-partnership-to-elevate-credit-union-leadership/",
-        "sourcePublishedAt": "2026-11-30",
-        "score": 76.3,
-        "status": "qualified-pending-editorial-review",
-        "reasons": []
-      },
-      {
-        "candidateId": "white-clay-harris-survey-20261201",
-        "title": "Survey Finds 65% of Financial-Institution Users Do Not Feel Known",
-        "sourceUrl": "https://www.cuinsight.com/press-release/white-clay-survey-finds-banks-may-care-about-their-customers-but-many-still-dont-truly-know-them/",
-        "sourcePublishedAt": "2026-11-30",
-        "score": 76,
-        "status": "qualified-pending-editorial-review",
-        "reasons": []
-      },
-      {
-        "candidateId": "dcuc-future-finance-hearing-20261201",
-        "title": "DCUC Seeks a Credit Union Voice at House Future-of-Finance Hearing",
-        "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-calls-for-a-defense-credit-unions-to-be-part-of-the-future-of-financial-services/",
-        "sourcePublishedAt": "2026-11-30",
-        "score": 75.4,
-        "status": "qualified-pending-editorial-review",
-        "reasons": []
-      },
-      {
-        "candidateId": "rio-grande-first-nest-egg-20261201",
-        "title": "Rio Grande Adds a Family Financial-Education Program",
-        "sourceUrl": "https://www.cuinsight.com/press-release/rio-grande-credit-union-expands-family-financial-education-with-my-first-nest-egg-partnership/",
-        "sourcePublishedAt": "2026-11-30",
+        "candidateId": "bls-finance-hiring-20261202",
+        "title": "Finance and Insurance Openings Rose in October, BLS Estimates",
+        "sourceUrl": "https://www.bls.gov/news.release/jolts.htm",
+        "sourcePublishedAt": "2026-12-01",
         "score": 74.8,
-        "status": "qualified-pending-editorial-review",
+        "status": "selected",
         "reasons": []
       },
       {
-        "candidateId": "banno-tap2local-search-20261201",
-        "title": "Banno Opens Tap2Local Institution Search Across Nearly 1,000 FIs",
-        "sourceUrl": "https://banno.com/statements/",
+        "candidateId": "cutx-crypto-collateral-20261202",
+        "title": "Credit Union of Texas Launches Crypto-Backed Loans",
+        "sourceUrl": "https://www.newswire.com/newsroom/en/banking-and-financial-services/credit-union-of-texas-partners-with-banksocial-to-launch-cutx-unloc-crypto-1547497",
         "sourcePublishedAt": "2026-12-01",
         "score": 74.7,
-        "status": "editorial-hold",
-        "reasons": [],
-        "blockedReason": "Prepared review observed a November 30 Banno announcement for a December 1 launch, but the frozen source is the changelog index recorded December 1. Direct dated release did not open in the public reader; do not relabel frozen inventory."
-      },
-      {
-        "candidateId": "fcfcu-people-culture-20261201",
-        "title": "Financial Center First Names a People and Culture Vice President",
-        "sourceUrl": "https://www.cuinsight.com/press-release/financial-center-first-credit-union-names-mechelle-callen-vice-president-of-people-culture/",
-        "sourcePublishedAt": "2026-11-30",
-        "score": 73,
-        "status": "editorial-hold",
-        "reasons": [],
-        "blockedReason": "Verified November 30 personnel announcement; it lists routine responsibilities and supplies no new operating practice, program or outcome that clears mission fit."
-      },
-      {
-        "candidateId": "veridian-food-banks-20261201",
-        "title": "Veridian Directs $50,000 to Ten Food Banks and Pantries",
-        "sourceUrl": "https://www.cuinsight.com/press-release/veridian-credit-union-marks-giving-tuesday-with-50k-to-area-food-banks-and-pantries/",
-        "sourcePublishedAt": "2026-11-30",
-        "score": 72.8,
-        "status": "qualified-pending-editorial-review",
+        "status": "selected",
         "reasons": []
       },
       {
-        "candidateId": "summit-cash-boomerang-20261201",
-        "title": "Summit Returns $3.2 Million to Nearly 95,000 Members",
-        "sourceUrl": "https://wisevoter.com/world/us/wi/2026/12/01/summit-credit-union-returns-3-2-million-members",
+        "candidateId": "loanpro-hardship-demo-20261202",
+        "title": "LoanPro Previews an AI Agent for Hardship Repayments",
+        "sourceUrl": "https://www.cuinsight.com/press-release/loanpro-builds-ai-agent-that-helps-past-due-borrowers-get-current-built-on-amazon-bedrock-agentcore-payments/",
         "sourcePublishedAt": "2026-12-01",
-        "score": 72.6,
-        "status": "editorial-hold",
-        "reasons": [],
-        "blockedReason": "The frozen December 1 source is secondary. Issuer release remained inaccessible on direct recheck and is indexed to November 30; frozen source/date cannot be silently corrected."
-      },
-      {
-        "candidateId": "dcuc-ftc-impersonation-ads-20261201",
-        "title": "Credit Unions Ask FTC to Put More Scam-Ad Duties on Platforms",
-        "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-ftc-to-hold-platforms-accountable-for-ads-impersonating-credit-unions/",
-        "sourcePublishedAt": "2026-11-30",
-        "score": 72.5,
-        "status": "qualified-pending-editorial-review",
+        "score": 74.4,
+        "status": "selected",
         "reasons": []
       },
       {
-        "candidateId": "impersonation-ad-control-synthesis-20261201",
-        "title": "A Credit Union Control Map for Impersonation Ads",
-        "sourceUrl": "https://www.ftc.gov/news-events/news/press-releases/2026/09/ftc-seeks-public-comment-whether-update-rule-impersonation-government-businesses-address-platforms",
-        "sourcePublishedAt": "2026-11-30",
-        "score": 72.4,
-        "status": "editorial-hold",
-        "reasons": [],
-        "blockedReason": "Overlaps the same FTC proceeding, November 30 DCUC filing and ad-response angle already prepared for slot 7; no distinct new development."
-      },
-      {
-        "candidateId": "dcuc-veterans-mbl-act-20261201",
-        "title": "DCUC Presses Congress on Veterans Member Business Lending Bill",
-        "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-congress-to-pass-veterans-member-business-loan-act-before-years-end/",
-        "sourcePublishedAt": "2026-11-30",
-        "score": 71.9,
-        "status": "backup-qualified",
-        "reasons": []
-      },
-      {
-        "candidateId": "joplin-mobile-website-20261201",
-        "title": "Joplin Metro Launches a Mobile-First Member Website",
-        "sourceUrl": "https://www.cuinsight.com/press-release/joplin-metro-credit-union-launches-new-website-built-for-members-on-the-go/",
-        "sourcePublishedAt": "2026-11-30",
-        "score": 70.5,
-        "status": "backup-qualified",
-        "reasons": []
-      },
-      {
-        "candidateId": "dcuc-cdfi-certification-20261201",
-        "title": "DCUC Seeks Two-Year CDFI Transition for Credit Unions",
-        "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-treasury-to-preserve-credit-unions-cdfi-certification-during-review/",
-        "sourcePublishedAt": "2026-11-30",
-        "score": 70.4,
-        "status": "backup-qualified",
-        "reasons": []
-      },
-      {
-        "candidateId": "members1st-hummingbird-20261201",
-        "title": "Members 1st Opens Its Fifteenth Hummingbird Ornament Campaign",
-        "sourceUrl": "https://www.cuinsight.com/press-release/members-1st-federal-credit-union-continues-holiday-tradition-with-15th-annual-hummingbird-ornament-campaign/",
-        "sourcePublishedAt": "2026-11-30",
-        "score": 70.1,
-        "status": "not-selected-capacity",
-        "reasons": []
-      },
-      {
-        "candidateId": "plexcity-ceo-transition-20261201",
-        "title": "Plexcity Starts Its Beth Ellis CEO Transition",
-        "sourceUrl": "https://www.cuinsight.com/press-release/plexcity-names-beth-ellis-as-president-ceo-succeeding-retiring-leader-tony-kitt/",
+        "candidateId": "americu-web-personalization-20261202",
+        "title": "AmeriCU Selects Finalytics for Website Personalization",
+        "sourceUrl": "https://www.cuinsight.com/press-release/americu-credit-union-selects-finalytics-ai-to-personalize-americu-org-for-members-and-prospects-in-real-time/",
         "sourcePublishedAt": "2026-12-01",
-        "score": 70,
-        "status": "not-selected-capacity",
+        "score": 74.2,
+        "status": "selected",
         "reasons": []
       },
       {
-        "candidateId": "llcu-digital-experience-20261201",
-        "title": "Land of Lincoln Names a Vice President of Digital Experience",
-        "sourceUrl": "https://www.cuinsight.com/press-release/llcu-promotes-tim-french-to-the-role-of-vice-president-of-digital-experience/",
-        "sourcePublishedAt": "2026-11-30",
-        "score": 69.9,
-        "status": "not-selected-capacity",
+        "candidateId": "dcuc-december-military-pay-20261202",
+        "title": "DCUC Asks Congress to Protect the December 15 Military Paycheck",
+        "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-congress-to-guarantee-the-december-15-military-paycheck/",
+        "sourcePublishedAt": "2026-12-01",
+        "score": 70.6,
+        "status": "selected",
         "reasons": []
       },
       {
-        "candidateId": "dcuc-ncua-exam-cycles-20261201",
-        "title": "DCUC Asks NCUA to Lengthen Exam Cycles for Strong-Rated Credit Unions",
+        "candidateId": "mpd-atm-dolphin-20261202",
+        "title": "MPD Community Credit Union Moves Its ATM to Dolphin Debit",
+        "sourceUrl": "https://www.cuinsight.com/press-release/mpd-community-credit-union-finds-way-out-of-its-atm-woes-with-dolphin-debit/",
+        "sourcePublishedAt": "2026-12-01",
+        "score": 70.2,
+        "status": "selected",
+        "reasons": []
+      },
+      {
+        "candidateId": "dark-matter-cotality-20261202",
+        "title": "Dark Matter Integrates Cotality Fee and Tax Estimates Into Empower",
+        "sourceUrl": "https://www.cuinsight.com/press-release/dark-matter-brings-cotalitys-smartfees-and-property-tax-estimator-to-empower-los/",
+        "sourcePublishedAt": "2026-12-01",
+        "score": 69.7,
+        "status": "selected",
+        "reasons": []
+      },
+      {
+        "candidateId": "nuuvia-access-youth-banking-20261202",
+        "title": "Nuuvia and Access Softek Announce Youth Banking Partnership",
+        "sourceUrl": "https://www.cuinsight.com/press-release/nuuvia-and-access-softek-partner-to-help-community-financial-institutions-win-next-generation-of-members-build-lifelong-relationships/",
+        "sourcePublishedAt": "2026-12-01",
+        "score": 68.4,
+        "status": "selected",
+        "reasons": []
+      },
+      {
+        "candidateId": "dcuc-ncua-exam-cycle-20261202",
+        "title": "DCUC Asks NCUA to Lengthen Exam Cycles for Top-Rated Credit Unions",
         "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-ncua-to-extend-exam-cycles-for-highly-rated-credit-unions/",
         "sourcePublishedAt": "2026-11-30",
-        "score": 69.6,
-        "status": "not-selected-capacity",
+        "score": 68.3,
+        "status": "selected",
         "reasons": []
       },
       {
-        "candidateId": "family-trust-scholarships-20261201",
-        "title": "Family Trust Expands Scholarship Program to More Students",
-        "sourceUrl": "https://www.cuinsight.com/press-release/family-trust-federal-credit-union-expands-scholarship-program-seeks-applicants/",
-        "sourcePublishedAt": "2026-11-30",
-        "score": 69.6,
-        "status": "not-selected-capacity",
+        "candidateId": "cu-impact-2027-grants-20261202",
+        "title": "Credit Union Impact Foundation Expands 2027 Grant Opportunities",
+        "sourceUrl": "https://www.cuinsight.com/press-release/credit-union-impact-foundation-announces-expanded-funding-opportunities-for-2027/",
+        "sourcePublishedAt": "2026-12-01",
+        "score": 68,
+        "status": "reserve",
         "reasons": []
       },
       {
-        "candidateId": "msgcu-chesterfield-branch-20261201",
-        "title": "MSGCU Opens a Chesterfield Township Branch",
-        "sourceUrl": "https://www.cuinsight.com/press-release/msgcu-opens-chesterfield-township-branch-office-for-member-service/",
-        "sourcePublishedAt": "2026-11-30",
-        "score": 67.8,
-        "status": "not-selected-capacity",
+        "candidateId": "boe-chaps-settlement-20261202",
+        "title": "Bank of England Charts the Next Steps in CHAPS Settlement",
+        "sourceUrl": "https://www.bankofengland.co.uk/report/2026/annual-update-2026",
+        "sourcePublishedAt": "2026-12-01",
+        "score": 68,
+        "status": "reserve",
         "reasons": []
       },
       {
-        "candidateId": "texas-trust-dream-builder-20261201",
-        "title": "Texas Trust Presents a Downtown Arlington Dream Builder Award",
-        "sourceUrl": "https://www.cuinsight.com/press-release/texas-trust-credit-union-presents-dream-builder-award-at-downtown-arlingtons-20th-anniversary-annual-meeting/",
-        "sourcePublishedAt": "2026-11-30",
-        "score": 66.9,
-        "status": "not-selected-capacity",
-        "reasons": []
-      },
-      {
-        "candidateId": "llcu-compliance-chief-20261201",
-        "title": "Land of Lincoln Elevates Brittni Stout to Chief Compliance Officer",
-        "sourceUrl": "https://www.cuinsight.com/press-release/llcu-promotes-brittni-stout-to-senior-vice-president-and-chief-compliance-officer-cco/",
-        "sourcePublishedAt": "2026-11-30",
-        "score": 66.3,
-        "status": "not-selected-capacity",
-        "reasons": []
-      },
-      {
-        "candidateId": "boe-payment-continuity-recheck-20261201",
-        "title": "Bank of England Tests Minimum Payment Continuity During Shared Outages",
-        "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-        "sourcePublishedAt": "2026-11-26",
-        "score": 65.6,
+        "candidateId": "equipifi-jack-henry-program-20261202",
+        "title": "equipifi Joins Jack Henry Partner Program",
+        "sourceUrl": "https://www.cuinsight.com/press-release/equipifi-joins-jack-henry-strategic-partner-program/",
+        "sourcePublishedAt": "2026-12-01",
+        "score": 67.4,
         "status": "rejected",
         "reasons": [
-          "invalid-or-stale-source-date",
-          "duplicate-or-near-duplicate"
+          "confidence-below-0.7"
         ]
       },
       {
-        "candidateId": "maine-state-board-treat-20261201",
-        "title": "Maine State Credit Union Adds Sharon Treat to Its Board",
-        "sourceUrl": "https://www.cuinsight.com/press-release/maine-state-credit-union-welcomes-sharon-treat-to-board-of-directors/",
-        "sourcePublishedAt": "2026-11-30",
-        "score": 62.4,
-        "status": "not-selected-capacity",
+        "candidateId": "census-construction-20261202",
+        "title": "October Construction Spending Rose 1.7%, Census Estimates",
+        "sourceUrl": "https://www.census.gov/construction/c30/current/",
+        "sourcePublishedAt": "2026-12-01",
+        "score": 65.5,
+        "status": "reserve",
         "reasons": []
       },
       {
-        "candidateId": "covantage-giving-tuesday-20261201",
-        "title": "CoVantage Starts Its Two-Week Giving Tuesday Campaign",
-        "sourceUrl": "https://www.cuinsight.com/press-release/covantage-cares-foundation-announces-annual-giving-tuesday-campaign/",
-        "sourcePublishedAt": "2026-11-18",
-        "score": 62.4,
+        "candidateId": "fincen-nov24-order-20261202",
+        "title": "FinCEN Grants Targeted Relief for Batch Filers",
+        "sourceUrl": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf",
+        "sourcePublishedAt": "2026-11-24",
+        "score": 64.4,
         "status": "rejected",
         "reasons": [
           "invalid-or-stale-source-date"
         ]
       },
       {
-        "candidateId": "sunmark-directors-choice-merger-20261201",
-        "title": "Directors Choice Members Set a December Vote on Sunmark Merger",
-        "sourceUrl": "https://capitalregionchamber.com/news/sunmark-credit-union-announces-proposed-merger-with-directors-choice-credit-union/",
-        "sourcePublishedAt": "2026-11-13",
+        "candidateId": "dallas-fed-service-sector-20261202",
+        "title": "Dallas Fed Finds Modest Texas Service-Sector Growth in November",
+        "sourceUrl": "https://www.dallasfed.org/research/surveys/tssos/2026/2611",
+        "sourcePublishedAt": "2026-12-01",
+        "score": 63.8,
+        "status": "reserve",
+        "reasons": []
+      },
+      {
+        "candidateId": "knoxville-mahalo-award-20261202",
+        "title": "Knoxville TVA Credit Union Wins Digital Banking Award",
+        "sourceUrl": "https://www.cuinsight.com/press-release/knoxville-tva-employees-credit-union-wins-2026-credit-union-times-luminaries-award-for-successful-digital-banking-rollout-with-mahalo-banking/",
+        "sourcePublishedAt": "2026-12-01",
+        "score": 63.3,
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7"
+        ]
+      },
+      {
+        "candidateId": "ism-november-manufacturing-20261202",
+        "title": "November Manufacturing Survey Shows Orders and Hiring Still Expanding",
+        "sourceUrl": "https://www.ismworld.org/supply-management-news-and-reports/news-publications/inside-supply-management-magazine/blog/2026/2026-12/ism-pmi-reports-roundup-november-2026-manufacturing/",
+        "sourcePublishedAt": "2026-12-01",
+        "score": 61.4,
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7",
+          "score-below-minimum"
+        ]
+      },
+      {
+        "candidateId": "rize-cmxo-20261202",
+        "title": "Rize Names Chief Member Experience Officer",
+        "sourceUrl": "https://www.cuinsight.com/press-release/rize-credit-union-lands-industry-powerhouse-brian-hamilton-as-cmxo/",
+        "sourcePublishedAt": "2026-12-01",
+        "score": 61,
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7",
+          "score-below-minimum"
+        ]
+      },
+      {
+        "candidateId": "fednow-return-accounting-20261202",
+        "title": "What Closes a Credit Union’s Instant-Payment Return Exception?",
+        "sourceUrl": "https://www.frbservices.org/binaries/content/assets/crsocms/resources/rules-regulations/021326-fednow-service-operating-procedures.pdf",
+        "sourcePublishedAt": "2026-02-13",
         "score": 60.8,
         "status": "rejected",
         "reasons": [
-          "invalid-or-stale-source-date",
+          "score-below-minimum"
+        ]
+      },
+      {
+        "candidateId": "peach-state-scholarships-20261202",
+        "title": "Peach State Foundation Opens $286,000 Scholarship Program",
+        "sourceUrl": "https://www.cuinsight.com/press-release/peach-state-fcu-c-a-r-e-s-foundation-opens-scholarship-program-awarding-286000/",
+        "sourcePublishedAt": "2026-12-01",
+        "score": 59.4,
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7",
+          "score-below-minimum"
+        ]
+      },
+      {
+        "candidateId": "ffcu-educator-grants-20261202",
+        "title": "First Financial FCU Announces Baltimore Educator Grants",
+        "sourceUrl": "https://www.cuinsight.com/press-release/first-financial-federal-credit-union-awards-10000-in-grants-to-support-baltimore-county-educators/",
+        "sourcePublishedAt": "2026-12-01",
+        "score": 56.9,
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7",
+          "score-below-minimum"
+        ]
+      },
+      {
+        "candidateId": "redwood-holiday-giving-20261202",
+        "title": "Redwood Credit Union Launches Holiday Giving Campaign",
+        "sourceUrl": "https://www.cuinsight.com/press-release/redwood-credit-union-launches-2026-holiday-giving-program-with-three-ways-to-donate-across-the-north-bay-and-san-francisco/",
+        "sourcePublishedAt": "2026-12-01",
+        "score": 56.5,
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7",
+          "score-below-minimum"
+        ]
+      },
+      {
+        "candidateId": "alloya-story-collection-20261202",
+        "title": "Alloya Publishes Its First Member Support Story Collection",
+        "sourceUrl": "https://www.cuinsight.com/press-release/alloya-releases-first-celebrate-your-story-collection-financial-empowerment-member-support/",
+        "sourcePublishedAt": "2026-12-01",
+        "score": 55,
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7",
+          "score-below-minimum"
+        ]
+      },
+      {
+        "candidateId": "visa-opportunity-knocks-award-20261202",
+        "title": "Visa and Opportunity Knocks Receive Financial Inclusion Recognition",
+        "sourceUrl": "https://www.cuinsight.com/press-release/opportunity-knocks-and-visa-recognized-for-advancing-financial-inclusion-through-work-with-credit-unions/",
+        "sourcePublishedAt": "2026-12-01",
+        "score": 54.3,
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7",
+          "score-below-minimum"
+        ]
+      },
+      {
+        "candidateId": "bitcoin-pivot-probridge-20261202",
+        "title": "Bitcoin Pivot and ProBridge Announce Advisory Partnership",
+        "sourceUrl": "https://www.cuinsight.com/press-release/the-bitcoin-pivot-and-probridge-announce-strategic-partnership/",
+        "sourcePublishedAt": "2026-12-01",
+        "score": 53.1,
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7",
           "score-below-minimum"
         ]
       }
     ],
     "browserReadiness": {
-      "observedAt": "2026-12-01T10:02:57.239Z",
+      "observedAt": "2026-12-02T09:58:37.845Z",
       "status": "local-blocked-ci-fallback-available",
-      "revision": "f14eab18217cb4fd0e527b9df1fae3ec1e4c72b5",
-      "reason": "Playwright Chromium headless shell revision 1234 is absent; cache was absent and unchanged. Exact-head PR design-check artifact and actual visual review are required."
+      "revision": "09bae4f6935eef80fd14456356304b21b8c5caf2",
+      "reason": "Pinned Chromium headless shell revision 1234 absent in unchanged cache. Exact-head hosted design artifact and actual visual review required."
     },
     "socialDecision": {
       "status": "held-no-reservation",
-      "reason": "Website-only cycle; no fresh complete provider inventory or eligible live article, and all existing social holds remain unchanged."
+      "reason": "No fresh complete authorized provider inventory or current eligible live article yet."
     },
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "live-verified",
+        "status": "prepared",
+        "candidateTitle": "Fed Finalizes Rule Allowing Intermediaries on FedNow",
+        "url": "https://creditunionainews.com/news/fednow-regulation-j-intermediaries-final.html",
         "accountableOwner": "daily-publisher",
-        "candidateTitle": "Curql Invests in RunBuggy for Collateral Transport",
-        "url": "https://creditunionainews.com/news/curql-runbuggy-collateral-transport.html",
+        "nextReviewAt": "2026-12-02T10:13:02.193Z",
+        "nextAction": "Build exact News article package and submit normal hosted design review.",
         "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T11:15:00.000Z",
-        "nextAction": "Release only exact accepted head 93b098bd16793134323eac5b2ee478a98511d134 after the canonical state readback; verify exact production deployment, article, hero, News listing and homepage.",
         "evidence": {
           "articleSelection": {
-            "candidateId": "curql-runbuggy-20261201",
-            "eventKey": "curql-runbuggy-investment-transport-partnership-20261130",
-            "sourceUrl": "https://www.cuinsight.com/press-release/curql-invests-in-runbuggy-to-bring-nationwide-vehicle-and-asset-transport-to-credit-unions/",
-            "sourcePublishedAt": "2026-11-30"
+            "candidateId": "fednow-intermediaries-20261202",
+            "eventKey": "fednow-intermediaries-2026-12-01",
+            "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+            "sourcePublishedAt": "2026-12-01"
           },
           "preparation": {
-            "preparedAt": "2026-12-01T10:19:32.363Z",
-            "classification": "Standard",
-            "primaryFunctionalAudience": "Auto lending, collections and collateral-operations leaders",
-            "sourceReview": "Curql disclosed an investment in RunBuggy and named its transport platform a preferred option for Curql’s network of more than 160 credit unions. The announcement covers cars, boats, RVs and powersports vehicles; no credit-union adoption, contract terms, savings, security validation, service performance or AI outcomes were reported."
-          },
-          "pilotComparison": {
-            "caseId": "harness2-case-20261201-first-decision",
-            "completedAt": "2026-12-01T10:09:56Z",
-            "baselineCandidateId": "curql-runbuggy-20261201",
-            "chosenCandidateId": "curql-runbuggy-20261201",
-            "changedChoice": false,
-            "appliedImprovement": "Strengthened the evidence-to-control framing; all factual and release gates remain with the ordinary publisher.",
-            "engineStatus": "completed",
-            "publicationDelaySeconds": 0
-          },
-          "validationHistory": [
-            {
-              "prNumber": 483,
-              "head": "a1408806a67e5a47f3fe85f873201172431275c6",
-              "run": 46629143095,
-              "job": 142578724656,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-01T11:15:00.000Z",
-              "observedAt": "2026-12-01T10:42:58.163Z",
-              "status": "superseded",
-              "reason": "Exact head failed the design-shell sync gate before rendering.",
-              "terminalValidation": {
-                "head": "a1408806a67e5a47f3fe85f873201172431275c6",
-                "run": 46629143095,
-                "job": 142578724656,
-                "runAttempt": 1,
-                "conclusion": "failure",
-                "runConclusion": "failure",
-                "jobConclusion": "failure",
-                "observedAt": "2026-12-01T10:42:58.163Z"
-              }
-            }
-          ],
-          "pending": {
-            "prNumber": 483,
-            "head": "93b098bd16793134323eac5b2ee478a98511d134",
-            "run": 46629538693,
-            "job": 142580107208,
-            "runAttempt": 1,
-            "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-01T11:20:00.000Z"
-          },
-          "terminalValidation": {
-            "head": "93b098bd16793134323eac5b2ee478a98511d134",
-            "run": 46629538693,
-            "job": 142580107208,
-            "runAttempt": 1,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-12-01T11:03:14.000Z"
-          },
-          "terminalAcceptance": {
-            "head": "93b098bd16793134323eac5b2ee478a98511d134",
-            "run": 46629538693,
-            "job": 142580107208,
-            "runAttempt": 1,
-            "visualReviewedAt": "2026-12-01T11:06:41.589Z",
-            "artifactId": 15479676438,
-            "artifactSha256": "5e171dc0e480915c700b046f407429dafd7d9352f1556346cee8bff46bb76a36",
-            "desktopWidth": 1440,
-            "mobileWidth": 390
+            "preparedAt": "2026-12-02T10:03:02.182Z",
+            "classification": "High",
+            "primaryFunctionalAudience": "Credit union payments operations, treasury and compliance leads",
+            "sourceReview": "Dec. 1 4 p.m. ET Federal Reserve announcement and final rule reviewed. Final legal permission is distinct from optional operating rollout, and FedNow does not itself settle the foreign leg."
           }
-        },
-        "productionCommit": "3dd8a88f1d114505d21d45bfbc5b1734e466ea31",
-        "verifiedAt": "2026-12-01T11:25:53Z"
-      },
-      {
-        "slot": 2,
-        "status": "live-verified",
-        "accountableOwner": "daily-publisher",
-        "candidateTitle": "Michigan Credit Union League Announces Leadership Partnership With Zealyst",
-        "url": "https://creditunionainews.com/news/michigan-credit-union-league-zealyst-leadership-program.html",
-        "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T12:30:00.000Z",
-        "nextAction": "Release only exact accepted head 5108424ac65e0d7b06803fbcf8b1edc6a310424a after the canonical state readback; verify exact production deployment, article, hero, News listing and homepage.",
-        "evidence": {
-          "articleSelection": {
-            "candidateId": "zealyst-mcul-leadership-20261201",
-            "eventKey": "zealyst-mcul-navari-leadership-partnership-20261130",
-            "sourceUrl": "https://www.cuinsight.com/press-release/zealyst-and-the-michigan-credit-union-league-navari-announce-partnership-to-elevate-credit-union-leadership/",
-            "sourcePublishedAt": "2026-11-30"
-          },
-          "preparation": {
-            "preparedAt": "2026-12-01T11:50:41Z",
-            "classification": "Standard",
-            "primaryFunctionalAudience": "Credit-union HR, board and succession-planning leaders",
-            "sourceReview": "Michigan Credit Union League and Navari published Zealyst's November 30 announcement. The partnership began in October and runs through 2027, covering executive coaching, succession planning, executive search, leadership education and team-culture work. The sources did not report schedules, participation terms or outcomes. No current CUAI article covers this partnership."
-          },
-          "pending": {
-            "prNumber": 489,
-            "head": "5108424ac65e0d7b06803fbcf8b1edc6a310424a",
-            "run": 46642824176,
-            "job": 142626147409,
-            "runAttempt": 1,
-            "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-01T12:40:00.000Z"
-          },
-          "terminalValidation": {
-            "head": "5108424ac65e0d7b06803fbcf8b1edc6a310424a",
-            "run": 46642824176,
-            "job": 142626147409,
-            "runAttempt": 1,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-12-01T12:19:57Z"
-          },
-          "terminalAcceptance": {
-            "head": "5108424ac65e0d7b06803fbcf8b1edc6a310424a",
-            "run": 46642824176,
-            "job": 142626147409,
-            "runAttempt": 1,
-            "visualReviewedAt": "2026-12-01T12:27:17Z",
-            "artifactId": 15487926445,
-            "artifactSha256": "a5f9064c3067b80c1f6d638a718429985b0dbcf16273d9ce8cb3715c74501c74",
-            "desktopWidth": 1440,
-            "mobileWidth": 390
-          }
-        },
-        "productionCommit": "3388d272c672672f7d1f04d6ba48e0b11953bbc7",
-        "verifiedAt": "2026-12-01T12:46:12Z"
-      },
-      {
-        "slot": 3,
-        "status": "live-verified",
-        "accountableOwner": "daily-publisher",
-        "candidateTitle": "Survey Finds 65% of Financial-Institution Users Do Not Feel Known",
-        "url": "https://creditunionainews.com/news/white-clay-harris-relationship-survey.html",
-        "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T15:33:19.054Z",
-        "nextAction": "Proceed with the next qualified candidate under the same December 1 edition after reconciling current main; preserve this live slot 3 receipt.",
-        "evidence": {
-          "articleSelection": {
-            "candidateId": "white-clay-harris-survey-20261201",
-            "eventKey": "white-clay-harris-financial-institution-relationship-survey-20261130",
-            "sourceUrl": "https://www.cuinsight.com/press-release/white-clay-survey-finds-banks-may-care-about-their-customers-but-many-still-dont-truly-know-them/",
-            "sourcePublishedAt": "2026-11-30"
-          },
-          "preparation": {
-            "preparedAt": "2026-12-01T13:36:00Z",
-            "classification": "Standard",
-            "primaryFunctionalAudience": "Member-service, marketing and data leaders",
-            "sourceReview": "White Clay published a November 30 summary of a Harris Poll conducted October 6-8 among 2,020 U.S. adults, including 1,894 financial-institution users. The vendor-sponsored survey reports attitudes, not observed switching or product outcomes, and is not credit-union-only. It is distinct from CUAI's November application-abandonment survey and is framed as a local relationship-measurement prompt rather than a product claim."
-          },
-          "pending": {
-            "prNumber": 494,
-            "head": "bad9e02f3015075bfeee84b76636245bc8db1776",
-            "run": 46664858787,
-            "job": 142712454117,
-            "runAttempt": 1,
-            "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-01T15:00:00.000Z"
-          },
-          "terminalValidation": {
-            "head": "bad9e02f3015075bfeee84b76636245bc8db1776",
-            "run": 46664858787,
-            "job": 142712454117,
-            "runAttempt": 1,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-12-01T14:39:09Z"
-          },
-          "terminalAcceptance": {
-            "head": "bad9e02f3015075bfeee84b76636245bc8db1776",
-            "run": 46664858787,
-            "job": 142712454117,
-            "runAttempt": 1,
-            "visualReviewedAt": "2026-12-01T14:45:45Z",
-            "artifactId": 15501495211,
-            "artifactSha256": "917b5523fcbc67dbe3583fc0a1e4b9377ecd4d33718461e0e6de140e4008889a",
-            "desktopWidth": 1440,
-            "mobileWidth": 390,
-            "independentReview": "Codex review receipt 7314660583 found no major issues on exact replacement head."
-          }
-        },
-        "productionCommit": "9ce9e3f64139c4f788e54c036e7214f0412ed63d",
-        "verifiedAt": "2026-12-01T15:33:19.054Z"
-      },
-      {
-        "slot": 4,
-        "status": "live-verified",
-        "accountableOwner": "daily-publisher",
-        "candidateTitle": "DCUC Seeks a Credit Union Voice at House Future-of-Finance Hearing",
-        "url": "https://creditunionainews.com/news/dcuc-house-future-finance-hearing.html",
-        "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T17:46:28.046Z",
-        "nextAction": "Proceed with the next qualified candidate under the same December 1 edition after reconciling current main; preserve this live slot 4 receipt.",
-        "evidence": {
-          "articleSelection": {
-            "candidateId": "dcuc-future-finance-hearing-20261201",
-            "eventKey": "dcuc-house-future-finance-hearing-credit-union-seat-20261130",
-            "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-calls-for-a-defense-credit-unions-to-be-part-of-the-future-of-financial-services/",
-            "sourcePublishedAt": "2026-11-30"
-          },
-          "preparation": {
-            "preparedAt": "2026-12-01T15:55:09.814Z",
-            "classification": "Standard",
-            "primaryFunctionalAudience": "Credit-union policy, payments and technology leaders",
-            "sourceReview": "DCUC's November 30 statement asks the House Financial Services Committee to include a defense-credit-union executive in its December 2 future-of-finance hearing. The official House repository confirms the 10 a.m. hearing and five listed witnesses, none representing a credit union. The request raises technology-provider connection and switching costs, FedNow participation, charter treatment, stablecoin access and veteran-business lending. It is advocacy, not an adopted committee position, new rule or reported operating result. Current coverage contains related FedNow analysis and older DCUC advocacy but no article on this hearing or witness gap."
-          },
-          "pending": {
-            "prNumber": 503,
-            "head": "e839b39acb0509fe64daeea028c787f28a65bdaf",
-            "run": 46697072855,
-            "job": 142821261997,
-            "runAttempt": 2,
-            "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-01T17:27:52.651Z"
-          },
-          "validationHistory": [
-            {
-              "prNumber": 503,
-              "head": "85f6e7f9fccb39c5a3642b235c73791f81e6d05c",
-              "run": 46693060115,
-              "job": 142805444188,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-01T17:12:52.282Z",
-              "status": "superseded",
-              "observedAt": "2026-12-01T16:56:06.650Z",
-              "reason": "main-source-changed-rebuild-and-review-candidate",
-              "terminalValidation": {
-                "head": "85f6e7f9fccb39c5a3642b235c73791f81e6d05c",
-                "run": 46693060115,
-                "job": 142805444188,
-                "runAttempt": 1,
-                "conclusion": "success",
-                "runConclusion": "success",
-                "jobConclusion": "success",
-                "observedAt": "2026-12-01T16:52:41.706Z"
-              },
-              "terminalAcceptance": {
-                "head": "85f6e7f9fccb39c5a3642b235c73791f81e6d05c",
-                "run": 46693060115,
-                "job": 142805444188,
-                "runAttempt": 1,
-                "visualReviewedAt": "2026-12-01T16:52:41.706Z",
-                "artifactId": 15514190959,
-                "artifactSha256": "f8daefea0c151bc8ff65d33233ca0a0a118bc5390d52337d2ad64e3b05ea40c3",
-                "desktopWidth": 1440,
-                "mobileWidth": 390,
-                "independentReview": "Codex review completed with no findings on exact head 85f6e7f9fccb39c5a3642b235c73791f81e6d05c"
-              }
-            },
-            {
-              "prNumber": 503,
-              "head": "e839b39acb0509fe64daeea028c787f28a65bdaf",
-              "run": 46697072855,
-              "job": 142819913282,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-01T17:26:06.650Z",
-              "status": "superseded",
-              "observedAt": "2026-12-01T16:57:52.651Z",
-              "reason": "canonical-checkpoint-did-not-exist-at-job-start",
-              "terminalValidation": {
-                "head": "e839b39acb0509fe64daeea028c787f28a65bdaf",
-                "run": 46697072855,
-                "job": 142819913282,
-                "runAttempt": 1,
-                "conclusion": "failure",
-                "runConclusion": "failure",
-                "jobConclusion": "failure",
-                "observedAt": "2026-12-01T16:56:33.580Z"
-              }
-            }
-          ],
-          "terminalValidation": {
-            "head": "e839b39acb0509fe64daeea028c787f28a65bdaf",
-            "run": 46697072855,
-            "job": 142821261997,
-            "runAttempt": 2,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-12-01T17:16:28.046Z"
-          },
-          "terminalAcceptance": {
-            "head": "e839b39acb0509fe64daeea028c787f28a65bdaf",
-            "run": 46697072855,
-            "job": 142821261997,
-            "runAttempt": 2,
-            "visualReviewedAt": "2026-12-01T17:16:28.046Z",
-            "artifactId": 15516825907,
-            "artifactSha256": "839b67a612677e463c440ed6fafe51fe08eef353f60703f0319478218ccafa40",
-            "desktopWidth": 1440,
-            "mobileWidth": 390,
-            "independentReview": "Codex review completed with no findings on exact head e839b39acb0509fe64daeea028c787f28a65bdaf",
-            "observations": "Exact artifact revision and digest verified; 50 rendered checks passed with zero failures. Full article, hero, body, calls to action, related coverage and footer visually accepted at 390 and 1440 pixels with no clipping, overlap, broken artwork or unreadable content."
-          }
-        },
-        "productionCommit": "8941ca0ba54f74e2750dcf0913cbc0e80e73fa3a",
-        "verifiedAt": "2026-12-01T17:21:26.323Z"
-      },
-      {
-        "slot": 5,
-        "status": "live-verified",
-        "accountableOwner": "daily-publisher",
-        "candidateTitle": "Rio Grande Credit Union Adds Money Lessons for Children and Teens",
-        "url": "https://creditunionainews.com/news/rio-grande-my-first-nest-egg-family-money-lessons.html",
-        "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T18:25:16.270Z",
-        "nextAction": "Limited to exact accepted review head; reconcile fresh canonical readback, merge and verify the public route, image and listings.",
-        "evidence": {
-          "articleSelection": {
-            "candidateId": "rio-grande-first-nest-egg-20261201",
-            "eventKey": "rio-grande-my-first-nest-egg-partnership-20261130",
-            "sourceUrl": "https://www.cuinsight.com/press-release/rio-grande-credit-union-expands-family-financial-education-with-my-first-nest-egg-partnership/",
-            "sourcePublishedAt": "2026-11-30"
-          },
-          "preparation": {
-            "preparedAt": "2026-12-01T17:43:55.397Z",
-            "classification": "Standard",
-            "primaryFunctionalAudience": "Credit-union financial education, member service and school outreach teams",
-            "sourceReview": "The November 30 joint announcement reports activities for children, a teen series and classroom-ready material through My First Nest Egg. It establishes the partnership and curriculum scope, not program adoption, cost or measured changes in family financial behavior. Distinct from previous Veridian Greenlight embedded-app coverage; own lesson delivery is the operating question."
-          },
-          "pending": {
-            "prNumber": 508,
-            "head": "f7e21704b4337ebdbc013c06093bbbb53742d3db",
-            "run": 46707526323,
-            "job": 142857677931,
-            "runAttempt": 1,
-            "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-01T18:01:28.462Z"
-          },
-          "terminalValidation": {
-            "head": "f7e21704b4337ebdbc013c06093bbbb53742d3db",
-            "run": 46707526323,
-            "job": 142857677931,
-            "runAttempt": 1,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-12-01T18:09:23.832Z"
-          },
-          "terminalAcceptance": {
-            "head": "f7e21704b4337ebdbc013c06093bbbb53742d3db",
-            "run": 46707526323,
-            "job": 142857677931,
-            "runAttempt": 1,
-            "artifactId": 15522657132,
-            "artifactSha256": "3bd52151eb150089c1eb77a44e7ef71feefa311e7db49ac04427345e0dfce0b1",
-            "desktopWidth": 1440,
-            "mobileWidth": 390,
-            "visualReviewedAt": "2026-12-01T18:10:16.270Z",
-            "observations": "Used the verified exact-attempt ZIP; 50 rendered checks, no failures. Inspected full 390px and 1440px captures: headline, story text, bespoke hero, source links, related cards, footer and CTA are readable without overlap or broken artwork."
-          }
-        },
-        "productionCommit": "8ed652ae82f3880b164a97b8df269c181936984a",
-        "verifiedAt": "2026-12-01T21:41:30.909Z"
-      },
-      {
-        "slot": 6,
-        "status": "live-verified",
-        "accountableOwner": "daily-publisher",
-        "candidateTitle": "Veridian Directs $50,000 to Ten Food Banks and Pantries",
-        "url": "https://creditunionainews.com/news/veridian-giving-tuesday-ten-food-assistance-organizations.html",
-        "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T22:16:35.389Z",
-        "nextAction": "Merge only this exact accepted PR after fresh state and preview checks, then verify exact production and public routes.",
-        "evidence": {
-          "articleSelection": {
-            "candidateId": "veridian-food-banks-20261201",
-            "eventKey": "veridian-giving-tuesday-food-bank-donations-20261130",
-            "sourceUrl": "https://www.cuinsight.com/press-release/veridian-credit-union-marks-giving-tuesday-with-50k-to-area-food-banks-and-pantries/",
-            "sourcePublishedAt": "2026-11-30"
-          },
-          "preparation": {
-            "preparedAt": "2026-12-01T17:50:13.481Z",
-            "classification": "Standard",
-            "primaryFunctionalAudience": "Credit-union community investment and foundation teams",
-            "sourceReview": "November 30 issuer announcement names ten recipients across three areas and a $50,000 aggregate gift. Recipients estimate 119,000 meals. Results, distribution by recipient, and equal shares were not reported. Different beneficiaries, event and mechanism from the recent Arizona debit-linked grant and Indiana household relief."
-          },
-          "pending": {
-            "prNumber": 509,
-            "head": "1358dd52f60fef1a2064a7b9ee7b400a109bee04",
-            "run": 46753069523,
-            "job": 143022915079,
-            "runAttempt": 2,
-            "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-01T21:58:59.477Z"
-          },
-          "validationHistory": [
-            {
-              "prNumber": 509,
-              "head": "d1bbd1ff89d980812a54eb3cb2da85f77c2e0d10",
-              "run": 46709418228,
-              "job": 142864491451,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-01T18:14:04.000Z",
-              "status": "superseded",
-              "observedAt": "2026-12-01T21:49:55.888Z",
-              "reason": "Shared listings changed on exact Rio Grande production merge",
-              "terminalValidation": {
-                "prNumber": 509,
-                "head": "d1bbd1ff89d980812a54eb3cb2da85f77c2e0d10",
-                "run": 46709418228,
-                "job": 142864491451,
-                "runAttempt": 1,
-                "conclusion": "success",
-                "runConclusion": "success",
-                "jobConclusion": "success",
-                "observedAt": "2026-12-01T21:49:55.888Z"
-              }
-            },
-            {
-              "prNumber": 509,
-              "head": "1358dd52f60fef1a2064a7b9ee7b400a109bee04",
-              "run": 46753069523,
-              "job": 143021137876,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-01T21:57:55.888Z",
-              "status": "superseded",
-              "observedAt": "2026-12-01T21:51:59.477Z",
-              "reason": "Attempt 1 used pre-refresh canonical checkpoint; exact same-head design job re-run on repaired checkpoint",
-              "terminalValidation": {
-                "head": "1358dd52f60fef1a2064a7b9ee7b400a109bee04",
-                "run": 46753069523,
-                "job": 143021137876,
-                "runAttempt": 1,
-                "conclusion": "failure",
-                "runConclusion": "failure",
-                "jobConclusion": "failure",
-                "observedAt": "2026-12-01T21:50:35.763Z"
-              }
-            }
-          ],
-          "terminalValidation": {
-            "head": "1358dd52f60fef1a2064a7b9ee7b400a109bee04",
-            "run": 46753069523,
-            "job": 143022915079,
-            "runAttempt": 2,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-12-01T22:10:19.426Z"
-          },
-          "terminalAcceptance": {
-            "head": "1358dd52f60fef1a2064a7b9ee7b400a109bee04",
-            "run": 46753069523,
-            "job": 143022915079,
-            "runAttempt": 2,
-            "artifactId": 15545369389,
-            "artifactSha256": "674b220f7d55d14be214373d8cc2fe0a699fcbaffb8eda9ae271fa1b79cd568e",
-            "desktopWidth": 1440,
-            "mobileWidth": 390,
-            "visualReviewedAt": "2026-12-01T22:11:35.389Z",
-            "observations": "Verified exact successful attempt ZIP and all 50 rendered checks. Visually inspected full mobile and desktop story and the News/home top card regions: readable headline, dollar and estimated-meal language, source and related links, distinct hero, CTA and footer; Rio Grande remains in the listing. No visible reader-layout issue. Automated accessibility, card artwork/recovery and existing journeys passed."
-          }
-        },
-        "productionCommit": "326a8abdd9b39e3c756f754d124c49be0cee7806",
-        "verifiedAt": "2026-12-01T22:12:44.041Z"
-      },
-      {
-        "slot": 7,
-        "status": "live-verified",
-        "accountableOwner": "daily-publisher",
-        "candidateTitle": "DCUC Asks FTC to Put More Responsibility on Platforms for Imposter Ads",
-        "url": "https://creditunionainews.com/news/dcuc-ftc-comments-credit-union-impersonation-ad-buyers.html",
-        "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T23:44:30.572Z",
-        "nextAction": "Release only exact accepted head after fresh checks; verify production, article, image, News and homepage.",
-        "evidence": {
-          "articleSelection": {
-            "candidateId": "dcuc-ftc-impersonation-ads-20261201",
-            "eventKey": "dcuc-ftc-platform-impersonation-ad-comment-20261130",
-            "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-ftc-to-hold-platforms-accountable-for-ads-impersonating-credit-unions/",
-            "sourcePublishedAt": "2026-11-30"
-          },
-          "preparation": {
-            "preparedAt": "2026-12-01T17:50:38.308Z",
-            "classification": "Standard",
-            "primaryFunctionalAudience": "Credit-union fraud operations and member communications teams",
-            "sourceReview": "Compared DCUC's November 30 account of its own comments with the FTC public docket. The agency sought input on paid ad impersonation and never established a new duty in this proceeding. New filing distinct from the House hearing, general federal scam education and prior transfer-response coverage; hold the competing synthesis as the same underlying development."
-          },
-          "pending": {
-            "prNumber": 511,
-            "head": "0fa9bc1a490a5d9834df4bb68d49e2255537d274",
-            "run": 46768741382,
-            "job": 143076344376,
-            "runAttempt": 1,
-            "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-01T23:28:10.912Z"
-          },
-          "validationHistory": [
-            {
-              "prNumber": 511,
-              "head": "67474ad0829bccae652a2a888e3f234de1a8a3ed",
-              "run": 46754890006,
-              "job": 143027660873,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-01T22:06:32.177Z",
-              "status": "superseded",
-              "observedAt": "2026-12-01T22:21:35.615Z",
-              "reason": "Shared listings moved on the verified Veridian release; preserve superseded exact review.",
-              "terminalValidation": {
-                "head": "67474ad0829bccae652a2a888e3f234de1a8a3ed",
-                "run": 46754890006,
-                "job": 143027660873,
-                "runAttempt": 1,
-                "conclusion": "success",
-                "runConclusion": "success",
-                "jobConclusion": "success",
-                "observedAt": "2026-12-01T22:21:35.615Z"
-              }
-            },
-            {
-              "prNumber": 511,
-              "head": "2735c91fe1f3610a0fd709933ba09196f1f783d8",
-              "run": 46757491273,
-              "job": 143041692372,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-01T22:29:35.615Z",
-              "status": "superseded",
-              "observedAt": "2026-12-01T23:20:10.912Z",
-              "reason": "Final shared listings changed on verified Veterans, Joplin and CDFI releases; prior successful CI is not release evidence for this head.",
-              "terminalValidation": {
-                "head": "2735c91fe1f3610a0fd709933ba09196f1f783d8",
-                "run": 46757491273,
-                "job": 143041692372,
-                "runAttempt": 1,
-                "conclusion": "success",
-                "runConclusion": "success",
-                "jobConclusion": "success",
-                "observedAt": "2026-12-01T23:19:32.426Z"
-              }
-            }
-          ],
-          "terminalValidation": {
-            "head": "0fa9bc1a490a5d9834df4bb68d49e2255537d274",
-            "run": 46768741382,
-            "job": 143076344376,
-            "runAttempt": 1,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-12-01T23:38:51.159Z"
-          },
-          "terminalAcceptance": {
-            "head": "0fa9bc1a490a5d9834df4bb68d49e2255537d274",
-            "run": 46768741382,
-            "job": 143076344376,
-            "runAttempt": 1,
-            "artifactId": 15550979054,
-            "artifactSha256": "e008dd3eeeaa9301815046cf9df3cf0128698bd2d57e63f377986a132e8b650d",
-            "desktopWidth": 1440,
-            "mobileWidth": 390,
-            "visualReviewedAt": "2026-12-01T23:39:30.572Z",
-            "observations": "Verified exact final ZIP and all 50 rendered checks. Inspected the full 390/1440 article and both widths of News/home cards: intact bespoke illustration, clear distinction between an advocacy filing and a rule, working-source-link presentation, clean heading/body/CTA and retained previous cards. Automated accessibility, artwork recovery and journeys passed."
-          }
-        },
-        "productionCommit": "7c3b2e771b07cc76fc8c4673225fdbc7bc4621a0",
-        "verifiedAt": "2026-12-01T23:40:40.936Z"
-      },
-      {
-        "slot": 8,
-        "status": "live-verified",
-        "accountableOwner": "daily-publisher",
-        "candidateTitle": "DCUC Seeks a Vote on the Veterans Member Business Loan Act",
-        "url": "https://creditunionainews.com/news/dcuc-veterans-member-business-lending-vote.html",
-        "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T22:39:53.634Z",
-        "nextAction": "Release only the exact accepted head after fresh checks; verify exact production and public article, image, News and homepage.",
-        "evidence": {
-          "articleSelection": {
-            "candidateId": "dcuc-veterans-mbl-act-20261201",
-            "eventKey": "dcuc-veterans-member-business-loan-act-letter-20261130",
-            "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-congress-to-pass-veterans-member-business-loan-act-before-years-end/",
-            "sourcePublishedAt": "2026-11-30"
-          },
-          "preparation": {
-            "preparedAt": "2026-12-01T17:53:36.802Z",
-            "classification": "Standard",
-            "primaryFunctionalAudience": "Credit-union commercial lending and government affairs leaders",
-            "sourceReview": "DCUC’s dated November 30 letter seeks a vote in a separate House small-business context. GovInfo's official H.R. 507 and S. 110 status feeds list referral as latest. The proposed exclusions would affect aggregate cap treatment, not present underwriting. Distinct from slot 4's representation and witness-list event."
-          },
-          "backupSubstitution": {
-            "heldCandidateId": "banno-tap2local-search-20261201",
-            "trigger": "Prepared review observed a November 30 Banno announcement for a December 1 launch, but the frozen source is the changelog index recorded December 1. Direct dated release did not open in the public reader; do not relabel frozen inventory.",
-            "dedupedFrozenInventory": true
-          },
-          "pending": {
-            "prNumber": 512,
-            "head": "7418f21ac649548f93d839efa0553256c8d4047e",
-            "run": 46757785772,
-            "job": 143037977223,
-            "runAttempt": 1,
-            "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-01T22:22:42.634Z"
-          },
-          "terminalValidation": {
-            "head": "7418f21ac649548f93d839efa0553256c8d4047e",
-            "run": 46757785772,
-            "job": 143037977223,
-            "runAttempt": 1,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-12-01T22:34:11.402Z"
-          },
-          "terminalAcceptance": {
-            "head": "7418f21ac649548f93d839efa0553256c8d4047e",
-            "run": 46757785772,
-            "job": 143037977223,
-            "runAttempt": 1,
-            "artifactId": 15547371936,
-            "artifactSha256": "b6baf903d633c7c3d0e207a71ae0507e39ca730b92def050994b0cdfd7918532",
-            "desktopWidth": 1440,
-            "mobileWidth": 390,
-            "visualReviewedAt": "2026-12-01T22:34:53.634Z",
-            "observations": "Verified exact successful attempt ZIP, 50 rendered checks, and inspected the full 390/1440 article with separate homepage and News card checks at both widths. The lead illustration, committee-status and source links, proposal language, text and CTA read cleanly, with no overlap or broken artwork; Veridian and Rio Grande remain listed. Automated accessibility, interaction and card-art recovery checks passed."
-          }
-        },
-        "productionCommit": "601787f83fd7ddfd44871b8d4b7ee1d3d0be7214",
-        "verifiedAt": "2026-12-01T22:36:00.491Z"
-      },
-      {
-        "slot": 9,
-        "status": "live-verified",
-        "accountableOwner": "daily-publisher",
-        "candidateTitle": "Joplin Metro Gives Its Marketing Team Control of Website Updates",
-        "url": "https://creditunionainews.com/news/joplin-metro-credit-union-mobile-rate-updates.html",
-        "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T23:00:55.462Z",
-        "nextAction": "Release only the exact accepted head after fresh checks; verify exact production and public article, image, News and homepage.",
-        "evidence": {
-          "articleSelection": {
-            "candidateId": "joplin-mobile-website-20261201",
-            "eventKey": "joplin-metro-mobile-website-launch-20261130",
-            "sourceUrl": "https://www.cuinsight.com/press-release/joplin-metro-credit-union-launches-new-website-built-for-members-on-the-go/",
-            "sourcePublishedAt": "2026-11-30"
-          },
-          "preparation": {
-            "preparedAt": "2026-12-01T17:54:02.057Z",
-            "classification": "Standard",
-            "primaryFunctionalAudience": "Credit-union digital banking and marketing operations teams",
-            "sourceReview": "Direct November 30 joint announcement documents staff publishing control and a mobile rate path. The live member website exposes Rates and Apply routes. No measured time, conversion or usage improvement shown. Distinct from the older Corda calculator-rate extraction story."
-          },
-          "backupSubstitution": {
-            "heldCandidateId": "fcfcu-people-culture-20261201",
-            "trigger": "Verified November 30 personnel announcement; it lists routine responsibilities and supplies no new operating practice, program or outcome that clears mission fit.",
-            "dedupedFrozenInventory": true
-          },
-          "pending": {
-            "prNumber": 513,
-            "head": "bdd32b20d7d040973bbaaef77616e12ec201ae91",
-            "run": 46761670601,
-            "job": 143051594000,
-            "runAttempt": 1,
-            "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-01T22:44:30.502Z"
-          },
-          "terminalValidation": {
-            "head": "bdd32b20d7d040973bbaaef77616e12ec201ae91",
-            "run": 46761670601,
-            "job": 143051594000,
-            "runAttempt": 1,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-12-01T22:55:15.509Z"
-          },
-          "terminalAcceptance": {
-            "head": "bdd32b20d7d040973bbaaef77616e12ec201ae91",
-            "run": 46761670601,
-            "job": 143051594000,
-            "runAttempt": 1,
-            "artifactId": 15549460884,
-            "artifactSha256": "c21a052dc8ebbf63f2124d36ed1d14a753c62fc5e42afdbbaa21a49e4b7d5fec",
-            "desktopWidth": 1440,
-            "mobileWidth": 390,
-            "visualReviewedAt": "2026-12-01T22:55:55.462Z",
-            "observations": "Verified exact successful hosted ZIP and all 50 rendered checks. Inspected the 390 and 1440 article, then both listing and homepage card regions: readable headings and source links, intact stone-phone artwork and navigation, no layout overlap, and previous cards remain present. Automated accessibility, artwork recovery and existing interactions passed."
-          }
-        },
-        "productionCommit": "8db8693224fe7f9f40e0fecfe131cda2fa4d4bb5",
-        "verifiedAt": "2026-12-01T22:56:56.334Z"
-      },
-      {
-        "slot": 10,
-        "status": "live-verified",
-        "accountableOwner": "daily-publisher",
-        "candidateTitle": "DCUC Asks Treasury for More Time on CDFI Recertification",
-        "url": "https://creditunionainews.com/news/dcuc-cdfi-certification-transition-time.html",
-        "outcomeScope": "cycle",
-        "nextReviewAt": "2026-12-01T23:22:48.381Z",
-        "nextAction": "Release only exact accepted head after fresh checks; verify production, article, image, News and homepage.",
-        "evidence": {
-          "articleSelection": {
-            "candidateId": "dcuc-cdfi-certification-20261201",
-            "eventKey": "dcuc-treasury-cdfi-transition-comment-20261130",
-            "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-treasury-to-preserve-credit-unions-cdfi-certification-during-review/",
-            "sourcePublishedAt": "2026-11-30"
-          },
-          "preparation": {
-            "preparedAt": "2026-12-01T17:59:45.268Z",
-            "classification": "Standard",
-            "primaryFunctionalAudience": "Credit-union CDFI, compliance and community lending teams",
-            "sourceReview": "November 30 DCUC comments seek at least two years and continued certification during review. Verified one-year proposed transition in Federal Register FR Doc. 2026-20047 docket CDFI-2026-0200. Distinct from previous underlying accountability proposal and CDFI-2026-0199 transaction-level reporting; the operative new evidence is the transition and certification continuity request. Released preparation reader run 46708562732 found no other unassigned qualified packet; the competing FTC synthesis is same-event. No pilot last-slot comparison between alternatives was possible."
-          },
-          "backupSubstitution": {
-            "heldCandidateId": "summit-cash-boomerang-20261201",
-            "trigger": "Frozen source is secondary and the issuer/date needed to establish the proposed story did not resolve in the authorized read.",
-            "dedupedFrozenInventory": true
-          },
-          "pending": {
-            "prNumber": 514,
-            "head": "a8a16aae9c145a85b7c586d49e93847187f3824d",
-            "run": 46765187315,
-            "job": 143063903127,
-            "runAttempt": 1,
-            "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-01T23:05:23.331Z"
-          },
-          "terminalValidation": {
-            "head": "a8a16aae9c145a85b7c586d49e93847187f3824d",
-            "run": 46765187315,
-            "job": 143063903127,
-            "runAttempt": 1,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-12-01T23:17:04.792Z"
-          },
-          "terminalAcceptance": {
-            "head": "a8a16aae9c145a85b7c586d49e93847187f3824d",
-            "run": 46765187315,
-            "job": 143063903127,
-            "runAttempt": 1,
-            "artifactId": 15550367840,
-            "artifactSha256": "e136823e65ee0b39c865bdf3e91285b6f9256919a01fc89dd66e14e617493ff7",
-            "desktopWidth": 1440,
-            "mobileWidth": 390,
-            "visualReviewedAt": "2026-12-01T23:17:48.381Z",
-            "observations": "Exact ZIP digest and 50 rendered checks passed. Inspected full 390/1440 article and both widths of homepage and News cards; headline, source links, proposal-versus-adopted distinction, related stories and original map art are readable without layout defects; previous Joplin and veterans cards remain visible. Automated accessibility, artwork recovery and interaction checks passed."
-          }
-        },
-        "productionCommit": "90227714a5874bf95409e32b266bd22fde2afc23",
-        "verifiedAt": "2026-12-01T23:18:59.289Z"
+        }
       }
     ],
-    "updatedAt": "2026-12-02T00:29:56.829Z",
-    "alertCycle": {
-      "owner": "cuai-operating-system",
-      "status": "publication-receipt-bound-awaiting-public-readback",
-      "sourceReviewAt": "2026-12-02T00:11:00.000Z",
-      "dedupeKey": "cuai-os:2026-12-01:alert-recovery",
-      "completedNewsHandoff": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7329678062",
-      "savedCandidateReceipt": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7324850825",
-      "recoveryTrial": "Saved candidates reused after ordinary deployment capacity and the News release lane cleared; source facts, remaining action time and archive duplicates were rechecked. Discovery was not repeated.",
-      "candidatesRechecked": 2,
-      "alertsSelected": 2,
-      "alertsPublished": 0,
-      "dailyMinimum": 3,
-      "remainingGap": 1,
-      "note": "The original READY production receipt is now bound to both Alerts without changing count, source dates or News state. Reader-visible anchors, published date, archive search and homepage/ticker behavior remain post-receipt verification gates; December 1 remains one short of the dated minimum.",
-      "publishedAt": "2026-12-02T00:26:25.399Z",
-      "productionCommit": "8a57d7697267ea42bd80f02778787ae48108c894",
-      "productionDeployment": "dpl_3xKrYnkgprmSRiz5FL2so3tZ1tgr",
-      "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7330575976",
-      "validation": {
-        "pullRequest": "https://github.com/thomaschurchadams-eng/work-feel/pull/515",
-        "exactHeadRun": 46776633864,
-        "exactHeadJob": 143103712939,
-        "result": "success"
-      }
-    }
+    "updatedAt": "2026-12-02T10:03:02.182Z"
   },
   "history": [
     {
@@ -23802,6 +23006,1379 @@
         }
       ],
       "updatedAt": "2026-12-01T03:26:12.729Z"
+    },
+    {
+      "date": "2026-12-01",
+      "status": "completed",
+      "outcomeSlot": 7,
+      "fullArticleCount": 10,
+      "alertCount": 2,
+      "publications": [
+        {
+          "type": "article",
+          "url": "https://creditunionainews.com/news/curql-runbuggy-collateral-transport.html"
+        },
+        {
+          "type": "article",
+          "url": "https://creditunionainews.com/news/michigan-credit-union-league-zealyst-leadership-program.html"
+        },
+        {
+          "type": "article",
+          "url": "https://creditunionainews.com/news/white-clay-harris-relationship-survey.html"
+        },
+        {
+          "type": "article",
+          "url": "https://creditunionainews.com/news/dcuc-house-future-finance-hearing.html"
+        },
+        {
+          "type": "article",
+          "url": "https://creditunionainews.com/news/rio-grande-my-first-nest-egg-family-money-lessons.html"
+        },
+        {
+          "type": "article",
+          "url": "https://creditunionainews.com/news/veridian-giving-tuesday-ten-food-assistance-organizations.html"
+        },
+        {
+          "type": "article",
+          "url": "https://creditunionainews.com/news/dcuc-veterans-member-business-lending-vote.html"
+        },
+        {
+          "type": "article",
+          "url": "https://creditunionainews.com/news/joplin-metro-credit-union-mobile-rate-updates.html"
+        },
+        {
+          "type": "article",
+          "url": "https://creditunionainews.com/news/dcuc-cdfi-certification-transition-time.html"
+        },
+        {
+          "type": "article",
+          "url": "https://creditunionainews.com/news/dcuc-ftc-comments-credit-union-impersonation-ad-buyers.html"
+        },
+        {
+          "type": "alert",
+          "title": "December 4 is the final day for Foreign and Canadian Check forward items",
+          "url": "https://creditunionainews.com/alerts/#fed-foreign-canadian-check-forward-items-december-4",
+          "sourceUrl": "https://www.frbservices.org/news/communications/final-notice-fedglobal-ach-payments-foreign-canadian-check-services-discontinuing/",
+          "sourceDate": "Oct 27, 2026",
+          "publishedAt": "2026-12-02T00:26:25.399Z",
+          "productionCommit": "8a57d7697267ea42bd80f02778787ae48108c894",
+          "productionDeployment": "dpl_3xKrYnkgprmSRiz5FL2so3tZ1tgr",
+          "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7330575976"
+        },
+        {
+          "type": "alert",
+          "title": "FedLine assurance materials are due December 31",
+          "url": "https://creditunionainews.com/alerts/#fedline-assurance-program-attestation-december-31",
+          "sourceUrl": "https://www.frbservices.org/news/fed360/issues/deadline-assurance-program-materials-due-dec-31/",
+          "sourceDate": "Nov 19, 2026",
+          "publishedAt": "2026-12-02T00:26:25.399Z",
+          "productionCommit": "8a57d7697267ea42bd80f02778787ae48108c894",
+          "productionDeployment": "dpl_3xKrYnkgprmSRiz5FL2so3tZ1tgr",
+          "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7330575976"
+        }
+      ],
+      "evaluatedCandidateCount": 26,
+      "beatsSearched": [
+        "regulation-policy",
+        "security-fraud",
+        "credit-union-industry",
+        "financial-reporting",
+        "payments-core-fintech",
+        "ai-research-platforms",
+        "regional-cu-primary",
+        "workforce-household-data",
+        "international-comparisons"
+      ],
+      "discoveryCoverage": {
+        "date": "2026-12-01",
+        "candidateCount": 26,
+        "beatsSearched": [
+          "regulation-policy",
+          "security-fraud",
+          "credit-union-industry",
+          "financial-reporting",
+          "payments-core-fintech",
+          "ai-research-platforms",
+          "regional-cu-primary",
+          "workforce-household-data",
+          "international-comparisons"
+        ],
+        "directions": [
+          {
+            "id": "regional-cu-leagues-regulators",
+            "status": "searched",
+            "queryOrRead": "Read the current CUInsight credit-union press archive plus current regulator and league-focused results; normalized distinct Nov. 30-Dec. 1 primary or directly attributable releases.",
+            "observedAt": "2026-12-01T10:06:30Z",
+            "sourceUrls": [
+              "https://www.cuinsight.com/press-releases/",
+              "https://www.cuinsight.com/press-release/dcuc-urges-ncua-to-extend-exam-cycles-for-highly-rated-credit-unions/",
+              "https://www.cuinsight.com/press-release/dcuc-urges-treasury-to-preserve-credit-unions-cdfi-certification-during-review/"
+            ]
+          },
+          {
+            "id": "function-problem",
+            "status": "searched",
+            "queryOrRead": "Searched current operating, lending, digital-service, fraud and payment problems; read attributable institution and CUSO releases rather than treating assignments as approvals.",
+            "observedAt": "2026-12-01T10:06:30Z",
+            "sourceUrls": [
+              "https://www.cuinsight.com/press-release/curql-invests-in-runbuggy-to-bring-nationwide-vehicle-and-asset-transport-to-credit-unions/",
+              "https://banno.com/statements/",
+              "https://www.cuinsight.com/press-release/joplin-metro-credit-union-launches-new-website-built-for-members-on-the-go/"
+            ]
+          },
+          {
+            "id": "independent-data-research",
+            "status": "searched",
+            "queryOrRead": "Searched current consumer, member-value and institution research and read the directly attributable Harris Poll summary plus current patronage reporting.",
+            "observedAt": "2026-12-01T10:06:30Z",
+            "sourceUrls": [
+              "https://www.cuinsight.com/press-release/white-clay-survey-finds-banks-may-care-about-their-customers-but-many-still-dont-truly-know-them/",
+              "https://wisevoter.com/world/us/wi/2026/12/01/summit-credit-union-returns-3-2-million-members"
+            ]
+          },
+          {
+            "id": "international-comparisons",
+            "status": "searched",
+            "queryOrRead": "Read the current Bank of England stability material for a bounded U.S. credit-union operating comparison; retained it as a duplicate-check candidate rather than assuming a new story.",
+            "observedAt": "2026-12-01T10:06:30Z",
+            "sourceUrls": [
+              "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
+            ]
+          },
+          {
+            "id": "practical-synthesis",
+            "status": "searched",
+            "queryOrRead": "Compared the FTC impersonation-platform rulemaking record with the current credit-union comment to frame a concrete control-map candidate with two public sources.",
+            "observedAt": "2026-12-01T10:06:30Z",
+            "sourceUrls": [
+              "https://www.ftc.gov/news-events/news/press-releases/2026/09/ftc-seeks-public-comment-whether-update-rule-impersonation-government-businesses-address-platforms",
+              "https://www.cuinsight.com/press-release/dcuc-urges-ftc-to-hold-platforms-accountable-for-ads-impersonating-credit-unions/"
+            ]
+          }
+        ],
+        "practicalSynthesis": {
+          "question": "Which controls should a credit union own when paid ads impersonate its brand?",
+          "candidateId": "impersonation-ad-control-synthesis-20261201"
+        },
+        "verifiedStructure": true,
+        "completeCoverage": true,
+        "accessBlocked": [],
+        "candidateInventory": [
+          {
+            "candidateId": "dcuc-ncua-exam-cycles-20261201",
+            "eventKey": "dcuc-ncua-budget-exam-cycle-comment-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-ncua-to-extend-exam-cycles-for-highly-rated-credit-unions/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          {
+            "candidateId": "dcuc-cdfi-certification-20261201",
+            "eventKey": "dcuc-treasury-cdfi-transition-comment-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-treasury-to-preserve-credit-unions-cdfi-certification-during-review/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          {
+            "candidateId": "dcuc-ftc-impersonation-ads-20261201",
+            "eventKey": "dcuc-ftc-platform-impersonation-ad-comment-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-ftc-to-hold-platforms-accountable-for-ads-impersonating-credit-unions/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          {
+            "candidateId": "dcuc-veterans-mbl-act-20261201",
+            "eventKey": "dcuc-veterans-member-business-loan-act-letter-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-congress-to-pass-veterans-member-business-loan-act-before-years-end/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          {
+            "candidateId": "dcuc-future-finance-hearing-20261201",
+            "eventKey": "dcuc-house-future-finance-hearing-credit-union-seat-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-calls-for-a-defense-credit-unions-to-be-part-of-the-future-of-financial-services/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          {
+            "candidateId": "joplin-mobile-website-20261201",
+            "eventKey": "joplin-metro-mobile-website-launch-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/joplin-metro-credit-union-launches-new-website-built-for-members-on-the-go/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          {
+            "candidateId": "members1st-hummingbird-20261201",
+            "eventKey": "members1st-hummingbird-ornament-campaign-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/members-1st-federal-credit-union-continues-holiday-tradition-with-15th-annual-hummingbird-ornament-campaign/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          {
+            "candidateId": "fcfcu-people-culture-20261201",
+            "eventKey": "financial-center-people-culture-vp-appointment-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/financial-center-first-credit-union-names-mechelle-callen-vice-president-of-people-culture/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          {
+            "candidateId": "maine-state-board-treat-20261201",
+            "eventKey": "maine-state-credit-union-sharon-treat-board-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/maine-state-credit-union-welcomes-sharon-treat-to-board-of-directors/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          {
+            "candidateId": "family-trust-scholarships-20261201",
+            "eventKey": "family-trust-expanded-scholarships-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/family-trust-federal-credit-union-expands-scholarship-program-seeks-applicants/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          {
+            "candidateId": "msgcu-chesterfield-branch-20261201",
+            "eventKey": "msgcu-chesterfield-township-branch-opening-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/msgcu-opens-chesterfield-township-branch-office-for-member-service/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          {
+            "candidateId": "llcu-compliance-chief-20261201",
+            "eventKey": "llcu-brittni-stout-chief-compliance-officer-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/llcu-promotes-brittni-stout-to-senior-vice-president-and-chief-compliance-officer-cco/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          {
+            "candidateId": "llcu-digital-experience-20261201",
+            "eventKey": "llcu-tim-french-digital-experience-vp-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/llcu-promotes-tim-french-to-the-role-of-vice-president-of-digital-experience/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          {
+            "candidateId": "texas-trust-dream-builder-20261201",
+            "eventKey": "texas-trust-dream-builder-award-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/texas-trust-credit-union-presents-dream-builder-award-at-downtown-arlingtons-20th-anniversary-annual-meeting/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          {
+            "candidateId": "veridian-food-banks-20261201",
+            "eventKey": "veridian-giving-tuesday-food-bank-donations-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/veridian-credit-union-marks-giving-tuesday-with-50k-to-area-food-banks-and-pantries/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          {
+            "candidateId": "white-clay-harris-survey-20261201",
+            "eventKey": "white-clay-harris-financial-institution-relationship-survey-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/white-clay-survey-finds-banks-may-care-about-their-customers-but-many-still-dont-truly-know-them/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          {
+            "candidateId": "zealyst-mcul-leadership-20261201",
+            "eventKey": "zealyst-mcul-navari-leadership-partnership-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/zealyst-and-the-michigan-credit-union-league-navari-announce-partnership-to-elevate-credit-union-leadership/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          {
+            "candidateId": "curql-runbuggy-20261201",
+            "eventKey": "curql-runbuggy-investment-transport-partnership-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/curql-invests-in-runbuggy-to-bring-nationwide-vehicle-and-asset-transport-to-credit-unions/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          {
+            "candidateId": "rio-grande-first-nest-egg-20261201",
+            "eventKey": "rio-grande-my-first-nest-egg-partnership-20261130",
+            "sourceUrl": "https://www.cuinsight.com/press-release/rio-grande-credit-union-expands-family-financial-education-with-my-first-nest-egg-partnership/",
+            "sourcePublishedAt": "2026-11-30"
+          },
+          {
+            "candidateId": "plexcity-ceo-transition-20261201",
+            "eventKey": "plexcity-beth-ellis-ceo-effective-20261201",
+            "sourceUrl": "https://www.cuinsight.com/press-release/plexcity-names-beth-ellis-as-president-ceo-succeeding-retiring-leader-tony-kitt/",
+            "sourcePublishedAt": "2026-12-01"
+          },
+          {
+            "candidateId": "summit-cash-boomerang-20261201",
+            "eventKey": "summit-cash-boomerang-3-2-million-20261201",
+            "sourceUrl": "https://wisevoter.com/world/us/wi/2026/12/01/summit-credit-union-returns-3-2-million-members",
+            "sourcePublishedAt": "2026-12-01"
+          },
+          {
+            "candidateId": "sunmark-directors-choice-merger-20261201",
+            "eventKey": "sunmark-directors-choice-member-vote-20261221",
+            "sourceUrl": "https://capitalregionchamber.com/news/sunmark-credit-union-announces-proposed-merger-with-directors-choice-credit-union/",
+            "sourcePublishedAt": "2026-11-13"
+          },
+          {
+            "candidateId": "banno-tap2local-search-20261201",
+            "eventKey": "banno-tap2local-institution-search-launch-20261201",
+            "sourceUrl": "https://banno.com/statements/",
+            "sourcePublishedAt": "2026-12-01"
+          },
+          {
+            "candidateId": "covantage-giving-tuesday-20261201",
+            "eventKey": "covantage-cares-giving-tuesday-campaign-20261201",
+            "sourceUrl": "https://www.cuinsight.com/press-release/covantage-cares-foundation-announces-annual-giving-tuesday-campaign/",
+            "sourcePublishedAt": "2026-11-18"
+          },
+          {
+            "candidateId": "boe-payment-continuity-recheck-20261201",
+            "eventKey": "boe-nov26-2026-fsr-minimum-payments-continuity",
+            "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+            "sourcePublishedAt": "2026-11-26"
+          },
+          {
+            "candidateId": "impersonation-ad-control-synthesis-20261201",
+            "eventKey": "cu-ad-impersonation-platform-control-synthesis-20261201",
+            "sourceUrl": "https://www.ftc.gov/news-events/news/press-releases/2026/09/ftc-seeks-public-comment-whether-update-rule-impersonation-government-businesses-address-platforms",
+            "sourcePublishedAt": "2026-11-30"
+          }
+        ],
+        "candidateTarget": 24,
+        "releaseReady": false
+      },
+      "candidateEvaluations": [
+        {
+          "candidateId": "curql-runbuggy-20261201",
+          "title": "Curql Invests in RunBuggy for Nationwide Collateral Transport",
+          "sourceUrl": "https://www.cuinsight.com/press-release/curql-invests-in-runbuggy-to-bring-nationwide-vehicle-and-asset-transport-to-credit-unions/",
+          "sourcePublishedAt": "2026-11-30",
+          "score": 76.5,
+          "status": "selected",
+          "reasons": []
+        },
+        {
+          "candidateId": "zealyst-mcul-leadership-20261201",
+          "title": "Michigan League Partnership Expands Credit Union Leadership Programs",
+          "sourceUrl": "https://www.cuinsight.com/press-release/zealyst-and-the-michigan-credit-union-league-navari-announce-partnership-to-elevate-credit-union-leadership/",
+          "sourcePublishedAt": "2026-11-30",
+          "score": 76.3,
+          "status": "qualified-pending-editorial-review",
+          "reasons": []
+        },
+        {
+          "candidateId": "white-clay-harris-survey-20261201",
+          "title": "Survey Finds 65% of Financial-Institution Users Do Not Feel Known",
+          "sourceUrl": "https://www.cuinsight.com/press-release/white-clay-survey-finds-banks-may-care-about-their-customers-but-many-still-dont-truly-know-them/",
+          "sourcePublishedAt": "2026-11-30",
+          "score": 76,
+          "status": "qualified-pending-editorial-review",
+          "reasons": []
+        },
+        {
+          "candidateId": "dcuc-future-finance-hearing-20261201",
+          "title": "DCUC Seeks a Credit Union Voice at House Future-of-Finance Hearing",
+          "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-calls-for-a-defense-credit-unions-to-be-part-of-the-future-of-financial-services/",
+          "sourcePublishedAt": "2026-11-30",
+          "score": 75.4,
+          "status": "qualified-pending-editorial-review",
+          "reasons": []
+        },
+        {
+          "candidateId": "rio-grande-first-nest-egg-20261201",
+          "title": "Rio Grande Adds a Family Financial-Education Program",
+          "sourceUrl": "https://www.cuinsight.com/press-release/rio-grande-credit-union-expands-family-financial-education-with-my-first-nest-egg-partnership/",
+          "sourcePublishedAt": "2026-11-30",
+          "score": 74.8,
+          "status": "qualified-pending-editorial-review",
+          "reasons": []
+        },
+        {
+          "candidateId": "banno-tap2local-search-20261201",
+          "title": "Banno Opens Tap2Local Institution Search Across Nearly 1,000 FIs",
+          "sourceUrl": "https://banno.com/statements/",
+          "sourcePublishedAt": "2026-12-01",
+          "score": 74.7,
+          "status": "editorial-hold",
+          "reasons": [],
+          "blockedReason": "Prepared review observed a November 30 Banno announcement for a December 1 launch, but the frozen source is the changelog index recorded December 1. Direct dated release did not open in the public reader; do not relabel frozen inventory."
+        },
+        {
+          "candidateId": "fcfcu-people-culture-20261201",
+          "title": "Financial Center First Names a People and Culture Vice President",
+          "sourceUrl": "https://www.cuinsight.com/press-release/financial-center-first-credit-union-names-mechelle-callen-vice-president-of-people-culture/",
+          "sourcePublishedAt": "2026-11-30",
+          "score": 73,
+          "status": "editorial-hold",
+          "reasons": [],
+          "blockedReason": "Verified November 30 personnel announcement; it lists routine responsibilities and supplies no new operating practice, program or outcome that clears mission fit."
+        },
+        {
+          "candidateId": "veridian-food-banks-20261201",
+          "title": "Veridian Directs $50,000 to Ten Food Banks and Pantries",
+          "sourceUrl": "https://www.cuinsight.com/press-release/veridian-credit-union-marks-giving-tuesday-with-50k-to-area-food-banks-and-pantries/",
+          "sourcePublishedAt": "2026-11-30",
+          "score": 72.8,
+          "status": "qualified-pending-editorial-review",
+          "reasons": []
+        },
+        {
+          "candidateId": "summit-cash-boomerang-20261201",
+          "title": "Summit Returns $3.2 Million to Nearly 95,000 Members",
+          "sourceUrl": "https://wisevoter.com/world/us/wi/2026/12/01/summit-credit-union-returns-3-2-million-members",
+          "sourcePublishedAt": "2026-12-01",
+          "score": 72.6,
+          "status": "editorial-hold",
+          "reasons": [],
+          "blockedReason": "The frozen December 1 source is secondary. Issuer release remained inaccessible on direct recheck and is indexed to November 30; frozen source/date cannot be silently corrected."
+        },
+        {
+          "candidateId": "dcuc-ftc-impersonation-ads-20261201",
+          "title": "Credit Unions Ask FTC to Put More Scam-Ad Duties on Platforms",
+          "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-ftc-to-hold-platforms-accountable-for-ads-impersonating-credit-unions/",
+          "sourcePublishedAt": "2026-11-30",
+          "score": 72.5,
+          "status": "qualified-pending-editorial-review",
+          "reasons": []
+        },
+        {
+          "candidateId": "impersonation-ad-control-synthesis-20261201",
+          "title": "A Credit Union Control Map for Impersonation Ads",
+          "sourceUrl": "https://www.ftc.gov/news-events/news/press-releases/2026/09/ftc-seeks-public-comment-whether-update-rule-impersonation-government-businesses-address-platforms",
+          "sourcePublishedAt": "2026-11-30",
+          "score": 72.4,
+          "status": "editorial-hold",
+          "reasons": [],
+          "blockedReason": "Overlaps the same FTC proceeding, November 30 DCUC filing and ad-response angle already prepared for slot 7; no distinct new development."
+        },
+        {
+          "candidateId": "dcuc-veterans-mbl-act-20261201",
+          "title": "DCUC Presses Congress on Veterans Member Business Lending Bill",
+          "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-congress-to-pass-veterans-member-business-loan-act-before-years-end/",
+          "sourcePublishedAt": "2026-11-30",
+          "score": 71.9,
+          "status": "backup-qualified",
+          "reasons": []
+        },
+        {
+          "candidateId": "joplin-mobile-website-20261201",
+          "title": "Joplin Metro Launches a Mobile-First Member Website",
+          "sourceUrl": "https://www.cuinsight.com/press-release/joplin-metro-credit-union-launches-new-website-built-for-members-on-the-go/",
+          "sourcePublishedAt": "2026-11-30",
+          "score": 70.5,
+          "status": "backup-qualified",
+          "reasons": []
+        },
+        {
+          "candidateId": "dcuc-cdfi-certification-20261201",
+          "title": "DCUC Seeks Two-Year CDFI Transition for Credit Unions",
+          "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-treasury-to-preserve-credit-unions-cdfi-certification-during-review/",
+          "sourcePublishedAt": "2026-11-30",
+          "score": 70.4,
+          "status": "backup-qualified",
+          "reasons": []
+        },
+        {
+          "candidateId": "members1st-hummingbird-20261201",
+          "title": "Members 1st Opens Its Fifteenth Hummingbird Ornament Campaign",
+          "sourceUrl": "https://www.cuinsight.com/press-release/members-1st-federal-credit-union-continues-holiday-tradition-with-15th-annual-hummingbird-ornament-campaign/",
+          "sourcePublishedAt": "2026-11-30",
+          "score": 70.1,
+          "status": "not-selected-capacity",
+          "reasons": []
+        },
+        {
+          "candidateId": "plexcity-ceo-transition-20261201",
+          "title": "Plexcity Starts Its Beth Ellis CEO Transition",
+          "sourceUrl": "https://www.cuinsight.com/press-release/plexcity-names-beth-ellis-as-president-ceo-succeeding-retiring-leader-tony-kitt/",
+          "sourcePublishedAt": "2026-12-01",
+          "score": 70,
+          "status": "not-selected-capacity",
+          "reasons": []
+        },
+        {
+          "candidateId": "llcu-digital-experience-20261201",
+          "title": "Land of Lincoln Names a Vice President of Digital Experience",
+          "sourceUrl": "https://www.cuinsight.com/press-release/llcu-promotes-tim-french-to-the-role-of-vice-president-of-digital-experience/",
+          "sourcePublishedAt": "2026-11-30",
+          "score": 69.9,
+          "status": "not-selected-capacity",
+          "reasons": []
+        },
+        {
+          "candidateId": "dcuc-ncua-exam-cycles-20261201",
+          "title": "DCUC Asks NCUA to Lengthen Exam Cycles for Strong-Rated Credit Unions",
+          "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-ncua-to-extend-exam-cycles-for-highly-rated-credit-unions/",
+          "sourcePublishedAt": "2026-11-30",
+          "score": 69.6,
+          "status": "not-selected-capacity",
+          "reasons": []
+        },
+        {
+          "candidateId": "family-trust-scholarships-20261201",
+          "title": "Family Trust Expands Scholarship Program to More Students",
+          "sourceUrl": "https://www.cuinsight.com/press-release/family-trust-federal-credit-union-expands-scholarship-program-seeks-applicants/",
+          "sourcePublishedAt": "2026-11-30",
+          "score": 69.6,
+          "status": "not-selected-capacity",
+          "reasons": []
+        },
+        {
+          "candidateId": "msgcu-chesterfield-branch-20261201",
+          "title": "MSGCU Opens a Chesterfield Township Branch",
+          "sourceUrl": "https://www.cuinsight.com/press-release/msgcu-opens-chesterfield-township-branch-office-for-member-service/",
+          "sourcePublishedAt": "2026-11-30",
+          "score": 67.8,
+          "status": "not-selected-capacity",
+          "reasons": []
+        },
+        {
+          "candidateId": "texas-trust-dream-builder-20261201",
+          "title": "Texas Trust Presents a Downtown Arlington Dream Builder Award",
+          "sourceUrl": "https://www.cuinsight.com/press-release/texas-trust-credit-union-presents-dream-builder-award-at-downtown-arlingtons-20th-anniversary-annual-meeting/",
+          "sourcePublishedAt": "2026-11-30",
+          "score": 66.9,
+          "status": "not-selected-capacity",
+          "reasons": []
+        },
+        {
+          "candidateId": "llcu-compliance-chief-20261201",
+          "title": "Land of Lincoln Elevates Brittni Stout to Chief Compliance Officer",
+          "sourceUrl": "https://www.cuinsight.com/press-release/llcu-promotes-brittni-stout-to-senior-vice-president-and-chief-compliance-officer-cco/",
+          "sourcePublishedAt": "2026-11-30",
+          "score": 66.3,
+          "status": "not-selected-capacity",
+          "reasons": []
+        },
+        {
+          "candidateId": "boe-payment-continuity-recheck-20261201",
+          "title": "Bank of England Tests Minimum Payment Continuity During Shared Outages",
+          "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+          "sourcePublishedAt": "2026-11-26",
+          "score": 65.6,
+          "status": "rejected",
+          "reasons": [
+            "invalid-or-stale-source-date",
+            "duplicate-or-near-duplicate"
+          ]
+        },
+        {
+          "candidateId": "maine-state-board-treat-20261201",
+          "title": "Maine State Credit Union Adds Sharon Treat to Its Board",
+          "sourceUrl": "https://www.cuinsight.com/press-release/maine-state-credit-union-welcomes-sharon-treat-to-board-of-directors/",
+          "sourcePublishedAt": "2026-11-30",
+          "score": 62.4,
+          "status": "not-selected-capacity",
+          "reasons": []
+        },
+        {
+          "candidateId": "covantage-giving-tuesday-20261201",
+          "title": "CoVantage Starts Its Two-Week Giving Tuesday Campaign",
+          "sourceUrl": "https://www.cuinsight.com/press-release/covantage-cares-foundation-announces-annual-giving-tuesday-campaign/",
+          "sourcePublishedAt": "2026-11-18",
+          "score": 62.4,
+          "status": "rejected",
+          "reasons": [
+            "invalid-or-stale-source-date"
+          ]
+        },
+        {
+          "candidateId": "sunmark-directors-choice-merger-20261201",
+          "title": "Directors Choice Members Set a December Vote on Sunmark Merger",
+          "sourceUrl": "https://capitalregionchamber.com/news/sunmark-credit-union-announces-proposed-merger-with-directors-choice-credit-union/",
+          "sourcePublishedAt": "2026-11-13",
+          "score": 60.8,
+          "status": "rejected",
+          "reasons": [
+            "invalid-or-stale-source-date",
+            "score-below-minimum"
+          ]
+        }
+      ],
+      "browserReadiness": {
+        "observedAt": "2026-12-01T10:02:57.239Z",
+        "status": "local-blocked-ci-fallback-available",
+        "revision": "f14eab18217cb4fd0e527b9df1fae3ec1e4c72b5",
+        "reason": "Playwright Chromium headless shell revision 1234 is absent; cache was absent and unchanged. Exact-head PR design-check artifact and actual visual review are required."
+      },
+      "socialDecision": {
+        "status": "held-no-reservation",
+        "reason": "Website-only cycle; no fresh complete provider inventory or eligible live article, and all existing social holds remain unchanged."
+      },
+      "regularPublicationSlots": [
+        {
+          "slot": 1,
+          "status": "live-verified",
+          "accountableOwner": "daily-publisher",
+          "candidateTitle": "Curql Invests in RunBuggy for Collateral Transport",
+          "url": "https://creditunionainews.com/news/curql-runbuggy-collateral-transport.html",
+          "outcomeScope": "cycle",
+          "nextReviewAt": "2026-12-01T11:15:00.000Z",
+          "nextAction": "Release only exact accepted head 93b098bd16793134323eac5b2ee478a98511d134 after the canonical state readback; verify exact production deployment, article, hero, News listing and homepage.",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "curql-runbuggy-20261201",
+              "eventKey": "curql-runbuggy-investment-transport-partnership-20261130",
+              "sourceUrl": "https://www.cuinsight.com/press-release/curql-invests-in-runbuggy-to-bring-nationwide-vehicle-and-asset-transport-to-credit-unions/",
+              "sourcePublishedAt": "2026-11-30"
+            },
+            "preparation": {
+              "preparedAt": "2026-12-01T10:19:32.363Z",
+              "classification": "Standard",
+              "primaryFunctionalAudience": "Auto lending, collections and collateral-operations leaders",
+              "sourceReview": "Curql disclosed an investment in RunBuggy and named its transport platform a preferred option for Curql’s network of more than 160 credit unions. The announcement covers cars, boats, RVs and powersports vehicles; no credit-union adoption, contract terms, savings, security validation, service performance or AI outcomes were reported."
+            },
+            "pilotComparison": {
+              "caseId": "harness2-case-20261201-first-decision",
+              "completedAt": "2026-12-01T10:09:56Z",
+              "baselineCandidateId": "curql-runbuggy-20261201",
+              "chosenCandidateId": "curql-runbuggy-20261201",
+              "changedChoice": false,
+              "appliedImprovement": "Strengthened the evidence-to-control framing; all factual and release gates remain with the ordinary publisher.",
+              "engineStatus": "completed",
+              "publicationDelaySeconds": 0
+            },
+            "validationHistory": [
+              {
+                "prNumber": 483,
+                "head": "a1408806a67e5a47f3fe85f873201172431275c6",
+                "run": 46629143095,
+                "job": 142578724656,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-01T11:15:00.000Z",
+                "observedAt": "2026-12-01T10:42:58.163Z",
+                "status": "superseded",
+                "reason": "Exact head failed the design-shell sync gate before rendering.",
+                "terminalValidation": {
+                  "head": "a1408806a67e5a47f3fe85f873201172431275c6",
+                  "run": 46629143095,
+                  "job": 142578724656,
+                  "runAttempt": 1,
+                  "conclusion": "failure",
+                  "runConclusion": "failure",
+                  "jobConclusion": "failure",
+                  "observedAt": "2026-12-01T10:42:58.163Z"
+                }
+              }
+            ],
+            "pending": {
+              "prNumber": 483,
+              "head": "93b098bd16793134323eac5b2ee478a98511d134",
+              "run": 46629538693,
+              "job": 142580107208,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-01T11:20:00.000Z"
+            },
+            "terminalValidation": {
+              "head": "93b098bd16793134323eac5b2ee478a98511d134",
+              "run": 46629538693,
+              "job": 142580107208,
+              "runAttempt": 1,
+              "conclusion": "success",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "observedAt": "2026-12-01T11:03:14.000Z"
+            },
+            "terminalAcceptance": {
+              "head": "93b098bd16793134323eac5b2ee478a98511d134",
+              "run": 46629538693,
+              "job": 142580107208,
+              "runAttempt": 1,
+              "visualReviewedAt": "2026-12-01T11:06:41.589Z",
+              "artifactId": 15479676438,
+              "artifactSha256": "5e171dc0e480915c700b046f407429dafd7d9352f1556346cee8bff46bb76a36",
+              "desktopWidth": 1440,
+              "mobileWidth": 390
+            }
+          },
+          "productionCommit": "3dd8a88f1d114505d21d45bfbc5b1734e466ea31",
+          "verifiedAt": "2026-12-01T11:25:53Z"
+        },
+        {
+          "slot": 2,
+          "status": "live-verified",
+          "accountableOwner": "daily-publisher",
+          "candidateTitle": "Michigan Credit Union League Announces Leadership Partnership With Zealyst",
+          "url": "https://creditunionainews.com/news/michigan-credit-union-league-zealyst-leadership-program.html",
+          "outcomeScope": "cycle",
+          "nextReviewAt": "2026-12-01T12:30:00.000Z",
+          "nextAction": "Release only exact accepted head 5108424ac65e0d7b06803fbcf8b1edc6a310424a after the canonical state readback; verify exact production deployment, article, hero, News listing and homepage.",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "zealyst-mcul-leadership-20261201",
+              "eventKey": "zealyst-mcul-navari-leadership-partnership-20261130",
+              "sourceUrl": "https://www.cuinsight.com/press-release/zealyst-and-the-michigan-credit-union-league-navari-announce-partnership-to-elevate-credit-union-leadership/",
+              "sourcePublishedAt": "2026-11-30"
+            },
+            "preparation": {
+              "preparedAt": "2026-12-01T11:50:41Z",
+              "classification": "Standard",
+              "primaryFunctionalAudience": "Credit-union HR, board and succession-planning leaders",
+              "sourceReview": "Michigan Credit Union League and Navari published Zealyst's November 30 announcement. The partnership began in October and runs through 2027, covering executive coaching, succession planning, executive search, leadership education and team-culture work. The sources did not report schedules, participation terms or outcomes. No current CUAI article covers this partnership."
+            },
+            "pending": {
+              "prNumber": 489,
+              "head": "5108424ac65e0d7b06803fbcf8b1edc6a310424a",
+              "run": 46642824176,
+              "job": 142626147409,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-01T12:40:00.000Z"
+            },
+            "terminalValidation": {
+              "head": "5108424ac65e0d7b06803fbcf8b1edc6a310424a",
+              "run": 46642824176,
+              "job": 142626147409,
+              "runAttempt": 1,
+              "conclusion": "success",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "observedAt": "2026-12-01T12:19:57Z"
+            },
+            "terminalAcceptance": {
+              "head": "5108424ac65e0d7b06803fbcf8b1edc6a310424a",
+              "run": 46642824176,
+              "job": 142626147409,
+              "runAttempt": 1,
+              "visualReviewedAt": "2026-12-01T12:27:17Z",
+              "artifactId": 15487926445,
+              "artifactSha256": "a5f9064c3067b80c1f6d638a718429985b0dbcf16273d9ce8cb3715c74501c74",
+              "desktopWidth": 1440,
+              "mobileWidth": 390
+            }
+          },
+          "productionCommit": "3388d272c672672f7d1f04d6ba48e0b11953bbc7",
+          "verifiedAt": "2026-12-01T12:46:12Z"
+        },
+        {
+          "slot": 3,
+          "status": "live-verified",
+          "accountableOwner": "daily-publisher",
+          "candidateTitle": "Survey Finds 65% of Financial-Institution Users Do Not Feel Known",
+          "url": "https://creditunionainews.com/news/white-clay-harris-relationship-survey.html",
+          "outcomeScope": "cycle",
+          "nextReviewAt": "2026-12-01T15:33:19.054Z",
+          "nextAction": "Proceed with the next qualified candidate under the same December 1 edition after reconciling current main; preserve this live slot 3 receipt.",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "white-clay-harris-survey-20261201",
+              "eventKey": "white-clay-harris-financial-institution-relationship-survey-20261130",
+              "sourceUrl": "https://www.cuinsight.com/press-release/white-clay-survey-finds-banks-may-care-about-their-customers-but-many-still-dont-truly-know-them/",
+              "sourcePublishedAt": "2026-11-30"
+            },
+            "preparation": {
+              "preparedAt": "2026-12-01T13:36:00Z",
+              "classification": "Standard",
+              "primaryFunctionalAudience": "Member-service, marketing and data leaders",
+              "sourceReview": "White Clay published a November 30 summary of a Harris Poll conducted October 6-8 among 2,020 U.S. adults, including 1,894 financial-institution users. The vendor-sponsored survey reports attitudes, not observed switching or product outcomes, and is not credit-union-only. It is distinct from CUAI's November application-abandonment survey and is framed as a local relationship-measurement prompt rather than a product claim."
+            },
+            "pending": {
+              "prNumber": 494,
+              "head": "bad9e02f3015075bfeee84b76636245bc8db1776",
+              "run": 46664858787,
+              "job": 142712454117,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-01T15:00:00.000Z"
+            },
+            "terminalValidation": {
+              "head": "bad9e02f3015075bfeee84b76636245bc8db1776",
+              "run": 46664858787,
+              "job": 142712454117,
+              "runAttempt": 1,
+              "conclusion": "success",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "observedAt": "2026-12-01T14:39:09Z"
+            },
+            "terminalAcceptance": {
+              "head": "bad9e02f3015075bfeee84b76636245bc8db1776",
+              "run": 46664858787,
+              "job": 142712454117,
+              "runAttempt": 1,
+              "visualReviewedAt": "2026-12-01T14:45:45Z",
+              "artifactId": 15501495211,
+              "artifactSha256": "917b5523fcbc67dbe3583fc0a1e4b9377ecd4d33718461e0e6de140e4008889a",
+              "desktopWidth": 1440,
+              "mobileWidth": 390,
+              "independentReview": "Codex review receipt 7314660583 found no major issues on exact replacement head."
+            }
+          },
+          "productionCommit": "9ce9e3f64139c4f788e54c036e7214f0412ed63d",
+          "verifiedAt": "2026-12-01T15:33:19.054Z"
+        },
+        {
+          "slot": 4,
+          "status": "live-verified",
+          "accountableOwner": "daily-publisher",
+          "candidateTitle": "DCUC Seeks a Credit Union Voice at House Future-of-Finance Hearing",
+          "url": "https://creditunionainews.com/news/dcuc-house-future-finance-hearing.html",
+          "outcomeScope": "cycle",
+          "nextReviewAt": "2026-12-01T17:46:28.046Z",
+          "nextAction": "Proceed with the next qualified candidate under the same December 1 edition after reconciling current main; preserve this live slot 4 receipt.",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "dcuc-future-finance-hearing-20261201",
+              "eventKey": "dcuc-house-future-finance-hearing-credit-union-seat-20261130",
+              "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-calls-for-a-defense-credit-unions-to-be-part-of-the-future-of-financial-services/",
+              "sourcePublishedAt": "2026-11-30"
+            },
+            "preparation": {
+              "preparedAt": "2026-12-01T15:55:09.814Z",
+              "classification": "Standard",
+              "primaryFunctionalAudience": "Credit-union policy, payments and technology leaders",
+              "sourceReview": "DCUC's November 30 statement asks the House Financial Services Committee to include a defense-credit-union executive in its December 2 future-of-finance hearing. The official House repository confirms the 10 a.m. hearing and five listed witnesses, none representing a credit union. The request raises technology-provider connection and switching costs, FedNow participation, charter treatment, stablecoin access and veteran-business lending. It is advocacy, not an adopted committee position, new rule or reported operating result. Current coverage contains related FedNow analysis and older DCUC advocacy but no article on this hearing or witness gap."
+            },
+            "pending": {
+              "prNumber": 503,
+              "head": "e839b39acb0509fe64daeea028c787f28a65bdaf",
+              "run": 46697072855,
+              "job": 142821261997,
+              "runAttempt": 2,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-01T17:27:52.651Z"
+            },
+            "validationHistory": [
+              {
+                "prNumber": 503,
+                "head": "85f6e7f9fccb39c5a3642b235c73791f81e6d05c",
+                "run": 46693060115,
+                "job": 142805444188,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-01T17:12:52.282Z",
+                "status": "superseded",
+                "observedAt": "2026-12-01T16:56:06.650Z",
+                "reason": "main-source-changed-rebuild-and-review-candidate",
+                "terminalValidation": {
+                  "head": "85f6e7f9fccb39c5a3642b235c73791f81e6d05c",
+                  "run": 46693060115,
+                  "job": 142805444188,
+                  "runAttempt": 1,
+                  "conclusion": "success",
+                  "runConclusion": "success",
+                  "jobConclusion": "success",
+                  "observedAt": "2026-12-01T16:52:41.706Z"
+                },
+                "terminalAcceptance": {
+                  "head": "85f6e7f9fccb39c5a3642b235c73791f81e6d05c",
+                  "run": 46693060115,
+                  "job": 142805444188,
+                  "runAttempt": 1,
+                  "visualReviewedAt": "2026-12-01T16:52:41.706Z",
+                  "artifactId": 15514190959,
+                  "artifactSha256": "f8daefea0c151bc8ff65d33233ca0a0a118bc5390d52337d2ad64e3b05ea40c3",
+                  "desktopWidth": 1440,
+                  "mobileWidth": 390,
+                  "independentReview": "Codex review completed with no findings on exact head 85f6e7f9fccb39c5a3642b235c73791f81e6d05c"
+                }
+              },
+              {
+                "prNumber": 503,
+                "head": "e839b39acb0509fe64daeea028c787f28a65bdaf",
+                "run": 46697072855,
+                "job": 142819913282,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-01T17:26:06.650Z",
+                "status": "superseded",
+                "observedAt": "2026-12-01T16:57:52.651Z",
+                "reason": "canonical-checkpoint-did-not-exist-at-job-start",
+                "terminalValidation": {
+                  "head": "e839b39acb0509fe64daeea028c787f28a65bdaf",
+                  "run": 46697072855,
+                  "job": 142819913282,
+                  "runAttempt": 1,
+                  "conclusion": "failure",
+                  "runConclusion": "failure",
+                  "jobConclusion": "failure",
+                  "observedAt": "2026-12-01T16:56:33.580Z"
+                }
+              }
+            ],
+            "terminalValidation": {
+              "head": "e839b39acb0509fe64daeea028c787f28a65bdaf",
+              "run": 46697072855,
+              "job": 142821261997,
+              "runAttempt": 2,
+              "conclusion": "success",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "observedAt": "2026-12-01T17:16:28.046Z"
+            },
+            "terminalAcceptance": {
+              "head": "e839b39acb0509fe64daeea028c787f28a65bdaf",
+              "run": 46697072855,
+              "job": 142821261997,
+              "runAttempt": 2,
+              "visualReviewedAt": "2026-12-01T17:16:28.046Z",
+              "artifactId": 15516825907,
+              "artifactSha256": "839b67a612677e463c440ed6fafe51fe08eef353f60703f0319478218ccafa40",
+              "desktopWidth": 1440,
+              "mobileWidth": 390,
+              "independentReview": "Codex review completed with no findings on exact head e839b39acb0509fe64daeea028c787f28a65bdaf",
+              "observations": "Exact artifact revision and digest verified; 50 rendered checks passed with zero failures. Full article, hero, body, calls to action, related coverage and footer visually accepted at 390 and 1440 pixels with no clipping, overlap, broken artwork or unreadable content."
+            }
+          },
+          "productionCommit": "8941ca0ba54f74e2750dcf0913cbc0e80e73fa3a",
+          "verifiedAt": "2026-12-01T17:21:26.323Z"
+        },
+        {
+          "slot": 5,
+          "status": "live-verified",
+          "accountableOwner": "daily-publisher",
+          "candidateTitle": "Rio Grande Credit Union Adds Money Lessons for Children and Teens",
+          "url": "https://creditunionainews.com/news/rio-grande-my-first-nest-egg-family-money-lessons.html",
+          "outcomeScope": "cycle",
+          "nextReviewAt": "2026-12-01T18:25:16.270Z",
+          "nextAction": "Limited to exact accepted review head; reconcile fresh canonical readback, merge and verify the public route, image and listings.",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "rio-grande-first-nest-egg-20261201",
+              "eventKey": "rio-grande-my-first-nest-egg-partnership-20261130",
+              "sourceUrl": "https://www.cuinsight.com/press-release/rio-grande-credit-union-expands-family-financial-education-with-my-first-nest-egg-partnership/",
+              "sourcePublishedAt": "2026-11-30"
+            },
+            "preparation": {
+              "preparedAt": "2026-12-01T17:43:55.397Z",
+              "classification": "Standard",
+              "primaryFunctionalAudience": "Credit-union financial education, member service and school outreach teams",
+              "sourceReview": "The November 30 joint announcement reports activities for children, a teen series and classroom-ready material through My First Nest Egg. It establishes the partnership and curriculum scope, not program adoption, cost or measured changes in family financial behavior. Distinct from previous Veridian Greenlight embedded-app coverage; own lesson delivery is the operating question."
+            },
+            "pending": {
+              "prNumber": 508,
+              "head": "f7e21704b4337ebdbc013c06093bbbb53742d3db",
+              "run": 46707526323,
+              "job": 142857677931,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-01T18:01:28.462Z"
+            },
+            "terminalValidation": {
+              "head": "f7e21704b4337ebdbc013c06093bbbb53742d3db",
+              "run": 46707526323,
+              "job": 142857677931,
+              "runAttempt": 1,
+              "conclusion": "success",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "observedAt": "2026-12-01T18:09:23.832Z"
+            },
+            "terminalAcceptance": {
+              "head": "f7e21704b4337ebdbc013c06093bbbb53742d3db",
+              "run": 46707526323,
+              "job": 142857677931,
+              "runAttempt": 1,
+              "artifactId": 15522657132,
+              "artifactSha256": "3bd52151eb150089c1eb77a44e7ef71feefa311e7db49ac04427345e0dfce0b1",
+              "desktopWidth": 1440,
+              "mobileWidth": 390,
+              "visualReviewedAt": "2026-12-01T18:10:16.270Z",
+              "observations": "Used the verified exact-attempt ZIP; 50 rendered checks, no failures. Inspected full 390px and 1440px captures: headline, story text, bespoke hero, source links, related cards, footer and CTA are readable without overlap or broken artwork."
+            }
+          },
+          "productionCommit": "8ed652ae82f3880b164a97b8df269c181936984a",
+          "verifiedAt": "2026-12-01T21:41:30.909Z"
+        },
+        {
+          "slot": 6,
+          "status": "live-verified",
+          "accountableOwner": "daily-publisher",
+          "candidateTitle": "Veridian Directs $50,000 to Ten Food Banks and Pantries",
+          "url": "https://creditunionainews.com/news/veridian-giving-tuesday-ten-food-assistance-organizations.html",
+          "outcomeScope": "cycle",
+          "nextReviewAt": "2026-12-01T22:16:35.389Z",
+          "nextAction": "Merge only this exact accepted PR after fresh state and preview checks, then verify exact production and public routes.",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "veridian-food-banks-20261201",
+              "eventKey": "veridian-giving-tuesday-food-bank-donations-20261130",
+              "sourceUrl": "https://www.cuinsight.com/press-release/veridian-credit-union-marks-giving-tuesday-with-50k-to-area-food-banks-and-pantries/",
+              "sourcePublishedAt": "2026-11-30"
+            },
+            "preparation": {
+              "preparedAt": "2026-12-01T17:50:13.481Z",
+              "classification": "Standard",
+              "primaryFunctionalAudience": "Credit-union community investment and foundation teams",
+              "sourceReview": "November 30 issuer announcement names ten recipients across three areas and a $50,000 aggregate gift. Recipients estimate 119,000 meals. Results, distribution by recipient, and equal shares were not reported. Different beneficiaries, event and mechanism from the recent Arizona debit-linked grant and Indiana household relief."
+            },
+            "pending": {
+              "prNumber": 509,
+              "head": "1358dd52f60fef1a2064a7b9ee7b400a109bee04",
+              "run": 46753069523,
+              "job": 143022915079,
+              "runAttempt": 2,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-01T21:58:59.477Z"
+            },
+            "validationHistory": [
+              {
+                "prNumber": 509,
+                "head": "d1bbd1ff89d980812a54eb3cb2da85f77c2e0d10",
+                "run": 46709418228,
+                "job": 142864491451,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-01T18:14:04.000Z",
+                "status": "superseded",
+                "observedAt": "2026-12-01T21:49:55.888Z",
+                "reason": "Shared listings changed on exact Rio Grande production merge",
+                "terminalValidation": {
+                  "prNumber": 509,
+                  "head": "d1bbd1ff89d980812a54eb3cb2da85f77c2e0d10",
+                  "run": 46709418228,
+                  "job": 142864491451,
+                  "runAttempt": 1,
+                  "conclusion": "success",
+                  "runConclusion": "success",
+                  "jobConclusion": "success",
+                  "observedAt": "2026-12-01T21:49:55.888Z"
+                }
+              },
+              {
+                "prNumber": 509,
+                "head": "1358dd52f60fef1a2064a7b9ee7b400a109bee04",
+                "run": 46753069523,
+                "job": 143021137876,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-01T21:57:55.888Z",
+                "status": "superseded",
+                "observedAt": "2026-12-01T21:51:59.477Z",
+                "reason": "Attempt 1 used pre-refresh canonical checkpoint; exact same-head design job re-run on repaired checkpoint",
+                "terminalValidation": {
+                  "head": "1358dd52f60fef1a2064a7b9ee7b400a109bee04",
+                  "run": 46753069523,
+                  "job": 143021137876,
+                  "runAttempt": 1,
+                  "conclusion": "failure",
+                  "runConclusion": "failure",
+                  "jobConclusion": "failure",
+                  "observedAt": "2026-12-01T21:50:35.763Z"
+                }
+              }
+            ],
+            "terminalValidation": {
+              "head": "1358dd52f60fef1a2064a7b9ee7b400a109bee04",
+              "run": 46753069523,
+              "job": 143022915079,
+              "runAttempt": 2,
+              "conclusion": "success",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "observedAt": "2026-12-01T22:10:19.426Z"
+            },
+            "terminalAcceptance": {
+              "head": "1358dd52f60fef1a2064a7b9ee7b400a109bee04",
+              "run": 46753069523,
+              "job": 143022915079,
+              "runAttempt": 2,
+              "artifactId": 15545369389,
+              "artifactSha256": "674b220f7d55d14be214373d8cc2fe0a699fcbaffb8eda9ae271fa1b79cd568e",
+              "desktopWidth": 1440,
+              "mobileWidth": 390,
+              "visualReviewedAt": "2026-12-01T22:11:35.389Z",
+              "observations": "Verified exact successful attempt ZIP and all 50 rendered checks. Visually inspected full mobile and desktop story and the News/home top card regions: readable headline, dollar and estimated-meal language, source and related links, distinct hero, CTA and footer; Rio Grande remains in the listing. No visible reader-layout issue. Automated accessibility, card artwork/recovery and existing journeys passed."
+            }
+          },
+          "productionCommit": "326a8abdd9b39e3c756f754d124c49be0cee7806",
+          "verifiedAt": "2026-12-01T22:12:44.041Z"
+        },
+        {
+          "slot": 7,
+          "status": "live-verified",
+          "accountableOwner": "daily-publisher",
+          "candidateTitle": "DCUC Asks FTC to Put More Responsibility on Platforms for Imposter Ads",
+          "url": "https://creditunionainews.com/news/dcuc-ftc-comments-credit-union-impersonation-ad-buyers.html",
+          "outcomeScope": "cycle",
+          "nextReviewAt": "2026-12-01T23:44:30.572Z",
+          "nextAction": "Release only exact accepted head after fresh checks; verify production, article, image, News and homepage.",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "dcuc-ftc-impersonation-ads-20261201",
+              "eventKey": "dcuc-ftc-platform-impersonation-ad-comment-20261130",
+              "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-ftc-to-hold-platforms-accountable-for-ads-impersonating-credit-unions/",
+              "sourcePublishedAt": "2026-11-30"
+            },
+            "preparation": {
+              "preparedAt": "2026-12-01T17:50:38.308Z",
+              "classification": "Standard",
+              "primaryFunctionalAudience": "Credit-union fraud operations and member communications teams",
+              "sourceReview": "Compared DCUC's November 30 account of its own comments with the FTC public docket. The agency sought input on paid ad impersonation and never established a new duty in this proceeding. New filing distinct from the House hearing, general federal scam education and prior transfer-response coverage; hold the competing synthesis as the same underlying development."
+            },
+            "pending": {
+              "prNumber": 511,
+              "head": "0fa9bc1a490a5d9834df4bb68d49e2255537d274",
+              "run": 46768741382,
+              "job": 143076344376,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-01T23:28:10.912Z"
+            },
+            "validationHistory": [
+              {
+                "prNumber": 511,
+                "head": "67474ad0829bccae652a2a888e3f234de1a8a3ed",
+                "run": 46754890006,
+                "job": 143027660873,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-01T22:06:32.177Z",
+                "status": "superseded",
+                "observedAt": "2026-12-01T22:21:35.615Z",
+                "reason": "Shared listings moved on the verified Veridian release; preserve superseded exact review.",
+                "terminalValidation": {
+                  "head": "67474ad0829bccae652a2a888e3f234de1a8a3ed",
+                  "run": 46754890006,
+                  "job": 143027660873,
+                  "runAttempt": 1,
+                  "conclusion": "success",
+                  "runConclusion": "success",
+                  "jobConclusion": "success",
+                  "observedAt": "2026-12-01T22:21:35.615Z"
+                }
+              },
+              {
+                "prNumber": 511,
+                "head": "2735c91fe1f3610a0fd709933ba09196f1f783d8",
+                "run": 46757491273,
+                "job": 143041692372,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-01T22:29:35.615Z",
+                "status": "superseded",
+                "observedAt": "2026-12-01T23:20:10.912Z",
+                "reason": "Final shared listings changed on verified Veterans, Joplin and CDFI releases; prior successful CI is not release evidence for this head.",
+                "terminalValidation": {
+                  "head": "2735c91fe1f3610a0fd709933ba09196f1f783d8",
+                  "run": 46757491273,
+                  "job": 143041692372,
+                  "runAttempt": 1,
+                  "conclusion": "success",
+                  "runConclusion": "success",
+                  "jobConclusion": "success",
+                  "observedAt": "2026-12-01T23:19:32.426Z"
+                }
+              }
+            ],
+            "terminalValidation": {
+              "head": "0fa9bc1a490a5d9834df4bb68d49e2255537d274",
+              "run": 46768741382,
+              "job": 143076344376,
+              "runAttempt": 1,
+              "conclusion": "success",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "observedAt": "2026-12-01T23:38:51.159Z"
+            },
+            "terminalAcceptance": {
+              "head": "0fa9bc1a490a5d9834df4bb68d49e2255537d274",
+              "run": 46768741382,
+              "job": 143076344376,
+              "runAttempt": 1,
+              "artifactId": 15550979054,
+              "artifactSha256": "e008dd3eeeaa9301815046cf9df3cf0128698bd2d57e63f377986a132e8b650d",
+              "desktopWidth": 1440,
+              "mobileWidth": 390,
+              "visualReviewedAt": "2026-12-01T23:39:30.572Z",
+              "observations": "Verified exact final ZIP and all 50 rendered checks. Inspected the full 390/1440 article and both widths of News/home cards: intact bespoke illustration, clear distinction between an advocacy filing and a rule, working-source-link presentation, clean heading/body/CTA and retained previous cards. Automated accessibility, artwork recovery and journeys passed."
+            }
+          },
+          "productionCommit": "7c3b2e771b07cc76fc8c4673225fdbc7bc4621a0",
+          "verifiedAt": "2026-12-01T23:40:40.936Z"
+        },
+        {
+          "slot": 8,
+          "status": "live-verified",
+          "accountableOwner": "daily-publisher",
+          "candidateTitle": "DCUC Seeks a Vote on the Veterans Member Business Loan Act",
+          "url": "https://creditunionainews.com/news/dcuc-veterans-member-business-lending-vote.html",
+          "outcomeScope": "cycle",
+          "nextReviewAt": "2026-12-01T22:39:53.634Z",
+          "nextAction": "Release only the exact accepted head after fresh checks; verify exact production and public article, image, News and homepage.",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "dcuc-veterans-mbl-act-20261201",
+              "eventKey": "dcuc-veterans-member-business-loan-act-letter-20261130",
+              "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-congress-to-pass-veterans-member-business-loan-act-before-years-end/",
+              "sourcePublishedAt": "2026-11-30"
+            },
+            "preparation": {
+              "preparedAt": "2026-12-01T17:53:36.802Z",
+              "classification": "Standard",
+              "primaryFunctionalAudience": "Credit-union commercial lending and government affairs leaders",
+              "sourceReview": "DCUC’s dated November 30 letter seeks a vote in a separate House small-business context. GovInfo's official H.R. 507 and S. 110 status feeds list referral as latest. The proposed exclusions would affect aggregate cap treatment, not present underwriting. Distinct from slot 4's representation and witness-list event."
+            },
+            "backupSubstitution": {
+              "heldCandidateId": "banno-tap2local-search-20261201",
+              "trigger": "Prepared review observed a November 30 Banno announcement for a December 1 launch, but the frozen source is the changelog index recorded December 1. Direct dated release did not open in the public reader; do not relabel frozen inventory.",
+              "dedupedFrozenInventory": true
+            },
+            "pending": {
+              "prNumber": 512,
+              "head": "7418f21ac649548f93d839efa0553256c8d4047e",
+              "run": 46757785772,
+              "job": 143037977223,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-01T22:22:42.634Z"
+            },
+            "terminalValidation": {
+              "head": "7418f21ac649548f93d839efa0553256c8d4047e",
+              "run": 46757785772,
+              "job": 143037977223,
+              "runAttempt": 1,
+              "conclusion": "success",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "observedAt": "2026-12-01T22:34:11.402Z"
+            },
+            "terminalAcceptance": {
+              "head": "7418f21ac649548f93d839efa0553256c8d4047e",
+              "run": 46757785772,
+              "job": 143037977223,
+              "runAttempt": 1,
+              "artifactId": 15547371936,
+              "artifactSha256": "b6baf903d633c7c3d0e207a71ae0507e39ca730b92def050994b0cdfd7918532",
+              "desktopWidth": 1440,
+              "mobileWidth": 390,
+              "visualReviewedAt": "2026-12-01T22:34:53.634Z",
+              "observations": "Verified exact successful attempt ZIP, 50 rendered checks, and inspected the full 390/1440 article with separate homepage and News card checks at both widths. The lead illustration, committee-status and source links, proposal language, text and CTA read cleanly, with no overlap or broken artwork; Veridian and Rio Grande remain listed. Automated accessibility, interaction and card-art recovery checks passed."
+            }
+          },
+          "productionCommit": "601787f83fd7ddfd44871b8d4b7ee1d3d0be7214",
+          "verifiedAt": "2026-12-01T22:36:00.491Z"
+        },
+        {
+          "slot": 9,
+          "status": "live-verified",
+          "accountableOwner": "daily-publisher",
+          "candidateTitle": "Joplin Metro Gives Its Marketing Team Control of Website Updates",
+          "url": "https://creditunionainews.com/news/joplin-metro-credit-union-mobile-rate-updates.html",
+          "outcomeScope": "cycle",
+          "nextReviewAt": "2026-12-01T23:00:55.462Z",
+          "nextAction": "Release only the exact accepted head after fresh checks; verify exact production and public article, image, News and homepage.",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "joplin-mobile-website-20261201",
+              "eventKey": "joplin-metro-mobile-website-launch-20261130",
+              "sourceUrl": "https://www.cuinsight.com/press-release/joplin-metro-credit-union-launches-new-website-built-for-members-on-the-go/",
+              "sourcePublishedAt": "2026-11-30"
+            },
+            "preparation": {
+              "preparedAt": "2026-12-01T17:54:02.057Z",
+              "classification": "Standard",
+              "primaryFunctionalAudience": "Credit-union digital banking and marketing operations teams",
+              "sourceReview": "Direct November 30 joint announcement documents staff publishing control and a mobile rate path. The live member website exposes Rates and Apply routes. No measured time, conversion or usage improvement shown. Distinct from the older Corda calculator-rate extraction story."
+            },
+            "backupSubstitution": {
+              "heldCandidateId": "fcfcu-people-culture-20261201",
+              "trigger": "Verified November 30 personnel announcement; it lists routine responsibilities and supplies no new operating practice, program or outcome that clears mission fit.",
+              "dedupedFrozenInventory": true
+            },
+            "pending": {
+              "prNumber": 513,
+              "head": "bdd32b20d7d040973bbaaef77616e12ec201ae91",
+              "run": 46761670601,
+              "job": 143051594000,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-01T22:44:30.502Z"
+            },
+            "terminalValidation": {
+              "head": "bdd32b20d7d040973bbaaef77616e12ec201ae91",
+              "run": 46761670601,
+              "job": 143051594000,
+              "runAttempt": 1,
+              "conclusion": "success",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "observedAt": "2026-12-01T22:55:15.509Z"
+            },
+            "terminalAcceptance": {
+              "head": "bdd32b20d7d040973bbaaef77616e12ec201ae91",
+              "run": 46761670601,
+              "job": 143051594000,
+              "runAttempt": 1,
+              "artifactId": 15549460884,
+              "artifactSha256": "c21a052dc8ebbf63f2124d36ed1d14a753c62fc5e42afdbbaa21a49e4b7d5fec",
+              "desktopWidth": 1440,
+              "mobileWidth": 390,
+              "visualReviewedAt": "2026-12-01T22:55:55.462Z",
+              "observations": "Verified exact successful hosted ZIP and all 50 rendered checks. Inspected the 390 and 1440 article, then both listing and homepage card regions: readable headings and source links, intact stone-phone artwork and navigation, no layout overlap, and previous cards remain present. Automated accessibility, artwork recovery and existing interactions passed."
+            }
+          },
+          "productionCommit": "8db8693224fe7f9f40e0fecfe131cda2fa4d4bb5",
+          "verifiedAt": "2026-12-01T22:56:56.334Z"
+        },
+        {
+          "slot": 10,
+          "status": "live-verified",
+          "accountableOwner": "daily-publisher",
+          "candidateTitle": "DCUC Asks Treasury for More Time on CDFI Recertification",
+          "url": "https://creditunionainews.com/news/dcuc-cdfi-certification-transition-time.html",
+          "outcomeScope": "cycle",
+          "nextReviewAt": "2026-12-01T23:22:48.381Z",
+          "nextAction": "Release only exact accepted head after fresh checks; verify production, article, image, News and homepage.",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "dcuc-cdfi-certification-20261201",
+              "eventKey": "dcuc-treasury-cdfi-transition-comment-20261130",
+              "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-treasury-to-preserve-credit-unions-cdfi-certification-during-review/",
+              "sourcePublishedAt": "2026-11-30"
+            },
+            "preparation": {
+              "preparedAt": "2026-12-01T17:59:45.268Z",
+              "classification": "Standard",
+              "primaryFunctionalAudience": "Credit-union CDFI, compliance and community lending teams",
+              "sourceReview": "November 30 DCUC comments seek at least two years and continued certification during review. Verified one-year proposed transition in Federal Register FR Doc. 2026-20047 docket CDFI-2026-0200. Distinct from previous underlying accountability proposal and CDFI-2026-0199 transaction-level reporting; the operative new evidence is the transition and certification continuity request. Released preparation reader run 46708562732 found no other unassigned qualified packet; the competing FTC synthesis is same-event. No pilot last-slot comparison between alternatives was possible."
+            },
+            "backupSubstitution": {
+              "heldCandidateId": "summit-cash-boomerang-20261201",
+              "trigger": "Frozen source is secondary and the issuer/date needed to establish the proposed story did not resolve in the authorized read.",
+              "dedupedFrozenInventory": true
+            },
+            "pending": {
+              "prNumber": 514,
+              "head": "a8a16aae9c145a85b7c586d49e93847187f3824d",
+              "run": 46765187315,
+              "job": 143063903127,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-01T23:05:23.331Z"
+            },
+            "terminalValidation": {
+              "head": "a8a16aae9c145a85b7c586d49e93847187f3824d",
+              "run": 46765187315,
+              "job": 143063903127,
+              "runAttempt": 1,
+              "conclusion": "success",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "observedAt": "2026-12-01T23:17:04.792Z"
+            },
+            "terminalAcceptance": {
+              "head": "a8a16aae9c145a85b7c586d49e93847187f3824d",
+              "run": 46765187315,
+              "job": 143063903127,
+              "runAttempt": 1,
+              "artifactId": 15550367840,
+              "artifactSha256": "e136823e65ee0b39c865bdf3e91285b6f9256919a01fc89dd66e14e617493ff7",
+              "desktopWidth": 1440,
+              "mobileWidth": 390,
+              "visualReviewedAt": "2026-12-01T23:17:48.381Z",
+              "observations": "Exact ZIP digest and 50 rendered checks passed. Inspected full 390/1440 article and both widths of homepage and News cards; headline, source links, proposal-versus-adopted distinction, related stories and original map art are readable without layout defects; previous Joplin and veterans cards remain visible. Automated accessibility, artwork recovery and interaction checks passed."
+            }
+          },
+          "productionCommit": "90227714a5874bf95409e32b266bd22fde2afc23",
+          "verifiedAt": "2026-12-01T23:18:59.289Z"
+        }
+      ],
+      "updatedAt": "2026-12-02T00:29:56.829Z",
+      "alertCycle": {
+        "owner": "cuai-operating-system",
+        "status": "publication-receipt-bound-awaiting-public-readback",
+        "sourceReviewAt": "2026-12-02T00:11:00.000Z",
+        "dedupeKey": "cuai-os:2026-12-01:alert-recovery",
+        "completedNewsHandoff": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7329678062",
+        "savedCandidateReceipt": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7324850825",
+        "recoveryTrial": "Saved candidates reused after ordinary deployment capacity and the News release lane cleared; source facts, remaining action time and archive duplicates were rechecked. Discovery was not repeated.",
+        "candidatesRechecked": 2,
+        "alertsSelected": 2,
+        "alertsPublished": 0,
+        "dailyMinimum": 3,
+        "remainingGap": 1,
+        "note": "The original READY production receipt is now bound to both Alerts without changing count, source dates or News state. Reader-visible anchors, published date, archive search and homepage/ticker behavior remain post-receipt verification gates; December 1 remains one short of the dated minimum.",
+        "publishedAt": "2026-12-02T00:26:25.399Z",
+        "productionCommit": "8a57d7697267ea42bd80f02778787ae48108c894",
+        "productionDeployment": "dpl_3xKrYnkgprmSRiz5FL2so3tZ1tgr",
+        "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7330575976",
+        "validation": {
+          "pullRequest": "https://github.com/thomaschurchadams-eng/work-feel/pull/515",
+          "exactHeadRun": 46776633864,
+          "exactHeadJob": 143103712939,
+          "result": "success"
+        }
+      }
     }
   ]
 }
