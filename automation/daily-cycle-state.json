@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 1,
+    "outcomeSlot": 2,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -624,8 +624,8 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Finance and Insurance Openings Rose in October, BLS Estimates",
         "url": "https://creditunionainews.com/news/bls-october-2026-finance-insurance-openings.html",
-        "nextReviewAt": "2026-12-02T10:35:33.278Z",
-        "nextAction": "Read exact hosted result and inspect the recorded artifact at both viewports before any release.",
+        "nextReviewAt": "2026-12-02T10:56:14.082Z",
+        "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -642,13 +642,27 @@
           },
           "pending": {
             "prNumber": 518,
-            "head": "8fd489c2215ad627e37811918c478baa21f20be3",
-            "run": 46859922897,
-            "job": 143386189716,
+            "head": "72d2663419d542aee25ae3bd2def70dd3ea059db",
+            "run": 46863102485,
+            "job": 143397842634,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-02T10:35:33.278Z"
-          }
+            "nextReviewAt": "2026-12-02T10:56:14.082Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 518,
+              "head": "8fd489c2215ad627e37811918c478baa21f20be3",
+              "run": 46859922897,
+              "job": 143386189716,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-02T10:35:33.278Z",
+              "status": "superseded",
+              "observedAt": "2026-12-02T10:40:14.082Z",
+              "reason": "Fresh main contains a prior verified source release; same article rebuilt and reviewed against new exact listings."
+            }
+          ]
         }
       },
       {
@@ -709,7 +723,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T10:32:20.267Z"
+    "updatedAt": "2026-12-02T10:40:14.082Z"
   },
   "history": [
     {
