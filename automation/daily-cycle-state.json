@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 4,
+    "outcomeSlot": 3,
     "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
@@ -730,7 +730,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Credit Union of Texas Launches Crypto-Backed Loans",
         "url": "https://creditunionainews.com/news/credit-union-of-texas-crypto-backed-loans.html",
-        "nextReviewAt": "2026-12-02T11:21:37.078Z",
+        "nextReviewAt": "2026-12-02T11:24:00.931Z",
         "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -750,10 +750,10 @@
             "prNumber": 519,
             "head": "3d2657579e90027fb39965fe08d2aa5541c1e764",
             "run": 46867670540,
-            "job": 143413220867,
-            "runAttempt": 1,
+            "job": 143414705068,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-02T11:21:37.078Z"
+            "nextReviewAt": "2026-12-02T11:24:00.931Z"
           },
           "validationHistory": [
             {
@@ -776,6 +776,28 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-02T11:05:00.464Z"
+              }
+            },
+            {
+              "prNumber": 519,
+              "head": "3d2657579e90027fb39965fe08d2aa5541c1e764",
+              "run": 46867670540,
+              "job": 143413220867,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-02T11:21:37.078Z",
+              "status": "superseded",
+              "observedAt": "2026-12-02T11:08:00.931Z",
+              "reason": "Exact old run attempt superseded after identified hosted integration failure.",
+              "terminalValidation": {
+                "head": "3d2657579e90027fb39965fe08d2aa5541c1e764",
+                "run": 46867670540,
+                "job": 143413220867,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-02T11:07:37.367Z"
               }
             }
           ]
@@ -1000,7 +1022,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T11:06:29.199Z"
+    "updatedAt": "2026-12-02T11:08:00.931Z"
   },
   "history": [
     {
