@@ -102,6 +102,26 @@
 
   const alertsData = [
     {
+      "label": "Payments / Check operations",
+      "headline": "December 4 is the final day for Foreign and Canadian Check forward items",
+      "summary": "Federal Reserve Financial Services will accept Foreign and Canadian Check Services forward items only through Friday, December 4, 2026. Return items will continue through April 2, 2027. The final notice says the listed dates are final.",
+      "impact": "Credit-union check-operations and payments teams that still use the service should identify outstanding forward items, route them before the cutoff, update procedures and vendor instructions for the discontinued forward service, and preserve the separate return-item process through April 2.",
+      "sourceName": "Federal Reserve Financial Services",
+      "sourceUrl": "https://www.frbservices.org/news/communications/final-notice-fedglobal-ach-payments-foreign-canadian-check-services-discontinuing/",
+      "date": "Oct 27, 2026",
+      "slug": "fed-foreign-canadian-check-forward-items-december-4"
+    },
+    {
+      "label": "Payments security / Compliance",
+      "headline": "FedLine assurance materials are due December 31",
+      "summary": "Institutions and service providers that use FedLine Solutions must complete the annual Security and Resiliency Assurance Program self-assessment and submit the required attestation by December 31, 2026. Federal Reserve Financial Services says the materials were emailed to End User Authorization Contacts and the annual program is required under Operating Circular 5.",
+      "impact": "Credit-union payments, security and compliance owners should confirm that the current End User Authorization Contacts received the packet, assign the assessment owner and accountable signer, complete any required independent review, retain assessment and remediation evidence under the institution’s policy, and submit the signed attestation before year-end.",
+      "sourceName": "Federal Reserve Financial Services",
+      "sourceUrl": "https://www.frbservices.org/news/fed360/issues/deadline-assurance-program-materials-due-dec-31/",
+      "date": "Nov 19, 2026",
+      "slug": "fedline-assurance-program-attestation-december-31"
+    },
+    {
       "label": "Member service / Digital operations",
       "headline": "CU*Answers warns of possible lending and deposit interruptions on December 2",
       "summary": "Credit unions on the CU*Answers Online, Self-Processor, CUaxis and Site-Four networks may see brief interruptions during an integrations test from 7:30 to 8:30 a.m. Eastern on Wednesday, December 2. The affected services include lending, remote deposit capture and instant card issuance.",
