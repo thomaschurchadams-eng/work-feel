@@ -1220,12 +1220,12 @@
       },
       {
         "slot": 7,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "MPD Community Credit Union Moves Its ATM to Dolphin Debit",
         "url": "https://creditunionainews.com/news/mpd-community-credit-union-dolphin-atm-service.html",
-        "nextReviewAt": "2026-12-02T12:40:52.942Z",
-        "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
+        "nextReviewAt": "2026-12-02T12:52:55.480Z",
+        "nextAction": "Reconcile current main, exact preview and release guards; merge the accepted article only, then verify production and public reading.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -1294,7 +1294,34 @@
                 "observedAt": "2026-12-02T12:23:35.826Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "56e1fcadacdf7513e226e4e5db956ba5183e082b",
+            "run": 46880284628,
+            "job": 143458429099,
+            "runAttempt": 2,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-02T12:40:31.992Z"
+          },
+          "terminalAcceptance": {
+            "head": "56e1fcadacdf7513e226e4e5db956ba5183e082b",
+            "run": 46880284628,
+            "job": 143458429099,
+            "runAttempt": 2,
+            "visualReviewedAt": "2026-12-02T12:43:55.480Z",
+            "artifactId": 15602244456,
+            "artifactSha256": "bbd02fd6925ba783f0247d6709d12502201c2112a31cae7150a0b4d445483f25",
+            "artifactSizeBytes": 131921635,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Independently reviewed 390px and 1440px exact revision article and News listing: full article headline, summary, date, hero, source and related links, body, signup/follow and footer render correctly; News title, tabs, headline/summary/CTA and ATM photo usable and legible at both widths. Controlled failure and recovered image plus 50/50 checks bound to exact artifact; no blocking visual layout defect."
+          }
         }
       },
       {
@@ -1379,7 +1406,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T12:24:52.942Z"
+    "updatedAt": "2026-12-02T12:43:55.480Z"
   },
   "history": [
     {
