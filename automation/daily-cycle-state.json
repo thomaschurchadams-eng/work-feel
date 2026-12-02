@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 4,
+    "outcomeSlot": 2,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -624,12 +624,12 @@
       },
       {
         "slot": 2,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Finance and Insurance Openings Rose in October, BLS Estimates",
         "url": "https://creditunionainews.com/news/bls-october-2026-finance-insurance-openings.html",
-        "nextReviewAt": "2026-12-02T10:58:23.344Z",
-        "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
+        "nextReviewAt": "2026-12-02T11:09:52.523Z",
+        "nextAction": "Reconcile current main, exact preview and release guards; merge the accepted article only, then verify production and public reading.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -688,7 +688,34 @@
                 "observedAt": "2026-12-02T10:41:23.189Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "72d2663419d542aee25ae3bd2def70dd3ea059db",
+            "run": 46863102485,
+            "job": 143399454747,
+            "runAttempt": 2,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-02T10:59:40.634Z"
+          },
+          "terminalAcceptance": {
+            "head": "72d2663419d542aee25ae3bd2def70dd3ea059db",
+            "run": 46863102485,
+            "job": 143399454747,
+            "runAttempt": 2,
+            "visualReviewedAt": "2026-12-02T11:00:52.523Z",
+            "artifactId": 15597081130,
+            "artifactSha256": "988b0eeabe775c5859ac741e67c1119975e97cbf5e1d1deb1725215d82c718cc",
+            "artifactSizeBytes": 128860307,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Inspected the complete 390 and 1440 article screens and both News listing cards. Title, monochrome hero, body, links and one CTA are legible; no article clipping; 50/50 rendered, normal/404/recovery and accessibility pass."
+          }
         }
       },
       {
@@ -927,7 +954,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T10:58:26.758Z"
+    "updatedAt": "2026-12-02T11:00:52.523Z"
   },
   "history": [
     {
