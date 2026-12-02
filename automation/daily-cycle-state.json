@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 3,
+    "outcomeSlot": 4,
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
@@ -649,9 +649,33 @@
             "nextReviewAt": "2026-12-02T10:40:06.060Z"
           }
         }
+      },
+      {
+        "slot": 4,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "LoanPro Previews an AI Agent for Hardship Repayments",
+        "url": "https://creditunionainews.com/news/loanpro-ai-hardship-repayment-demo.html",
+        "nextReviewAt": "2026-12-02T10:45:38.178Z",
+        "nextAction": "Submit the separately sourced article and artwork for its own exact hosted validation against reconciled main.",
+        "outcomeScope": "cycle",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "loanpro-hardship-demo-20261202",
+            "eventKey": "loanpro-hardship-demo-2026-12-01",
+            "sourceUrl": "https://www.cuinsight.com/press-release/loanpro-builds-ai-agent-that-helps-past-due-borrowers-get-current-built-on-amazon-bedrock-agentcore-payments/",
+            "sourcePublishedAt": "2026-12-01"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-02T10:25:38.178Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union collections, loan servicing and compliance leads",
+            "sourceReview": "Dec. 1 issuer announcement and November 17 AWS/LoanPro architecture note verified: Dec. 3 is a demonstration of approved hardship options plus confirmed payment, not evidence of a credit-union rollout or results. The direct implementation distinction is borrower payment authorization and recorded handoff, not a repeat of the earlier hardship-record Insight."
+          }
+        }
       }
     ],
-    "updatedAt": "2026-12-02T10:24:06.060Z"
+    "updatedAt": "2026-12-02T10:25:38.178Z"
   },
   "history": [
     {
