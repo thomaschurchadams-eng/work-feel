@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 2,
+    "outcomeSlot": 3,
     "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
@@ -730,8 +730,8 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Credit Union of Texas Launches Crypto-Backed Loans",
         "url": "https://creditunionainews.com/news/credit-union-of-texas-crypto-backed-loans.html",
-        "nextReviewAt": "2026-12-02T10:40:06.060Z",
-        "nextAction": "Read exact hosted result and inspect the recorded artifact at both viewports before any release.",
+        "nextReviewAt": "2026-12-02T11:21:37.078Z",
+        "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -748,13 +748,37 @@
           },
           "pending": {
             "prNumber": 519,
-            "head": "17bf94cb0dfe4d5c768d9565c6cdd215e7e12839",
-            "run": 46860536243,
-            "job": 143388333098,
+            "head": "3d2657579e90027fb39965fe08d2aa5541c1e764",
+            "run": 46867670540,
+            "job": 143413220867,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-02T10:40:06.060Z"
-          }
+            "nextReviewAt": "2026-12-02T11:21:37.078Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 519,
+              "head": "17bf94cb0dfe4d5c768d9565c6cdd215e7e12839",
+              "run": 46860536243,
+              "job": 143388333098,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-02T10:40:06.060Z",
+              "status": "superseded",
+              "observedAt": "2026-12-02T11:05:37.078Z",
+              "reason": "Fresh main contains a prior verified source release; same article rebuilt and reviewed against new exact listings.",
+              "terminalValidation": {
+                "head": "17bf94cb0dfe4d5c768d9565c6cdd215e7e12839",
+                "run": 46860536243,
+                "job": 143388333098,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-02T11:05:00.464Z"
+              }
+            }
+          ]
         }
       },
       {
@@ -960,7 +984,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T11:00:52.523Z"
+    "updatedAt": "2026-12-02T11:05:37.078Z"
   },
   "history": [
     {
