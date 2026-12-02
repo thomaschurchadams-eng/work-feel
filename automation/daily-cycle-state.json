@@ -1139,12 +1139,12 @@
       },
       {
         "slot": 6,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Asks Congress to Protect the December 15 Military Paycheck",
         "url": "https://creditunionainews.com/news/dcuc-december-15-military-paycheck-request.html",
-        "nextReviewAt": "2026-12-02T13:06:27.716Z",
-        "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
+        "nextReviewAt": "2026-12-02T13:16:46.892Z",
+        "nextAction": "Reconcile current main, exact preview and release guards; merge the accepted article only, then verify production and public reading.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -1263,7 +1263,34 @@
                 "observedAt": "2026-12-02T12:49:57.090Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "6a8f83bd75fbdc3332b67eb9d59e0315b6cdaa62",
+            "run": 46884768596,
+            "job": 143474049087,
+            "runAttempt": 2,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-02T13:06:11.939Z"
+          },
+          "terminalAcceptance": {
+            "head": "6a8f83bd75fbdc3332b67eb9d59e0315b6cdaa62",
+            "run": 46884768596,
+            "job": 143474049087,
+            "runAttempt": 2,
+            "visualReviewedAt": "2026-12-02T13:07:46.892Z",
+            "artifactId": 15606118012,
+            "artifactSha256": "58379e5c36415a0b2b64d0b925d3d10d10b2c157a293817a1594b85ad6b0f5e2",
+            "artifactSizeBytes": 133247655,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Reviewed exact revision in article and News listing at 390px and 1440px. Headline/date/deck, illustration, primary sources and statutory/pay-calendar context, practical member-relief section, CTA, related reporting and footer are legible with no layout break; listing photo and text crop and place properly at both sizes. Verified automated 50/50, accessibility and controlled broken-image/recovered behavior."
+          }
         }
       },
       {
@@ -1465,7 +1492,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T12:50:27.716Z"
+    "updatedAt": "2026-12-02T13:07:46.892Z"
   },
   "history": [
     {
