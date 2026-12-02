@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 5,
+    "outcomeSlot": 7,
     "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
@@ -1050,12 +1050,12 @@
       },
       {
         "slot": 7,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "MPD Community Credit Union Moves Its ATM to Dolphin Debit",
         "url": "https://creditunionainews.com/news/mpd-community-credit-union-dolphin-atm-service.html",
-        "nextReviewAt": "2026-12-02T11:05:08.848Z",
-        "nextAction": "Submit the separately sourced article and artwork for its own exact hosted validation against reconciled main.",
+        "nextReviewAt": "2026-12-02T11:55:30.326Z",
+        "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -1069,6 +1069,15 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union branch operations, cash access and vendor-management leads",
             "sourceReview": "December 1 new vendor case disclosure carries the Nashville CU CEO’s account of vendor exit, three-month single-ATM service gap, and retention of the existing machine. No restored-service date or measured uptime reported. Lesson is compatibility checks and member cash alternatives; not a claim the service resumed this week."
+          },
+          "pending": {
+            "prNumber": 523,
+            "head": "0fe0ec6ba6a043e9a4f1b6debcd0e1797af8d42f",
+            "run": 46873322805,
+            "job": 143432948697,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-02T11:55:30.326Z"
           }
         }
       },
@@ -1145,7 +1154,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T11:36:23.729Z"
+    "updatedAt": "2026-12-02T11:39:30.326Z"
   },
   "history": [
     {
