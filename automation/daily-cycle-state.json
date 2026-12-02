@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 4,
+    "outcomeSlot": 3,
     "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
@@ -726,12 +726,12 @@
       },
       {
         "slot": 3,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Credit Union of Texas Launches Crypto-Backed Loans",
         "url": "https://creditunionainews.com/news/credit-union-of-texas-crypto-backed-loans.html",
-        "nextReviewAt": "2026-12-02T11:24:00.931Z",
-        "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
+        "nextReviewAt": "2026-12-02T11:37:48.503Z",
+        "nextAction": "Reconcile current main, exact preview and release guards; merge the accepted article only, then verify production and public reading.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -800,7 +800,34 @@
                 "observedAt": "2026-12-02T11:07:37.367Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "3d2657579e90027fb39965fe08d2aa5541c1e764",
+            "run": 46867670540,
+            "job": 143414705068,
+            "runAttempt": 2,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-02T11:27:16.567Z"
+          },
+          "terminalAcceptance": {
+            "head": "3d2657579e90027fb39965fe08d2aa5541c1e764",
+            "run": 46867670540,
+            "job": 143414705068,
+            "runAttempt": 2,
+            "visualReviewedAt": "2026-12-02T11:28:48.503Z",
+            "artifactId": 15598535991,
+            "artifactSha256": "9961775ced7b49be48b69bce62c66836303275d02cc3f56eb7d26966f1777684",
+            "artifactSizeBytes": 128881466,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Inspected the complete 390 and 1440 article renders and mobile/desktop News cards: the yellow token and clasp remain visible, title and copy do not clip, one expected CTA and correct prior cards. The 50 rendered checks and normal/404/recovery/a11y evidence passed."
+          }
         }
       },
       {
@@ -1044,7 +1071,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T11:08:50.712Z"
+    "updatedAt": "2026-12-02T11:28:48.503Z"
   },
   "history": [
     {
