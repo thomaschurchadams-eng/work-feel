@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 8,
+    "outcomeSlot": 9,
     "fullArticleCount": 7,
     "alertCount": 0,
     "publications": [
@@ -1470,7 +1470,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Asks NCUA to Lengthen Exam Cycles for Top-Rated Credit Unions",
         "url": "https://creditunionainews.com/news/dcuc-ncua-exam-cycle-top-rated-credit-unions.html",
-        "nextReviewAt": "2026-12-02T13:28:24.452Z",
+        "nextReviewAt": "2026-12-02T13:30:39.703Z",
         "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -1490,10 +1490,10 @@
             "prNumber": 525,
             "head": "652d228cbfa00001b311f4d8ef8be42538287ec7",
             "run": 46888910841,
-            "job": 143487360736,
-            "runAttempt": 1,
+            "job": 143488587994,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-02T13:28:24.452Z"
+            "nextReviewAt": "2026-12-02T13:30:39.703Z"
           },
           "validationHistory": [
             {
@@ -1516,6 +1516,28 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-02T13:11:40.654Z"
+              }
+            },
+            {
+              "prNumber": 525,
+              "head": "652d228cbfa00001b311f4d8ef8be42538287ec7",
+              "run": 46888910841,
+              "job": 143487360736,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-02T13:28:24.452Z",
+              "status": "superseded",
+              "observedAt": "2026-12-02T13:14:39.703Z",
+              "reason": "Exact old run attempt superseded after identified hosted integration failure.",
+              "terminalValidation": {
+                "head": "652d228cbfa00001b311f4d8ef8be42538287ec7",
+                "run": 46888910841,
+                "job": 143487360736,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-02T13:13:42.909Z"
               }
             }
           ]
@@ -1546,7 +1568,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T13:13:14.704Z"
+    "updatedAt": "2026-12-02T13:14:39.703Z"
   },
   "history": [
     {
