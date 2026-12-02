@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-02",
     "status": "in-progress",
-    "outcomeSlot": 4,
+    "outcomeSlot": 5,
     "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
@@ -951,7 +951,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "AmeriCU Selects Finalytics for Website Personalization",
         "url": "https://creditunionainews.com/news/americu-finalytics-website-personalization.html",
-        "nextReviewAt": "2026-12-02T11:09:17.136Z",
+        "nextReviewAt": "2026-12-02T11:50:17.582Z",
         "nextAction": "Re-read exact hosted design result, inspect matched rendered archive at 390/1440, then follow normal release gates.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -969,13 +969,37 @@
           },
           "pending": {
             "prNumber": 521,
-            "head": "db6c0c56490dd1517bdffa21435689b19d06f724",
-            "run": 46865674283,
-            "job": 143406277540,
+            "head": "e7d6a3320e1213fc03430f4ba7774537befdda88",
+            "run": 46872321362,
+            "job": 143429439850,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-02T11:09:17.136Z"
-          }
+            "nextReviewAt": "2026-12-02T11:50:17.582Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 521,
+              "head": "db6c0c56490dd1517bdffa21435689b19d06f724",
+              "run": 46865674283,
+              "job": 143406277540,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-02T11:09:17.136Z",
+              "status": "superseded",
+              "observedAt": "2026-12-02T11:34:17.582Z",
+              "reason": "Fresh main contains a prior verified source release; same article rebuilt and reviewed against new exact listings.",
+              "terminalValidation": {
+                "head": "db6c0c56490dd1517bdffa21435689b19d06f724",
+                "run": 46865674283,
+                "job": 143406277540,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-02T11:32:56.080Z"
+              }
+            }
+          ]
         }
       },
       {
@@ -1099,7 +1123,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-02T11:33:29.461Z"
+    "updatedAt": "2026-12-02T11:34:17.582Z"
   },
   "history": [
     {
