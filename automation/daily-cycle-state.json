@@ -6,7 +6,7 @@
     "status": "completed",
     "outcomeSlot": 9,
     "fullArticleCount": 10,
-    "alertCount": 0,
+    "alertCount": 1,
     "publications": [
       {
         "type": "article",
@@ -47,6 +47,13 @@
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/dcuc-ncua-exam-cycle-top-rated-credit-unions.html"
+      },
+      {
+        "type": "alert",
+        "title": "FedGlobal ACH return processing ends December 11",
+        "url": "https://creditunionainews.com/alerts/#fedglobal-ach-return-processing-december-11",
+        "sourceUrl": "https://www.frbservices.org/news/communications/final-notice-fedglobal-ach-payments-foreign-canadian-check-services-discontinuing/",
+        "sourceDate": "Oct 27, 2026"
       }
     ],
     "evaluatedCandidateCount": 26,
@@ -1786,7 +1793,35 @@
         "verifiedAt": "2026-12-02T14:05:47.491Z"
       }
     ],
-    "updatedAt": "2026-12-02T14:39:27.363Z"
+    "updatedAt": "2026-12-02T20:14:32.140Z",
+    "alertCycle": {
+      "owner": "cuai-operating-system",
+      "status": "released-awaiting-exact-deployment-receipt",
+      "sourceReviewAt": "2026-12-02T20:14:32.140Z",
+      "dedupeKey": "cuai-os:2026-12-02:alert-cycle",
+      "completedNewsHandoff": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7348987653",
+      "recoveryTrial": {
+        "status": "completed-verified-recovery",
+        "releaseEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7330575976",
+        "result": "The two December 1 Alerts were independently read back on December 2: correct cards, Published Dec 1, individually searchable in the 95-item archive, present in the homepage ticker, and the check cutoff led the homepage module. Saved work was reused after the shared lane cleared; the continuation was manual on demand, not an automatic wake."
+      },
+      "candidatesScreened": 2,
+      "alertsSelected": 1,
+      "alertsPublished": 0,
+      "selectedSlug": "fedglobal-ach-return-processing-december-11",
+      "rejected": [
+        {
+          "candidate": "Fall River Municipal Credit Union Visa debit-card replacement notice 2026-2117",
+          "disposition": "not-selected",
+          "reason": "The November 27 member notice is another batch from the same third-party processor compromise and repeats the same replacement-card, activation and recurring-merchant steps seen in earlier August and October notices. Its December 27 disconnect applies only to notified cardholders; no distinct broader card-team operating event was established."
+        }
+      ],
+      "note": "Bind the first exact READY production deployment and verify the public anchor, archive search and unchanged News count before counting this Alert as reader verified.",
+      "releaseProvenance": [
+        "https://www.frbservices.org/news/communications/final-notice-fedglobal-ach-payments-foreign-canadian-check-services-discontinuing/",
+        "https://www.frbservices.org/wp-content/uploads/12112026-operating-circular-4-summary-of-changes.pdf"
+      ]
+    }
   },
   "history": [
     {
