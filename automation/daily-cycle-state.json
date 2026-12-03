@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 4,
+    "outcomeSlot": 3,
     "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
@@ -732,7 +732,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "CEFCU Distributes $58 Million Extraordinary Dividend",
         "url": "https://creditunionainews.com/news/cefcu-58-million-member-dividend-2026.html",
-        "nextReviewAt": "2026-12-03T11:46:48.375Z",
+        "nextReviewAt": "2026-12-03T11:48:25.918Z",
         "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
         "outcomeScope": "article",
         "evidence": {
@@ -752,10 +752,10 @@
             "prNumber": 530,
             "head": "058a08fdbf745cd7804c618885046e4fcae9e93e",
             "run": 47096293183,
-            "job": 144218030595,
-            "runAttempt": 1,
+            "job": 144218960085,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-03T11:46:48.375Z"
+            "nextReviewAt": "2026-12-03T11:48:25.918Z"
           },
           "validationHistory": [
             {
@@ -823,6 +823,28 @@
               "status": "superseded",
               "observedAt": "2026-12-03T11:28:48.375Z",
               "reason": "main-source-changed-exact-head-rebuilt"
+            },
+            {
+              "prNumber": 530,
+              "head": "058a08fdbf745cd7804c618885046e4fcae9e93e",
+              "run": 47096293183,
+              "job": 144218030595,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-03T11:46:48.375Z",
+              "terminalValidation": {
+                "head": "058a08fdbf745cd7804c618885046e4fcae9e93e",
+                "run": 47096293183,
+                "job": 144218030595,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-03T11:30:13.515Z"
+              },
+              "status": "superseded",
+              "observedAt": "2026-12-03T11:30:25.918Z",
+              "reason": "exact-job-attempt-replaced"
             }
           ]
         }
@@ -1067,7 +1089,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T11:29:24.117Z"
+    "updatedAt": "2026-12-03T11:30:25.918Z"
   },
   "history": [
     {
