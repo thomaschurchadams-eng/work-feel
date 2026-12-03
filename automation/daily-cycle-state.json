@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 3,
+    "outcomeSlot": 4,
     "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
@@ -833,7 +833,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Canada Brings More Digital Wallet Payment Functions Into Its Oversight Regime",
         "url": "https://creditunionainews.com/news/canada-digital-wallet-tokens-retail-payments-oversight.html",
-        "nextReviewAt": "2026-12-03T10:48:53.569Z",
+        "nextReviewAt": "2026-12-03T11:47:24.117Z",
         "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -851,13 +851,37 @@
           },
           "pending": {
             "prNumber": 531,
-            "head": "c421441bf952975ac0ef10ea9862a279881fa9e9",
-            "run": 47086765334,
-            "job": 144184815905,
+            "head": "72441ca9391426b14f49ac15cfc3cf7109d772d3",
+            "run": 47096299681,
+            "job": 144218052538,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-03T10:48:53.569Z"
-          }
+            "nextReviewAt": "2026-12-03T11:47:24.117Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 531,
+              "head": "c421441bf952975ac0ef10ea9862a279881fa9e9",
+              "run": 47086765334,
+              "job": 144184815905,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-03T10:48:53.569Z",
+              "terminalValidation": {
+                "head": "c421441bf952975ac0ef10ea9862a279881fa9e9",
+                "run": 47086765334,
+                "job": 144184815905,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-03T11:27:58.827Z"
+              },
+              "status": "superseded",
+              "observedAt": "2026-12-03T11:29:24.117Z",
+              "reason": "main-source-changed-exact-head-rebuilt"
+            }
+          ]
         }
       },
       {
@@ -1043,7 +1067,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T11:28:48.375Z"
+    "updatedAt": "2026-12-03T11:29:24.117Z"
   },
   "history": [
     {
