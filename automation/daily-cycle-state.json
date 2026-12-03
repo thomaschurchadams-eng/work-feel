@@ -1298,12 +1298,12 @@
       },
       {
         "slot": 8,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Bank of England Details CHAPS and RTGS Access Improvements",
         "url": "https://creditunionainews.com/news/bank-of-england-chaps-2026-sponsor-concentration.html",
         "nextReviewAt": "2026-12-03T14:15:33.367Z",
-        "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
+        "nextAction": "Reconcile exact preview and current-main release guards, then merge and verify the public reader path.",
         "outcomeScope": "article",
         "evidence": {
           "articleSelection": {
@@ -1394,7 +1394,34 @@
               "observedAt": "2026-12-03T13:57:33.367Z",
               "reason": "main-source-changed-exact-head-rebuilt"
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "43d0afb9a6fa11fa69e55308677527cf3e642517",
+            "run": 47121230027,
+            "job": 144305485373,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-03T14:24:44.572Z"
+          },
+          "terminalAcceptance": {
+            "head": "43d0afb9a6fa11fa69e55308677527cf3e642517",
+            "run": 47121230027,
+            "job": 144305485373,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-03T14:25:44.715Z",
+            "artifactId": 15732048094,
+            "artifactSha256": "77e4bad4e0e632bdb7cc0a6991dc482ab0925a1ad2d59cbb3e624059a7b303cb",
+            "artifactSizeBytes": 138839021,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Publisher inspected the exact 390 and 1440 article and News listing: clear headline, two-direct-participant figure, converging-rails art, linked annual report, UK-only context and practical U.S. sponsor-dependency question. No overflow or obscured text; all 50 hosted normal, controlled 404/recovery and accessibility assertions passed."
+          }
         }
       },
       {
@@ -1522,7 +1549,7 @@
         "verifiedAt": "2026-12-03T13:55:21.323Z"
       }
     ],
-    "updatedAt": "2026-12-03T13:57:33.367Z"
+    "updatedAt": "2026-12-03T14:25:44.715Z"
   },
   "history": [
     {
