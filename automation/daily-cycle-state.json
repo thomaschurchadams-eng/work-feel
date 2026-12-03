@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 1,
+    "outcomeSlot": 3,
     "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
@@ -732,7 +732,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "CEFCU Distributes $58 Million Extraordinary Dividend",
         "url": "https://creditunionainews.com/news/cefcu-58-million-member-dividend-2026.html",
-        "nextReviewAt": "2026-12-03T11:27:20.782Z",
+        "nextReviewAt": "2026-12-03T11:46:48.375Z",
         "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
         "outcomeScope": "article",
         "evidence": {
@@ -750,12 +750,12 @@
           },
           "pending": {
             "prNumber": 530,
-            "head": "626b630d5a1502f5972427268aec849cd1dd3168",
-            "run": 47092851304,
-            "job": 144206981802,
-            "runAttempt": 2,
+            "head": "058a08fdbf745cd7804c618885046e4fcae9e93e",
+            "run": 47096293183,
+            "job": 144218030595,
+            "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-03T11:27:20.782Z"
+            "nextReviewAt": "2026-12-03T11:46:48.375Z"
           },
           "validationHistory": [
             {
@@ -801,6 +801,28 @@
               "status": "superseded",
               "observedAt": "2026-12-03T11:09:20.782Z",
               "reason": "exact-job-attempt-replaced"
+            },
+            {
+              "prNumber": 530,
+              "head": "626b630d5a1502f5972427268aec849cd1dd3168",
+              "run": 47092851304,
+              "job": 144206981802,
+              "runAttempt": 2,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-03T11:27:20.782Z",
+              "terminalValidation": {
+                "head": "626b630d5a1502f5972427268aec849cd1dd3168",
+                "run": 47092851304,
+                "job": 144206981802,
+                "runAttempt": 2,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-03T11:27:58.168Z"
+              },
+              "status": "superseded",
+              "observedAt": "2026-12-03T11:28:48.375Z",
+              "reason": "main-source-changed-exact-head-rebuilt"
             }
           ]
         }
@@ -1021,7 +1043,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T11:25:46.316Z"
+    "updatedAt": "2026-12-03T11:28:48.375Z"
   },
   "history": [
     {
