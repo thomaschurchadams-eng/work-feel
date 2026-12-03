@@ -7020,6 +7020,38 @@
       ],
       "summary": "Existing Alert publisher recovered PR #527. The verified introducing deployment and public archive anchor are recorded on issue #160. One Alert counts on December 3. The ten News articles and publication history are preserved.",
       "usageAttribution": "operational-proxy"
+    },
+    {
+      "eventId": "cuai-os-20261203-operating-review",
+      "timestamp": "2026-12-03T21:22:28.510Z",
+      "actor": "cuai-operating-system",
+      "runType": "scheduled",
+      "trigger": "December 3 Eastern ordinary operating review after the completed News handoff",
+      "status": "degraded",
+      "workUnits": {
+        "newsArticlesObserved": 10,
+        "alertsPublishedToday": 2,
+        "alertsPublishedInThisReview": 1,
+        "alertCandidatesScreened": 3,
+        "duplicateCandidatesRejected": 1,
+        "candidatesHeldForPublishedNotice": 1,
+        "qualifiedCandidatesReleased": 1,
+        "exactHostedChecksPassed": 50,
+        "historicalEditionsPreserved": 100,
+        "socialWrites": 0,
+        "analyticsArtifactsLocated": 1,
+        "analyticsArtifactsRead": 0
+      },
+      "externalSystemsTouched": [
+        "GitHub",
+        "Vercel",
+        "CreditUnionAI News production",
+        "Nacha",
+        "Federal Reserve Financial Services",
+        "GA4 reporting workflow metadata"
+      ],
+      "summary": "December 3 News closed at 10/10 reader-verified articles. The existing FedGlobal recovery was reconciled without a repeat write. One distinct Nacha deadline reminder qualified, passed exact hosted checks and was released with its actual production receipt. The NCUA Schedule J lead was an exact duplicate; the FinCEN UBL-UAE proposal was held for the December 4 published notice. Current analytics workflow metadata exists, but artifact download and production metrics access were unavailable, so no fresh audience values were inferred. No social write or additional publisher run.",
+      "usageAttribution": "operational-proxy"
     }
   ]
 }
