@@ -6966,6 +6966,35 @@
       ],
       "summary": "December 2 closed at 10/10 individually published and reader-verified (2 High, 8 Standard). Screened 26 distinct candidates in five discovery directions across nine beats; four ranked reserves, one source-qualified substitution, no repeat scan. Every package passed exact hosted mobile/desktop checks and visual acceptance, READY production and public route/image/listing readback. No LinkedIn reservation or send; unresolved historical destination review held. Computation is an operational proxy; actual cost, token use and rate capacity not inferred.",
       "usageAttribution": "operational-proxy"
+    },
+    {
+      "eventId": "cuai-20261203-daily-publisher-outcome",
+      "timestamp": "2026-12-03T14:53:20.026Z",
+      "actor": "daily-publisher",
+      "runType": "scheduled",
+      "trigger": "December 3 Eastern edition",
+      "status": "success",
+      "workUnits": {
+        "publisherCandidatesEvaluated": 24,
+        "publisherDiscoveryDirections": 5,
+        "publisherBeatsSearched": 8,
+        "articlesPublished": 10,
+        "liveArticleChecks": 10,
+        "productionDeploymentsVerified": 10,
+        "articleCheckpointsPrepared": 10,
+        "existingArticleReviewsOwned": 10,
+        "socialSchedulingAttempts": 0,
+        "socialSchedulingSuccesses": 0,
+        "specialistSubagentsSpawned": 0
+      },
+      "externalSystemsTouched": [
+        "GitHub",
+        "Vercel",
+        "CreditUnionAI News production",
+        "natural Buffer inventory receipt"
+      ],
+      "summary": "10/10 exact hosted, design, production and reader receipts; scorer found 10 candidates and 4 reserves; late primary date mismatch and inaccessible MBA release held. LinkedIn unchanged: existing Buffer historical destination review.",
+      "usageAttribution": "operational-proxy"
     }
   ]
 }
