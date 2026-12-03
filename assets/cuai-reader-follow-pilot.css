@@ -1,0 +1,8 @@
+/* Scoped to the CUAI two-week reader follow pilot. */
+.cuai-follow-pilot { margin-block: 1.75rem; padding: 1rem clamp(.85rem, 3vw, 1.4rem); border: 1px solid currentColor; border-radius: .75rem; }
+.cuai-follow-pilot > summary { cursor: pointer; font-weight: 700; }
+.cuai-follow-pilot p { margin: .65rem 0; }
+.cuai-follow-pilot [data-cuai-follow-prompt] { overflow-wrap: anywhere; }
+.cuai-follow-pilot button { min-height: 44px; padding: .35rem .8rem; font: inherit; cursor: pointer; }
+.cuai-follow-pilot button[hidden] { display: none; }
+.cuai-follow-pilot :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
