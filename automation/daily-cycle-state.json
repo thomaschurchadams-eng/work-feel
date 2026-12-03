@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 6,
+    "outcomeSlot": 7,
     "fullArticleCount": 5,
     "alertCount": 0,
     "publications": [
@@ -1135,12 +1135,12 @@
       },
       {
         "slot": 7,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "ADP Estimates 76,000 New Private-Sector Jobs in November",
         "url": "https://creditunionainews.com/news/adp-november-2026-private-payroll-estimate.html",
-        "nextReviewAt": "2026-12-03T11:05:28.792Z",
-        "nextAction": "Build the exact package and bind its actual hosted validation.",
+        "nextReviewAt": "2026-12-03T12:34:24.853Z",
+        "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
         "outcomeScope": "article",
         "evidence": {
           "articleSelection": {
@@ -1154,6 +1154,15 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union HR, compensation and regional workforce planning leads",
             "sourceReview": "December 2 ADP–Stanford payroll sample, verified issuer counts. Separate from yesterday’s BLS vacancies estimate. Practical use is checking local hiring and base versus total pay—not inferring CU wage or member-credit outcomes."
+          },
+          "pending": {
+            "prNumber": 534,
+            "head": "ce1db855b18359a18e6c0ccb102380a8fd2e9f43",
+            "run": 47103952014,
+            "job": 144244645561,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-03T12:34:24.853Z"
           }
         }
       },
@@ -1230,7 +1239,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T12:10:07.268Z"
+    "updatedAt": "2026-12-03T12:16:24.853Z"
   },
   "history": [
     {
