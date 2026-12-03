@@ -59,8 +59,33 @@ async function review() {
         assert.deepEqual(sources, item.sources);
         assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), item.url);
         await page.screenshot({ path: path.join(output, item.id + '-' + width + '.png'), fullPage: true });
-        await page.getByRole('link', { name: 'Back to the edition' }).click();
-        assert.equal(page.url(), home);
+        const edition = new URL('/money/' + item.edition_date + '/', origin);
+        const returnLink = page.getByRole('navigation', { name: 'Story edition' }).getByRole('link');
+        assert.equal(await returnLink.count(), 1);
+        await returnLink.click();
+        assert.equal(page.url(), edition.href);
+        await page.getByRole('link', { name: 'CUAI Money home' }).click();
+      }
+      for (const section of ['latest', 'saving', 'borrowing', 'staying-safe']) {
+        const base = origin + '/money/' + section + '/';
+        await page.goto(base);
+        await checkPage(page);
+        const listing = await page.evaluate(async () => (await fetch('feed.json')).json());
+        const main = page.locator('main');
+        assert.doesNotMatch(await main.innerText(), /\b\d+ (?:stories|in this edition)\b/i);
+        const topics = main.locator('article .category');
+        assert.equal(await topics.count(), section === 'latest' ? listing.items.length : 0);
+        const dates = [...new Set(listing.items.map(row => row.edition_date))];
+        assert.deepEqual(await main.locator('.group-date time').evaluateAll(nodes => nodes.map(n => n.dateTime)), dates);
+        assert.deepEqual(await main.locator('article :is(h2,h3) a').evaluateAll(links => links.map(a => a.pathname)), listing.items.map(row => row.path));
+        await page.screenshot({ path: path.join(output, section + '-' + width + '.png'), fullPage: true });
+      }
+      const issue = await page.evaluate(async () => (await fetch('/money/latest/feed.json')).json());
+      const older = issue.items.find(row => row.edition_date !== feed.edition_date);
+      if (older) {
+        await page.goto(origin + older.path);
+        await page.getByRole('navigation', { name: 'Story edition' }).getByRole('link').click();
+        assert.equal(new URL(page.url()).pathname, '/money/' + older.edition_date + '/');
       }
       console.log('Verified edition, feed and ' + feed.items.length + ' reader journeys at ' + width + 'px');
       await context.close();
@@ -71,3 +96,4 @@ async function review() {
 }
 
 review().catch(error => { console.error(error); process.exitCode = 1; });
+
