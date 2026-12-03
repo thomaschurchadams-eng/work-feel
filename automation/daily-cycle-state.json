@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 7,
+    "outcomeSlot": 8,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -371,7 +371,7 @@
         "sourceUrl": "https://www.bankofengland.co.uk/report/2026/annual-update-2026",
         "sourcePublishedAt": "2026-12-01",
         "score": 66.9,
-        "status": "qualified-pending-editorial-review",
+        "status": "selected",
         "reasons": [
           "Distinct foreign operating update, not an American payment requirement."
         ]
@@ -813,9 +813,33 @@
             "sourceReview": "December 2 ADP–Stanford payroll sample, verified issuer counts. Separate from yesterday’s BLS vacancies estimate. Practical use is checking local hiring and base versus total pay—not inferring CU wage or member-credit outcomes."
           }
         }
+      },
+      {
+        "slot": 8,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "Bank of England Details CHAPS and RTGS Access Improvements",
+        "url": "https://creditunionainews.com/news/bank-of-england-chaps-2026-sponsor-concentration.html",
+        "nextReviewAt": "2026-12-03T11:06:05.048Z",
+        "nextAction": "Build the exact package and bind its actual hosted validation.",
+        "outcomeScope": "article",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "chaps-dec03",
+            "eventKey": "chaps-2026-12-01",
+            "sourceUrl": "https://www.bankofengland.co.uk/report/2026/annual-update-2026",
+            "sourcePublishedAt": "2026-12-01"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-03T10:49:05.048Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union payments operations, wire and vendor-continuity leads",
+            "sourceReview": "December 1 Bank of England annual report confirms roughly half of UK CHAPS payments originate indirectly and notes two direct participants added in 2026. Distinct dependency mapping use; prior US transfer rule and outage coverage are not repeated."
+          }
+        }
       }
     ],
-    "updatedAt": "2026-12-03T10:48:28.792Z"
+    "updatedAt": "2026-12-03T10:49:05.048Z"
   },
   "history": [
     {
