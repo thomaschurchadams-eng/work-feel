@@ -3,6 +3,38 @@
   "description": "Append one normalized record after each production publication. The scoring engine uses the trailing 28 and 90 days to prevent repetition and identify coverage gaps.",
   "articles": [
     {
+      "id": "bank-of-england-chaps-2026-sponsor-concentration",
+      "title": "Bank of England Details CHAPS and RTGS Access Improvements",
+      "url": "/news/bank-of-england-chaps-2026-sponsor-concentration.html",
+      "publishedAt": "2026-12-03",
+      "publicationTimeBasis": "Eastern edition date. Actual public verification is recorded separately.",
+      "section": "news",
+      "beat": "international-comparisons",
+      "functions": [
+        "operations"
+      ],
+      "technologies": [
+        "core-api-cloud"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "primaryAudience": "Credit-union payments operations, wire and vendor-continuity leads",
+      "maturity": "emerging",
+      "promotionPriority": "Standard",
+      "socialDecision": "website-only-no-reservation",
+      "homepageTreatment": "latest-news-first-card",
+      "internalLinkTargets": [
+        "/insight-credit-union-essential-payments-shared-outage.html",
+        "/news/fednow-regulation-j-intermediaries-final.html"
+      ],
+      "sourceTier": 1,
+      "score": 66.9,
+      "eventKey": "chaps-2026-12-01",
+      "sourceUrl": "https://www.bankofengland.co.uk/report/2026/annual-update-2026",
+      "sourcePublishedAt": "2026-12-01",
+      "sourceLimit": "BoE annual report, distinct access concentration angle; UK comparison not a U.S. rule."
+    },
+    {
       "id": "credit-union-bsa-filing-outage-receipt-reconciliation",
       "title": "How to Reconcile BSA Filing Receipts After an Outage",
       "url": "/insight-credit-union-bsa-filing-outage-receipt-reconciliation.html",
