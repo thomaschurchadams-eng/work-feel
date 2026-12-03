@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 1,
+    "outcomeSlot": 6,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -305,7 +305,7 @@
         "sourceUrl": "https://www.cuinsight.com/press-release/tucson-federal-credit-unions-smart-start-youth-promotion-grows-new-youth-accounts-29-percent-year-over-year/",
         "sourcePublishedAt": "2026-12-02",
         "score": 72.7,
-        "status": "qualified-pending-editorial-review",
+        "status": "selected",
         "reasons": [
           "Date and issuer result observed; validate denominator and no causal claim."
         ]
@@ -519,7 +519,11 @@
     },
     "socialDecision": {
       "status": "held-no-reservation",
-      "reason": "Latest established inventory has unresolved historical destination review; no reservation without fresh authorized provider clearance."
+      "reason": "Exact first public production operation read a complete approved Buffer reservation inventory; unresolved historical destinations still require review. No reservation or distribution attempt.",
+      "inventoryArtifact": 15709233608,
+      "inventoryObservedAt": "2026-12-03T10:42:45.194Z",
+      "knownProviderRecords": 81,
+      "requiresReview": true
     },
     "regularPublicationSlots": [
       {
@@ -761,9 +765,33 @@
             "nextReviewAt": "2026-12-03T11:03:14.915Z"
           }
         }
+      },
+      {
+        "slot": 6,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "Tucson FCU Reports Growth in Youth Account Openings",
+        "url": "https://creditunionainews.com/news/tucson-fcu-youth-savings-openings-2026.html",
+        "nextReviewAt": "2026-12-03T11:04:50.237Z",
+        "nextAction": "Build the exact package and bind its actual hosted validation.",
+        "outcomeScope": "article",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "tucson-dec03",
+            "eventKey": "tucson-2026-12-02",
+            "sourceUrl": "https://www.cuinsight.com/press-release/tucson-federal-credit-unions-smart-start-youth-promotion-grows-new-youth-accounts-29-percent-year-over-year/",
+            "sourcePublishedAt": "2026-12-02"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-03T10:47:50.237Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union deposit product, member growth and financial education leaders",
+            "sourceReview": "December 2 issuer release lists July 90 vs 89, August 65 vs 44, September 88 vs 55; totals 243 vs 188, up about 29%. Dated completed promotion, distinct from prior vendor product announcement; no causal or retention result."
+          }
+        }
       }
     ],
-    "updatedAt": "2026-12-03T10:46:59.059Z"
+    "updatedAt": "2026-12-03T10:47:50.237Z"
   },
   "history": [
     {
