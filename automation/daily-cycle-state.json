@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 1,
+    "outcomeSlot": 2,
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
@@ -271,7 +271,7 @@
         "sourceUrl": "https://www.cuinsight.com/press-release/rize-credit-union-awarded-aws-imagine-grant-to-develop-ai-powered-program-that-helps-prevent-financial-strain-from-becoming-financial-hardship/",
         "sourcePublishedAt": "2026-12-02",
         "score": 75.6,
-        "status": "screened",
+        "status": "selected",
         "reasons": []
       },
       {
@@ -529,9 +529,33 @@
             "nextReviewAt": "2026-12-03T10:38:21.468Z"
           }
         }
+      },
+      {
+        "slot": 2,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "Rize Receives AWS Grant to Build an Early Financial Hardship Tool",
+        "url": "https://creditunionainews.com/news/rize-aws-grant-early-hardship-detection.html",
+        "nextReviewAt": "2026-12-03T10:38:05.425Z",
+        "nextAction": "Build the exact package and bind its actual hosted validation.",
+        "outcomeScope": "article",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "rize-dec03",
+            "eventKey": "rize-2026-12-02",
+            "sourceUrl": "https://www.cuinsight.com/press-release/rize-credit-union-awarded-aws-imagine-grant-to-develop-ai-powered-program-that-helps-prevent-financial-strain-from-becoming-financial-hardship/",
+            "sourcePublishedAt": "2026-12-02"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-03T10:21:05.425Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union financial well-being, member assistance and collections leaders",
+            "sourceReview": "Issued December 2, Rize's own announcement confirms an AWS Imagine Grant funds development of an early financial-strain project. Distinct from the earlier LoanPro late-repayment demo. The fee and high-cost services numbers are stated goals, not outcomes."
+          }
+        }
       }
     ],
-    "updatedAt": "2026-12-03T10:20:21.468Z"
+    "updatedAt": "2026-12-03T10:21:05.425Z"
   },
   "history": [
     {
