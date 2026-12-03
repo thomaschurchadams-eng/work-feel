@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 5,
+    "outcomeSlot": 2,
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
@@ -552,12 +552,12 @@
       },
       {
         "slot": 2,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Rize Receives AWS Grant to Build an Early Financial Hardship Tool",
         "url": "https://creditunionainews.com/news/rize-aws-grant-early-hardship-detection.html",
         "nextReviewAt": "2026-12-03T10:41:27.334Z",
-        "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
+        "nextAction": "Reconcile exact preview and current-main release guards, then merge and verify the public reader path.",
         "outcomeScope": "article",
         "evidence": {
           "articleSelection": {
@@ -580,6 +580,33 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-03T10:41:27.334Z"
+          },
+          "terminalValidation": {
+            "head": "c14dc584dc071b262ddb9f5e4554b52ea936c2b9",
+            "run": 47085530017,
+            "job": 144180440114,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-03T10:40:21.100Z"
+          },
+          "terminalAcceptance": {
+            "head": "c14dc584dc071b262ddb9f5e4554b52ea936c2b9",
+            "run": 47085530017,
+            "job": 144180440114,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-03T10:41:11.215Z",
+            "artifactId": 15709157290,
+            "artifactSha256": "601000c204856b4cbade962ddb012ef738f0749e4234e9625341094be4175f34",
+            "artifactSizeBytes": 133755508,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Exact 390px and 1440px article and News card inspected: funding-not-results caveat, date, title, text, image crop, source link, operational section, continuation links and footer readable without clipping. Artifact digest bound to head, 50/50 plus normal, controlled failed-image and recovered states; no new accessibility failure."
           }
         }
       },
@@ -674,7 +701,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T10:37:29.607Z"
+    "updatedAt": "2026-12-03T10:41:11.215Z"
   },
   "history": [
     {
