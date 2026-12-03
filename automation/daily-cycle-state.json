@@ -6,7 +6,7 @@
     "status": "completed",
     "outcomeSlot": 8,
     "fullArticleCount": 10,
-    "alertCount": 0,
+    "alertCount": 1,
     "publications": [
       {
         "type": "article",
@@ -47,6 +47,13 @@
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/bank-of-england-chaps-2026-sponsor-concentration.html"
+      },
+      {
+        "type": "alert",
+        "title": "FedGlobal ACH return processing ends December 11",
+        "url": "https://creditunionainews.com/alerts/#fedglobal-ach-return-processing-december-11",
+        "sourceUrl": "https://www.frbservices.org/wp-content/uploads/12112026-operating-circular-4-summary-of-changes.pdf",
+        "sourceDate": "Effective Dec 11, 2026"
       }
     ],
     "evaluatedCandidateCount": 24,
@@ -1594,7 +1601,22 @@
         "verifiedAt": "2026-12-03T13:55:21.323Z"
       }
     ],
-    "updatedAt": "2026-12-03T14:52:16.888Z"
+    "updatedAt": "2026-12-03T15:20:52.657Z",
+    "alertCycle": {
+      "owner": "cuai-operating-system",
+      "status": "released-awaiting-exact-deployment-receipt",
+      "sourceReviewAt": "2026-12-03T15:20:52.657Z",
+      "dedupeKey": "cuai-os:2026-12-03:fedglobal-ach-return-recovery",
+      "completedNewsHandoff": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7382220280",
+      "selectedSlug": "fedglobal-ach-return-processing-december-11",
+      "alertsSelected": 1,
+      "alertsPublished": 0,
+      "releaseProvenance": [
+        "https://www.frbservices.org/news/communications/final-notice-fedglobal-ach-payments-foreign-canadian-check-services-discontinuing/",
+        "https://www.frbservices.org/wp-content/uploads/12112026-operating-circular-4-summary-of-changes.pdf"
+      ],
+      "note": "December 2 candidate rechecked for December 3. Record the original production READY time and verify reader surfaces before closing this recovery. Today's ordinary Alert review remains available within the daily limit."
+    }
   },
   "history": [
     {
