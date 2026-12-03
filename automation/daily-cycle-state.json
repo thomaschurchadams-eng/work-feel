@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 3,
+    "outcomeSlot": 4,
     "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
@@ -855,7 +855,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Canada Brings More Digital Wallet Payment Functions Into Its Oversight Regime",
         "url": "https://creditunionainews.com/news/canada-digital-wallet-tokens-retail-payments-oversight.html",
-        "nextReviewAt": "2026-12-03T11:47:24.117Z",
+        "nextReviewAt": "2026-12-03T11:49:01.079Z",
         "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -875,10 +875,10 @@
             "prNumber": 531,
             "head": "72441ca9391426b14f49ac15cfc3cf7109d772d3",
             "run": 47096299681,
-            "job": 144218052538,
-            "runAttempt": 1,
+            "job": 144218979466,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-03T11:47:24.117Z"
+            "nextReviewAt": "2026-12-03T11:49:01.079Z"
           },
           "validationHistory": [
             {
@@ -902,6 +902,28 @@
               "status": "superseded",
               "observedAt": "2026-12-03T11:29:24.117Z",
               "reason": "main-source-changed-exact-head-rebuilt"
+            },
+            {
+              "prNumber": 531,
+              "head": "72441ca9391426b14f49ac15cfc3cf7109d772d3",
+              "run": 47096299681,
+              "job": 144218052538,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-03T11:47:24.117Z",
+              "terminalValidation": {
+                "head": "72441ca9391426b14f49ac15cfc3cf7109d772d3",
+                "run": 47096299681,
+                "job": 144218052538,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-03T11:30:14.127Z"
+              },
+              "status": "superseded",
+              "observedAt": "2026-12-03T11:31:01.079Z",
+              "reason": "exact-job-attempt-replaced"
             }
           ]
         }
@@ -1089,7 +1111,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T11:30:25.918Z"
+    "updatedAt": "2026-12-03T11:31:01.079Z"
   },
   "history": [
     {
