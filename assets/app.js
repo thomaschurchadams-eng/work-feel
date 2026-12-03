@@ -102,6 +102,20 @@
 
   const alertsData = [
     {
+      "label": "ACH / Fraud and disputes",
+      "headline": "Nacha first-party fraud consultation closes December 11",
+      "summary": "Nacha is seeking feedback from ACH Network participants by Friday, December 11, 2026, on first-party fraud mitigants and a proposed clarification of an RDFI’s obligation to promptly recredit an account after receiving a Written Statement of Unauthorized Debit. The proposal would not require recredit before Regulation E provisional-credit timing and would not change return timing or current obligations.",
+      "impact": "Credit-union ACH operations, disputes and compliance teams should review the survey and proposed rule language together, gather input from impacted areas, and decide whether to comment by December 11. Keep current recredit, investigation and return processes in place unless and until a final rule requires a change.",
+      "sourceName": "Nacha",
+      "sourceUrl": "https://www.nacha.org/rules/request-informationrequest-comment-first-party-fraud-topics",
+      "date": "Oct 8, 2026",
+      "publishedAt": "2026-12-03T21:18:22.194Z",
+      "publicationCommit": "3781132a066a66df2f1d904067f9b96c67f348c4",
+      "publicationDeployment": "dpl_9H7w3KirQcwzFHgpWEhUaKAU72Gq",
+      "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7392656448",
+      "slug": "nacha-first-party-fraud-consultation-december-11"
+    },
+    {
       "label": "Payments / ACH operations",
       "headline": "FedGlobal ACH return processing ends December 11",
       "summary": "Federal Reserve Financial Services stopped accepting FedGlobal ACH forward items to Mexico and Panama on November 20, 2026, and will process return items through December 11. The final notice says the listed dates are final; the IAT Output Sort function is not affected.",
