@@ -528,7 +528,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Dakota West Adds AI Interpretation at Two North Dakota Branches",
         "url": "https://creditunionainews.com/news/dakota-west-ai-branch-interpretation.html",
-        "nextReviewAt": "2026-12-03T11:03:53.888Z",
+        "nextReviewAt": "2026-12-03T11:04:59.059Z",
         "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -548,10 +548,10 @@
             "prNumber": 528,
             "head": "5bc9b0c28a6f132f869a8f6bc8e42e17c8d2a54f",
             "run": 47088998870,
-            "job": 144192621910,
-            "runAttempt": 1,
+            "job": 144194199009,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-03T11:03:53.888Z"
+            "nextReviewAt": "2026-12-03T11:04:59.059Z"
           },
           "validationHistory": [
             {
@@ -575,6 +575,28 @@
               "status": "superseded",
               "observedAt": "2026-12-03T10:45:53.888Z",
               "reason": "main-source-changed-exact-head-rebuilt"
+            },
+            {
+              "prNumber": 528,
+              "head": "5bc9b0c28a6f132f869a8f6bc8e42e17c8d2a54f",
+              "run": 47088998870,
+              "job": 144192621910,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-03T11:03:53.888Z",
+              "terminalValidation": {
+                "head": "5bc9b0c28a6f132f869a8f6bc8e42e17c8d2a54f",
+                "run": 47088998870,
+                "job": 144192621910,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-03T10:46:47.098Z"
+              },
+              "status": "superseded",
+              "observedAt": "2026-12-03T10:46:59.059Z",
+              "reason": "exact-job-attempt-replaced"
             }
           ]
         }
@@ -741,7 +763,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T10:45:53.888Z"
+    "updatedAt": "2026-12-03T10:46:59.059Z"
   },
   "history": [
     {
