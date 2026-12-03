@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 8,
+    "outcomeSlot": 4,
     "fullArticleCount": 6,
     "alertCount": 0,
     "publications": [
@@ -892,12 +892,12 @@
       },
       {
         "slot": 4,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Canada Brings More Digital Wallet Payment Functions Into Its Oversight Regime",
         "url": "https://creditunionainews.com/news/canada-digital-wallet-tokens-retail-payments-oversight.html",
         "nextReviewAt": "2026-12-03T13:02:40.241Z",
-        "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
+        "nextAction": "Reconcile exact preview and current-main release guards, then merge and verify the public reader path.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -1066,7 +1066,34 @@
               "observedAt": "2026-12-03T12:44:40.241Z",
               "reason": "main-source-changed-exact-head-rebuilt"
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "d6d1d5540f0a31ec0d12cdb6abf08ed66dee7d72",
+            "run": 47108590663,
+            "job": 144260919797,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-03T13:01:36.144Z"
+          },
+          "terminalAcceptance": {
+            "head": "d6d1d5540f0a31ec0d12cdb6abf08ed66dee7d72",
+            "run": 47108590663,
+            "job": 144260919797,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-03T13:02:30.792Z",
+            "artifactId": 15722098021,
+            "artifactSha256": "1017c523c88eb154c8f48b520bb531ca08cb4663cc11d4f3b7e9f3d61e21b19f",
+            "artifactSizeBytes": 137862887,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Publisher inspected the exact 390 and 1440 article and News listing. Headline, wallet/token illustration, source and separate Canadian effective dates are readable on both; the lede and text distinguish this from U.S. requirements. All 50 hosted normal, controlled image failure/recovery and accessibility cases passed."
+          }
         }
       },
       {
@@ -1337,7 +1364,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T12:47:24.110Z"
+    "updatedAt": "2026-12-03T13:02:30.792Z"
   },
   "history": [
     {
