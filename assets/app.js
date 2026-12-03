@@ -109,6 +109,10 @@
       "sourceName": "Nacha",
       "sourceUrl": "https://www.nacha.org/rules/request-informationrequest-comment-first-party-fraud-topics",
       "date": "Oct 8, 2026",
+      "publishedAt": "2026-12-03T21:18:22.194Z",
+      "publicationCommit": "3781132a066a66df2f1d904067f9b96c67f348c4",
+      "publicationDeployment": "dpl_9H7w3KirQcwzFHgpWEhUaKAU72Gq",
+      "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7392656448",
       "slug": "nacha-first-party-fraud-consultation-december-11"
     },
     {
