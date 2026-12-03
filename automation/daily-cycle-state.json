@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 4,
+    "outcomeSlot": 3,
     "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
@@ -728,12 +728,12 @@
       },
       {
         "slot": 3,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "CEFCU Distributes $58 Million Extraordinary Dividend",
         "url": "https://creditunionainews.com/news/cefcu-58-million-member-dividend-2026.html",
         "nextReviewAt": "2026-12-03T11:48:25.918Z",
-        "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
+        "nextAction": "Reconcile exact preview and current-main release guards, then merge and verify the public reader path.",
         "outcomeScope": "article",
         "evidence": {
           "articleSelection": {
@@ -846,7 +846,34 @@
               "observedAt": "2026-12-03T11:30:25.918Z",
               "reason": "exact-job-attempt-replaced"
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "058a08fdbf745cd7804c618885046e4fcae9e93e",
+            "run": 47096293183,
+            "job": 144218960085,
+            "runAttempt": 2,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-03T11:47:53.756Z"
+          },
+          "terminalAcceptance": {
+            "head": "058a08fdbf745cd7804c618885046e4fcae9e93e",
+            "run": 47096293183,
+            "job": 144218960085,
+            "runAttempt": 2,
+            "visualReviewedAt": "2026-12-03T11:48:35.536Z",
+            "artifactId": 15715581328,
+            "artifactSha256": "8753305effbddac5a1ae79920e8804c4bc473d777a321f0780fe9b691332dece",
+            "artifactSizeBytes": 135842153,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Publisher inspected the exact 390 and 1440 article and News listing. The $58 million headline, distribution date, three illustrated recipient groups, source and future-payout caveat are clear; mobile and desktop layout and listing artwork accepted. All 50 hosted assertions passed, including normal image, controlled failure and recovery and accessible interactions."
+          }
         }
       },
       {
@@ -1111,7 +1138,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T11:31:01.079Z"
+    "updatedAt": "2026-12-03T11:48:35.536Z"
   },
   "history": [
     {
