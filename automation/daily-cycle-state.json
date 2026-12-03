@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 3,
+    "outcomeSlot": 1,
     "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
@@ -532,12 +532,12 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Dakota West Adds AI Interpretation at Two North Dakota Branches",
         "url": "https://creditunionainews.com/news/dakota-west-ai-branch-interpretation.html",
         "nextReviewAt": "2026-12-03T11:25:42.122Z",
-        "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
+        "nextAction": "Reconcile exact preview and current-main release guards, then merge and verify the public reader path.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -628,7 +628,34 @@
               "observedAt": "2026-12-03T11:07:42.122Z",
               "reason": "main-source-changed-exact-head-rebuilt"
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "03fcac9d5fe44edf293e287451a773dcf3f3abcd",
+            "run": 47092844843,
+            "job": 144206020752,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-03T11:25:06.366Z"
+          },
+          "terminalAcceptance": {
+            "head": "03fcac9d5fe44edf293e287451a773dcf3f3abcd",
+            "run": 47092844843,
+            "job": 144206020752,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-03T11:25:46.316Z",
+            "artifactId": 15711378758,
+            "artifactSha256": "f00c20d88d445ddc88efafc36189d4e32c1632da5bd184159bc6846cf66e5262",
+            "artifactSizeBytes": 135270952,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Publisher inspected the exact 390 and 1440 article and News listing. Both headings, date, branch-counter artwork, and links fit; the two-branch scope, lack of accuracy data, and human interpreter fallback remain legible. Hosted 50/50 normal, blocked-image/recovery and accessible interactions passed."
+          }
         }
       },
       {
@@ -988,7 +1015,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T11:09:20.782Z"
+    "updatedAt": "2026-12-03T11:25:46.316Z"
   },
   "history": [
     {
