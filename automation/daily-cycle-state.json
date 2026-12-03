@@ -5,7 +5,7 @@
     "date": "2026-12-03",
     "status": "in-progress",
     "outcomeSlot": 10,
-    "fullArticleCount": 8,
+    "fullArticleCount": 9,
     "alertCount": 0,
     "publications": [
       {
@@ -39,6 +39,10 @@
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/u-of-i-community-credit-union-hope-village-housing-grant.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/insight-credit-union-bsa-filing-outage-receipt-reconciliation.html"
       }
     ],
     "evaluatedCandidateCount": 24,
@@ -1435,7 +1439,7 @@
       },
       {
         "slot": 10,
-        "status": "validated",
+        "status": "live-verified",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "How to Reconcile BSA Filing Receipts After an Outage",
         "url": "https://creditunionainews.com/insight-credit-union-bsa-filing-outage-receipt-reconciliation.html",
@@ -1491,7 +1495,9 @@
             "failedChecks": 0,
             "observation": "Publisher inspected the exact mobile and desktop guide and Insights listing at 390/1440. Confirmed original paper-and-receipt illustration, analysis/explainer placement, scoped example and transmission versus acceptance distinction, both sources and related cards, and no broken image or overflow. All 50 hosted checks passed; the unchanged controlled 404/recovery exercised the exact tree's first authored News card (Hope Village), while this guide and Insights passed with their own images on both widths."
           }
-        }
+        },
+        "productionCommit": "e1da59f31cb03ab7ad28c38c5e12cddd610c9892",
+        "verifiedAt": "2026-12-03T13:55:21.323Z"
       }
     ],
     "updatedAt": "2026-12-03T13:53:19.928Z"
