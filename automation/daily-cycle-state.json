@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 8,
+    "outcomeSlot": 9,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -393,7 +393,7 @@
         "sourceUrl": "https://www.cuinsight.com/press-release/u-of-i-community-credit-union-commits-25000-to-furnish-ten-hope-village-homes/",
         "sourcePublishedAt": "2026-12-02",
         "score": 65.6,
-        "status": "backup-qualified",
+        "status": "selected",
         "reasons": [
           "Issuer and partner release dated December 2 describes a distinct committed housing item; no outcome established."
         ]
@@ -837,9 +837,33 @@
             "sourceReview": "December 1 Bank of England annual report confirms roughly half of UK CHAPS payments originate indirectly and notes two direct participants added in 2026. Distinct dependency mapping use; prior US transfer rule and outage coverage are not repeated."
           }
         }
+      },
+      {
+        "slot": 9,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "U of I Community CU Commits Funding for Ten Hope Village Homes",
+        "url": "https://creditunionainews.com/news/u-of-i-community-credit-union-hope-village-housing-grant.html",
+        "nextReviewAt": "2026-12-03T11:06:34.389Z",
+        "nextAction": "Build the exact package and bind its actual hosted validation.",
+        "outcomeScope": "article",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "ui-housing-dec03",
+            "eventKey": "ui-housing-2026-12-02",
+            "sourceUrl": "https://www.cuinsight.com/press-release/u-of-i-community-credit-union-commits-25000-to-furnish-ten-hope-village-homes/",
+            "sourcePublishedAt": "2026-12-02"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-03T10:49:34.389Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union community investment, partnerships and board leaders",
+            "sourceReview": "December 2 joint announcement linked by the funded housing nonprofit confirms a restricted $25,000 furnishing commitment for ten homes. Not construction financing, occupancy or measured household results."
+          }
+        }
       }
     ],
-    "updatedAt": "2026-12-03T10:49:05.048Z"
+    "updatedAt": "2026-12-03T10:49:34.389Z"
   },
   "history": [
     {
