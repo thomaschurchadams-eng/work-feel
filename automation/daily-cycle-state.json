@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 4,
+    "outcomeSlot": 6,
     "fullArticleCount": 4,
     "alertCount": 0,
     "publications": [
@@ -1069,12 +1069,12 @@
       },
       {
         "slot": 6,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Tucson FCU Reports Growth in Youth Account Openings",
         "url": "https://creditunionainews.com/news/tucson-fcu-youth-savings-openings-2026.html",
         "nextReviewAt": "2026-12-03T12:10:25.741Z",
-        "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
+        "nextAction": "Reconcile exact preview and current-main release guards, then merge and verify the public reader path.",
         "outcomeScope": "article",
         "evidence": {
           "articleSelection": {
@@ -1097,6 +1097,33 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-03T12:10:25.741Z"
+          },
+          "terminalValidation": {
+            "head": "8622744ddbc57cd6081ca25cf89e84b2c6e57172",
+            "run": 47099938728,
+            "job": 144230731015,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-03T12:09:19.816Z"
+          },
+          "terminalAcceptance": {
+            "head": "8622744ddbc57cd6081ca25cf89e84b2c6e57172",
+            "run": 47099938728,
+            "job": 144230731015,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-03T12:10:07.268Z",
+            "artifactId": 15714434720,
+            "artifactSha256": "7956e214effddfd2349b5c1a997cc87602bd14f446b14207c363ec8dbfcb7211",
+            "artifactSizeBytes": 135756950,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Publisher inspected the exact article and News listing at 390 and 1440. The terracotta savings-jar artwork, title and text fit; the 243 versus 188 periods, expired promotion and limits of retention data are explicit. The source and related cards are readable, and hosted normal, 404/recovery and accessibility checks passed 50/50."
           }
         }
       },
@@ -1197,7 +1224,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T11:53:24.250Z"
+    "updatedAt": "2026-12-03T12:10:07.268Z"
   },
   "history": [
     {
