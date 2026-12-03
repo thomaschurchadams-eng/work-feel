@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 7,
+    "outcomeSlot": 4,
     "fullArticleCount": 5,
     "alertCount": 0,
     "publications": [
@@ -892,7 +892,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Canada Brings More Digital Wallet Payment Functions Into Its Oversight Regime",
         "url": "https://creditunionainews.com/news/canada-digital-wallet-tokens-retail-payments-oversight.html",
-        "nextReviewAt": "2026-12-03T12:11:24.250Z",
+        "nextReviewAt": "2026-12-03T12:38:03.058Z",
         "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -910,12 +910,12 @@
           },
           "pending": {
             "prNumber": 531,
-            "head": "8d79535bb651c5420f93cabe9308f97fe00dd1cb",
-            "run": 47099959577,
-            "job": 144231702605,
-            "runAttempt": 2,
+            "head": "1ec6a6fa67757145c1b95d9366f03a2548d38c2f",
+            "run": 47103536960,
+            "job": 144246625092,
+            "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-03T12:11:24.250Z"
+            "nextReviewAt": "2026-12-03T12:38:03.058Z"
           },
           "validationHistory": [
             {
@@ -1005,6 +1005,18 @@
               "status": "superseded",
               "observedAt": "2026-12-03T11:53:24.250Z",
               "reason": "exact-job-attempt-replaced"
+            },
+            {
+              "prNumber": 531,
+              "head": "8d79535bb651c5420f93cabe9308f97fe00dd1cb",
+              "run": 47099959577,
+              "job": 144231702605,
+              "runAttempt": 2,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-03T12:11:24.250Z",
+              "status": "superseded",
+              "observedAt": "2026-12-03T12:20:03.058Z",
+              "reason": "main-source-changed-exact-head-rebuilt"
             }
           ]
         }
@@ -1239,7 +1251,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T12:16:24.853Z"
+    "updatedAt": "2026-12-03T12:20:03.058Z"
   },
   "history": [
     {
