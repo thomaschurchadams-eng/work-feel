@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 8,
+    "outcomeSlot": 10,
     "fullArticleCount": 8,
     "alertCount": 0,
     "publications": [
@@ -1435,12 +1435,12 @@
       },
       {
         "slot": 10,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "How to Reconcile BSA Filing Receipts After an Outage",
         "url": "https://creditunionainews.com/insight-credit-union-bsa-filing-outage-receipt-reconciliation.html",
-        "nextReviewAt": "2026-12-03T11:07:05.178Z",
-        "nextAction": "Build the exact package and bind its actual hosted validation.",
+        "nextReviewAt": "2026-12-03T13:51:36.474Z",
+        "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
         "outcomeScope": "article",
         "evidence": {
           "articleSelection": {
@@ -1454,11 +1454,20 @@
             "classification": "Library",
             "primaryFunctionalAudience": "Credit-union BSA officers, filing operations and internal audit leaders",
             "sourceReview": "Independently read dated FinCEN limited relief and Federal Reserve interagency statement. Durable multi-source workflow for acceptance acknowledgments and backlog proof; not new deadline guidance and not an Alert or repeated filing-relief report."
+          },
+          "pending": {
+            "prNumber": 538,
+            "head": "caa65c96761fa2f1be7876707ce143944d9acf71",
+            "run": 47116946808,
+            "job": 144290357265,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-03T13:51:36.474Z"
           }
         }
       }
     ],
-    "updatedAt": "2026-12-03T13:30:40.509Z"
+    "updatedAt": "2026-12-03T13:33:36.474Z"
   },
   "history": [
     {
