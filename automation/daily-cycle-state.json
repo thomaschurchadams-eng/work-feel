@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 9,
+    "outcomeSlot": 8,
     "fullArticleCount": 8,
     "alertCount": 0,
     "publications": [
@@ -1298,7 +1298,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Bank of England Details CHAPS and RTGS Access Improvements",
         "url": "https://creditunionainews.com/news/bank-of-england-chaps-2026-sponsor-concentration.html",
-        "nextReviewAt": "2026-12-03T13:23:48.734Z",
+        "nextReviewAt": "2026-12-03T13:48:40.509Z",
         "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
         "outcomeScope": "article",
         "evidence": {
@@ -1316,12 +1316,12 @@
           },
           "pending": {
             "prNumber": 535,
-            "head": "873752dee99aa1944bb8992ac26dd24ea18107d7",
-            "run": 47112134786,
-            "job": 144273369081,
+            "head": "937564e67fa0d6e93c4ae3b9c06311436552ac56",
+            "run": 47116421131,
+            "job": 144288516082,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-03T13:23:48.734Z"
+            "nextReviewAt": "2026-12-03T13:48:40.509Z"
           },
           "validationHistory": [
             {
@@ -1344,6 +1344,28 @@
               },
               "status": "superseded",
               "observedAt": "2026-12-03T13:05:48.734Z",
+              "reason": "main-source-changed-exact-head-rebuilt"
+            },
+            {
+              "prNumber": 535,
+              "head": "873752dee99aa1944bb8992ac26dd24ea18107d7",
+              "run": 47112134786,
+              "job": 144273369081,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-03T13:23:48.734Z",
+              "terminalValidation": {
+                "head": "873752dee99aa1944bb8992ac26dd24ea18107d7",
+                "run": 47112134786,
+                "job": 144273369081,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-03T13:29:59.880Z"
+              },
+              "status": "superseded",
+              "observedAt": "2026-12-03T13:30:40.509Z",
               "reason": "main-source-changed-exact-head-rebuilt"
             }
           ]
@@ -1436,7 +1458,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T13:26:18.795Z"
+    "updatedAt": "2026-12-03T13:30:40.509Z"
   },
   "history": [
     {
