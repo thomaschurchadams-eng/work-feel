@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 4,
+    "outcomeSlot": 8,
     "fullArticleCount": 6,
     "alertCount": 0,
     "publications": [
@@ -1257,12 +1257,12 @@
       },
       {
         "slot": 8,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Bank of England Details CHAPS and RTGS Access Improvements",
         "url": "https://creditunionainews.com/news/bank-of-england-chaps-2026-sponsor-concentration.html",
-        "nextReviewAt": "2026-12-03T11:06:05.048Z",
-        "nextAction": "Build the exact package and bind its actual hosted validation.",
+        "nextReviewAt": "2026-12-03T13:05:24.110Z",
+        "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
         "outcomeScope": "article",
         "evidence": {
           "articleSelection": {
@@ -1276,6 +1276,15 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union payments operations, wire and vendor-continuity leads",
             "sourceReview": "December 1 Bank of England annual report confirms roughly half of UK CHAPS payments originate indirectly and notes two direct participants added in 2026. Distinct dependency mapping use; prior US transfer rule and outage coverage are not repeated."
+          },
+          "pending": {
+            "prNumber": 535,
+            "head": "74f456014987501464f217fd2530149d2ef63d3d",
+            "run": 47109050824,
+            "job": 144262533107,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-03T13:05:24.110Z"
           }
         }
       },
@@ -1328,7 +1337,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T12:44:40.241Z"
+    "updatedAt": "2026-12-03T12:47:24.110Z"
   },
   "history": [
     {
