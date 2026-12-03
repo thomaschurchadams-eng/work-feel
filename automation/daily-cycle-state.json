@@ -1347,12 +1347,12 @@
       },
       {
         "slot": 9,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "U of I Community CU Commits Funding for Ten Hope Village Homes",
         "url": "https://creditunionainews.com/news/u-of-i-community-credit-union-hope-village-housing-grant.html",
         "nextReviewAt": "2026-12-03T13:26:03.850Z",
-        "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
+        "nextAction": "Reconcile exact preview and current-main release guards, then merge and verify the public reader path.",
         "outcomeScope": "article",
         "evidence": {
           "articleSelection": {
@@ -1375,6 +1375,33 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-03T13:26:03.850Z"
+          },
+          "terminalValidation": {
+            "head": "758cf850e324335935fc2ed5af7574eda29612ac",
+            "run": 47112525390,
+            "job": 144274746445,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-03T13:25:26.419Z"
+          },
+          "terminalAcceptance": {
+            "head": "758cf850e324335935fc2ed5af7574eda29612ac",
+            "run": 47112525390,
+            "job": 144274746445,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-03T13:26:18.795Z",
+            "artifactId": 15725935772,
+            "artifactSha256": "3cbd14043abf263cb443ebf84d0097fac3e3db312d510ef944ee32e17ef0346f",
+            "artifactSizeBytes": 138350668,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Publisher inspected the exact 390 and 1440 article and News listing. Both display the furnishing-only scope, ten-home count, $25,000 pledge and absence of resident outcomes; the living-room illustration and article source fit at both sizes. Hosted 50/50 included normal artwork, controlled 404, recovery and accessibility."
           }
         }
       },
@@ -1403,7 +1430,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T13:08:03.850Z"
+    "updatedAt": "2026-12-03T13:26:18.795Z"
   },
   "history": [
     {
