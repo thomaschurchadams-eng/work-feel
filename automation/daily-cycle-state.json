@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 4,
+    "outcomeSlot": 6,
     "fullArticleCount": 4,
     "alertCount": 0,
     "publications": [
@@ -1047,12 +1047,12 @@
       },
       {
         "slot": 6,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Tucson FCU Reports Growth in Youth Account Openings",
         "url": "https://creditunionainews.com/news/tucson-fcu-youth-savings-openings-2026.html",
-        "nextReviewAt": "2026-12-03T11:04:50.237Z",
-        "nextAction": "Build the exact package and bind its actual hosted validation.",
+        "nextReviewAt": "2026-12-03T12:10:25.741Z",
+        "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
         "outcomeScope": "article",
         "evidence": {
           "articleSelection": {
@@ -1066,6 +1066,15 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union deposit product, member growth and financial education leaders",
             "sourceReview": "December 2 issuer release lists July 90 vs 89, August 65 vs 44, September 88 vs 55; totals 243 vs 188, up about 29%. Dated completed promotion, distinct from prior vendor product announcement; no causal or retention result."
+          },
+          "pending": {
+            "prNumber": 533,
+            "head": "8622744ddbc57cd6081ca25cf89e84b2c6e57172",
+            "run": 47099938728,
+            "job": 144230731015,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-03T12:10:25.741Z"
           }
         }
       },
@@ -1166,7 +1175,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T11:51:44.399Z"
+    "updatedAt": "2026-12-03T11:52:25.741Z"
   },
   "history": [
     {
