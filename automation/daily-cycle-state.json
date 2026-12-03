@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 5,
+    "outcomeSlot": 1,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -528,7 +528,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Dakota West Adds AI Interpretation at Two North Dakota Branches",
         "url": "https://creditunionainews.com/news/dakota-west-ai-branch-interpretation.html",
-        "nextReviewAt": "2026-12-03T10:38:21.468Z",
+        "nextReviewAt": "2026-12-03T11:03:53.888Z",
         "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -546,13 +546,37 @@
           },
           "pending": {
             "prNumber": 528,
-            "head": "f362b6c7d551eec4c95ec233530b8beabc9941ed",
-            "run": 47084911707,
-            "job": 144178267242,
+            "head": "5bc9b0c28a6f132f869a8f6bc8e42e17c8d2a54f",
+            "run": 47088998870,
+            "job": 144192621910,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-03T10:38:21.468Z"
-          }
+            "nextReviewAt": "2026-12-03T11:03:53.888Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 528,
+              "head": "f362b6c7d551eec4c95ec233530b8beabc9941ed",
+              "run": 47084911707,
+              "job": 144178267242,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-03T10:38:21.468Z",
+              "terminalValidation": {
+                "head": "f362b6c7d551eec4c95ec233530b8beabc9941ed",
+                "run": 47084911707,
+                "job": 144178267242,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-03T10:43:35.762Z"
+              },
+              "status": "superseded",
+              "observedAt": "2026-12-03T10:45:53.888Z",
+              "reason": "main-source-changed-exact-head-rebuilt"
+            }
+          ]
         }
       },
       {
@@ -717,7 +741,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T10:45:14.915Z"
+    "updatedAt": "2026-12-03T10:45:53.888Z"
   },
   "history": [
     {
