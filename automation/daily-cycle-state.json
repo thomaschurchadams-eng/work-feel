@@ -5,7 +5,7 @@
     "date": "2026-12-03",
     "status": "in-progress",
     "outcomeSlot": 1,
-    "fullArticleCount": 2,
+    "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
       {
@@ -15,6 +15,10 @@
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/dcuc-ncua-vendor-records-inventory-request.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/dakota-west-ai-branch-interpretation.html"
       }
     ],
     "evaluatedCandidateCount": 24,
@@ -532,7 +536,7 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "validated",
+        "status": "live-verified",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Dakota West Adds AI Interpretation at Two North Dakota Branches",
         "url": "https://creditunionainews.com/news/dakota-west-ai-branch-interpretation.html",
@@ -656,7 +660,9 @@
             "failedChecks": 0,
             "observation": "Publisher inspected the exact 390 and 1440 article and News listing. Both headings, date, branch-counter artwork, and links fit; the two-branch scope, lack of accuracy data, and human interpreter fallback remain legible. Hosted 50/50 normal, blocked-image/recovery and accessible interactions passed."
           }
-        }
+        },
+        "productionCommit": "63be8b056130a2c74d559a951b6c82ed5502314e",
+        "verifiedAt": "2026-12-03T11:27:10.954Z"
       },
       {
         "slot": 2,
