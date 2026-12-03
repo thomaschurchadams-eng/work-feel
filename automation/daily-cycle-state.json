@@ -5,7 +5,7 @@
     "date": "2026-12-03",
     "status": "in-progress",
     "outcomeSlot": 3,
-    "fullArticleCount": 3,
+    "fullArticleCount": 4,
     "alertCount": 0,
     "publications": [
       {
@@ -19,6 +19,10 @@
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/dakota-west-ai-branch-interpretation.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/cefcu-58-million-member-dividend-2026.html"
       }
     ],
     "evaluatedCandidateCount": 24,
@@ -728,7 +732,7 @@
       },
       {
         "slot": 3,
-        "status": "validated",
+        "status": "live-verified",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "CEFCU Distributes $58 Million Extraordinary Dividend",
         "url": "https://creditunionainews.com/news/cefcu-58-million-member-dividend-2026.html",
@@ -874,7 +878,9 @@
             "failedChecks": 0,
             "observation": "Publisher inspected the exact 390 and 1440 article and News listing. The $58 million headline, distribution date, three illustrated recipient groups, source and future-payout caveat are clear; mobile and desktop layout and listing artwork accepted. All 50 hosted assertions passed, including normal image, controlled failure and recovery and accessible interactions."
           }
-        }
+        },
+        "productionCommit": "ddd208bc2e50264ed94decad88094d79d50b01a4",
+        "verifiedAt": "2026-12-03T11:49:59.637Z"
       },
       {
         "slot": 4,
