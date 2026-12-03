@@ -699,7 +699,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "CEFCU Distributes $58 Million Extraordinary Dividend",
         "url": "https://creditunionainews.com/news/cefcu-58-million-member-dividend-2026.html",
-        "nextReviewAt": "2026-12-03T11:26:22.596Z",
+        "nextReviewAt": "2026-12-03T11:27:20.782Z",
         "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
         "outcomeScope": "article",
         "evidence": {
@@ -719,10 +719,10 @@
             "prNumber": 530,
             "head": "626b630d5a1502f5972427268aec849cd1dd3168",
             "run": 47092851304,
-            "job": 144206043555,
-            "runAttempt": 1,
+            "job": 144206981802,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-03T11:26:22.596Z"
+            "nextReviewAt": "2026-12-03T11:27:20.782Z"
           },
           "validationHistory": [
             {
@@ -746,6 +746,28 @@
               "status": "superseded",
               "observedAt": "2026-12-03T11:08:22.596Z",
               "reason": "main-source-changed-exact-head-rebuilt"
+            },
+            {
+              "prNumber": 530,
+              "head": "626b630d5a1502f5972427268aec849cd1dd3168",
+              "run": 47092851304,
+              "job": 144206043555,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-03T11:26:22.596Z",
+              "terminalValidation": {
+                "head": "626b630d5a1502f5972427268aec849cd1dd3168",
+                "run": 47092851304,
+                "job": 144206043555,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-03T11:09:10.468Z"
+              },
+              "status": "superseded",
+              "observedAt": "2026-12-03T11:09:20.782Z",
+              "reason": "exact-job-attempt-replaced"
             }
           ]
         }
@@ -966,7 +988,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T11:08:22.596Z"
+    "updatedAt": "2026-12-03T11:09:20.782Z"
   },
   "history": [
     {
