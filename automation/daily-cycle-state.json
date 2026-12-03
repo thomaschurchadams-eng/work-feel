@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 6,
+    "outcomeSlot": 7,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -360,7 +360,7 @@
         "sourceUrl": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76%2C000-Jobs-in-November",
         "sourcePublishedAt": "2026-12-02",
         "score": 67.5,
-        "status": "qualified-pending-editorial-review",
+        "status": "selected",
         "reasons": [
           "Distinct payroll dataset; distinguish ADP pay estimates from BLS openings and member risk outcomes."
         ]
@@ -789,9 +789,33 @@
             "sourceReview": "December 2 issuer release lists July 90 vs 89, August 65 vs 44, September 88 vs 55; totals 243 vs 188, up about 29%. Dated completed promotion, distinct from prior vendor product announcement; no causal or retention result."
           }
         }
+      },
+      {
+        "slot": 7,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "ADP Estimates 76,000 New Private-Sector Jobs in November",
+        "url": "https://creditunionainews.com/news/adp-november-2026-private-payroll-estimate.html",
+        "nextReviewAt": "2026-12-03T11:05:28.792Z",
+        "nextAction": "Build the exact package and bind its actual hosted validation.",
+        "outcomeScope": "article",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "adp-dec03",
+            "eventKey": "adp-2026-12-02",
+            "sourceUrl": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76%2C000-Jobs-in-November",
+            "sourcePublishedAt": "2026-12-02"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-03T10:48:28.792Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union HR, compensation and regional workforce planning leads",
+            "sourceReview": "December 2 ADP–Stanford payroll sample, verified issuer counts. Separate from yesterday’s BLS vacancies estimate. Practical use is checking local hiring and base versus total pay—not inferring CU wage or member-credit outcomes."
+          }
+        }
       }
     ],
-    "updatedAt": "2026-12-03T10:47:50.237Z"
+    "updatedAt": "2026-12-03T10:48:28.792Z"
   },
   "history": [
     {
