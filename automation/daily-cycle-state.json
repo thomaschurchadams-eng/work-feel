@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 4,
+    "outcomeSlot": 5,
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
@@ -322,7 +322,7 @@
         "sourceUrl": "https://www.dcuc.org/news/dcuc-asks-house-to-review-ncuas-access-to-vendor-records-before-granting-new-powers",
         "sourcePublishedAt": "2026-12-02",
         "score": 71,
-        "status": "qualified-pending-editorial-review",
+        "status": "selected",
         "reasons": [
           "Distinct December 2 letter, not a new NCUA rule or a replay of the hearing."
         ]
@@ -648,9 +648,33 @@
             "nextReviewAt": "2026-12-03T10:48:53.569Z"
           }
         }
+      },
+      {
+        "slot": 5,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "DCUC Asks House to Inventory NCUA’s Access to Vendor Records",
+        "url": "https://creditunionainews.com/news/dcuc-ncua-vendor-records-inventory-request.html",
+        "nextReviewAt": "2026-12-03T10:54:29.607Z",
+        "nextAction": "Build the exact package and bind its actual hosted validation.",
+        "outcomeScope": "article",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "dcuc-records-dec03",
+            "eventKey": "dcuc-records-2026-12-02",
+            "sourceUrl": "https://www.dcuc.org/news/dcuc-asks-house-to-review-ncuas-access-to-vendor-records-before-granting-new-powers",
+            "sourcePublishedAt": "2026-12-02"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-03T10:37:29.607Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union vendor management, supervisory liaison and compliance leads",
+            "sourceReview": "DCUC's original December 2 report is a new written request following the House prudential-regulator hearing, not a new agency rule or a reprint of the published hearing previews. Use the next licensed exact release slot only."
+          }
+        }
       }
     ],
-    "updatedAt": "2026-12-03T10:30:53.569Z"
+    "updatedAt": "2026-12-03T10:37:29.607Z"
   },
   "history": [
     {
