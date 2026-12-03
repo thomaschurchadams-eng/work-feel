@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 5,
+    "outcomeSlot": 1,
     "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
@@ -536,7 +536,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Dakota West Adds AI Interpretation at Two North Dakota Branches",
         "url": "https://creditunionainews.com/news/dakota-west-ai-branch-interpretation.html",
-        "nextReviewAt": "2026-12-03T11:04:59.059Z",
+        "nextReviewAt": "2026-12-03T11:25:42.122Z",
         "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -554,12 +554,12 @@
           },
           "pending": {
             "prNumber": 528,
-            "head": "5bc9b0c28a6f132f869a8f6bc8e42e17c8d2a54f",
-            "run": 47088998870,
-            "job": 144194199009,
-            "runAttempt": 2,
+            "head": "03fcac9d5fe44edf293e287451a773dcf3f3abcd",
+            "run": 47092844843,
+            "job": 144206020752,
+            "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-03T11:04:59.059Z"
+            "nextReviewAt": "2026-12-03T11:25:42.122Z"
           },
           "validationHistory": [
             {
@@ -605,6 +605,28 @@
               "status": "superseded",
               "observedAt": "2026-12-03T10:46:59.059Z",
               "reason": "exact-job-attempt-replaced"
+            },
+            {
+              "prNumber": 528,
+              "head": "5bc9b0c28a6f132f869a8f6bc8e42e17c8d2a54f",
+              "run": 47088998870,
+              "job": 144194199009,
+              "runAttempt": 2,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-03T11:04:59.059Z",
+              "terminalValidation": {
+                "head": "5bc9b0c28a6f132f869a8f6bc8e42e17c8d2a54f",
+                "run": 47088998870,
+                "job": 144194199009,
+                "runAttempt": 2,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-03T11:06:51.934Z"
+              },
+              "status": "superseded",
+              "observedAt": "2026-12-03T11:07:42.122Z",
+              "reason": "main-source-changed-exact-head-rebuilt"
             }
           ]
         }
@@ -920,7 +942,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T11:04:17.965Z"
+    "updatedAt": "2026-12-03T11:07:42.122Z"
   },
   "history": [
     {
