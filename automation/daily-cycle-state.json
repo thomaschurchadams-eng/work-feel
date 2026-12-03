@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 9,
+    "outcomeSlot": 10,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -426,7 +426,7 @@
         "sourceUrl": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf",
         "sourcePublishedAt": "2026-11-24",
         "score": 62.1,
-        "status": "backup-qualified",
+        "status": "selected",
         "reasons": [
           "Two U.S. primary references support distinct durable workflow; verify current scope before preparing."
         ]
@@ -861,9 +861,33 @@
             "sourceReview": "December 2 joint announcement linked by the funded housing nonprofit confirms a restricted $25,000 furnishing commitment for ten homes. Not construction financing, occupancy or measured household results."
           }
         }
+      },
+      {
+        "slot": 10,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "How to Reconcile BSA Filing Receipts After an Outage",
+        "url": "https://creditunionainews.com/insight-credit-union-bsa-filing-outage-receipt-reconciliation.html",
+        "nextReviewAt": "2026-12-03T11:07:05.178Z",
+        "nextAction": "Build the exact package and bind its actual hosted validation.",
+        "outcomeScope": "article",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "bsa-receipts-dec03",
+            "eventKey": "bsa-receipts-2026-11-24",
+            "sourceUrl": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf",
+            "sourcePublishedAt": "2026-11-24"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-03T10:50:05.178Z",
+            "classification": "Library",
+            "primaryFunctionalAudience": "Credit-union BSA officers, filing operations and internal audit leaders",
+            "sourceReview": "Independently read dated FinCEN limited relief and Federal Reserve interagency statement. Durable multi-source workflow for acceptance acknowledgments and backlog proof; not new deadline guidance and not an Alert or repeated filing-relief report."
+          }
+        }
       }
     ],
-    "updatedAt": "2026-12-03T10:49:34.389Z"
+    "updatedAt": "2026-12-03T10:50:05.178Z"
   },
   "history": [
     {
