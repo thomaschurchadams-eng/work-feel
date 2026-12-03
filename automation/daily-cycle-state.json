@@ -1601,21 +1601,26 @@
         "verifiedAt": "2026-12-03T13:55:21.323Z"
       }
     ],
-    "updatedAt": "2026-12-03T15:20:52.657Z",
+    "updatedAt": "2026-12-03T15:48:34.447Z",
     "alertCycle": {
       "owner": "cuai-operating-system",
-      "status": "released-awaiting-exact-deployment-receipt",
+      "status": "publication-receipt-bound",
       "sourceReviewAt": "2026-12-03T15:20:52.657Z",
       "dedupeKey": "cuai-os:2026-12-03:fedglobal-ach-return-recovery",
       "completedNewsHandoff": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7382220280",
       "selectedSlug": "fedglobal-ach-return-processing-december-11",
       "alertsSelected": 1,
-      "alertsPublished": 0,
+      "alertsPublished": 1,
       "releaseProvenance": [
         "https://www.frbservices.org/news/communications/final-notice-fedglobal-ach-payments-foreign-canadian-check-services-discontinuing/",
         "https://www.frbservices.org/wp-content/uploads/12112026-operating-circular-4-summary-of-changes.pdf"
       ],
-      "note": "December 2 candidate rechecked for December 3. Record the original production READY time and verify reader surfaces before closing this recovery. Today's ordinary Alert review remains available within the daily limit."
+      "note": "The original production deployment served the new Alert anchor and 96 archive entries. The publication receipt supplies its date and freshness. Final homepage and ticker readback is recorded on issue #160 after the receipt is public. The ordinary December 3 Alert review retains its remaining capacity.",
+      "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7383768748",
+      "firstProductionCommit": "d6b0f42bc3c3b8644d96af21fde9747886dfe6a6",
+      "firstProductionDeployment": "dpl_21em6y9ZNqRYxKYVRjSuYx24wz5f",
+      "firstProductionReadyAt": "2026-12-03T15:46:27.331Z",
+      "archiveVerifiedAt": "2026-12-03T15:48:34.447Z"
     }
   },
   "history": [

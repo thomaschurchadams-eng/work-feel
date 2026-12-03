@@ -6995,6 +6995,31 @@
       ],
       "summary": "10/10 exact hosted, design, production and reader receipts; scorer found 10 candidates and 4 reserves; late primary date mismatch and inaccessible MBA release held. LinkedIn unchanged: existing Buffer historical destination review.",
       "usageAttribution": "operational-proxy"
+    },
+    {
+      "eventId": "cuai-os-20261203-fedglobal-alert-recovery",
+      "timestamp": "2026-12-03T15:48:34.447Z",
+      "actor": "cuai-operating-system",
+      "runType": "recovery",
+      "trigger": "Owner-authorized immediate pickup of the December 2 FedGlobal candidate for December 3 publication.",
+      "status": "recovered",
+      "workUnits": {
+        "pendingAlertPackagesReused": 1,
+        "alertsReaderVerified": 1,
+        "historicalEditionsPreserved": 100,
+        "existingNewsArticlesPreserved": 10,
+        "sourceDocumentsRechecked": 2,
+        "socialWrites": 0
+      },
+      "externalSystemsTouched": [
+        "GitHub",
+        "Vercel",
+        "CreditUnionAI News",
+        "Federal Reserve Financial Services",
+        "ChatGPT Automations"
+      ],
+      "summary": "Existing Alert publisher recovered PR #527. The verified introducing deployment and public archive anchor are recorded on issue #160. One Alert counts on December 3. The ten News articles and publication history are preserved.",
+      "usageAttribution": "operational-proxy"
     }
   ]
 }
