@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 4,
+    "outcomeSlot": 7,
     "fullArticleCount": 5,
     "alertCount": 0,
     "publications": [
@@ -1169,12 +1169,12 @@
       },
       {
         "slot": 7,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "ADP Estimates 76,000 New Private-Sector Jobs in November",
         "url": "https://creditunionainews.com/news/adp-november-2026-private-payroll-estimate.html",
         "nextReviewAt": "2026-12-03T12:34:24.853Z",
-        "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
+        "nextAction": "Reconcile exact preview and current-main release guards, then merge and verify the public reader path.",
         "outcomeScope": "article",
         "evidence": {
           "articleSelection": {
@@ -1197,6 +1197,33 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-03T12:34:24.853Z"
+          },
+          "terminalValidation": {
+            "head": "ce1db855b18359a18e6c0ccb102380a8fd2e9f43",
+            "run": 47103952014,
+            "job": 144244645561,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-03T12:40:08.755Z"
+          },
+          "terminalAcceptance": {
+            "head": "ce1db855b18359a18e6c0ccb102380a8fd2e9f43",
+            "run": 47103952014,
+            "job": 144244645561,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-03T12:41:04.656Z",
+            "artifactId": 15720967047,
+            "artifactSha256": "ea2bd3088128cdc310f379692a6c645f517dde25bf0aa68c47ed8e984d0dd427",
+            "artifactSizeBytes": 136943540,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Publisher inspected the exact 390 and 1440 article and News listing. The estimate label, numbers, payroll card artwork and source display correctly; body separates ADP's private-sector estimate from official payroll and job openings. Both layouts and related cards accepted. Hosted 50/50 included normal image, controlled 404, recovery, and accessibility."
           }
         }
       },
@@ -1273,7 +1300,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T12:21:53.812Z"
+    "updatedAt": "2026-12-03T12:41:04.656Z"
   },
   "history": [
     {
