@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 10,
+    "outcomeSlot": 5,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -735,12 +735,12 @@
       },
       {
         "slot": 5,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Asks House to Inventory NCUA’s Access to Vendor Records",
         "url": "https://creditunionainews.com/news/dcuc-ncua-vendor-records-inventory-request.html",
         "nextReviewAt": "2026-12-03T11:03:14.915Z",
-        "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
+        "nextAction": "Reconcile exact preview and current-main release guards, then merge and verify the public reader path.",
         "outcomeScope": "article",
         "evidence": {
           "articleSelection": {
@@ -763,6 +763,33 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-03T11:03:14.915Z"
+          },
+          "terminalValidation": {
+            "head": "64f8277ab521e38c9931812ee356c91c71b529ce",
+            "run": 47089106596,
+            "job": 144192999256,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-03T11:01:45.355Z"
+          },
+          "terminalAcceptance": {
+            "head": "64f8277ab521e38c9931812ee356c91c71b529ce",
+            "run": 47089106596,
+            "job": 144192999256,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-03T11:04:17.965Z",
+            "artifactId": 15711570597,
+            "artifactSha256": "552c30a1a09a78d1825fb88e9b0628d21afa9839572aa5533361486d2cc8d4c7",
+            "artifactSizeBytes": 133738908,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Publisher inspected the exact mobile and desktop article and News listing. Title, date, file-folder artwork, linked sources, related reading, and the distinction between an inventory request and a new rule are readable; mobile spacing and desktop artwork/listing layout accepted. Hosted normal, controlled image failure and recovery, and accessibility assertions passed 50/50."
           }
         }
       },
@@ -887,7 +914,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T10:50:05.178Z"
+    "updatedAt": "2026-12-03T11:04:17.965Z"
   },
   "history": [
     {
