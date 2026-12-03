@@ -5,12 +5,16 @@
     "date": "2026-12-03",
     "status": "in-progress",
     "outcomeSlot": 5,
-    "fullArticleCount": 1,
+    "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/rize-aws-grant-early-hardship-detection.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/dcuc-ncua-vendor-records-inventory-request.html"
       }
     ],
     "evaluatedCandidateCount": 24,
@@ -735,7 +739,7 @@
       },
       {
         "slot": 5,
-        "status": "validated",
+        "status": "live-verified",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Asks House to Inventory NCUA’s Access to Vendor Records",
         "url": "https://creditunionainews.com/news/dcuc-ncua-vendor-records-inventory-request.html",
@@ -791,7 +795,9 @@
             "failedChecks": 0,
             "observation": "Publisher inspected the exact mobile and desktop article and News listing. Title, date, file-folder artwork, linked sources, related reading, and the distinction between an inventory request and a new rule are readable; mobile spacing and desktop artwork/listing layout accepted. Hosted normal, controlled image failure and recovery, and accessibility assertions passed 50/50."
           }
-        }
+        },
+        "productionCommit": "c5c1e35fb6273ad288071d90e07608e8e355e1a4",
+        "verifiedAt": "2026-12-03T11:05:50.962Z"
       },
       {
         "slot": 6,
