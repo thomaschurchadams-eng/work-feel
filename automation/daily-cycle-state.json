@@ -1435,12 +1435,12 @@
       },
       {
         "slot": 10,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "How to Reconcile BSA Filing Receipts After an Outage",
         "url": "https://creditunionainews.com/insight-credit-union-bsa-filing-outage-receipt-reconciliation.html",
         "nextReviewAt": "2026-12-03T13:51:36.474Z",
-        "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
+        "nextAction": "Reconcile exact preview and current-main release guards, then merge and verify the public reader path.",
         "outcomeScope": "article",
         "evidence": {
           "articleSelection": {
@@ -1463,11 +1463,38 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-03T13:51:36.474Z"
+          },
+          "terminalValidation": {
+            "head": "caa65c96761fa2f1be7876707ce143944d9acf71",
+            "run": 47116946808,
+            "job": 144290357265,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-03T13:50:54.230Z"
+          },
+          "terminalAcceptance": {
+            "head": "caa65c96761fa2f1be7876707ce143944d9acf71",
+            "run": 47116946808,
+            "job": 144290357265,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-03T13:53:19.928Z",
+            "artifactId": 15726204498,
+            "artifactSha256": "ea4ac4842cfa2f457f37c8e8736c0b2fdc724bdd138b2b22845adf485516997c",
+            "artifactSizeBytes": 138051446,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Publisher inspected the exact mobile and desktop guide and Insights listing at 390/1440. Confirmed original paper-and-receipt illustration, analysis/explainer placement, scoped example and transmission versus acceptance distinction, both sources and related cards, and no broken image or overflow. All 50 hosted checks passed; the unchanged controlled 404/recovery exercised the exact tree's first authored News card (Hope Village), while this guide and Insights passed with their own images on both widths."
           }
         }
       }
     ],
-    "updatedAt": "2026-12-03T13:33:36.474Z"
+    "updatedAt": "2026-12-03T13:53:19.928Z"
   },
   "history": [
     {
