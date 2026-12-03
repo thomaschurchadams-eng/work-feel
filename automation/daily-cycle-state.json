@@ -1298,12 +1298,12 @@
       },
       {
         "slot": 8,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Bank of England Details CHAPS and RTGS Access Improvements",
         "url": "https://creditunionainews.com/news/bank-of-england-chaps-2026-sponsor-concentration.html",
         "nextReviewAt": "2026-12-03T14:46:36.268Z",
-        "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
+        "nextAction": "Reconcile exact preview and current-main release guards, then merge and verify the public reader path.",
         "outcomeScope": "article",
         "evidence": {
           "articleSelection": {
@@ -1433,7 +1433,34 @@
               "observedAt": "2026-12-03T14:28:36.268Z",
               "reason": "main-source-changed-exact-head-rebuilt"
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "ed31c23683cfeba63f70875fdc0d11fdc2a6db4e",
+            "run": 47127069327,
+            "job": 144326294552,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-03T14:47:31.806Z"
+          },
+          "terminalAcceptance": {
+            "head": "ed31c23683cfeba63f70875fdc0d11fdc2a6db4e",
+            "run": 47127069327,
+            "job": 144326294552,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-03T14:48:31.409Z",
+            "artifactId": 15734308086,
+            "artifactSha256": "3866ce07caa02bd63be02e9943f9572bb50526abb38b80379f1741455815d7e1",
+            "artifactSizeBytes": 138839115,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Publisher inspected the fresh post-Money article and News listing artifacts at exact 390px mobile and 1440px desktop. The title, converging-rails artwork, report link, figures and non-U.S.-requirement caveat are legible; accept the card and full layout. Exact hosted normal image, controlled 404/recovery and accessibility checks passed 50/50. This is the replacement review, not previously accepted evidence."
+          }
         }
       },
       {
@@ -1561,7 +1588,7 @@
         "verifiedAt": "2026-12-03T13:55:21.323Z"
       }
     ],
-    "updatedAt": "2026-12-03T14:28:36.268Z"
+    "updatedAt": "2026-12-03T14:48:31.409Z"
   },
   "history": [
     {
