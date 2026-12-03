@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 1,
+    "outcomeSlot": 3,
     "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
@@ -699,7 +699,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "CEFCU Distributes $58 Million Extraordinary Dividend",
         "url": "https://creditunionainews.com/news/cefcu-58-million-member-dividend-2026.html",
-        "nextReviewAt": "2026-12-03T10:44:22.350Z",
+        "nextReviewAt": "2026-12-03T11:26:22.596Z",
         "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
         "outcomeScope": "article",
         "evidence": {
@@ -717,13 +717,37 @@
           },
           "pending": {
             "prNumber": 530,
-            "head": "55de362e2221b49553eb697f97abd0a84231c6c0",
-            "run": 47086022719,
-            "job": 144182165563,
+            "head": "626b630d5a1502f5972427268aec849cd1dd3168",
+            "run": 47092851304,
+            "job": 144206043555,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-03T10:44:22.350Z"
-          }
+            "nextReviewAt": "2026-12-03T11:26:22.596Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 530,
+              "head": "55de362e2221b49553eb697f97abd0a84231c6c0",
+              "run": 47086022719,
+              "job": 144182165563,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-03T10:44:22.350Z",
+              "terminalValidation": {
+                "head": "55de362e2221b49553eb697f97abd0a84231c6c0",
+                "run": 47086022719,
+                "job": 144182165563,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-03T11:06:53.414Z"
+              },
+              "status": "superseded",
+              "observedAt": "2026-12-03T11:08:22.596Z",
+              "reason": "main-source-changed-exact-head-rebuilt"
+            }
+          ]
         }
       },
       {
@@ -942,7 +966,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T11:07:42.122Z"
+    "updatedAt": "2026-12-03T11:08:22.596Z"
   },
   "history": [
     {
