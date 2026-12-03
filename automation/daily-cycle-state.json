@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 3,
+    "outcomeSlot": 4,
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
@@ -253,8 +253,10 @@
         "sourceUrl": "https://www.equipifi.com/press-releases/equipifi-joins-jack-henry-strategic-partner-program",
         "sourcePublishedAt": "2026-12-02",
         "score": 78.9,
-        "status": "screened",
-        "reasons": []
+        "status": "rejected",
+        "reasons": [
+          "Issuer November/December archive was reconciled: primary issuer release is December 1, whereas the frozen December 2 date was the wire-copy date; do not change the frozen row."
+        ]
       },
       {
         "candidateId": "dakota-dec03",
@@ -280,7 +282,7 @@
         "sourceUrl": "https://www.bankofcanada.ca/2026/12/the-government-of-canada-publishes-orders-in-council-bringing-into-force-amendments-related-to-the-retail-payment-activities-act/",
         "sourcePublishedAt": "2026-12-02",
         "score": 73.6,
-        "status": "screened",
+        "status": "selected",
         "reasons": []
       },
       {
@@ -298,8 +300,10 @@
         "sourceUrl": "https://www.cuinsight.com/press-release/tucson-federal-credit-unions-smart-start-youth-promotion-grows-new-youth-accounts-29-percent-year-over-year/",
         "sourcePublishedAt": "2026-12-02",
         "score": 72.7,
-        "status": "screened",
-        "reasons": []
+        "status": "qualified-pending-editorial-review",
+        "reasons": [
+          "Date and issuer result observed; validate denominator and no causal claim."
+        ]
       },
       {
         "candidateId": "trustage-dec03",
@@ -318,8 +322,10 @@
         "sourceUrl": "https://www.dcuc.org/news/dcuc-asks-house-to-review-ncuas-access-to-vendor-records-before-granting-new-powers",
         "sourcePublishedAt": "2026-12-02",
         "score": 71,
-        "status": "screened",
-        "reasons": []
+        "status": "qualified-pending-editorial-review",
+        "reasons": [
+          "Distinct December 2 letter, not a new NCUA rule or a replay of the hearing."
+        ]
       },
       {
         "candidateId": "mortgage-dec03",
@@ -327,8 +333,10 @@
         "sourceUrl": "https://www.mba.org/news-and-research/newsroom/news/2026/12/02/mortgage-applications-decrease-in-latest-mba-weekly-survey",
         "sourcePublishedAt": "2026-12-02",
         "score": 70.7,
-        "status": "screened",
-        "reasons": []
+        "status": "held",
+        "reasons": [
+          "Official release returned HTTP 403; useful numbers corroborated by reporting but primary release not independently read in this run."
+        ]
       },
       {
         "candidateId": "wauna-dec03",
@@ -347,8 +355,10 @@
         "sourceUrl": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76%2C000-Jobs-in-November",
         "sourcePublishedAt": "2026-12-02",
         "score": 67.5,
-        "status": "screened",
-        "reasons": []
+        "status": "qualified-pending-editorial-review",
+        "reasons": [
+          "Distinct payroll dataset; distinguish ADP pay estimates from BLS openings and member risk outcomes."
+        ]
       },
       {
         "candidateId": "chaps-dec03",
@@ -356,8 +366,10 @@
         "sourceUrl": "https://www.bankofengland.co.uk/report/2026/annual-update-2026",
         "sourcePublishedAt": "2026-12-01",
         "score": 66.9,
-        "status": "screened",
-        "reasons": []
+        "status": "qualified-pending-editorial-review",
+        "reasons": [
+          "Distinct foreign operating update, not an American payment requirement."
+        ]
       },
       {
         "candidateId": "code-dec03",
@@ -376,8 +388,10 @@
         "sourceUrl": "https://www.cuinsight.com/press-release/u-of-i-community-credit-union-commits-25000-to-furnish-ten-hope-village-homes/",
         "sourcePublishedAt": "2026-12-02",
         "score": 65.6,
-        "status": "screened",
-        "reasons": []
+        "status": "backup-qualified",
+        "reasons": [
+          "Issuer and partner release dated December 2 describes a distinct committed housing item; no outcome established."
+        ]
       },
       {
         "candidateId": "keesler-dec03",
@@ -385,8 +399,10 @@
         "sourceUrl": "https://www.prnewswire.com/news-releases/keesler-federal-gives-back-4-million-to-members-in-2026-including-1-million-for-the-holidays-302954554.html",
         "sourcePublishedAt": "2026-12-01",
         "score": 64.5,
-        "status": "screened",
-        "reasons": []
+        "status": "backup-qualified",
+        "reasons": [
+          "Issuer release dated December 1; overlapping member-return topic remains reserve only."
+        ]
       },
       {
         "candidateId": "prohibitions-dec03",
@@ -394,8 +410,10 @@
         "sourceUrl": "https://ncua.gov/newsroom/press-release/2026/ncua-prohibits-two-individuals-participating-affairs-any-federally-insured-depository-institution-nov2026",
         "sourcePublishedAt": "2026-12-02",
         "score": 63.2,
-        "status": "screened",
-        "reasons": []
+        "status": "backup-qualified",
+        "reasons": [
+          "December 2 NCUA press release verifies final prohibition orders; relative operating impact still needs editorial review."
+        ]
       },
       {
         "candidateId": "bsa-receipts-dec03",
@@ -403,8 +421,10 @@
         "sourceUrl": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf",
         "sourcePublishedAt": "2026-11-24",
         "score": 62.1,
-        "status": "screened",
-        "reasons": []
+        "status": "backup-qualified",
+        "reasons": [
+          "Two U.S. primary references support distinct durable workflow; verify current scope before preparing."
+        ]
       },
       {
         "candidateId": "hawaii-dec03",
@@ -595,9 +615,33 @@
             "nextReviewAt": "2026-12-03T10:44:22.350Z"
           }
         }
+      },
+      {
+        "slot": 4,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "Canada Brings More Digital Wallet Payment Functions Into Its Oversight Regime",
+        "url": "https://creditunionainews.com/news/canada-digital-wallet-tokens-retail-payments-oversight.html",
+        "nextReviewAt": "2026-12-03T10:44:32.653Z",
+        "nextAction": "Build the exact package and bind its actual hosted validation.",
+        "outcomeScope": "cycle",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "wallet-dec03",
+            "eventKey": "wallet-2026-12-02",
+            "sourceUrl": "https://www.bankofcanada.ca/2026/12/the-government-of-canada-publishes-orders-in-council-bringing-into-force-amendments-related-to-the-retail-payment-activities-act/",
+            "sourcePublishedAt": "2026-12-02"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-03T10:27:32.653Z",
+            "classification": "High",
+            "primaryFunctionalAudience": "Credit-union payments, digital wallet and cross-border vendor oversight leads",
+            "sourceReview": "December 2 Bank of Canada orders notice and its retail payments scope bulletin confirm the December 1 applicability and separate January 1 assessment-fee timing. Specific role-mapping implication for teams with cross-border wallet providers; no U.S. rule claim."
+          }
+        }
       }
     ],
-    "updatedAt": "2026-12-03T10:26:22.350Z"
+    "updatedAt": "2026-12-03T10:27:32.653Z"
   },
   "history": [
     {
