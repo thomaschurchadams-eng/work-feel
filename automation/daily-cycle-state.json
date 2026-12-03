@@ -5,9 +5,14 @@
     "date": "2026-12-03",
     "status": "in-progress",
     "outcomeSlot": 2,
-    "fullArticleCount": 0,
+    "fullArticleCount": 1,
     "alertCount": 0,
-    "publications": [],
+    "publications": [
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/rize-aws-grant-early-hardship-detection.html"
+      }
+    ],
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regional-cu-primary",
@@ -552,7 +557,7 @@
       },
       {
         "slot": 2,
-        "status": "validated",
+        "status": "live-verified",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Rize Receives AWS Grant to Build an Early Financial Hardship Tool",
         "url": "https://creditunionainews.com/news/rize-aws-grant-early-hardship-detection.html",
@@ -608,7 +613,9 @@
             "failedChecks": 0,
             "observation": "Exact 390px and 1440px article and News card inspected: funding-not-results caveat, date, title, text, image crop, source link, operational section, continuation links and footer readable without clipping. Artifact digest bound to head, 50/50 plus normal, controlled failed-image and recovered states; no new accessibility failure."
           }
-        }
+        },
+        "productionCommit": "e490db733bc35865eebef5228287b0797dc0aae7",
+        "verifiedAt": "2026-12-03T10:42:38.767Z"
       },
       {
         "slot": 3,
