@@ -109,6 +109,9 @@
       "sourceName": "Federal Reserve Financial Services — Operating Circular 4 amendments (effective Dec 11)",
       "sourceUrl": "https://www.frbservices.org/wp-content/uploads/12112026-operating-circular-4-summary-of-changes.pdf",
       "date": "Dec 11, 2026",
+      "publishedAt": "2026-12-03T15:46:27.331Z",
+      "publicationDeployment": "dpl_21em6y9ZNqRYxKYVRjSuYx24wz5f",
+      "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7383768748",
       "slug": "fedglobal-ach-return-processing-december-11"
     },
     {
