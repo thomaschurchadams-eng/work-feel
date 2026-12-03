@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 4,
+    "outcomeSlot": 8,
     "fullArticleCount": 7,
     "alertCount": 0,
     "publications": [
@@ -1294,7 +1294,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Bank of England Details CHAPS and RTGS Access Improvements",
         "url": "https://creditunionainews.com/news/bank-of-england-chaps-2026-sponsor-concentration.html",
-        "nextReviewAt": "2026-12-03T13:05:24.110Z",
+        "nextReviewAt": "2026-12-03T13:23:48.734Z",
         "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
         "outcomeScope": "article",
         "evidence": {
@@ -1312,13 +1312,37 @@
           },
           "pending": {
             "prNumber": 535,
-            "head": "74f456014987501464f217fd2530149d2ef63d3d",
-            "run": 47109050824,
-            "job": 144262533107,
+            "head": "873752dee99aa1944bb8992ac26dd24ea18107d7",
+            "run": 47112134786,
+            "job": 144273369081,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-03T13:05:24.110Z"
-          }
+            "nextReviewAt": "2026-12-03T13:23:48.734Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 535,
+              "head": "74f456014987501464f217fd2530149d2ef63d3d",
+              "run": 47109050824,
+              "job": 144262533107,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-03T13:05:24.110Z",
+              "terminalValidation": {
+                "head": "74f456014987501464f217fd2530149d2ef63d3d",
+                "run": 47109050824,
+                "job": 144262533107,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-03T13:05:08.804Z"
+              },
+              "status": "superseded",
+              "observedAt": "2026-12-03T13:05:48.734Z",
+              "reason": "main-source-changed-exact-head-rebuilt"
+            }
+          ]
         }
       },
       {
@@ -1370,7 +1394,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T13:02:30.792Z"
+    "updatedAt": "2026-12-03T13:05:48.734Z"
   },
   "history": [
     {
