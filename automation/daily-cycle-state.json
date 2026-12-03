@@ -892,7 +892,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Canada Brings More Digital Wallet Payment Functions Into Its Oversight Regime",
         "url": "https://creditunionainews.com/news/canada-digital-wallet-tokens-retail-payments-oversight.html",
-        "nextReviewAt": "2026-12-03T12:38:03.058Z",
+        "nextReviewAt": "2026-12-03T12:39:53.812Z",
         "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -912,10 +912,10 @@
             "prNumber": 531,
             "head": "1ec6a6fa67757145c1b95d9366f03a2548d38c2f",
             "run": 47103536960,
-            "job": 144246625092,
-            "runAttempt": 1,
+            "job": 144247828488,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-03T12:38:03.058Z"
+            "nextReviewAt": "2026-12-03T12:39:53.812Z"
           },
           "validationHistory": [
             {
@@ -1017,6 +1017,28 @@
               "status": "superseded",
               "observedAt": "2026-12-03T12:20:03.058Z",
               "reason": "main-source-changed-exact-head-rebuilt"
+            },
+            {
+              "prNumber": 531,
+              "head": "1ec6a6fa67757145c1b95d9366f03a2548d38c2f",
+              "run": 47103536960,
+              "job": 144246625092,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-03T12:38:03.058Z",
+              "terminalValidation": {
+                "head": "1ec6a6fa67757145c1b95d9366f03a2548d38c2f",
+                "run": 47103536960,
+                "job": 144246625092,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-03T12:21:41.085Z"
+              },
+              "status": "superseded",
+              "observedAt": "2026-12-03T12:21:53.812Z",
+              "reason": "exact-job-attempt-replaced"
             }
           ]
         }
@@ -1251,7 +1273,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T12:20:03.058Z"
+    "updatedAt": "2026-12-03T12:21:53.812Z"
   },
   "history": [
     {
