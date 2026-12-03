@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-03",
     "status": "in-progress",
-    "outcomeSlot": 2,
+    "outcomeSlot": 5,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -685,12 +685,12 @@
       },
       {
         "slot": 5,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "DCUC Asks House to Inventory NCUA’s Access to Vendor Records",
         "url": "https://creditunionainews.com/news/dcuc-ncua-vendor-records-inventory-request.html",
-        "nextReviewAt": "2026-12-03T10:54:29.607Z",
-        "nextAction": "Build the exact package and bind its actual hosted validation.",
+        "nextReviewAt": "2026-12-03T11:03:14.915Z",
+        "nextAction": "Read exact hosted terminal job and verify its artifact and visuals before any release decision.",
         "outcomeScope": "article",
         "evidence": {
           "articleSelection": {
@@ -704,11 +704,20 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union vendor management, supervisory liaison and compliance leads",
             "sourceReview": "DCUC's original December 2 report is a new written request following the House prudential-regulator hearing, not a new agency rule or a reprint of the published hearing previews. Use the next licensed exact release slot only."
+          },
+          "pending": {
+            "prNumber": 532,
+            "head": "64f8277ab521e38c9931812ee356c91c71b529ce",
+            "run": 47089106596,
+            "job": 144192999256,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-03T11:03:14.915Z"
           }
         }
       }
     ],
-    "updatedAt": "2026-12-03T10:41:11.215Z"
+    "updatedAt": "2026-12-03T10:45:14.915Z"
   },
   "history": [
     {
