@@ -1,6 +1,11 @@
 .reader-skip{position:absolute;top:-8rem;left:1rem;z-index:5;background:white;color:#172b40;padding:.7rem}
 .reader-skip:focus{top:.3rem}
 .money-header .masthead{min-height:86px;justify-content:space-between}
+.money-header .masthead{flex-wrap:wrap;gap:.25rem 1rem}
+.publication-links{display:flex;flex-direction:column;align-items:flex-end;margin-left:auto}
+.cuai-return{display:inline-flex;align-items:center;min-height:2.75rem;font-size:.875rem;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:.2em}
+.cuai-return:hover{color:var(--accent)}
+.cuai-return:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 .edition-stamp,.reader-nav{font-size:.84rem}
 .edition-stamp{color:var(--muted);text-align:right}
 .edition-stamp a,.reader-sources a,.reader-action a,.edition-return a,.issue-row a,.review-body section>p a{text-decoration:underline;text-underline-offset:.2em}
