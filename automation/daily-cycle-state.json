@@ -24,8 +24,8 @@
         "url": "https://creditunionainews.com/news/fdic-consumer-compliance-exams-consumer-harm.html"
       }
     ],
-    "outcomeSlot": 7,
-    "updatedAt": "2026-12-04T11:45:06.636Z",
+    "outcomeSlot": 3,
+    "updatedAt": "2026-12-04T12:03:22.547Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -715,12 +715,12 @@
       },
       {
         "slot": 3,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "UK AI Consortium Flags Hidden Dependencies Across Vendors",
         "url": "https://creditunionainews.com/news/uk-ai-consortium-shared-vendor-dependencies.html",
         "nextReviewAt": "2026-12-04T12:05:28.919Z",
-        "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
+        "nextAction": "Check current source and deploy exact closed review; verify article, art, home and listing.",
         "evidence": {
           "articleSelection": {
             "candidateId": "uk-dec04",
@@ -810,7 +810,34 @@
                 "observedAt": "2026-12-04T11:42:51.833Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "d5c5bf2a14cd3166f5df88a4323653448bb89091",
+            "run": 47327736034,
+            "job": 145023134292,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-04T12:02:36.552Z"
+          },
+          "terminalAcceptance": {
+            "head": "d5c5bf2a14cd3166f5df88a4323653448bb89091",
+            "run": 47327736034,
+            "job": 145023134292,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-04T12:03:22.547Z",
+            "artifactId": 15838602646,
+            "artifactSha256": "a6f5ee90739bab93c04c578d1ccf769671a9709da1f40135c6e9f399cf4f17e9",
+            "artifactSizeBytes": 140533017,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Exact 390/1440 article and News lead card inspected. The title and scope disclaimer stay legible; both vendor paths and the shared junction are visible on both crops, and the Analysis card and controlled artwork failure/recovery are correct."
+          }
         }
       },
       {
