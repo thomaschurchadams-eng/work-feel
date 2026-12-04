@@ -20,8 +20,8 @@
         "url": "https://creditunionainews.com/news/tapco-canopy-washington-credit-union-merger-proposal.html"
       }
     ],
-    "outcomeSlot": 8,
-    "updatedAt": "2026-12-04T11:18:45.537Z",
+    "outcomeSlot": 7,
+    "updatedAt": "2026-12-04T11:20:04.376Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -950,7 +950,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Initial Jobless Claims Fell While Continuing Claims Rose",
         "url": "https://creditunionainews.com/news/dol-december-claims-initial-continuing-credit-unions.html",
-        "nextReviewAt": "2026-12-04T11:20:53.778Z",
+        "nextReviewAt": "2026-12-04T11:42:04.376Z",
         "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
         "evidence": {
           "articleSelection": {
@@ -967,13 +967,37 @@
           },
           "pending": {
             "prNumber": 551,
-            "head": "7f5ad7e18308a9a28b5a5c7afddcd17fc514b505",
-            "run": 47320936179,
-            "job": 144999966454,
+            "head": "61a0721b476d7dc30701f04fead3e78b5001e6fb",
+            "run": 47324241683,
+            "job": 145011199128,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-04T11:20:53.778Z"
-          }
+            "nextReviewAt": "2026-12-04T11:42:04.376Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 551,
+              "head": "7f5ad7e18308a9a28b5a5c7afddcd17fc514b505",
+              "run": 47320936179,
+              "job": 144999966454,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-04T11:20:53.778Z",
+              "status": "superseded",
+              "observedAt": "2026-12-04T11:20:04.376Z",
+              "reason": "main-source-changed-exact-head-rebuilt",
+              "terminalValidation": {
+                "head": "7f5ad7e18308a9a28b5a5c7afddcd17fc514b505",
+                "run": 47320936179,
+                "job": 144999966454,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-04T11:19:31.972Z"
+              }
+            }
+          ]
         }
       },
       {
