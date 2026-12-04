@@ -24,7 +24,20 @@ module.exports=async function verifyAnalyticsJourneys(browser,base,out,axePath){
   }finally{await context.close();}
  }
  for(const width of [390,1440]){
-  const c=await browser.newContext({viewport:{width,height:844}}),p=await c.newPage();try{await c.route('**/*',r=>new URL(r.request().url()).origin===new URL(base).origin?r.continue():r.abort());await p.goto(base+'/newsletter.html');assert.match(await p.locator('.newsletter-request-note').innerText(),/signup.*(?:not available|unavailable)|(?:not available|unavailable).*signup/i);assert.equal(await p.locator('#newsletter-form').count(),0);const link=p.locator('.newsletter-subscribe-action');assert.match(await link.getAttribute('href'),/^mailto:info@creditunionainews.com/);assert.equal(await p.locator('body').innerText().then(t=>/Thanks for subscribing|Subscription confirmed/.test(t)),false);results.push({route:'/newsletter.html',width,emailRequestOnly:true,providerConfirmationConnected:false});}finally{await c.close();}
+  const c=await browser.newContext({viewport:{width,height:844}}),p=await c.newPage();
+  try{
+   await c.route('**/*',r=>new URL(r.request().url()).origin===new URL(base).origin?r.continue():r.abort());
+   const response=await p.goto(base+'/newsletter.html');assert.equal(response.status(),200);
+   const heading=p.getByRole('heading',{name:'New briefings are coming soon.',level:1,exact:true});
+   assert.equal(await heading.count(),1);assert.equal(await heading.isVisible(),true);
+   const news=p.getByRole('link',{name:'Read the latest news',exact:true});
+   assert.equal(await news.isVisible(),true);assert.equal(await news.getAttribute('href'),'/news.html');
+   const pilot=p.getByRole('link',{name:'Watch the pilot or read the transcript',exact:true});
+   assert.equal(await pilot.isVisible(),true);assert.equal(await pilot.getAttribute('href'),'/episodes/cuai-weekly-2026-09-28.html');
+   assert.equal(await p.locator('#newsletter-form, .newsletter-request-note, .newsletter-subscribe-action').count(),0);
+   assert.doesNotMatch(await p.locator('body').innerText(),/Ask about email updates|Thanks for subscribing|Subscription confirmed/i);
+   results.push({route:'/newsletter.html',width,comingSoon:true,newsAndPilotLinksVerified:true,emailSignupAbsent:true,providerConfirmationConnected:false});
+  }finally{await c.close();}
  }
  for(const width of [390,1440]){
   const c=await browser.newContext({viewport:{width,height:844}}),p=await c.newPage();
