@@ -12,8 +12,8 @@
         "url": "https://creditunionainews.com/news/inclusiv-hope-mortgage-pool-forward-flow.html"
       }
     ],
-    "outcomeSlot": 5,
-    "updatedAt": "2026-12-04T10:46:31.081Z",
+    "outcomeSlot": 4,
+    "updatedAt": "2026-12-04T10:53:36.389Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -715,12 +715,12 @@
       },
       {
         "slot": 4,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Sky and On Tap Advance to a Member Merger Vote",
         "url": "https://creditunionainews.com/news/sky-on-tap-merger-member-vote.html",
         "nextReviewAt": "2026-12-04T10:55:11.795Z",
-        "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
+        "nextAction": "Check current source and deploy exact closed review; verify article, art, home and listing.",
         "evidence": {
           "articleSelection": {
             "candidateId": "sky-dec04",
@@ -742,6 +742,33 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-04T10:55:11.795Z"
+          },
+          "terminalValidation": {
+            "head": "ab2b041313b5718e76c6be2b5f235c8071d9fedb",
+            "run": 47316983792,
+            "job": 144986433383,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-04T10:52:59.220Z"
+          },
+          "terminalAcceptance": {
+            "head": "ab2b041313b5718e76c6be2b5f235c8071d9fedb",
+            "run": 47316983792,
+            "job": 144986433383,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-04T10:53:36.389Z",
+            "artifactId": 15833155803,
+            "artifactSha256": "14d252ae5e1f1570f41fb32e0aa517147e1dc991b953905f614815597d818abd",
+            "artifactSizeBytes": 138991320,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Exact mobile/desktop Sky article and News cards inspected. The ballot illustration holds its crop, headline/deck and related links remain legible, lead card appears correctly; hosted normal/failure/recovery passed."
           }
         }
       },
