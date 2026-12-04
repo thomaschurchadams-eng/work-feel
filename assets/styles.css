@@ -2690,3 +2690,53 @@ body.page-alerts-index #alerts-list > .alert-card:first-child .muted-label { col
   .table-lore .tl-answers { gap: .4rem; }
   .table-lore .tl-answers button { padding-inline: .65rem; }
 }
+
+/* The Money invitation belongs to the homepage, outside the daily News grid. */
+@font-face {
+  font-family: "Money Invitation";
+  src: url("/money/newsroom/assets/font-0.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Money Invitation";
+  src: url("/money/newsroom/assets/font-2.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+.money-invitation { margin-block: 1.5rem; }
+.money-invitation-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(12rem, 34%);
+  background: white;
+  border: 1px solid #d8dfe5;
+  color: #172b40;
+}
+.money-invitation-copy {
+  padding: clamp(1rem, 3vw, 2rem);
+}
+.money-invitation-art { position: relative; background: #d8dfe5; }
+.money-invitation-art img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+}
+.money-invitation-panel p { margin: 0; }
+.money-invitation-panel .money-audience {
+  font-weight: 600; font-size: .875rem; letter-spacing: .045em; text-transform: uppercase;
+}
+#money-invitation-title {
+  font: 600 clamp(1.8rem, 4vw, 2.6rem)/1.1 "Money Invitation", sans-serif;
+  letter-spacing: -.045em; text-transform: none; color: #172b40; margin: .4rem 0 .6rem;
+}
+#money-invitation-title span { font-weight: 400; }
+#money-invitation-title i {
+  display: inline-block; width: .14em; height: .14em; border-radius: 50%; background: #b63b29;
+}
+.money-invitation-panel a {
+  display: inline-flex; align-items: center; min-height: 44px; margin-top: .25rem; color: #963423;
+  font-weight: 600; text-decoration: underline; text-underline-offset: .2em;
+}
+.money-invitation-panel a:focus-visible { outline: 2px solid #172b40; outline-offset: 3px; }
+@media (max-width: 640px) {
+  .money-invitation-panel { grid-template-columns: minmax(0, 1fr); }
+  .money-invitation-art { aspect-ratio: 2.05; }
+}

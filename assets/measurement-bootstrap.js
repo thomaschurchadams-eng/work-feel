@@ -8,7 +8,14 @@
   root.dataLayer = root.dataLayer || [];
   root.gtag = root.gtag || function () { root.dataLayer.push(arguments); };
   root.gtag('js', new Date());
-  root.gtag('config', measurement);
+  const tags = document.currentScript && document.currentScript.dataset;
+  if (tags && tags.publication === 'money') {
+    const params = { content_group: 'CUAI Money' };
+    if (tags.primaryTopic) params.primary_topic = tags.primaryTopic;
+    root.gtag('config', measurement, params);
+  } else {
+    root.gtag('config', measurement);
+  }
   const script = document.createElement('script');
   script.async = true;
   script.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurement;
