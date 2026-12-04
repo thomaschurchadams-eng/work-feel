@@ -28,8 +28,8 @@
         "url": "https://creditunionainews.com/news/uk-ai-consortium-shared-vendor-dependencies.html"
       }
     ],
-    "outcomeSlot": 7,
-    "updatedAt": "2026-12-04T12:16:25.279Z",
+    "outcomeSlot": 1,
+    "updatedAt": "2026-12-04T12:29:59.019Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -557,12 +557,12 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "FedNow Expands Net Send Limits and Updates Fraud Reporting",
         "url": "https://creditunionainews.com/news/fednow-net-send-limits-scam-reporting.html",
         "nextReviewAt": "2026-12-04T12:28:07.319Z",
-        "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
+        "nextAction": "Check current source and deploy exact closed review; verify article, art, home and listing.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -675,7 +675,34 @@
                 "observedAt": "2026-12-04T12:05:33.429Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "97e61fd0d8dd3bcb1fa0153319672d69185c82d4",
+            "run": 47331106673,
+            "job": 145034651559,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-04T12:29:15.885Z"
+          },
+          "terminalAcceptance": {
+            "head": "97e61fd0d8dd3bcb1fa0153319672d69185c82d4",
+            "run": 47331106673,
+            "job": 145034651559,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-04T12:29:59.019Z",
+            "artifactId": 15840427228,
+            "artifactSha256": "4b0003a07da35ca8408e76161689f7e10b2b1d4c25718a2d0898b67eb3e80ab8",
+            "artifactSizeBytes": 141488316,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Exact 390/1440 article and News card inspected. The title and source link wrap cleanly, the blue tile and gold boundary read in both crops, and the new card stays distinct from the related Regulation J report. Controlled artwork failure/recovery passed."
+          }
         }
       },
       {
