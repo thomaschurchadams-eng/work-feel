@@ -1,0 +1,50 @@
+.page-briefings .briefings-publications {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+}
+.briefings-publications .card {
+  display: flex;
+  flex-direction: column;
+  gap: .65rem;
+}
+.briefings-publications .card .card-image { aspect-ratio: 694 / 198; height: auto; }
+.briefings-publications .card .card-image img { width: 100%; height: 100%; object-fit: cover; }
+.briefings-publications .card .eyebrow { margin: 0; color: #21574c; }
+.briefings-publications .card:nth-child(2) .eyebrow { color: #883a25; }
+.briefings-publications .card .btn { margin-top: auto; background: #124d3e; color: #fff; }
+.briefings-publications .card .btn:hover { background: #0b382d; color: #fff; }
+.page-briefings .briefings-reading { padding-bottom: 1.5rem; }
+.page-briefings .briefings-reminder { padding-top: 0; }
+.briefings-reminder-panel {
+  background: #eef5ef;
+  color: var(--navy);
+  padding: clamp(1rem, 3vw, 2.25rem);
+  border-radius: var(--radius);
+}
+.page-briefings .briefings-reminder-panel h2 { margin: 0 0 .25rem; }
+.briefings-reminder-grid {
+  display: grid;
+  grid-template-columns: minmax(12rem, 2fr) minmax(0, 3fr);
+  gap: clamp(1rem, 3vw, 2.25rem);
+  margin-top: 1.25rem;
+}
+.briefings-options { display: grid; grid-template-columns: auto 1fr; align-content: start; align-items: center; gap: .75rem; }
+.briefings-options label { font-weight: 650; }
+.briefings-options select, .briefings-copy textarea {
+  font: inherit; color: var(--text); background: white;
+  width: 100%; min-width: 0; border: 1px solid #647b72; border-radius: .5rem; padding: .6rem .75rem;
+}
+.briefings-copy textarea { display: block; min-height: 5.25rem; resize: vertical; line-height: 1.5; }
+.briefings-copy .btn { margin-top: .65rem; color: #184b3f; border-color: #245a4d; cursor: pointer; }
+.briefings-copy .btn:hover { background: #deebe4; color: #123c31; }
+.briefings-copy .btn[hidden] { display: none; }
+#reminder-status { margin-inline-start: .5rem; font-size: .875rem; }
+@media (max-width: 700px) {
+  .page-briefings .briefings-publications, .briefings-reminder-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 390px) {
+  .briefings-options { grid-template-columns: 1fr; gap: .3rem; }
+  .briefings-options select + label { margin-top: .3rem; }
+  .briefings-copy textarea { min-height: 8.5rem; }
+}

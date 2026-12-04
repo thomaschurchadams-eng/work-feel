@@ -23,8 +23,32 @@ module.exports=async function verifyAnalyticsJourneys(browser,base,out,axePath){
    results.push({slug,width,opening,...before,jumpToQuestions:true,relatedDestinations:destinations,violations,errors,publicationEventsSuppressed:true,externalRequestsBlocked:[...new Set(external)]});console.log(`Approved article journey ${slug} ${width}: PASS`);
   }finally{await context.close();}
  }
- for(const width of [390,1440]){
-  const c=await browser.newContext({viewport:{width,height:844}}),p=await c.newPage();try{await c.route('**/*',r=>new URL(r.request().url()).origin===new URL(base).origin?r.continue():r.abort());await p.goto(base+'/newsletter.html');assert.match(await p.locator('.newsletter-request-note').innerText(),/signup.*(?:not available|unavailable)|(?:not available|unavailable).*signup/i);assert.equal(await p.locator('#newsletter-form').count(),0);const link=p.locator('.newsletter-subscribe-action');assert.match(await link.getAttribute('href'),/^mailto:info@creditunionainews.com/);assert.equal(await p.locator('body').innerText().then(t=>/Thanks for subscribing|Subscription confirmed/.test(t)),false);results.push({route:'/newsletter.html',width,emailRequestOnly:true,providerConfirmationConnected:false});}finally{await c.close();}
+ for (const width of [390, 1440]) {
+  const context = await browser.newContext({viewport: {width, height: 844}});
+  const page = await context.newPage();
+  try {
+   await context.route('**/*', route => new URL(route.request().url()).origin === new URL(base).origin ? route.continue() : route.abort());
+   await page.goto(base + '/newsletter.html');
+   assert.equal(await page.getByRole('heading', {level: 1}).innerText(), 'Briefings');
+   assert.equal(await page.getByRole('link', {name: 'Read the latest news', exact: true}).getAttribute('href'), '/news.html');
+   assert.equal(await page.getByRole('link', {name: 'Read CUAI Money', exact: true}).getAttribute('href'), '/money/');
+   assert.equal(await page.locator('#newsletter-form, .newsletter-subscribe-action').count(), 0);
+   const reminder = page.getByLabel('Your reminder');
+   assert.match(await reminder.inputValue(), /Every Monday.*CUAI News.*https:\/\/creditunionainews\.com\/news\.html$/);
+   await page.getByLabel('Publication', {exact: true}).selectOption('/money/');
+   await page.getByLabel('When', {exact: true}).selectOption({label: 'Saturdays at 9 a.m.'});
+   const expected = 'Every Saturday at 9 a.m. in my local time, remind me to read CUAI Money. Send me just this link: https://creditunionainews.com/money/';
+   assert.equal(await reminder.inputValue(), expected);
+   await page.evaluate(() => Object.defineProperty(navigator, 'clipboard', {
+    configurable: true, value: {writeText: async value => { window.copiedReminder = value; }}
+   }));
+   await page.getByRole('button', {name: 'Copy reminder', exact: true}).click();
+   assert.equal(await page.evaluate(() => window.copiedReminder), expected);
+   assert.match(await page.locator('#reminder-status').innerText(), /Copied/);
+   results.push({route: '/newsletter.html', width, linkOnlyReminder: true});
+  } finally {
+   await context.close();
+  }
  }
  for(const width of [390,1440]){
   const c=await browser.newContext({viewport:{width,height:844}}),p=await c.newPage();
@@ -39,7 +63,7 @@ module.exports=async function verifyAnalyticsJourneys(browser,base,out,axePath){
     assert.equal(rule?.destination,'/newsletter.html');assert.equal(rule.permanent,true);assert.equal(logResponse.status(),200);
     const previous=logResponse.request().redirectedFrom();assert.ok(previous);assert.equal(new URL(previous.url()).pathname,'/newsletter-log.html');
     assert.ok([301,308].includes((await previous.response()).status()));
-    assert.equal(await p.locator('.newsletter-hero h1').count(),1);assert.equal(await p.locator('#newsletter-form').count(),0);assert.equal(await p.locator('#signup-table-body').count(),0);
+    assert.equal(await p.getByRole('heading', {name: 'Briefings', level: 1, exact: true}).count(),1);assert.equal(await p.locator('#newsletter-form').count(),0);assert.equal(await p.locator('#signup-table-body').count(),0);
     results.push({route:'/newsletter-log.html',width,redirectedTo:'/newsletter.html',legacyLogExposed:false,fixtureDownloadExercised:false});
     continue;
    }
