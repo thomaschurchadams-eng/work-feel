@@ -16,8 +16,8 @@
         "url": "https://creditunionainews.com/news/sky-on-tap-merger-member-vote.html"
       }
     ],
-    "outcomeSlot": 3,
-    "updatedAt": "2026-12-04T11:04:00.340Z",
+    "outcomeSlot": 5,
+    "updatedAt": "2026-12-04T11:06:25.945Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -828,7 +828,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "FinCEN Proposes Limits on U.S. Correspondent Access for UBL’s UAE Branches",
         "url": "https://creditunionainews.com/news/fincen-ubl-uae-correspondent-account-proposal.html",
-        "nextReviewAt": "2026-12-04T11:08:31.081Z",
+        "nextReviewAt": "2026-12-04T11:28:25.945Z",
         "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
         "evidence": {
           "articleSelection": {
@@ -845,13 +845,37 @@
           },
           "pending": {
             "prNumber": 549,
-            "head": "ee2a5316e420f6aa328176497225e371135c932d",
-            "run": 47319047025,
-            "job": 144993463836,
+            "head": "65b04ce12ebb052d569846401d3c4af72b944d8a",
+            "run": 47322114074,
+            "job": 145003945244,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-04T11:08:31.081Z"
-          }
+            "nextReviewAt": "2026-12-04T11:28:25.945Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 549,
+              "head": "ee2a5316e420f6aa328176497225e371135c932d",
+              "run": 47319047025,
+              "job": 144993463836,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-04T11:08:31.081Z",
+              "status": "superseded",
+              "observedAt": "2026-12-04T11:06:25.945Z",
+              "reason": "main-source-changed-exact-head-rebuilt",
+              "terminalValidation": {
+                "head": "ee2a5316e420f6aa328176497225e371135c932d",
+                "run": 47319047025,
+                "job": 144993463836,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-04T11:05:53.660Z"
+              }
+            }
+          ]
         }
       },
       {
