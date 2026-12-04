@@ -7,8 +7,8 @@
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
-    "outcomeSlot": 9,
-    "updatedAt": "2026-12-04T10:19:54.531Z",
+    "outcomeSlot": 10,
+    "updatedAt": "2026-12-04T10:20:20.859Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -370,7 +370,7 @@
         "sourceUrl": "https://ncua.gov/regulation-supervision/letters-credit-unions-other-guidance/guidance-how-comply-ncua-regulation-ss74112-liquidity-and-contingency-funding-plans",
         "sourcePublishedAt": "2013-10-01",
         "score": 63.2,
-        "status": "qualified-for-further-review",
+        "status": "prepared",
         "reasons": []
       },
       {
@@ -756,6 +756,29 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union mortgage pricing, lock-desk and lending operations leads",
             "sourceReview": "Freddie Mac original Dec. 3 survey and its preceding release; unchanged 30-year, lower 15-year, national benchmark rather than a quote."
+          }
+        }
+      },
+      {
+        "slot": 10,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "Test the Same-Day Handoff for Contingency Funding",
+        "url": "https://creditunionainews.com/insight-credit-union-contingency-funding-same-day-handoff.html",
+        "nextReviewAt": "2026-12-04T10:42:20.859Z",
+        "nextAction": "Open independently validated article package against fresh main.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "treasury-dec04",
+            "eventKey": "treasury-2013-10-01",
+            "sourceUrl": "https://ncua.gov/regulation-supervision/letters-credit-unions-other-guidance/guidance-how-comply-ncua-regulation-ss74112-liquidity-and-contingency-funding-plans",
+            "sourcePublishedAt": "2013-10-01"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-04T10:20:20.859Z",
+            "classification": "Library",
+            "primaryFunctionalAudience": "Credit-union CFOs, ALCO chairs and treasury operations leaders",
+            "sourceReview": "NCUA §741.12 rule materials and 2023 interagency addendum; durable operational rehearsal distinct from recent repo coverage, not new guidance."
           }
         }
       }
