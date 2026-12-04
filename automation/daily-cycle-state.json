@@ -7,8 +7,8 @@
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
-    "outcomeSlot": 4,
-    "updatedAt": "2026-12-04T10:17:39.903Z",
+    "outcomeSlot": 5,
+    "updatedAt": "2026-12-04T10:18:07.871Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -314,7 +314,7 @@
         "sourceUrl": "https://www.fincen.gov/resources/statutes-regulations/federal-register-notices/proposal-special-measure-regarding-united-bank-limited-uae-financial-institution-operating-outside-united-states-primary-money-laundering-concern/",
         "sourcePublishedAt": "2026-12-02",
         "score": 69.8,
-        "status": "qualified-for-further-review",
+        "status": "prepared",
         "reasons": []
       },
       {
@@ -641,6 +641,29 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union boards, corporate secretaries and member communications teams",
             "sourceReview": "Issuer update and original plan; approval to proceed to member vote is not transaction consummation."
+          }
+        }
+      },
+      {
+        "slot": 5,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "FinCEN Proposes Limits on U.S. Correspondent Access for UBL’s UAE Branches",
+        "url": "https://creditunionainews.com/news/fincen-ubl-uae-correspondent-account-proposal.html",
+        "nextReviewAt": "2026-12-04T10:40:07.871Z",
+        "nextAction": "Open independently validated article package against fresh main.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "fincen-dec04",
+            "eventKey": "fincen-2026-12-02",
+            "sourceUrl": "https://www.fincen.gov/resources/statutes-regulations/federal-register-notices/proposal-special-measure-regarding-united-bank-limited-uae-financial-institution-operating-outside-united-states-primary-money-laundering-concern/",
+            "sourcePublishedAt": "2026-12-02"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-04T10:18:07.871Z",
+            "classification": "High",
+            "primaryFunctionalAudience": "Credit-union BSA, international payments and correspondent-vendor oversight teams",
+            "sourceReview": "FinCEN announcement and filed NPRM; proposed UBL UAE-branch scope, not current prohibition or final determination."
           }
         }
       }
