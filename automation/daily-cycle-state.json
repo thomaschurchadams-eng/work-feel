@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-04",
     "status": "in-progress",
-    "fullArticleCount": 5,
+    "fullArticleCount": 6,
     "alertCount": 0,
     "publications": [
       {
@@ -26,6 +26,10 @@
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/uk-ai-consortium-shared-vendor-dependencies.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/fednow-net-send-limits-scam-reporting.html"
       }
     ],
     "outcomeSlot": 1,
@@ -557,7 +561,7 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "validated",
+        "status": "live-verified",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "FedNow Expands Net Send Limits and Updates Fraud Reporting",
         "url": "https://creditunionainews.com/news/fednow-net-send-limits-scam-reporting.html",
@@ -703,7 +707,9 @@
             "failedChecks": 0,
             "observation": "Exact 390/1440 article and News card inspected. The title and source link wrap cleanly, the blue tile and gold boundary read in both crops, and the new card stays distinct from the related Regulation J report. Controlled artwork failure/recovery passed."
           }
-        }
+        },
+        "productionCommit": "7eb2c1d3a917198a04d70091b07175d1b85ff464",
+        "verifiedAt": "2026-12-04T12:31:11.218Z"
       },
       {
         "slot": 2,
