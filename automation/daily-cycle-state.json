@@ -20,8 +20,8 @@
         "url": "https://creditunionainews.com/news/tapco-canopy-washington-credit-union-merger-proposal.html"
       }
     ],
-    "outcomeSlot": 1,
-    "updatedAt": "2026-12-04T11:28:11.289Z",
+    "outcomeSlot": 8,
+    "updatedAt": "2026-12-04T11:39:16.701Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -1046,12 +1046,12 @@
       },
       {
         "slot": 8,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "FDIC Shifts Bank Compliance Exams Toward Evidence of Consumer Harm",
         "url": "https://creditunionainews.com/news/fdic-consumer-compliance-exams-consumer-harm.html",
         "nextReviewAt": "2026-12-04T11:40:45.537Z",
-        "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
+        "nextAction": "Check current source and deploy exact closed review; verify article, art, home and listing.",
         "evidence": {
           "articleSelection": {
             "candidateId": "fdic-dec04",
@@ -1073,6 +1073,33 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-04T11:40:45.537Z"
+          },
+          "terminalValidation": {
+            "head": "de285f389f582d856fd1a28a04a54e45ea868278",
+            "run": 47324048044,
+            "job": 145010529080,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-04T11:38:34.430Z"
+          },
+          "terminalAcceptance": {
+            "head": "de285f389f582d856fd1a28a04a54e45ea868278",
+            "run": 47324048044,
+            "job": 145010529080,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-04T11:39:16.701Z",
+            "artifactId": 15835384511,
+            "artifactSha256": "2c8a023b5c7f49f8e9567bafaab2b3c9edf18178e6facf4aee8bfe7cfbbc0968",
+            "artifactSizeBytes": 140217161,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Exact 390/1440 article and News card inspected. Long FDIC title wraps legibly, comparison/date remain visible, lens artwork is legible in both crops, correct Analysis lead card and controlled artwork failure/recovery verified."
           }
         }
       },
