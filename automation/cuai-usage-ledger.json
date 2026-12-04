@@ -7052,6 +7052,35 @@
       ],
       "summary": "December 3 News closed at 10/10 reader-verified articles. The existing FedGlobal recovery was reconciled without a repeat write. One distinct Nacha deadline reminder qualified, passed exact hosted checks and was released with its actual production receipt. The NCUA Schedule J lead was an exact duplicate; the FinCEN UBL-UAE proposal was held for the December 4 published notice. Current analytics workflow metadata exists, but artifact download and production metrics access were unavailable, so no fresh audience values were inferred. No social write or additional publisher run.",
       "usageAttribution": "operational-proxy"
+    },
+    {
+      "eventId": "cuai-20261204-daily-publisher-outcome",
+      "timestamp": "2026-12-04T13:58:43.994Z",
+      "actor": "daily-publisher",
+      "runType": "scheduled",
+      "trigger": "December 4 Eastern edition",
+      "status": "success",
+      "workUnits": {
+        "publisherCandidatesEvaluated": 24,
+        "publisherDiscoveryDirections": 5,
+        "publisherBeatsSearched": 9,
+        "articlesPublished": 9,
+        "liveArticleChecks": 9,
+        "productionDeploymentsVerified": 9,
+        "articleCheckpointsPrepared": 10,
+        "existingArticleReviewsOwned": 9,
+        "socialSchedulingAttempts": 0,
+        "socialSchedulingSuccesses": 0,
+        "specialistSubagentsSpawned": 0
+      },
+      "externalSystemsTouched": [
+        "GitHub",
+        "Vercel",
+        "CreditUnionAI News production",
+        "primary editorial sources"
+      ],
+      "summary": "9/10 individually reader-verified. Frozen discovery: 24 distinct screened; 10 scorer selections and one ranked reserve; used one reserve, then held a second piece after finding duplicative coverage; nine final eligible stories. FedNow ranked first in the read-only comparison of all nine verified articles plus the newest missed eligible High. No reservation, submission or provider write. Natural production operation 47342661296 / 145074322473 recorded 0 actions and 0 exceptions. The approved Buffer inventory covered 81 records at 08:20:26 ET and still required historical-destination review. Dec. 3 Canada wallet oversight was nominated read-only as the newest missed eligible High; no catch-up reservation.",
+      "usageAttribution": "operational-proxy"
     }
   ]
 }
