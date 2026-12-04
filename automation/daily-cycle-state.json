@@ -12,8 +12,8 @@
         "url": "https://creditunionainews.com/news/inclusiv-hope-mortgage-pool-forward-flow.html"
       }
     ],
-    "outcomeSlot": 4,
-    "updatedAt": "2026-12-04T10:33:11.795Z",
+    "outcomeSlot": 1,
+    "updatedAt": "2026-12-04T10:34:43.710Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -545,7 +545,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "FedNow Expands Net Send Limits and Updates Fraud Reporting",
         "url": "https://creditunionainews.com/news/fednow-net-send-limits-scam-reporting.html",
-        "nextReviewAt": "2026-12-04T10:32:06.625Z",
+        "nextReviewAt": "2026-12-04T10:56:43.710Z",
         "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -563,13 +563,37 @@
           },
           "pending": {
             "prNumber": 545,
-            "head": "437182d440b13bba2d1588193471d1f2510ad338",
-            "run": 47313324479,
-            "job": 144973957946,
+            "head": "8978a97bce8adb166533071eee5c2fcce2294788",
+            "run": 47317218175,
+            "job": 144987225464,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-04T10:32:06.625Z"
-          }
+            "nextReviewAt": "2026-12-04T10:56:43.710Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 545,
+              "head": "437182d440b13bba2d1588193471d1f2510ad338",
+              "run": 47313324479,
+              "job": 144973957946,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-04T10:32:06.625Z",
+              "status": "superseded",
+              "observedAt": "2026-12-04T10:34:43.710Z",
+              "reason": "main-source-changed-exact-head-rebuilt",
+              "terminalValidation": {
+                "head": "437182d440b13bba2d1588193471d1f2510ad338",
+                "run": 47313324479,
+                "job": 144973957946,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-04T10:34:12.778Z"
+              }
+            }
+          ]
         }
       },
       {
