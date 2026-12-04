@@ -1,6 +1,7 @@
 // Prepare a reviewed article for the existing sender. This command has no network or write path.
 const fs = require('node:fs');
 const { canonical, idDigest, requiresEventProof, sha256 } = require('../lib/buffer-history-exclusion.cjs');
+const {matchesPublicHistory} = require('../lib/buffer-public-history.cjs');
 const { checkCapacity, validateSchedule } = require('../lib/media-slots.cjs');
 const { distribution } = require('../automation/media-policy.json');
 
@@ -28,7 +29,9 @@ function prepare({ review, receipt, articleHtml, queue, now = Date.now() }) {
   const capacity = checkCapacity(slot.date, queue.items, inventory.records);
   requireCheck(!capacity.error, capacity.error);
   const rows = inventory.records;
-  requireCheck(rows.every(p => p.status === 'sent' && Number.isFinite(Date.parse(p.sentAt)) && Date.parse(p.sentAt) < boundary), 'active_or_overlapping_history_requires_review');
+  requireCheck(rows.every(p => p.status === 'sent' && Number.isFinite(Date.parse(p.sentAt))), 'active_or_overlapping_history_requires_review');
+  requireCheck(matchesPublicHistory({records:rows, floor:boundary, reviewedDistinctFrom:review.reviewedDistinctFrom,
+    queue:queue.items, proofs:distribution.reviewedEventExclusions, candidate:item, reviewedAt:now}), 'active_or_overlapping_history_requires_review');
   const proof = {
     candidateId: item.id, status: 'reviewed-new-event', eventId: item.eventId,
     parentPublicationId: item.parentPublicationId, canonicalUrl: item.articleUrl,
@@ -36,6 +39,7 @@ function prepare({ review, receipt, articleHtml, queue, now = Date.now() }) {
     expiresAt: new Date(Math.min(now + 3 * 86400000, Date.parse(item.scheduledFor))).toISOString(),
     reviewedEventBoundary, boundaryBasis, sourceUrls,
     history: {recordCount: rows.length, idSetSha256: idDigest(rows), latestSentAt: new Date(Math.max(...rows.map(p => Date.parse(p.sentAt)))).toISOString()},
+    ...(review.reviewedDistinctFrom?.length ? {reviewedDistinctFrom:review.reviewedDistinctFrom} : {}),
     copyLead: review.copyLead
   };
   // A saved observation prepares a proof. The sender re-reads Buffer before acting.
