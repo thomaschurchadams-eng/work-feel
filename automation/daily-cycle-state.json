@@ -37,7 +37,7 @@
       }
     ],
     "outcomeSlot": 9,
-    "updatedAt": "2026-12-04T12:55:18.623Z",
+    "updatedAt": "2026-12-04T12:58:07.110Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -1359,7 +1359,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Freddie Mac’s 30-Year Mortgage Rate Holds at 7.21%",
         "url": "https://creditunionainews.com/news/freddie-mac-december-3-2026-mortgage-rate-locks.html",
-        "nextReviewAt": "2026-12-04T13:17:18.623Z",
+        "nextReviewAt": "2026-12-04T13:20:07.110Z",
         "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
         "evidence": {
           "articleSelection": {
@@ -1378,10 +1378,10 @@
             "prNumber": 553,
             "head": "c493434cf947766f5029510da5e3013d474bde5c",
             "run": 47338718275,
-            "job": 145060674653,
-            "runAttempt": 1,
+            "job": 145062204105,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-04T13:17:18.623Z"
+            "nextReviewAt": "2026-12-04T13:20:07.110Z"
           },
           "validationHistory": [
             {
@@ -1404,6 +1404,28 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-04T12:54:42.302Z"
+              }
+            },
+            {
+              "prNumber": 553,
+              "head": "c493434cf947766f5029510da5e3013d474bde5c",
+              "run": 47338718275,
+              "job": 145060674653,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-04T13:17:18.623Z",
+              "status": "superseded",
+              "observedAt": "2026-12-04T12:58:07.110Z",
+              "reason": "exact-job-attempt-replaced",
+              "terminalValidation": {
+                "head": "c493434cf947766f5029510da5e3013d474bde5c",
+                "run": 47338718275,
+                "job": 145060674653,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-04T12:56:14.745Z"
               }
             }
           ]
