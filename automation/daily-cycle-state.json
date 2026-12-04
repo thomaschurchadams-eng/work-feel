@@ -32,8 +32,8 @@
         "url": "https://creditunionainews.com/news/fednow-net-send-limits-scam-reporting.html"
       }
     ],
-    "outcomeSlot": 5,
-    "updatedAt": "2026-12-04T12:39:17.184Z",
+    "outcomeSlot": 7,
+    "updatedAt": "2026-12-04T12:52:42.820Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -1156,12 +1156,12 @@
       },
       {
         "slot": 7,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Initial Jobless Claims Fell While Continuing Claims Rose",
         "url": "https://creditunionainews.com/news/dol-december-claims-initial-continuing-credit-unions.html",
         "nextReviewAt": "2026-12-04T12:54:31.984Z",
-        "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
+        "nextAction": "Check current source and deploy exact closed review; verify article, art, home and listing.",
         "evidence": {
           "articleSelection": {
             "candidateId": "claims-dec04",
@@ -1256,6 +1256,33 @@
             "kind": "technical-failure",
             "reason": "PR #551 head f495a4d9432aae9141ba485385e9d190cd8e2cae; run 47327979248 / job 145023982499 attempt 1 completed cancelled. Regressions passed; hosted rendering logged context canceled / The operation was canceled at 12:15:03Z near the 30-minute job limit; no accepted render. The result also predates the UK production release.",
             "observedAt": "2026-12-04T12:16:25.279Z"
+          },
+          "terminalValidation": {
+            "head": "044a222ca3ca9814ed6530f94abb8e3b6f2ba3ec",
+            "run": 47335181478,
+            "job": 145048606826,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-04T12:51:56.760Z"
+          },
+          "terminalAcceptance": {
+            "head": "044a222ca3ca9814ed6530f94abb8e3b6f2ba3ec",
+            "run": 47335181478,
+            "job": 145048606826,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-04T12:52:42.820Z",
+            "artifactId": 15842530856,
+            "artifactSha256": "4a1acbbb37754f45d703c30ae35acc0f6a84b9197c4f6cff64e81af94a39c65c",
+            "artifactSizeBytes": 141093699,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Exact 390/1440 article and News card inspected. Data Brief title, reporting-week distinction and two glass stacks stay legible, correct lead card and controlled artwork failure/recovery passed. Dated matching primary evidence independently rechecked at https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf."
           }
         }
       },
