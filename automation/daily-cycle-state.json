@@ -28,8 +28,8 @@
         "url": "https://creditunionainews.com/news/uk-ai-consortium-shared-vendor-dependencies.html"
       }
     ],
-    "outcomeSlot": 5,
-    "updatedAt": "2026-12-04T12:12:02.715Z",
+    "outcomeSlot": 7,
+    "updatedAt": "2026-12-04T12:16:25.279Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -1101,12 +1101,12 @@
       },
       {
         "slot": 7,
-        "status": "pending-validation",
+        "status": "technical-failure",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Initial Jobless Claims Fell While Continuing Claims Rose",
         "url": "https://creditunionainews.com/news/dol-december-claims-initial-continuing-credit-unions.html",
-        "nextReviewAt": "2026-12-04T12:07:06.636Z",
-        "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
+        "nextReviewAt": "2026-12-04T12:46:25.279Z",
+        "nextAction": "Retain draft, art and exact terminal identity. Rebuild the same owned package on current main; start only its normal exact hosted review, without retrying or accepting this old revision.",
         "evidence": {
           "articleSelection": {
             "candidateId": "claims-dec04",
@@ -1174,7 +1174,22 @@
                 "observedAt": "2026-12-04T11:44:32.530Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "f495a4d9432aae9141ba485385e9d190cd8e2cae",
+            "run": 47327979248,
+            "job": 145023982499,
+            "runAttempt": 1,
+            "conclusion": "failure",
+            "runConclusion": "cancelled",
+            "jobConclusion": "cancelled",
+            "observedAt": "2026-12-04T12:15:38.192Z"
+          },
+          "exactRunBlocker": {
+            "kind": "technical-failure",
+            "reason": "PR #551 head f495a4d9432aae9141ba485385e9d190cd8e2cae; run 47327979248 / job 145023982499 attempt 1 completed cancelled. Regressions passed; hosted rendering logged context canceled / The operation was canceled at 12:15:03Z near the 30-minute job limit; no accepted render. The result also predates the UK production release.",
+            "observedAt": "2026-12-04T12:16:25.279Z"
+          }
         }
       },
       {
