@@ -32,8 +32,8 @@
         "url": "https://creditunionainews.com/news/fednow-net-send-limits-scam-reporting.html"
       }
     ],
-    "outcomeSlot": 1,
-    "updatedAt": "2026-12-04T12:29:59.019Z",
+    "outcomeSlot": 7,
+    "updatedAt": "2026-12-04T12:32:31.984Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -1134,12 +1134,12 @@
       },
       {
         "slot": 7,
-        "status": "technical-failure",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Initial Jobless Claims Fell While Continuing Claims Rose",
         "url": "https://creditunionainews.com/news/dol-december-claims-initial-continuing-credit-unions.html",
-        "nextReviewAt": "2026-12-04T12:46:25.279Z",
-        "nextAction": "Retain draft, art and exact terminal identity. Rebuild the same owned package on current main; start only its normal exact hosted review, without retrying or accepting this old revision.",
+        "nextReviewAt": "2026-12-04T12:54:31.984Z",
+        "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
         "evidence": {
           "articleSelection": {
             "candidateId": "claims-dec04",
@@ -1155,12 +1155,12 @@
           },
           "pending": {
             "prNumber": 551,
-            "head": "f495a4d9432aae9141ba485385e9d190cd8e2cae",
-            "run": 47327979248,
-            "job": 145023982499,
+            "head": "044a222ca3ca9814ed6530f94abb8e3b6f2ba3ec",
+            "run": 47335181478,
+            "job": 145048606826,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-04T12:07:06.636Z"
+            "nextReviewAt": "2026-12-04T12:54:31.984Z"
           },
           "validationHistory": [
             {
@@ -1206,18 +1206,30 @@
                 "jobConclusion": "success",
                 "observedAt": "2026-12-04T11:44:32.530Z"
               }
+            },
+            {
+              "prNumber": 551,
+              "head": "f495a4d9432aae9141ba485385e9d190cd8e2cae",
+              "run": 47327979248,
+              "job": 145023982499,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-04T12:07:06.636Z",
+              "status": "superseded",
+              "observedAt": "2026-12-04T12:32:31.984Z",
+              "reason": "main-source-changed-exact-head-rebuilt",
+              "terminalValidation": {
+                "head": "f495a4d9432aae9141ba485385e9d190cd8e2cae",
+                "run": 47327979248,
+                "job": 145023982499,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "cancelled",
+                "jobConclusion": "cancelled",
+                "observedAt": "2026-12-04T12:15:38.192Z"
+              }
             }
           ],
-          "terminalValidation": {
-            "head": "f495a4d9432aae9141ba485385e9d190cd8e2cae",
-            "run": 47327979248,
-            "job": 145023982499,
-            "runAttempt": 1,
-            "conclusion": "failure",
-            "runConclusion": "cancelled",
-            "jobConclusion": "cancelled",
-            "observedAt": "2026-12-04T12:15:38.192Z"
-          },
           "exactRunBlocker": {
             "kind": "technical-failure",
             "reason": "PR #551 head f495a4d9432aae9141ba485385e9d190cd8e2cae; run 47327979248 / job 145023982499 attempt 1 completed cancelled. Regressions passed; hosted rendering logged context canceled / The operation was canceled at 12:15:03Z near the 30-minute job limit; no accepted render. The result also predates the UK production release.",
