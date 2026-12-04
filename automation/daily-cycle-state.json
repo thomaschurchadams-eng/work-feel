@@ -7,8 +7,8 @@
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
-    "outcomeSlot": 3,
-    "updatedAt": "2026-12-04T10:22:06.421Z",
+    "outcomeSlot": 10,
+    "updatedAt": "2026-12-04T10:22:41.088Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -370,8 +370,9 @@
         "sourceUrl": "https://ncua.gov/regulation-supervision/letters-credit-unions-other-guidance/guidance-how-comply-ncua-regulation-ss74112-liquidity-and-contingency-funding-plans",
         "sourcePublishedAt": "2013-10-01",
         "score": 63.2,
-        "status": "prepared",
-        "reasons": []
+        "status": "editorial-hold",
+        "reasons": [],
+        "blockedReason": "Already covered: November 13 https://creditunionainews.com/insight-credit-union-contingency-funding-line-test.html uses the same §741.12 and interagency funding guidance and already walks through backup approval, collateral and timed settlement. The draft does not add a materially different reader decision."
       },
       {
         "candidateId": "h41-dec04",
@@ -770,12 +771,12 @@
       },
       {
         "slot": 10,
-        "status": "prepared",
+        "status": "editorial-hold",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Test the Same-Day Handoff for Contingency Funding",
         "url": "https://creditunionainews.com/insight-credit-union-contingency-funding-same-day-handoff.html",
         "nextReviewAt": "2026-12-04T10:42:20.859Z",
-        "nextAction": "Open independently validated article package against fresh main.",
+        "nextAction": "Do not open a PR. Keep the original coverage and retain the frozen candidate inventory.",
         "evidence": {
           "articleSelection": {
             "candidateId": "treasury-dec04",
@@ -788,8 +789,13 @@
             "classification": "Library",
             "primaryFunctionalAudience": "Credit-union CFOs, ALCO chairs and treasury operations leaders",
             "sourceReview": "NCUA §741.12 rule materials and 2023 interagency addendum; durable operational rehearsal distinct from recent repo coverage, not new guidance."
+          },
+          "editorialHold": {
+            "at": "2026-12-04T10:22:41.088Z",
+            "reason": "Already covered: November 13 https://creditunionainews.com/insight-credit-union-contingency-funding-line-test.html uses the same §741.12 and interagency funding guidance and already walks through backup approval, collateral and timed settlement. The draft does not add a materially different reader decision."
           }
-        }
+        },
+        "holdReason": "Already covered: November 13 https://creditunionainews.com/insight-credit-union-contingency-funding-line-test.html uses the same §741.12 and interagency funding guidance and already walks through backup approval, collateral and timed settlement. The draft does not add a materially different reader decision."
       }
     ]
   },
