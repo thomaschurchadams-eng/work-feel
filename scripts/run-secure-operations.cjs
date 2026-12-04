@@ -2,6 +2,12 @@ const fs=require('node:fs');
 const {validateSchedule}=require('../lib/media-slots.cjs');
 const {firstRecoveryAttempt}=require('../lib/buffer-recovery-attempt.cjs');
 const { stripDiagnostics }=require('../lib/buffer-diagnostics.cjs');
+const {planSiteDeployment, reconcileReleaseBranch, selectiveDeploymentEnabled, proveReleaseBranch}=require('./plan-site-deployment.cjs');
+const selectiveDeployment=selectiveDeploymentEnabled(require('../vercel.json'));
+const readGit=path=>github('/'+path);
+const advanceSiteRelease=(branch,sha)=>github('/git/refs/heads/'+branch,{
+ method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({sha,force:false})
+});
 const MEDIA_POLICY=require('../automation/media-policy.json');
 const REPO='thomaschurchadams-eng/work-feel';
 const API='https://api.github.com/repos/'+REPO;
@@ -48,7 +54,12 @@ async function reportOnlyDrift(productionSha,runSha){
  const files=changedFiles.map(file=>file.filename);
  const ancestor=comparison.status==='ahead'&&comparison.merge_base_commit?.sha===productionSha&&comparison.behind_by===0;
  const reportOnly=changedFiles.every(file=>REPORT_ONLY_FILES.has(file.filename)&&!file.previous_filename);
- return {allowed:ancestor&&files.length>0&&files.length<300&&reportOnly,files};
+ if (ancestor && files.length>0 && files.length<300 && reportOnly) return {allowed:true,files};
+ if (selectiveDeployment && ancestor && files.length===1 && files[0]==='automation/daily-cycle-state.json') {
+   const plan=await planSiteDeployment({deployed:productionSha,candidate:runSha,read:readGit});
+   return {allowed:plan.action==='skip',files};
+ }
+ return {allowed:false,files};
 }
 class ProductionIdentityRefreshError extends Error {
  constructor(message='production_identity_refresh_failed'){super(message);this.name='ProductionIdentityRefreshError';this.code='production_identity_refresh_failed';}
@@ -126,18 +137,39 @@ async function reconcileSentQueue(bufferResponse){
 (async()=>{
  if(!/^[a-f0-9]{40}$/.test(process.env.DEPLOYED_SHA||''))throw Error('invalid_deployment_sha');
  const current=await github('/commits/main');if(current.sha!==process.env.DEPLOYED_SHA){receipts.status='superseded';save();console.log('A newer main commit exists; its production deployment owns the next run.');return;}
+ if(process.env.CUAI_PROVE_RELEASE_BRANCH==='true'){
+  if(process.env.GITHUB_EVENT_NAME!=='workflow_dispatch'||selectiveDeployment)throw Error('pre_cutover_manual_dispatch_required');
+  const health=await invoke('operations-health',{});
+  if(health.status!==200||health.data?.ok!==true||health.data.environment!=='production')throw Error('production_identity_check_failed');
+  const proof=await proveReleaseBranch({liveSha:health.data.commit,mainSha:current.sha,read:readGit,advance:advanceSiteRelease});
+  receipts.siteRelease=proof;receipts.status='pre_cutover_probe';save();
+  if(proof.action!=='requested')throw Error('no_pre_cutover_proof_push');
+  console.log('Release branch advanced to the independently served production revision. Verify its Vercel preview before cutover.');
+  return;
+ }
  // Main pushes can precede Vercel promotion. A report-only commit may also be
  // intentionally skipped by Vercel, so allow only the two canonical reporting
  // files to drift while all production-facing repository state remains exact.
- const deadline=Date.now()+180000;let productionReady=false;
+ const deadline=Date.now()+180000;let productionReady=false;let lastReleaseObservation;
  do {
   const latest=await github('/commits/main');
   if(latest.sha!==process.env.DEPLOYED_SHA){receipts.status='superseded';save();return;}
   try {
    const health=await invoke('operations-health',{});
+   if (selectiveDeployment && health.status===200 && health.data?.ok===true &&
+       health.data.environment==='production' && health.data.commit!==lastReleaseObservation) {
+     lastReleaseObservation=health.data.commit;
+     receipts.siteRelease={action:'hold',reason:'Release plan or ref write has not been confirmed',observedProduction:health.data.commit};save();
+     const plan=await reconcileReleaseBranch({
+       liveSha:health.data.commit,mainSha:process.env.DEPLOYED_SHA,read:readGit,
+       advance:advanceSiteRelease
+     });
+     receipts.siteRelease=plan;save();
+   }
    const drift=health.status===200&&health.data?.ok===true?await reportOnlyDrift(health.data.commit,process.env.DEPLOYED_SHA):{allowed:false,files:[]};
    receipts.productionCheck={status:health.status,commit:health.data.commit,runCommit:process.env.DEPLOYED_SHA,environment:health.data.environment,error:health.data.error,reportOnlyDrift:drift.allowed,driftFiles:drift.files};
-   productionReady=health.status===200&&health.data.ok===true&&health.data.environment==='production'&&drift.allowed;
+   const releasesComplete=!selectiveDeployment || receipts.siteRelease?.action==='skip';
+   productionReady=health.status===200&&health.data.ok===true&&health.data.environment==='production'&&drift.allowed&&releasesComplete;
    if(productionReady)operationCommit=health.data.commit;
   }catch(error){receipts.productionCheck={error:error.message};}
   if(productionReady)break;

@@ -7,15 +7,17 @@ test('only the exact trusted workflow receives authorization',async()=>{assert.e
 test('signature, algorithm and key failures reject the token',async()=>{for(const bad of ['', 'public-commit-sha',token().slice(0,-5)+'abcde',token(valid,{alg:'none',kid:'test'})])await assert.rejects(verifyToken(bad,async()=>[jwk],now));await assert.rejects(verifyToken(token(),async()=>[],now));});
 test('all endpoints reject public SHA-only calls before any downstream request',async()=>{let calls=0;const saved=global.fetch;global.fetch=async()=>{calls++;throw Error('Unexpected external request');};try{for(const name of ['buffer-schedule','buffer-schedule-image','buffer-schedule-tracked','buffer-metrics','ga4-metrics','search-console-metrics','operations-health']){const handler=require('../api/'+name);let status,result;const response={setHeader(){},status(value){status=value;return this;},json(value){result=value;return this;}};await handler({method:'POST',headers:{},query:{commitSha:'public'},body:{commitSha:'public'}},response);assert.equal(status,401,name);assert.equal(result.ok,false);}assert.equal(calls,0);}finally{global.fetch=saved;}});
 const vm=require('node:vm');const fs=require('node:fs');
-const runner=fs.readFileSync(require('node:path').join(__dirname,'../scripts/run-secure-operations.cjs'),'utf8');
-async function runWorkflow({moved=false,moveBeforeDistribution=false,healthFailure=false,timeout=false,queued=false,noReceipt=false,queueChanged=false,delayedHealth=false,productionDrift=null,sourceRace=null,queryFixture=false,refreshFailure=null,reconcile=false,metricFailure=false,metricTimeouts=0,nativeReceipt=null,nativeItem=false,nativeQueueChanged=false,videoSent=false,videoMissingAsset=false}={}){
+const runnerPath=require('node:path').join(__dirname,'../scripts/run-secure-operations.cjs');
+const runner=fs.readFileSync(runnerPath,'utf8');
+const runnerRequire=require('node:module').createRequire(runnerPath);
+async function runWorkflow({selective=false,prove=false,moved=false,moveBeforeDistribution=false,healthFailure=false,timeout=false,queued=false,noReceipt=false,queueChanged=false,delayedHealth=false,productionDrift=null,sourceRace=null,queryFixture=false,refreshFailure=null,reconcile=false,metricFailure=false,metricTimeouts=0,nativeReceipt=null,nativeItem=false,nativeQueueChanged=false,videoSent=false,videoMissingAsset=false}={}){
  const sha='a'.repeat(40),productionSha=productionDrift||sourceRace?'c'.repeat(40):sha,calls=[],files={};let healthCalls=0,metricTimeoutCalls=0,virtualNow=Date.now(),currentProductionSha=productionSha,refreshPending=false,refreshFaultInjected=false;class Clock extends Date {static now(){return virtualNow;}};const item={id:'linkedin-test',status:'queued',scheduledFor:Array.from({length:7},(_,i)=>new Date(Date.now()+(i+1)*86400000).toISOString().slice(0,10)).flatMap(d=>['16:30:00Z','17:30:00Z'].map(t=>d+'T'+t)).find(at=>!require('../lib/media-slots.cjs').validateSchedule(at).error),articleUrl:'https://creditunionainews.com/article',copy:'example'};
  if(nativeItem)Object.assign(item,{mediaType:'video',videoUrl:'https://creditunionainews.com/assets/video-aaaaaaaaaaaa.mp4',videoSha256:'a'.repeat(64)});
  const scheduled={id:'scheduled-test',status:'scheduled',postId:'sent-post',scheduledFor:new Date(Date.now()-60000).toISOString(),articleUrl:'https://creditunionainews.com/sent-article',distributionUrl:'https://creditunionainews.com/sent-article?utm_source=linkedin',channelId:'channel-test'};
  if(videoSent||videoMissingAsset)Object.assign(scheduled,{status:'blocked',mediaType:'video',reconciliationRequired:true});
  const queueItems=[...(queued?[item]:[]),...(reconcile?[scheduled]:[])];
  const fakeFs={mkdirSync(){},writeFileSync(path,value){files[path]=value;},readFileSync(){return JSON.stringify({items:queueItems});}};
- const processStub={env:{DEPLOYED_SHA:sha,GITHUB_TOKEN:'github-fixture',ACTIONS_ID_TOKEN_REQUEST_URL:'https://identity.example/token',ACTIONS_ID_TOKEN_REQUEST_TOKEN:'fixture'}};
+ const processStub={env:{DEPLOYED_SHA:sha,GITHUB_EVENT_NAME:prove?'workflow_dispatch':'push',CUAI_PROVE_RELEASE_BRANCH:prove?'true':'false',GITHUB_TOKEN:'github-fixture',ACTIONS_ID_TOKEN_REQUEST_URL:'https://identity.example/token',ACTIONS_ID_TOKEN_REQUEST_TOKEN:'fixture'}};
  const fetcher=async(url,options={})=>{calls.push({url:String(url),options});let body={ok:true},status=200;
  const failureTarget=refreshFailure?.split(':')[0],failureMode=refreshFailure?.split(':')[1];
  const isRefreshTarget=!refreshFaultInjected&&refreshPending&&(failureTarget==='main'&&String(url).endsWith('/commits/main')||failureTarget==='identity'&&String(url).startsWith('https://identity.example/')||failureTarget==='health'&&String(url).endsWith('/operations-health')||failureTarget==='compare'&&String(url).includes('/compare/'));
@@ -25,16 +27,46 @@ async function runWorkflow({moved=false,moveBeforeDistribution=false,healthFailu
  if(isRefreshTarget&&failureMode==='http')return {ok:false,status:503,json:async()=>({ok:false,error:'private provider details'})};
  if(isRefreshTarget&&failureMode==='json')return {ok:true,status:200,json:async()=>{throw SyntaxError('private malformed response');}};
  if(isRefreshTarget&&failureMode==='malformed')return {ok:true,status:200,json:async()=>failureTarget==='identity'?{value:null}:failureTarget==='main'?{sha:null}:failureTarget==='health'?{ok:true,environment:'production',commit:'malformed'}:{}};
- if(String(url).endsWith('/commits/main'))body={sha:moved || (moveBeforeDistribution && calls.some(c=>c.url.endsWith('/buffer-metrics'))) ? 'b'.repeat(40):sha};
+ if(prove&&String(url).endsWith('/git/ref/heads/main'))body={ref:'refs/heads/main',object:{type:'commit',sha}};
+ else if(prove&&String(url).endsWith('/git/ref/heads/cuai-site-release'))body={ref:'refs/heads/cuai-site-release',object:{type:'commit',sha:'d'.repeat(40)}};
+ else if(prove&&String(url).endsWith('/git/refs/heads/cuai-site-release')&&options.method==='PATCH'){
+  assert.deepEqual(JSON.parse(options.body),{sha,force:false});
+  body={ref:'refs/heads/cuai-site-release',object:{type:'commit',sha}};
+ }
+ else if(String(url).endsWith('/commits/main'))body={sha:moved || (moveBeforeDistribution && calls.some(c=>c.url.endsWith('/buffer-metrics'))) ? 'b'.repeat(40):sha};
  else if(String(url).includes('/compare/')){const comparedSha=String(url).split('/compare/')[1].split('...')[0],unsafe=productionDrift==='unsafe'||sourceRace==='unsafe'&&comparedSha==='b'.repeat(40);body={status:'ahead',merge_base_commit:{sha:comparedSha},behind_by:0,files:[{filename:unsafe?'automation/social-queue.json':'automation/reports/cuai-ceo-latest.md',...(productionDrift==='rename'?{previous_filename:'assets/app.js'}:{})}]};}
  else if(String(url).startsWith('https://identity.example/'))body={value:'signed-fixture'};
  else if(String(url).endsWith('/operations-health')){healthCalls++;if(sourceRace&&healthCalls>1)currentProductionSha=sourceRace==='unsafe'||failureTarget==='compare'?'b'.repeat(40):sha;body=healthFailure||(delayedHealth&&healthCalls===1)?{ok:false}:{ok:true,commit:currentProductionSha,environment:'production'};}
  else if(String(url).includes('/contents/automation/social-queue.json')&&options.method!=='PUT')body={sha:'queue-version',content:Buffer.from(JSON.stringify({items:[...(queued?[{...item,...(queueChanged?{copy:'Changed after scheduling'}:{}),...(nativeQueueChanged?{videoUrl:'https://creditunionainews.com/assets/changed-bbbbbbbbbbbb.mp4'}:{})}]:[]),...(reconcile?[scheduled]:[]),{id:'untouched',status:'sent'}]})).toString('base64')};
  else if(String(url).includes('/api/')){assert.equal(options.method,'POST');assert.equal(options.headers.Authorization,'Bearer signed-fixture');const suppliedCommit=JSON.parse(options.body).commitSha;if(sourceRace&&String(url).endsWith('/ga4-metrics')&&suppliedCommit===productionSha){status=403;body={ok:false,error:'deployment_commit_mismatch'};refreshPending=true;}else if(!refreshFailure)assert.equal(suppliedCommit,currentProductionSha);if(metricTimeouts&&String(url).endsWith('/ga4-metrics')&&metricTimeoutCalls++<metricTimeouts){const error=Error('transient source timeout');error.name='TimeoutError';throw error;}if(metricFailure&&String(url).endsWith('/ga4-metrics'))throw Error('metric retrieval unavailable');if(reconcile&&String(url).endsWith('/buffer-metrics'))body={ok:true,channel:{id:'channel-test'},posts:[{...scheduled,itemId:scheduled.id,sentAt:new Date(Date.now()-30000).toISOString(),externalLink:'https://linkedin.com/posts/fixture',videoAttached:videoSent===true}]};if(queryFixture&&String(url).endsWith('/search-console-metrics'))body={ok:true,windows:{sevenDay:{aggregate:{clicks:2},topPages:[{page:'https://creditunionainews.com/news.html',clicks:2}],topQueries:[{query:'PRIVATE_QUERY_SENTINEL',clicks:2}],topQueryPages:[{query:'PRIVATE_QUERY_SENTINEL',page:'https://creditunionainews.com/news.html',clicks:2}],queryReporting:{queries:{status:'available'}}},twentyEightDay:{topQueries:[{query:'PRIVATE_QUERY_SENTINEL',clicks:3}],topQueryPages:[{query:'PRIVATE_QUERY_SENTINEL',clicks:3}]}}};if(String(url).endsWith('/buffer-schedule-tracked')){if(timeout)throw Error('ambiguous timeout');if(nativeReceipt){status=202;body=nativeReceipt;}else if(!noReceipt)body={ok:true,postId:'buffer-receipt',status:'scheduled'};}}
  return {ok:status<400,status,json:async()=>body};};
- await vm.runInNewContext(runner,{require:name=>name==='node:fs'?fakeFs:require(name),process:processStub,fetch:fetcher,URL,AbortSignal,Buffer,Date:Clock,setTimeout:(fn,delay)=>{virtualNow+=delay;fn();},console:{log(){},error(){}}});
+ const loadRunnerModule=name=>{
+   if(name==='node:fs')return fakeFs;
+   if(name==='../vercel.json')return {git:{deploymentEnabled:{main:!selective,'cuai-site-release':true}}};
+   return runnerRequire(name);
+ };
+ await vm.runInNewContext(runner,{require:loadRunnerModule,process:processStub,fetch:fetcher,URL,AbortSignal,Buffer,Date:Clock,setTimeout:(fn,delay)=>{virtualNow+=delay;fn();},console:{log(){},error(){}}});
  return {calls,files,process:processStub,productionSha};
 }
+test('manual pre-cutover probe advances to the live revision and returns before operational actions',async()=>{
+ const run=await runWorkflow({prove:true});
+ const receipt=JSON.parse(run.files['operation-receipts/run.json']);
+ assert.equal(receipt.siteRelease.action,'requested');
+ assert.equal(receipt.siteRelease.target,run.productionSha);
+ assert.equal(receipt.status,'pre_cutover_probe');
+ assert.equal(run.calls.filter(c=>c.options.method==='PATCH').length,1);
+ assert.equal(run.calls.some(c=>c.url.endsWith('/ga4-metrics')||c.url.endsWith('/buffer-metrics')),false);
+ const active=await runWorkflow({prove:true,selective:true});
+ assert.equal(active.process.exitCode,1);
+ assert.equal(active.calls.some(c=>c.options.method==='PATCH'),false);
+});
+test('active deployment selection observes an already-live commit without moving a ref',async()=>{
+ const run=await runWorkflow({selective:true});
+ const receipt=JSON.parse(run.files['operation-receipts/run.json']);
+ assert.equal(receipt.siteRelease.action,'skip');
+ assert.equal(receipt.authentication,'verified');
+ assert.equal(run.calls.some(c=>c.options.method==='PATCH'),false);
+});
 test('workflow verifies current production identity before source or action calls',async()=>{const normal=await runWorkflow();assert.equal(normal.calls.filter(c=>c.url.includes('/api/')).length,4);assert.equal(JSON.parse(normal.files['operation-receipts/run.json']).authentication,'verified');for(const options of [{moved:true},{healthFailure:true}]){const result=await runWorkflow(options);assert.equal(result.calls.some(c=>c.url.endsWith('/buffer-schedule-tracked')),false);assert.equal(result.calls.some(c=>c.url.endsWith('/ga4-metrics')),false);}});
 test('verified report-only drift uses the deployed production commit',async()=>{const result=await runWorkflow({productionDrift:'report'});const api=result.calls.filter(c=>c.url.includes('/api/')&&!c.url.endsWith('/operations-health'));assert.ok(api.length>=3);for(const call of api)assert.equal(JSON.parse(call.options.body).commitSha,result.productionSha);const receipt=JSON.parse(result.files['operation-receipts/run.json']);assert.equal(receipt.productionCheck.reportOnlyDrift,true);assert.deepEqual(receipt.productionCheck.driftFiles,['automation/reports/cuai-ceo-latest.md']);});
 test('production-facing drift remains blocked',async()=>{const result=await runWorkflow({productionDrift:'unsafe'});assert.equal(result.calls.some(c=>c.url.endsWith('/ga4-metrics')),false);assert.equal(JSON.parse(result.files['operation-receipts/run.json']).status,'failed');assert.equal(result.process.exitCode,1);});
