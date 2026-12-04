@@ -7,8 +7,8 @@
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
-    "outcomeSlot": 10,
-    "updatedAt": "2026-12-04T10:22:41.088Z",
+    "outcomeSlot": 2,
+    "updatedAt": "2026-12-04T10:30:33.329Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -569,12 +569,12 @@
       },
       {
         "slot": 2,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Inclusiv Buys 90% Interest in $9.9 Million Hope Mortgage Pool",
         "url": "https://creditunionainews.com/news/inclusiv-hope-mortgage-pool-forward-flow.html",
         "nextReviewAt": "2026-12-04T10:34:54.200Z",
-        "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
+        "nextAction": "Check current source and deploy exact closed review; verify article, art, home and listing.",
         "evidence": {
           "articleSelection": {
             "candidateId": "hope-dec04",
@@ -596,6 +596,33 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-04T10:34:54.200Z"
+          },
+          "terminalValidation": {
+            "head": "eb5dc1a8cafeae2fac313dc1dcf8dbe92950a69a",
+            "run": 47313659532,
+            "job": 144975084724,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-04T10:29:54.397Z"
+          },
+          "terminalAcceptance": {
+            "head": "eb5dc1a8cafeae2fac313dc1dcf8dbe92950a69a",
+            "run": 47313659532,
+            "job": 144975084724,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-04T10:30:33.329Z",
+            "artifactId": 15831940060,
+            "artifactSha256": "b5faaf5b68e1f229e7a859a8c0e041bec641d36bb1577cbeb4b115d90581205c",
+            "artifactSizeBytes": 139077455,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Reviewed exact 390/1440 article and News card. Headline wraps cleanly, the house remains fully legible in both crops, text and related links fit; correct lead card and intentional artwork failure/recovery verified."
           }
         }
       },
