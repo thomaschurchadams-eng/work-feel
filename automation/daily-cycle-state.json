@@ -16,8 +16,8 @@
         "url": "https://creditunionainews.com/news/sky-on-tap-merger-member-vote.html"
       }
     ],
-    "outcomeSlot": 5,
-    "updatedAt": "2026-12-04T11:06:25.945Z",
+    "outcomeSlot": 6,
+    "updatedAt": "2026-12-04T11:15:59.937Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -880,12 +880,12 @@
       },
       {
         "slot": 6,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "TAPCO and Canopy Propose a Washington Credit Union Merger",
         "url": "https://creditunionainews.com/news/tapco-canopy-washington-credit-union-merger-proposal.html",
         "nextReviewAt": "2026-12-04T11:18:00.829Z",
-        "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
+        "nextAction": "Check current source and deploy exact closed review; verify article, art, home and listing.",
         "evidence": {
           "articleSelection": {
             "candidateId": "tapco-dec04",
@@ -908,6 +908,33 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-04T11:18:00.829Z"
+          },
+          "terminalValidation": {
+            "head": "252d8c48414e31390a376dc4bedce266fa3b0547",
+            "run": 47320506234,
+            "job": 144998480361,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-04T11:15:04.735Z"
+          },
+          "terminalAcceptance": {
+            "head": "252d8c48414e31390a376dc4bedce266fa3b0547",
+            "run": 47320506234,
+            "job": 144998480361,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-04T11:15:59.937Z",
+            "artifactId": 15835306350,
+            "artifactSha256": "cad809748e2f6dd0c110ae903d014df3420e129e139b00f6cb1f90dbe91772d1",
+            "artifactSizeBytes": 140847862,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Reviewed the exact 390/1440 TAPCO and Canopy article and News lead card. Both trails remain distinguishable, headline and source link render legibly, and the proposal is visibly separated from the unrelated Sky card; controlled artwork error/recovery passed."
           }
         }
       },
