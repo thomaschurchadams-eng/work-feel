@@ -20,8 +20,8 @@
         "url": "https://creditunionainews.com/news/tapco-canopy-washington-credit-union-merger-proposal.html"
       }
     ],
-    "outcomeSlot": 7,
-    "updatedAt": "2026-12-04T11:20:04.376Z",
+    "outcomeSlot": 5,
+    "updatedAt": "2026-12-04T11:26:31.180Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -832,7 +832,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "FinCEN Proposes Limits on U.S. Correspondent Access for UBL’s UAE Branches",
         "url": "https://creditunionainews.com/news/fincen-ubl-uae-correspondent-account-proposal.html",
-        "nextReviewAt": "2026-12-04T11:28:25.945Z",
+        "nextReviewAt": "2026-12-04T11:48:31.180Z",
         "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
         "evidence": {
           "articleSelection": {
@@ -849,12 +849,12 @@
           },
           "pending": {
             "prNumber": 549,
-            "head": "65b04ce12ebb052d569846401d3c4af72b944d8a",
-            "run": 47322114074,
-            "job": 145003945244,
+            "head": "bdc9ff414314c589159214e2ca8023ef0e9fd399",
+            "run": 47325240209,
+            "job": 145014589922,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-04T11:28:25.945Z"
+            "nextReviewAt": "2026-12-04T11:48:31.180Z"
           },
           "validationHistory": [
             {
@@ -877,6 +877,28 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-04T11:05:53.660Z"
+              }
+            },
+            {
+              "prNumber": 549,
+              "head": "65b04ce12ebb052d569846401d3c4af72b944d8a",
+              "run": 47322114074,
+              "job": 145003945244,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-04T11:28:25.945Z",
+              "status": "superseded",
+              "observedAt": "2026-12-04T11:26:31.180Z",
+              "reason": "main-source-changed-exact-head-rebuilt",
+              "terminalValidation": {
+                "head": "65b04ce12ebb052d569846401d3c4af72b944d8a",
+                "run": 47322114074,
+                "job": 145003945244,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-04T11:25:57.983Z"
               }
             }
           ]
