@@ -7,8 +7,8 @@
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
-    "outcomeSlot": 10,
-    "updatedAt": "2026-12-04T10:20:20.859Z",
+    "outcomeSlot": 3,
+    "updatedAt": "2026-12-04T10:22:06.421Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -600,12 +600,12 @@
       },
       {
         "slot": 3,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "UK AI Consortium Flags Hidden Dependencies Across Vendors",
         "url": "https://creditunionainews.com/news/uk-ai-consortium-shared-vendor-dependencies.html",
-        "nextReviewAt": "2026-12-04T10:39:08.620Z",
-        "nextAction": "Open independently validated article package against fresh main.",
+        "nextReviewAt": "2026-12-04T10:44:06.421Z",
+        "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
         "evidence": {
           "articleSelection": {
             "candidateId": "uk-dec04",
@@ -618,6 +618,15 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union executives, procurement and enterprise-risk leads",
             "sourceReview": "Bank of England primary synthesis; shared third-party dependencies are workshop findings, not measured incidence or a U.S. requirement."
+          },
+          "pending": {
+            "prNumber": 547,
+            "head": "1e874dd24e6d554b77c05e201c20caa62787b676",
+            "run": 47315231341,
+            "job": 144980448631,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-04T10:44:06.421Z"
           }
         }
       },
