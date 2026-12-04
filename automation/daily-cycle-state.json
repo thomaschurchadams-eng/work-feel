@@ -24,8 +24,8 @@
         "url": "https://creditunionainews.com/news/fdic-consumer-compliance-exams-consumer-harm.html"
       }
     ],
-    "outcomeSlot": 9,
-    "updatedAt": "2026-12-04T11:42:04.933Z",
+    "outcomeSlot": 3,
+    "updatedAt": "2026-12-04T11:43:28.919Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -719,7 +719,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "UK AI Consortium Flags Hidden Dependencies Across Vendors",
         "url": "https://creditunionainews.com/news/uk-ai-consortium-shared-vendor-dependencies.html",
-        "nextReviewAt": "2026-12-04T11:26:00.340Z",
+        "nextReviewAt": "2026-12-04T12:05:28.919Z",
         "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
         "evidence": {
           "articleSelection": {
@@ -736,12 +736,12 @@
           },
           "pending": {
             "prNumber": 547,
-            "head": "6948b75278aa43235cd7cbc4b128469b11792a02",
-            "run": 47321715424,
-            "job": 145002599164,
+            "head": "d5c5bf2a14cd3166f5df88a4323653448bb89091",
+            "run": 47327736034,
+            "job": 145023134292,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-04T11:26:00.340Z"
+            "nextReviewAt": "2026-12-04T12:05:28.919Z"
           },
           "validationHistory": [
             {
@@ -786,6 +786,28 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-04T11:03:15.607Z"
+              }
+            },
+            {
+              "prNumber": 547,
+              "head": "6948b75278aa43235cd7cbc4b128469b11792a02",
+              "run": 47321715424,
+              "job": 145002599164,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-04T11:26:00.340Z",
+              "status": "superseded",
+              "observedAt": "2026-12-04T11:43:28.919Z",
+              "reason": "main-source-changed-exact-head-rebuilt",
+              "terminalValidation": {
+                "head": "6948b75278aa43235cd7cbc4b128469b11792a02",
+                "run": 47321715424,
+                "job": 145002599164,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-04T11:42:51.833Z"
               }
             }
           ]
