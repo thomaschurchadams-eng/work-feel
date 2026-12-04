@@ -16,9 +16,14 @@ function heading(tag, role) {
 // analytics, article bodies or media/publication state when synchronizing design.
 export function applySiteDesign(html, { addShell = false } = {}) {
   let next = html;
-  if (/<header\b/.test(next)) next = next.replace(/<header\b[^>]*>[\s\S]*?<\/header>/, siteHeader);
+  const entryPage = /<body\b[^>]*\bdata-money-navigation\b/.test(html);
+  const header = entryPage ? siteHeader.replace('<a href="/news.html">News</a>',
+    '$&\n        <a href="/money/" data-money-entry="navigation">CUAI Money</a>') : siteHeader;
+  const footer = entryPage ? siteFooter.replace('<a href="/about.html">About</a>',
+    '$&\n        <a href="/money/" data-money-entry="footer">CUAI Money</a>') : siteFooter;
+  if (/<header\b/.test(next)) next = next.replace(/<header\b[^>]*>[\s\S]*?<\/header>/, header);
   else if (addShell) next = next.replace(/<main\b/, `${siteHeader}\n<main`);
-  if (/<footer\b/.test(next)) next = next.replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/, siteFooter);
+  if (/<footer\b/.test(next)) next = next.replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/, footer);
   else if (addShell) next = next.replace(/<\/main>/, `</main>\n${siteFooter}`);
   next = next.replace(/class="button"/g, 'class="btn btn-primary"');
   next = next.replace(/<h1\b[^>]*>/g, tag => heading(tag, 'page-title'));

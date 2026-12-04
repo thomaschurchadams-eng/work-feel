@@ -1,5 +1,20 @@
   (function () {
   const pagePath = window.location.pathname;
+  // Historical article verification includes the saved HTML. Add shared Money
+  // navigation at render time so those verified files keep their original bytes.
+  for (const [selector, placement] of [
+    ['#primary-navigation a[href="/news.html"]', 'navigation'],
+    ['.footer-links a[href="/about.html"]', 'footer']
+  ]) {
+    const anchor = document.querySelector(selector);
+    if (anchor && !anchor.parentElement.querySelector('[data-money-entry]')) {
+      const entry = document.createElement('a');
+      entry.href = '/money/';
+      entry.dataset.moneyEntry = placement;
+      entry.textContent = 'CUAI Money';
+      anchor.after(entry);
+    }
+  }
   const isNewsArticle = pagePath.startsWith('/news/');
   const isInsightArticle = pagePath.startsWith('/insight-');
   if (isNewsArticle || isInsightArticle) {
@@ -2015,6 +2030,22 @@
     };
 
     const body = document.body;
+    if (['creditunionainews.com', 'www.creditunionainews.com'].includes(window.location.hostname)) {
+      document.querySelectorAll('a[data-money-entry]').forEach(link => {
+        const placement = () => link.dataset.moneyEntry === 'navigation'
+          ? (window.matchMedia('(max-width: 1199px)').matches ? 'mobile_menu' : 'header')
+          : link.dataset.moneyEntry;
+        link.addEventListener('click', () => sendEvent('money_entry_click', { placement: placement() }));
+        if (link.dataset.moneyEntry === 'home' && typeof IntersectionObserver === 'function') {
+          const observer = new IntersectionObserver(entries => {
+            if (document.visibilityState === 'visible' && entries.some(entry => entry.isIntersecting && entry.intersectionRatio >= 0.5)) {
+              if (sendEvent('money_entry_view', { placement: 'home' })) observer.disconnect();
+            }
+          }, { threshold: 0.5 });
+          observer.observe(link);
+        }
+      });
+    }
     // Follow intent is not a confirmed LinkedIn follow. Fixed dimensions only, no identifiers.
     const viewedFollowPlacements = new Set();
     const followPageType = document.body.classList.contains('page-home') ? 'home' :

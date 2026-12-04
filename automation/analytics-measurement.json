@@ -75,6 +75,8 @@
     ]
   },
   "events": {
+    "money_entry_view": "Homepage invitation link at least half visible. Count once per eligible page view.",
+    "money_entry_click": "Reader followed a CUAI Money entry link. Placement is home, header, mobile_menu, footer or about.",
     "cuai_table_lore_view_home": "At least half of the game card was visible in a foreground tab, once per page load. Placement: homepage_card. Excludes internal, automated and preview traffic.",
     "cuai_table_lore_first_guess_home": "First answer tapped on the owned game sample, once per page load; no answer is sent. Placement: homepage_card. Excludes internal, automated and preview traffic.",
     "cuai_table_lore_host_cta_home": "Click on the public host call to action; not a confirmed game or purchase. Placement: homepage_card. Excludes internal, automated and preview traffic.",
