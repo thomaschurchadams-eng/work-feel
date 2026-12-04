@@ -32,8 +32,19 @@ test('fresh full exact-head/channel observation is mandatory; malformed and futu
 test('timing inference cannot be reused before the event, without review or after expiry',()=>{
  for(const change of [{reviewedEventBoundary:'2026-11-01T00:00:00Z'},{reviewedAt:new Date(now+1).toISOString()},{expiresAt:new Date(now-1).toISOString()},{expiresAt:'2027-01-01T00:00:00Z'},{status:'pending'},{sourceUrls:[]},{articleSha256:'bad'}]){const f=fixture();Object.assign(f.proofs[0],change);assert.equal(check(f).error,'historical_exclusion_proof_invalid');}
 });
-test('review catalog contains one exact event, no general host/age exemption and no raw historical identifiers',()=>{
- const p=policy.distribution.reviewedEventExclusions;assert.equal(p.length,1);assert.equal(p[0].history.recordCount,78);assert.match(p[0].history.idSetSha256,/^[a-f0-9]{64}$/);assert.equal(p[0].canonicalUrl.includes('american-heritage'),false);
+test('each catalog entry binds one exact event, article and retained snapshot',()=>{
+ const p=policy.distribution.reviewedEventExclusions;assert.equal(new Set(p.map(entry=>entry.candidateId)).size,p.length);
+ for(const entry of p){
+  assert.equal(entry.status,'reviewed-new-event');
+  assert.ok(entry.eventId && entry.parentPublicationId);
+  assert.match(entry.canonicalUrl,/^https:\/\/creditunionainews\.com\/(news\/)?[a-z0-9-]+\.html$/);
+  assert.match(entry.articleSha256,/^[a-f0-9]{64}$/);
+  assert.ok(entry.sourceUrls.length>=2 && entry.boundaryBasis);
+  assert.ok(Date.parse(entry.reviewedEventBoundary)>Date.parse(entry.history.latestSentAt));
+  assert.deepEqual(Object.keys(entry.history).sort(),['idSetSha256','latestSentAt','recordCount']);
+  assert.match(entry.history.idSetSha256,/^[a-f0-9]{64}$/);
+ }
+ assert.equal(p[0].history.recordCount,78);assert.match(p[0].history.idSetSha256,/^[a-f0-9]{64}$/);assert.equal(p[0].canonicalUrl.includes('american-heritage'),false);
  const fs=require('node:fs');assert.equal(sha256(fs.readFileSync('news/heloc-balances-third-quarter-2026-credit-unions.html')),p[0].articleSha256);
 });
 module.exports={fixture};
