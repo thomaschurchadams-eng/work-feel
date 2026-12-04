@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-04",
     "status": "in-progress",
-    "fullArticleCount": 4,
+    "fullArticleCount": 5,
     "alertCount": 0,
     "publications": [
       {
@@ -22,6 +22,10 @@
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/fdic-consumer-compliance-exams-consumer-harm.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/uk-ai-consortium-shared-vendor-dependencies.html"
       }
     ],
     "outcomeSlot": 3,
@@ -715,7 +719,7 @@
       },
       {
         "slot": 3,
-        "status": "validated",
+        "status": "live-verified",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "UK AI Consortium Flags Hidden Dependencies Across Vendors",
         "url": "https://creditunionainews.com/news/uk-ai-consortium-shared-vendor-dependencies.html",
@@ -838,7 +842,9 @@
             "failedChecks": 0,
             "observation": "Exact 390/1440 article and News lead card inspected. The title and scope disclaimer stay legible; both vendor paths and the shared junction are visible on both crops, and the Analysis card and controlled artwork failure/recovery are correct."
           }
-        }
+        },
+        "productionCommit": "e933255524f0b07a699e641f0b7d47e2ff9cfe36",
+        "verifiedAt": "2026-12-04T12:04:40.140Z"
       },
       {
         "slot": 4,
