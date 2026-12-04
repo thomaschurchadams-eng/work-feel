@@ -28,8 +28,8 @@
         "url": "https://creditunionainews.com/news/uk-ai-consortium-shared-vendor-dependencies.html"
       }
     ],
-    "outcomeSlot": 3,
-    "updatedAt": "2026-12-04T12:03:22.547Z",
+    "outcomeSlot": 1,
+    "updatedAt": "2026-12-04T12:06:07.319Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -561,7 +561,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "FedNow Expands Net Send Limits and Updates Fraud Reporting",
         "url": "https://creditunionainews.com/news/fednow-net-send-limits-scam-reporting.html",
-        "nextReviewAt": "2026-12-04T11:50:11.289Z",
+        "nextReviewAt": "2026-12-04T12:28:07.319Z",
         "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -579,12 +579,12 @@
           },
           "pending": {
             "prNumber": 545,
-            "head": "9e0108056d330761242ea741defa7dc22a2b8707",
-            "run": 47325481326,
-            "job": 145015432933,
+            "head": "97e61fd0d8dd3bcb1fa0153319672d69185c82d4",
+            "run": 47331106673,
+            "job": 145034651559,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-04T11:50:11.289Z"
+            "nextReviewAt": "2026-12-04T12:28:07.319Z"
           },
           "validationHistory": [
             {
@@ -651,6 +651,28 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-04T11:27:35.828Z"
+              }
+            },
+            {
+              "prNumber": 545,
+              "head": "9e0108056d330761242ea741defa7dc22a2b8707",
+              "run": 47325481326,
+              "job": 145015432933,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-04T11:50:11.289Z",
+              "status": "superseded",
+              "observedAt": "2026-12-04T12:06:07.319Z",
+              "reason": "main-source-changed-exact-head-rebuilt",
+              "terminalValidation": {
+                "head": "9e0108056d330761242ea741defa7dc22a2b8707",
+                "run": 47325481326,
+                "job": 145015432933,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-04T12:05:33.429Z"
               }
             }
           ]
