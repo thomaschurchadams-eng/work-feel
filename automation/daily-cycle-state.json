@@ -8,7 +8,7 @@
     "alertCount": 0,
     "publications": [],
     "outcomeSlot": 1,
-    "updatedAt": "2026-12-04T10:07:48.301Z",
+    "updatedAt": "2026-12-04T10:10:06.625Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -535,12 +535,12 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "FedNow Expands Net Send Limits and Updates Fraud Reporting",
         "url": "https://creditunionainews.com/news/fednow-net-send-limits-scam-reporting.html",
-        "nextReviewAt": "2026-12-04T10:25:48.302Z",
-        "nextAction": "Finish the individual article and exact hosted review.",
+        "nextReviewAt": "2026-12-04T10:32:06.625Z",
+        "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -554,6 +554,15 @@
             "classification": "High",
             "primaryFunctionalAudience": "Credit-union payments, treasury and fraud operations leaders",
             "sourceReview": "FRFS December 3 bulletin confirms ScamClassifier in addition to FraudClassifier for reporting, net-send expansion beyond correspondents, new sign-off API, and payee verification file availability versus API pilot. Separate operational features, not the already covered Regulation J intermediary change."
+          },
+          "pending": {
+            "prNumber": 545,
+            "head": "437182d440b13bba2d1588193471d1f2510ad338",
+            "run": 47313324479,
+            "job": 144973957946,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-04T10:32:06.625Z"
           }
         }
       }
