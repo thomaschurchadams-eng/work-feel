@@ -13,9 +13,20 @@ test('recovery does not activate two-slot cadence or reopen historical weekends 
  assert.equal(checkCapacity('2026-11-17',[],posts).error,'linkedin_weekly_cap_conflict');
  assert.equal(checkCapacity('2026-11-16',[],posts.slice(0,1)).error,'linkedin_daily_cap_conflict');
 });
-test('existing operations schedule and inactive timing experiment are retained',()=>{
+test('weekday operations, read-only weekend verification and inactive timing experiment stay bounded',()=>{
  const workflow=fs.readFileSync('.github/workflows/cuai-operations.yml','utf8');
- assert.equal((workflow.match(/cron:/g)||[]).length,1);assert.match(workflow,/cron: '45 17 \* \* 1-5'/);
+ const cronLines=workflow.split('\n').map(line=>line.trim()).filter(line=>line.startsWith('- cron:'));
+ assert.deepEqual(cronLines,["- cron: '45 17 * * 1-5'","- cron: '45 17 * * 0,6'"]);
+ assert.ok(workflow.includes("github.event_name == 'schedule' && github.event.schedule == '45 17 * * 0,6'"));
+ const runner=fs.readFileSync('scripts/run-secure-operations.cjs','utf8');
+ const weekend=runner.indexOf("if(process.env.GITHUB_EVENT_NAME==='schedule' && process.env.CUAI_WEEKEND_SENT_CHECK==='true')");
+ const ordinary=runner.indexOf('let bufferMetrics=null;',weekend);
+ assert.ok(weekend>=0 && ordinary>weekend);
+ const weekendCode=runner.slice(weekend,ordinary);
+ assert.match(weekendCode,/readBuffer:\(\)=>readSource\('buffer-metrics'\)/);
+ assert.match(weekendCode,/reconcileSent:reconcileSentQueue/);
+ assert.match(weekendCode,/return;\s*}\s*$/);
+ assert.doesNotMatch(weekendCode,/invoke\(|buffer-schedule|ga4-metrics|search-console-metrics/);
  assert.equal(policy.timingTest.status,'planned');assert.equal(policy.timingTest.baselineValidatedObservations,0);
  assert.equal(require('../automation/publishing-rules.json').weeklyTargets.linkedinPosts,7);
  assert.equal(require('../automation/publishing-rules.json').weeklyTargets.siteStoriesMax,35);

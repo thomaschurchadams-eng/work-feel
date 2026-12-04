@@ -1,4 +1,5 @@
 const fs=require('node:fs');
+const {checkWeekendSent}=require('../lib/buffer-weekend-reconciliation.cjs');
 const {validateSchedule}=require('../lib/media-slots.cjs');
 const {firstRecoveryAttempt}=require('../lib/buffer-recovery-attempt.cjs');
 const { stripDiagnostics }=require('../lib/buffer-diagnostics.cjs');
@@ -149,6 +150,20 @@ async function reconcileSentQueue(bufferResponse){
  // Metrics are read-only. Vercel route propagation can briefly lag the verified
  // production health check, so retry only the exact deployment-mismatch case.
  // Other source failures remain visible immediately and never become zero data.
+ if(process.env.GITHUB_EVENT_NAME==='schedule' && process.env.CUAI_WEEKEND_SENT_CHECK==='true'){
+  const weekend=await checkWeekendSent({
+   readBuffer:()=>readSource('buffer-metrics'),
+   saveBuffer:response=>fs.writeFileSync('operation-receipts/buffer-metrics.json',JSON.stringify(receiptResponse('buffer-metrics',response),null,2)+'\n'),
+   reconcileSent:reconcileSentQueue,
+   queue:JSON.parse(fs.readFileSync('automation/social-queue.json','utf8'))
+  });
+  receipts.weekendLinkedInReadback=weekend;
+  if(weekend.error)receipts.errors.push({route:'buffer-metrics',error:weekend.error});
+  receipts.completedAt=new Date().toISOString();receipts.status=weekend.error?'attention':'verified';save();
+  console.log('Weekend LinkedIn delivery check: '+weekend.reconciled+' reconciled, '+weekend.outstanding.length+' outstanding, zero submissions.');
+  if(weekend.error)process.exitCode=1;
+  return;
+ }
  let bufferMetrics=null;
  for(const route of ['ga4-metrics','search-console-metrics','buffer-metrics']){try{const response=await readSource(route);fs.writeFileSync('operation-receipts/'+route+'.json',JSON.stringify(receiptResponse(route,response),null,2)+'\n');if(route==='buffer-metrics')bufferMetrics=response;if(response.status>=400||!response.data.ok)receipts.errors.push({route,error:response.data.error||'source_failed'});}catch(error){if(error instanceof ProductionIdentityRefreshError)throw error;receipts.errors.push({route,error:error.message});}}
  // Buffer is authoritative for sent state. Reconcile only an exact existing

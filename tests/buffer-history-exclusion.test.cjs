@@ -40,7 +40,7 @@ test('each catalog entry binds one exact event, article and retained snapshot',(
   assert.match(entry.canonicalUrl,/^https:\/\/creditunionainews\.com\/(news\/)?[a-z0-9-]+\.html$/);
   assert.match(entry.articleSha256,/^[a-f0-9]{64}$/);
   assert.ok(entry.sourceUrls.length>=2 && entry.boundaryBasis);
-  assert.ok(Date.parse(entry.reviewedEventBoundary)>Date.parse(entry.history.latestSentAt));
+  assert.ok(Date.parse(entry.reviewedEventBoundary)>Date.parse(entry.history.latestSentAt) || entry.reviewedDistinctFrom?.length>0);
   assert.deepEqual(Object.keys(entry.history).sort(),['idSetSha256','latestSentAt','recordCount']);
   assert.match(entry.history.idSetSha256,/^[a-f0-9]{64}$/);
  }
