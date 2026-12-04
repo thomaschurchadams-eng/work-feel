@@ -28,8 +28,8 @@
         "url": "https://creditunionainews.com/news/uk-ai-consortium-shared-vendor-dependencies.html"
       }
     ],
-    "outcomeSlot": 1,
-    "updatedAt": "2026-12-04T12:06:07.319Z",
+    "outcomeSlot": 5,
+    "updatedAt": "2026-12-04T12:12:02.715Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -935,7 +935,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "FinCEN Proposes Limits on U.S. Correspondent Access for UBL’s UAE Branches",
         "url": "https://creditunionainews.com/news/fincen-ubl-uae-correspondent-account-proposal.html",
-        "nextReviewAt": "2026-12-04T11:48:31.180Z",
+        "nextReviewAt": "2026-12-04T12:34:02.715Z",
         "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
         "evidence": {
           "articleSelection": {
@@ -948,16 +948,24 @@
             "preparedAt": "2026-12-04T10:18:07.871Z",
             "classification": "High",
             "primaryFunctionalAudience": "Credit-union BSA, international payments and correspondent-vendor oversight teams",
-            "sourceReview": "FinCEN announcement and filed NPRM; proposed UBL UAE-branch scope, not current prohibition or final determination."
+            "sourceReview": "FinCEN announcement and filed NPRM; proposed UBL UAE-branch scope, not current prohibition or final determination.",
+            "publishedNoticeCheck": {
+              "document": "2026-24633",
+              "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24633.pdf",
+              "publishedAt": "2026-12-04",
+              "commentDeadline": "2027-01-04",
+              "scope": "Verified published proposed rule; comment deadline is not an effective date.",
+              "observedAt": "2026-12-04T12:12:02.715Z"
+            }
           },
           "pending": {
             "prNumber": 549,
-            "head": "bdc9ff414314c589159214e2ca8023ef0e9fd399",
-            "run": 47325240209,
-            "job": 145014589922,
+            "head": "4ba85cde98b52c1a2ccce6cb071cac075972313b",
+            "run": 47332011094,
+            "job": 145037756146,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-04T11:48:31.180Z"
+            "nextReviewAt": "2026-12-04T12:34:02.715Z"
           },
           "validationHistory": [
             {
@@ -1002,6 +1010,28 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-04T11:25:57.983Z"
+              }
+            },
+            {
+              "prNumber": 549,
+              "head": "bdc9ff414314c589159214e2ca8023ef0e9fd399",
+              "run": 47325240209,
+              "job": 145014589922,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-04T11:48:31.180Z",
+              "status": "superseded",
+              "observedAt": "2026-12-04T12:12:02.715Z",
+              "reason": "main-source-changed-exact-head-rebuilt",
+              "terminalValidation": {
+                "head": "bdc9ff414314c589159214e2ca8023ef0e9fd399",
+                "run": 47325240209,
+                "job": 145014589922,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-04T12:11:30.618Z"
               }
             }
           ]
