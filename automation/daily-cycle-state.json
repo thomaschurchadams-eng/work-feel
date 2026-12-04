@@ -12,8 +12,8 @@
         "url": "https://creditunionainews.com/news/inclusiv-hope-mortgage-pool-forward-flow.html"
       }
     ],
-    "outcomeSlot": 1,
-    "updatedAt": "2026-12-04T10:34:43.710Z",
+    "outcomeSlot": 3,
+    "updatedAt": "2026-12-04T10:41:31.725Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -663,7 +663,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "UK AI Consortium Flags Hidden Dependencies Across Vendors",
         "url": "https://creditunionainews.com/news/uk-ai-consortium-shared-vendor-dependencies.html",
-        "nextReviewAt": "2026-12-04T10:44:06.421Z",
+        "nextReviewAt": "2026-12-04T11:03:31.725Z",
         "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
         "evidence": {
           "articleSelection": {
@@ -680,13 +680,37 @@
           },
           "pending": {
             "prNumber": 547,
-            "head": "1e874dd24e6d554b77c05e201c20caa62787b676",
-            "run": 47315231341,
-            "job": 144980448631,
+            "head": "7dd49ab76809d416cd33f0b30885456b5777f4a1",
+            "run": 47318272537,
+            "job": 144990819322,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-04T10:44:06.421Z"
-          }
+            "nextReviewAt": "2026-12-04T11:03:31.725Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 547,
+              "head": "1e874dd24e6d554b77c05e201c20caa62787b676",
+              "run": 47315231341,
+              "job": 144980448631,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-04T10:44:06.421Z",
+              "status": "superseded",
+              "observedAt": "2026-12-04T10:41:31.725Z",
+              "reason": "main-source-changed-exact-head-rebuilt",
+              "terminalValidation": {
+                "head": "1e874dd24e6d554b77c05e201c20caa62787b676",
+                "run": 47315231341,
+                "job": 144980448631,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-04T10:40:57.203Z"
+              }
+            }
+          ]
         }
       },
       {
