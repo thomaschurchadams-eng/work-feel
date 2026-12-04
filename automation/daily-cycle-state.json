@@ -41,7 +41,7 @@
       }
     ],
     "outcomeSlot": 5,
-    "updatedAt": "2026-12-04T13:27:51.745Z",
+    "updatedAt": "2026-12-04T13:55:09.050Z",
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "regulation-policy",
@@ -972,12 +972,12 @@
       },
       {
         "slot": 5,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "FinCEN Proposes Limits on U.S. Correspondent Access for UBL’s UAE Branches",
         "url": "https://creditunionainews.com/news/fincen-ubl-uae-correspondent-account-proposal.html",
         "nextReviewAt": "2026-12-04T13:49:51.745Z",
-        "nextAction": "Verify exact hosted result and rendered artifact; independently approve article and listing visuals.",
+        "nextAction": "Check current source and deploy exact closed review; verify article, art, home and listing.",
         "evidence": {
           "articleSelection": {
             "candidateId": "fincen-dec04",
@@ -1141,7 +1141,34 @@
                 "observedAt": "2026-12-04T13:27:18.476Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "07f04d8aa77c31d57a671d0082cb3c82e237703b",
+            "run": 47343992205,
+            "job": 145078791165,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-04T13:52:59.327Z"
+          },
+          "terminalAcceptance": {
+            "head": "07f04d8aa77c31d57a671d0082cb3c82e237703b",
+            "run": 47343992205,
+            "job": 145078791165,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-04T13:55:09.050Z",
+            "artifactId": 15849415659,
+            "artifactSha256": "de62c474f8f2798ad032c71c5914c21a215bb5c9b2d32ae08cbfa51fa48ad1e0",
+            "artifactSizeBytes": 141331739,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Personally reviewed the exact hosted 390px and 1440px full article and News listing screenshots: the headline and proposal-only deck wrap cleanly, the green arches and copper artwork remains legible in the hero and News card, the dated Federal Register source link and comment-deadline distinction are readable, and the article, related coverage and footer fit both widths without clipping. All 50 hosted rendering, interaction and artwork checks passed."
+          }
         }
       },
       {
