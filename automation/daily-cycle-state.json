@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-04",
     "status": "in-progress",
-    "fullArticleCount": 7,
+    "fullArticleCount": 8,
     "alertCount": 0,
     "publications": [
       {
@@ -34,6 +34,10 @@
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/dol-december-claims-initial-continuing-credit-unions.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/freddie-mac-december-3-2026-mortgage-rate-locks.html"
       }
     ],
     "outcomeSlot": 9,
@@ -1377,7 +1381,7 @@
       },
       {
         "slot": 9,
-        "status": "validated",
+        "status": "live-verified",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Freddie Mac’s 30-Year Mortgage Rate Holds at 7.21%",
         "url": "https://creditunionainews.com/news/freddie-mac-december-3-2026-mortgage-rate-locks.html",
@@ -1478,7 +1482,9 @@
             "failedChecks": 0,
             "observation": "Exact 390/1440 Data Brief article and News lead card inspected. The national-benchmark caveat, both rate terms and dated release link stay clear; the miniature roof is legible in both crops. Controlled artwork failure/recovery passed."
           }
-        }
+        },
+        "productionCommit": "f53b70e3a78556c890f722f0256ff3a64fe921af",
+        "verifiedAt": "2026-12-04T13:19:17.922Z"
       },
       {
         "slot": 10,
