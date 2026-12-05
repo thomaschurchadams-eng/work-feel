@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-05",
     "status": "in-progress",
-    "fullArticleCount": 2,
+    "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
       {
@@ -14,6 +14,10 @@
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/fha-2027-forward-mortgage-case-assignment.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/bls-november-2026-payroll-revisions-portfolio.html"
       }
     ],
     "outcomeSlot": 4,
@@ -831,7 +835,7 @@
       },
       {
         "slot": 4,
-        "status": "validated",
+        "status": "live-verified",
         "candidateTitle": "November Payrolls Barely Moved, but Prior Months Were Revised Down",
         "url": "https://creditunionainews.com/news/bls-november-2026-payroll-revisions-portfolio.html",
         "accountableOwner": "daily-publisher",
@@ -984,7 +988,9 @@
             "failedChecks": 0,
             "observation": "Personally inspected the exact 390px and 1440px article and News listing. The payroll estimate and earlier revisions stay distinct in the headline, deck and body; the data-brief badge, timeclock artwork, source link, related links and prior FHA and FFIEC cards render cleanly. All 50 rendered checks and artwork normal/404/recovery passed."
           }
-        }
+        },
+        "productionCommit": "aa8e912a895a9c39b65d2035cd4ddd536576b8b9",
+        "verifiedAt": "2026-12-05T12:02:28.194Z"
       },
       {
         "slot": 5,
