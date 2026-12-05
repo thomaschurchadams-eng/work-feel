@@ -8,7 +8,7 @@
     "alertCount": 0,
     "publications": [],
     "outcomeSlot": 1,
-    "updatedAt": "2026-12-05T10:02:29.445Z",
+    "updatedAt": "2026-12-05T10:06:49.080Z",
     "evaluatedCandidateCount": 25,
     "beatsSearched": [
       "credit-union-industry",
@@ -565,13 +565,12 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "prepared",
+        "status": "pending-validation",
         "candidateTitle": "FFIEC Refocuses CAMELS Ratings on Material Financial Risk",
         "url": "https://creditunionainews.com/news/ffiec-camels-material-financial-risk.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-05T10:47:29.445Z",
-        "nextAction": "Build atomic package, then obtain exact hosted design-checks evidence.",
-        "outcomeScope": "cycle",
+        "nextReviewAt": "2026-12-05T10:36:49.080Z",
+        "nextAction": "Inspect exact hosted regressions and mobile/desktop artifact at terminal result.",
         "evidence": {
           "articleSelection": {
             "candidateId": "ffiec-camels-materiality",
@@ -584,6 +583,15 @@
             "classification": "High",
             "primaryFunctionalAudience": "Credit-union boards, CFOs and examination leads",
             "sourceReview": "Dec. 4 FFIEC final recommendation and full issued notice: six components retained; focus on material financial risk; member-agency adoption and implementation separate; includes credit unions. No prior final-revisions article."
+          },
+          "pending": {
+            "prNumber": 563,
+            "head": "674cdb705bec1733684c5b20dc1f9fce43139c60",
+            "run": 47507611348,
+            "job": 145635367549,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-05T10:36:49.080Z"
           }
         }
       }
