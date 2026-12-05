@@ -16,8 +16,8 @@
         "url": "https://creditunionainews.com/news/fha-2027-forward-mortgage-case-assignment.html"
       }
     ],
-    "outcomeSlot": 3,
-    "updatedAt": "2026-12-05T11:49:44.003Z",
+    "outcomeSlot": 4,
+    "updatedAt": "2026-12-05T12:01:11.255Z",
     "evaluatedCandidateCount": 25,
     "beatsSearched": [
       "credit-union-industry",
@@ -831,12 +831,12 @@
       },
       {
         "slot": 4,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "November Payrolls Barely Moved, but Prior Months Were Revised Down",
         "url": "https://creditunionainews.com/news/bls-november-2026-payroll-revisions-portfolio.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-05T12:08:30.063Z",
-        "nextAction": "Inspect exact hosted regressions and mobile/desktop artifact at terminal result.",
+        "nextAction": "Merge only its exact reviewed tree; verify the article in production.",
         "evidence": {
           "articleSelection": {
             "candidateId": "bls-nov2026-labor-gap",
@@ -956,7 +956,34 @@
                 "at": "2026-12-05T11:38:30.063Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "0e2961afdd6ee25b88cf365f61b2a95d07c36640",
+            "run": 47515370488,
+            "job": 145659959579,
+            "runAttempt": 2,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-05T12:00:21.909Z"
+          },
+          "terminalAcceptance": {
+            "head": "0e2961afdd6ee25b88cf365f61b2a95d07c36640",
+            "run": 47515370488,
+            "job": 145659959579,
+            "runAttempt": 2,
+            "visualReviewedAt": "2026-12-05T12:01:11.255Z",
+            "artifactId": 15931258586,
+            "artifactSha256": "9cd03b59f519bb23309c95de58136f4b4978dc98749016420c75acc1f7e4b463",
+            "artifactSizeBytes": 142993318,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Personally inspected the exact 390px and 1440px article and News listing. The payroll estimate and earlier revisions stay distinct in the headline, deck and body; the data-brief badge, timeclock artwork, source link, related links and prior FHA and FFIEC cards render cleanly. All 50 rendered checks and artwork normal/404/recovery passed."
+          }
         }
       },
       {
