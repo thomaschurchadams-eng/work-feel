@@ -12,8 +12,8 @@
         "url": "https://creditunionainews.com/news/ffiec-camels-material-financial-risk.html"
       }
     ],
-    "outcomeSlot": 2,
-    "updatedAt": "2026-12-05T11:13:35.770Z",
+    "outcomeSlot": 4,
+    "updatedAt": "2026-12-05T11:14:09.299Z",
     "evaluatedCandidateCount": 25,
     "beatsSearched": [
       "credit-union-industry",
@@ -766,7 +766,7 @@
         "candidateTitle": "November Payrolls Barely Moved, but Prior Months Were Revised Down",
         "url": "https://creditunionainews.com/news/bls-november-2026-payroll-revisions-portfolio.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-05T11:42:01.411Z",
+        "nextReviewAt": "2026-12-05T11:44:09.299Z",
         "nextAction": "Inspect exact hosted regressions and mobile/desktop artifact at terminal result.",
         "evidence": {
           "articleSelection": {
@@ -785,10 +785,10 @@
             "prNumber": 566,
             "head": "dfdf4f107a698b9049538d77ac2ab778a2b4b1ee",
             "run": 47513219184,
-            "job": 145652961673,
-            "runAttempt": 1,
+            "job": 145653421685,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-05T11:42:01.411Z"
+            "nextReviewAt": "2026-12-05T11:44:09.299Z"
           },
           "validationHistory": [
             {
@@ -811,6 +811,32 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-05T11:11:43.642Z"
+              }
+            },
+            {
+              "prNumber": 566,
+              "head": "dfdf4f107a698b9049538d77ac2ab778a2b4b1ee",
+              "run": 47513219184,
+              "job": 145652961673,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-05T11:42:01.411Z",
+              "status": "superseded",
+              "observedAt": "2026-12-05T11:14:09.299Z",
+              "reason": "replacement-exact-attempt",
+              "terminalValidation": {
+                "head": "dfdf4f107a698b9049538d77ac2ab778a2b4b1ee",
+                "run": 47513219184,
+                "job": 145652961673,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-05T11:13:28.480Z"
+              },
+              "failureObservation": {
+                "reason": "canonical checkpoint start timing error",
+                "at": "2026-12-05T11:14:09.299Z"
               }
             }
           ]
