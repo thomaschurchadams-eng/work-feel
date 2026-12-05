@@ -8,7 +8,7 @@
     "alertCount": 0,
     "publications": [],
     "outcomeSlot": 2,
-    "updatedAt": "2026-12-05T10:07:31.060Z",
+    "updatedAt": "2026-12-05T10:09:43.861Z",
     "evaluatedCandidateCount": 25,
     "beatsSearched": [
       "credit-union-industry",
@@ -597,12 +597,12 @@
       },
       {
         "slot": 2,
-        "status": "prepared",
+        "status": "pending-validation",
         "candidateTitle": "FHA’s 2027 Mortgage Limits Turn on Case Assignment",
         "url": "https://creditunionainews.com/news/fha-2027-forward-mortgage-case-assignment.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-05T10:52:31.060Z",
-        "nextAction": "Build checked atomic article and open exact PR review.",
+        "nextReviewAt": "2026-12-05T10:39:43.861Z",
+        "nextAction": "Inspect exact hosted regressions and mobile/desktop artifact at terminal result.",
         "evidence": {
           "articleSelection": {
             "candidateId": "fha-2027-county-rollover",
@@ -615,6 +615,15 @@
             "classification": "High",
             "primaryFunctionalAudience": "Credit-union mortgage operations, underwriting and lending systems leads",
             "sourceReview": "Title II forward loan limits are separate from conforming and reverse mortgage limits. Coverage is about a lender’s pipeline cutover rather than CUAI Money’s borrower explainer."
+          },
+          "pending": {
+            "prNumber": 564,
+            "head": "0f601746f8b6ac6a2ce6ba2b8b780985822210b6",
+            "run": 47507915091,
+            "job": 145636326119,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-05T10:39:43.861Z"
           }
         }
       }
