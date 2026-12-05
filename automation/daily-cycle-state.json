@@ -4,9 +4,14 @@
   "current": {
     "date": "2026-12-05",
     "status": "in-progress",
-    "fullArticleCount": 0,
+    "fullArticleCount": 1,
     "alertCount": 0,
-    "publications": [],
+    "publications": [
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/ffiec-camels-material-financial-risk.html"
+      }
+    ],
     "outcomeSlot": 1,
     "updatedAt": "2026-12-05T10:32:17.762Z",
     "evaluatedCandidateCount": 25,
@@ -566,7 +571,7 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "validated",
+        "status": "live-verified",
         "candidateTitle": "FFIEC Refocuses CAMELS Ratings on Material Financial Risk",
         "url": "https://creditunionainews.com/news/ffiec-camels-material-financial-risk.html",
         "accountableOwner": "daily-publisher",
@@ -621,7 +626,9 @@
             "failedChecks": 0,
             "observation": "Personally inspected exact 390px and 1440px article and News card: headline and implication wrap cleanly, six-folder image remains legible, the source links and adoption caveat read clearly, and the article, related links and footer fit both widths. All 50 hosted checks and artwork normal/404/recovery passed."
           }
-        }
+        },
+        "productionCommit": "efa6f8fdf365c9c508ebfe9997c1c77853625978",
+        "verifiedAt": "2026-12-05T10:33:30.547Z"
       },
       {
         "slot": 2,
