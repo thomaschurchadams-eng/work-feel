@@ -8,7 +8,7 @@
     "alertCount": 0,
     "publications": [],
     "outcomeSlot": 3,
-    "updatedAt": "2026-12-05T10:10:18.378Z",
+    "updatedAt": "2026-12-05T10:12:33.519Z",
     "evaluatedCandidateCount": 25,
     "beatsSearched": [
       "credit-union-industry",
@@ -629,12 +629,12 @@
       },
       {
         "slot": 3,
-        "status": "prepared",
+        "status": "pending-validation",
         "candidateTitle": "COCC Adds Consulting to Its Treasury Training Partnership",
         "url": "https://creditunionainews.com/news/cocc-turningpoint-treasury-training-consulting.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-05T10:55:18.378Z",
-        "nextAction": "Build checked atomic article and open exact PR review.",
+        "nextReviewAt": "2026-12-05T10:42:33.519Z",
+        "nextAction": "Inspect exact hosted regressions and mobile/desktop artifact at terminal result.",
         "evidence": {
           "articleSelection": {
             "candidateId": "cocc-treasury-training",
@@ -647,6 +647,15 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union treasury services, commercial payments and training leaders",
             "sourceReview": "Announcement by COCC, not independent proof of demand, performance, client uptake or new software."
+          },
+          "pending": {
+            "prNumber": 565,
+            "head": "2ca1f0e8cbdff8010cbcde0fb5dea7bcc93373d2",
+            "run": 47508166872,
+            "job": 145637103611,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-05T10:42:33.519Z"
           }
         }
       }
