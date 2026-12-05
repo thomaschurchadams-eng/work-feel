@@ -7,8 +7,8 @@
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
-    "outcomeSlot": 3,
-    "updatedAt": "2026-12-05T10:12:33.519Z",
+    "outcomeSlot": 4,
+    "updatedAt": "2026-12-05T10:13:06.429Z",
     "evaluatedCandidateCount": 25,
     "beatsSearched": [
       "credit-union-industry",
@@ -276,11 +276,11 @@
       },
       {
         "candidateId": "bls-nov2026-labor-gap",
-        "title": "BLS November Jobs Report Separates Payroll Growth From Unemployment",
+        "title": "November Payrolls Barely Moved, but Prior Months Were Revised Down",
         "sourceUrl": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
         "sourcePublishedAt": "2026-12-04",
         "score": 70,
-        "status": "selected",
+        "status": "prepared",
         "reasons": []
       },
       {
@@ -656,6 +656,29 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-05T10:42:33.519Z"
+          }
+        }
+      },
+      {
+        "slot": 4,
+        "status": "prepared",
+        "candidateTitle": "November Payrolls Barely Moved, but Prior Months Were Revised Down",
+        "url": "https://creditunionainews.com/news/bls-november-2026-payroll-revisions-portfolio.html",
+        "accountableOwner": "daily-publisher",
+        "nextReviewAt": "2026-12-05T10:58:06.429Z",
+        "nextAction": "Build checked atomic article and open exact PR review.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "bls-nov2026-labor-gap",
+            "eventKey": "bls-nov2026-labor-gap",
+            "sourceUrl": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+            "sourcePublishedAt": "2026-12-04"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-05T10:13:06.429Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union consumer credit portfolio, finance and risk forecasting leaders",
+            "sourceReview": "National estimates from distinct surveys and subject to revision; not member-level income or local unemployment. Distinct from weekly claims reporting."
           }
         }
       }
