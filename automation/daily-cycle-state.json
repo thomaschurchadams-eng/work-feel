@@ -3,7 +3,7 @@
   "timezone": "America/New_York",
   "current": {
     "date": "2026-12-05",
-    "status": "in-progress",
+    "status": "completed-with-editorial-holds",
     "fullArticleCount": 4,
     "alertCount": 0,
     "publications": [
@@ -24,8 +24,8 @@
         "url": "https://creditunionainews.com/news/cocc-turningpoint-treasury-training-consulting.html"
       }
     ],
-    "outcomeSlot": 3,
-    "updatedAt": "2026-12-05T12:44:06.091Z",
+    "outcomeSlot": 5,
+    "updatedAt": "2026-12-05T12:46:18.926Z",
     "evaluatedCandidateCount": 25,
     "beatsSearched": [
       "credit-union-industry",
@@ -578,7 +578,7 @@
     },
     "socialDecision": {
       "decision": "hold",
-      "reason": "Saturday 12:30 p.m. ET existing company reservation observed; no displacement or duplicate; do not infer delivery."
+      "reason": "No new reservation or submission; preserve the existing Saturday HOPE company slot. Complete Buffer inventory still requires historical-destination review. Read-only editorial leader: https://creditunionainews.com/news/ffiec-camels-material-financial-risk.html."
     },
     "regularPublicationSlots": [
       {
@@ -1047,7 +1047,8 @@
         "evidence": {
           "editorialHold": {
             "reason": "European Banking Authority official archive dates the frozen lead December 3, not December 4. The exact recorded direct URL could not be verified. No mutation of frozen inventory and no substitution by guess.",
-            "observedAt": "2026-12-05T10:14:48.034Z"
+            "observedAt": "2026-12-05T10:14:48.034Z",
+            "closeoutAt": "2026-12-05T12:46:18.926Z"
           }
         }
       },
