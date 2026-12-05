@@ -13,7 +13,7 @@
       }
     ],
     "outcomeSlot": 2,
-    "updatedAt": "2026-12-05T10:38:53.274Z",
+    "updatedAt": "2026-12-05T11:10:01.251Z",
     "evaluatedCandidateCount": 25,
     "beatsSearched": [
       "credit-union-industry",
@@ -632,12 +632,12 @@
       },
       {
         "slot": 2,
-        "status": "pending-validation",
+        "status": "technical-failure",
         "candidateTitle": "FHA’s 2027 Mortgage Limits Turn on Case Assignment",
         "url": "https://creditunionainews.com/news/fha-2027-forward-mortgage-case-assignment.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-05T11:08:53.274Z",
-        "nextAction": "Inspect exact hosted regressions and mobile/desktop artifact at terminal result.",
+        "nextReviewAt": "2026-12-05T11:40:01.251Z",
+        "nextAction": "hosted job was cancelled at its existing time limit",
         "evidence": {
           "articleSelection": {
             "candidateId": "fha-2027-county-rollover",
@@ -673,7 +673,21 @@
               "observedAt": "2026-12-05T10:38:53.274Z",
               "reason": "main-source-changed-exact-head-rebuilt"
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "45cf1a978c0551bdbcb5abd969c4fef99b22e554",
+            "run": 47510075403,
+            "job": 145644201189,
+            "runAttempt": 1,
+            "conclusion": "failure",
+            "runConclusion": "cancelled",
+            "jobConclusion": "cancelled",
+            "observedAt": "2026-12-05T11:09:59.343Z"
+          },
+          "failureObservation": {
+            "reason": "hosted job was cancelled at its existing time limit",
+            "at": "2026-12-05T11:10:01.251Z"
+          }
         }
       },
       {
