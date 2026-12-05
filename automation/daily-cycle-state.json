@@ -16,8 +16,8 @@
         "url": "https://creditunionainews.com/news/fha-2027-forward-mortgage-case-assignment.html"
       }
     ],
-    "outcomeSlot": 2,
-    "updatedAt": "2026-12-05T11:34:31.217Z",
+    "outcomeSlot": 4,
+    "updatedAt": "2026-12-05T11:37:07.342Z",
     "evaluatedCandidateCount": 25,
     "beatsSearched": [
       "credit-union-industry",
@@ -823,7 +823,7 @@
         "candidateTitle": "November Payrolls Barely Moved, but Prior Months Were Revised Down",
         "url": "https://creditunionainews.com/news/bls-november-2026-payroll-revisions-portfolio.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-05T11:44:09.299Z",
+        "nextReviewAt": "2026-12-05T12:07:07.342Z",
         "nextAction": "Inspect exact hosted regressions and mobile/desktop artifact at terminal result.",
         "evidence": {
           "articleSelection": {
@@ -840,12 +840,12 @@
           },
           "pending": {
             "prNumber": 566,
-            "head": "dfdf4f107a698b9049538d77ac2ab778a2b4b1ee",
-            "run": 47513219184,
-            "job": 145653421685,
-            "runAttempt": 2,
+            "head": "0e2961afdd6ee25b88cf365f61b2a95d07c36640",
+            "run": 47515370488,
+            "job": 145659598326,
+            "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-05T11:44:09.299Z"
+            "nextReviewAt": "2026-12-05T12:07:07.342Z"
           },
           "validationHistory": [
             {
@@ -894,6 +894,28 @@
               "failureObservation": {
                 "reason": "canonical checkpoint start timing error",
                 "at": "2026-12-05T11:14:09.299Z"
+              }
+            },
+            {
+              "prNumber": 566,
+              "head": "dfdf4f107a698b9049538d77ac2ab778a2b4b1ee",
+              "run": 47513219184,
+              "job": 145653421685,
+              "runAttempt": 2,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-05T11:44:09.299Z",
+              "status": "superseded",
+              "observedAt": "2026-12-05T11:37:07.342Z",
+              "reason": "main-source-changed-exact-head-rebuilt",
+              "terminalValidation": {
+                "head": "dfdf4f107a698b9049538d77ac2ab778a2b4b1ee",
+                "run": 47513219184,
+                "job": 145653421685,
+                "runAttempt": 2,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-05T11:36:50.044Z"
               }
             }
           ]
