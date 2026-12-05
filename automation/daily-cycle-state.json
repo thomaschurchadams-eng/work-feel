@@ -7,8 +7,8 @@
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
-    "outcomeSlot": 5,
-    "updatedAt": "2026-12-05T10:14:48.034Z",
+    "outcomeSlot": 1,
+    "updatedAt": "2026-12-05T10:32:17.762Z",
     "evaluatedCandidateCount": 25,
     "beatsSearched": [
       "credit-union-industry",
@@ -566,12 +566,12 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "FFIEC Refocuses CAMELS Ratings on Material Financial Risk",
         "url": "https://creditunionainews.com/news/ffiec-camels-material-financial-risk.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-05T10:36:49.080Z",
-        "nextAction": "Inspect exact hosted regressions and mobile/desktop artifact at terminal result.",
+        "nextAction": "Merge only its exact reviewed tree; verify the article in production.",
         "evidence": {
           "articleSelection": {
             "candidateId": "ffiec-camels-materiality",
@@ -593,6 +593,33 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-05T10:36:49.080Z"
+          },
+          "terminalValidation": {
+            "head": "674cdb705bec1733684c5b20dc1f9fce43139c60",
+            "run": 47507611348,
+            "job": 145635367549,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-05T10:31:43.031Z"
+          },
+          "terminalAcceptance": {
+            "head": "674cdb705bec1733684c5b20dc1f9fce43139c60",
+            "run": 47507611348,
+            "job": 145635367549,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-05T10:32:17.762Z",
+            "artifactId": 15927959028,
+            "artifactSha256": "5273963572ec00dd4dbeca304bd255915e8fde2c9c746943a02aa6d91684d0ef",
+            "artifactSizeBytes": 141611662,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Personally inspected exact 390px and 1440px article and News card: headline and implication wrap cleanly, six-folder image remains legible, the source links and adoption caveat read clearly, and the article, related links and footer fit both widths. All 50 hosted checks and artwork normal/404/recovery passed."
           }
         }
       },
