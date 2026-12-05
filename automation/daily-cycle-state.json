@@ -7,8 +7,8 @@
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
-    "outcomeSlot": 1,
-    "updatedAt": "2026-12-05T10:06:49.080Z",
+    "outcomeSlot": 2,
+    "updatedAt": "2026-12-05T10:07:31.060Z",
     "evaluatedCandidateCount": 25,
     "beatsSearched": [
       "credit-union-industry",
@@ -267,11 +267,11 @@
       },
       {
         "candidateId": "fha-2027-county-rollover",
-        "title": "FHA Sets 2027 Mortgage Limits for Cases Assigned From January 1",
+        "title": "FHA’s 2027 Mortgage Limits Turn on Case Assignment",
         "sourceUrl": "https://www.hud.gov/news/hud-no-26-103",
         "sourcePublishedAt": "2026-12-04",
         "score": 75.7,
-        "status": "selected",
+        "status": "prepared",
         "reasons": []
       },
       {
@@ -592,6 +592,29 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-05T10:36:49.080Z"
+          }
+        }
+      },
+      {
+        "slot": 2,
+        "status": "prepared",
+        "candidateTitle": "FHA’s 2027 Mortgage Limits Turn on Case Assignment",
+        "url": "https://creditunionainews.com/news/fha-2027-forward-mortgage-case-assignment.html",
+        "accountableOwner": "daily-publisher",
+        "nextReviewAt": "2026-12-05T10:52:31.060Z",
+        "nextAction": "Build checked atomic article and open exact PR review.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "fha-2027-county-rollover",
+            "eventKey": "fha-2027-county-rollover",
+            "sourceUrl": "https://www.hud.gov/news/hud-no-26-103",
+            "sourcePublishedAt": "2026-12-04"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-05T10:07:31.060Z",
+            "classification": "High",
+            "primaryFunctionalAudience": "Credit-union mortgage operations, underwriting and lending systems leads",
+            "sourceReview": "Title II forward loan limits are separate from conforming and reverse mortgage limits. Coverage is about a lender’s pipeline cutover rather than CUAI Money’s borrower explainer."
           }
         }
       }
