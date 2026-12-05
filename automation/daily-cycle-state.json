@@ -21,7 +21,7 @@
       }
     ],
     "outcomeSlot": 3,
-    "updatedAt": "2026-12-05T12:13:52.654Z",
+    "updatedAt": "2026-12-05T12:44:06.091Z",
     "evaluatedCandidateCount": 25,
     "beatsSearched": [
       "credit-union-industry",
@@ -767,12 +767,12 @@
       },
       {
         "slot": 3,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "COCC Adds Consulting to Its Treasury Training Partnership",
         "url": "https://creditunionainews.com/news/cocc-turningpoint-treasury-training-consulting.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-05T12:43:52.654Z",
-        "nextAction": "Inspect exact hosted regressions and mobile/desktop artifact at terminal result.",
+        "nextAction": "Merge only its exact reviewed tree; verify the article in production.",
         "evidence": {
           "articleSelection": {
             "candidateId": "cocc-treasury-training",
@@ -842,7 +842,34 @@
               "observedAt": "2026-12-05T12:13:52.654Z",
               "reason": "main-source-changed-exact-head-rebuilt"
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "ed6acdaa33f084496efea1974f49dc611b0e8578",
+            "run": 47517632768,
+            "job": 145669356120,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-05T12:42:17.381Z"
+          },
+          "terminalAcceptance": {
+            "head": "ed6acdaa33f084496efea1974f49dc611b0e8578",
+            "run": 47517632768,
+            "job": 145669356120,
+            "runAttempt": 1,
+            "visualReviewedAt": "2026-12-05T12:44:06.091Z",
+            "artifactId": 15933815309,
+            "artifactSha256": "6e6f9b6aaf1429fb55a0265ec9154734ac94a7443ef4187b28a89e72ec09108c",
+            "artifactSizeBytes": 143964501,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "observation": "Personally reviewed the exact 390px and 1440px article and News listing captures. Complete headlines, readable deck and body, intact source and related sections, clean mobile wrap, clean original tray-and-slips artwork crop, and a complete lead card at both listing widths. Previous jobs, FHA and FFIEC card artwork is visible in the desktop listing. The exact artifact contains 50 passing rendered checks."
+          }
         }
       },
       {
