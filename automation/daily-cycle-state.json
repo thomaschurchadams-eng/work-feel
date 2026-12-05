@@ -12,8 +12,8 @@
         "url": "https://creditunionainews.com/news/ffiec-camels-material-financial-risk.html"
       }
     ],
-    "outcomeSlot": 4,
-    "updatedAt": "2026-12-05T11:12:01.411Z",
+    "outcomeSlot": 2,
+    "updatedAt": "2026-12-05T11:13:35.770Z",
     "evaluatedCandidateCount": 25,
     "beatsSearched": [
       "credit-union-industry",
@@ -636,7 +636,7 @@
         "candidateTitle": "FHA’s 2027 Mortgage Limits Turn on Case Assignment",
         "url": "https://creditunionainews.com/news/fha-2027-forward-mortgage-case-assignment.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-05T11:40:44.551Z",
+        "nextReviewAt": "2026-12-05T11:43:35.770Z",
         "nextAction": "Inspect exact hosted regressions and mobile/desktop artifact at terminal result.",
         "evidence": {
           "articleSelection": {
@@ -655,10 +655,10 @@
             "prNumber": 564,
             "head": "45cf1a978c0551bdbcb5abd969c4fef99b22e554",
             "run": 47510075403,
-            "job": 145652625402,
-            "runAttempt": 2,
+            "job": 145653397264,
+            "runAttempt": 3,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-05T11:40:44.551Z"
+            "nextReviewAt": "2026-12-05T11:43:35.770Z"
           },
           "validationHistory": [
             {
@@ -697,6 +697,32 @@
               "failureObservation": {
                 "reason": "hosted job was cancelled at its existing time limit",
                 "at": "2026-12-05T11:10:01.251Z"
+              }
+            },
+            {
+              "prNumber": 564,
+              "head": "45cf1a978c0551bdbcb5abd969c4fef99b22e554",
+              "run": 47510075403,
+              "job": 145652625402,
+              "runAttempt": 2,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-05T11:40:44.551Z",
+              "status": "superseded",
+              "observedAt": "2026-12-05T11:13:35.770Z",
+              "reason": "replacement-exact-attempt",
+              "terminalValidation": {
+                "head": "45cf1a978c0551bdbcb5abd969c4fef99b22e554",
+                "run": 47510075403,
+                "job": 145652625402,
+                "runAttempt": 2,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-05T11:13:22.873Z"
+              },
+              "failureObservation": {
+                "reason": "canonical checkpoint start timing error",
+                "at": "2026-12-05T11:13:35.770Z"
               }
             }
           ]
