@@ -4,12 +4,16 @@
   "current": {
     "date": "2026-12-05",
     "status": "in-progress",
-    "fullArticleCount": 1,
+    "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/ffiec-camels-material-financial-risk.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/fha-2027-forward-mortgage-case-assignment.html"
       }
     ],
     "outcomeSlot": 2,
@@ -632,7 +636,7 @@
       },
       {
         "slot": 2,
-        "status": "validated",
+        "status": "live-verified",
         "candidateTitle": "FHA’s 2027 Mortgage Limits Turn on Case Assignment",
         "url": "https://creditunionainews.com/news/fha-2027-forward-mortgage-case-assignment.html",
         "accountableOwner": "daily-publisher",
@@ -753,7 +757,9 @@
             "failedChecks": 0,
             "observation": "Personally inspected the exact 390px and 1440px article and News listing: the house and case folders remain legible in both crops, the headline and case-number trigger wrap cleanly, the HUD link and county/assignment distinction are readable, and the preceding FFIEC card remains present. All 50 rendered checks and artwork normal/404/recovery passed."
           }
-        }
+        },
+        "productionCommit": "e79de7cf6a812355e69a150205a5b178ae867b11",
+        "verifiedAt": "2026-12-05T11:35:44.162Z"
       },
       {
         "slot": 3,
