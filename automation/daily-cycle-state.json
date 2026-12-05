@@ -7,8 +7,8 @@
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
-    "outcomeSlot": 4,
-    "updatedAt": "2026-12-05T10:14:12.430Z",
+    "outcomeSlot": 5,
+    "updatedAt": "2026-12-05T10:14:48.034Z",
     "evaluatedCandidateCount": 25,
     "beatsSearched": [
       "credit-union-industry",
@@ -298,8 +298,9 @@
         "sourceUrl": "https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security",
         "sourcePublishedAt": "2026-12-04",
         "score": 68.1,
-        "status": "selected",
-        "reasons": []
+        "status": "editorial-hold",
+        "reasons": [],
+        "blockedReason": "official-date mismatch and exact direct source did not verify"
       },
       {
         "candidateId": "columbus-pleas-loss-controls",
@@ -688,6 +689,85 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-05T10:44:12.430Z"
+          }
+        }
+      },
+      {
+        "slot": 5,
+        "status": "editorial-hold",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "European Bank Survey Separates Tokenised Deposit Pilots From Adoption",
+        "holdReason": "European Banking Authority official archive dates the frozen lead December 3, not December 4. The exact recorded direct URL could not be verified. No mutation of frozen inventory and no substitution by guess.",
+        "outcomeScope": "cycle",
+        "evidence": {
+          "editorialHold": {
+            "reason": "European Banking Authority official archive dates the frozen lead December 3, not December 4. The exact recorded direct URL could not be verified. No mutation of frozen inventory and no substitution by guess.",
+            "observedAt": "2026-12-05T10:14:48.034Z"
+          }
+        }
+      },
+      {
+        "slot": 6,
+        "status": "editorial-hold",
+        "accountableOwner": "daily-publisher",
+        "holdReason": "No distinct qualified reserve remained in the frozen pool after all five discovery directions and normal synthesis review.",
+        "outcomeScope": "cycle",
+        "evidence": {
+          "editorialHold": {
+            "reason": "No distinct qualified reserve remained in the frozen pool after all five discovery directions and normal synthesis review.",
+            "observedAt": "2026-12-05T10:14:48.034Z"
+          }
+        }
+      },
+      {
+        "slot": 7,
+        "status": "editorial-hold",
+        "accountableOwner": "daily-publisher",
+        "holdReason": "No distinct qualified reserve remained in the frozen pool after all five discovery directions and normal synthesis review.",
+        "outcomeScope": "cycle",
+        "evidence": {
+          "editorialHold": {
+            "reason": "No distinct qualified reserve remained in the frozen pool after all five discovery directions and normal synthesis review.",
+            "observedAt": "2026-12-05T10:14:48.034Z"
+          }
+        }
+      },
+      {
+        "slot": 8,
+        "status": "editorial-hold",
+        "accountableOwner": "daily-publisher",
+        "holdReason": "No distinct qualified reserve remained in the frozen pool after all five discovery directions and normal synthesis review.",
+        "outcomeScope": "cycle",
+        "evidence": {
+          "editorialHold": {
+            "reason": "No distinct qualified reserve remained in the frozen pool after all five discovery directions and normal synthesis review.",
+            "observedAt": "2026-12-05T10:14:48.034Z"
+          }
+        }
+      },
+      {
+        "slot": 9,
+        "status": "editorial-hold",
+        "accountableOwner": "daily-publisher",
+        "holdReason": "No distinct qualified reserve remained in the frozen pool after all five discovery directions and normal synthesis review.",
+        "outcomeScope": "cycle",
+        "evidence": {
+          "editorialHold": {
+            "reason": "No distinct qualified reserve remained in the frozen pool after all five discovery directions and normal synthesis review.",
+            "observedAt": "2026-12-05T10:14:48.034Z"
+          }
+        }
+      },
+      {
+        "slot": 10,
+        "status": "editorial-hold",
+        "accountableOwner": "daily-publisher",
+        "holdReason": "No distinct qualified reserve remained in the frozen pool after all five discovery directions and normal synthesis review.",
+        "outcomeScope": "cycle",
+        "evidence": {
+          "editorialHold": {
+            "reason": "No distinct qualified reserve remained in the frozen pool after all five discovery directions and normal synthesis review.",
+            "observedAt": "2026-12-05T10:14:48.034Z"
           }
         }
       }
