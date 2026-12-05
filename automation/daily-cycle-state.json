@@ -12,8 +12,8 @@
         "url": "https://creditunionainews.com/news/ffiec-camels-material-financial-risk.html"
       }
     ],
-    "outcomeSlot": 2,
-    "updatedAt": "2026-12-05T11:10:44.551Z",
+    "outcomeSlot": 4,
+    "updatedAt": "2026-12-05T11:12:01.411Z",
     "evaluatedCandidateCount": 25,
     "beatsSearched": [
       "credit-union-industry",
@@ -740,7 +740,7 @@
         "candidateTitle": "November Payrolls Barely Moved, but Prior Months Were Revised Down",
         "url": "https://creditunionainews.com/news/bls-november-2026-payroll-revisions-portfolio.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-05T10:44:12.430Z",
+        "nextReviewAt": "2026-12-05T11:42:01.411Z",
         "nextAction": "Inspect exact hosted regressions and mobile/desktop artifact at terminal result.",
         "evidence": {
           "articleSelection": {
@@ -757,13 +757,37 @@
           },
           "pending": {
             "prNumber": 566,
-            "head": "9aeb85b1da2f69359576d74657770d0ce134a103",
-            "run": 47508299533,
-            "job": 145637526576,
+            "head": "dfdf4f107a698b9049538d77ac2ab778a2b4b1ee",
+            "run": 47513219184,
+            "job": 145652961673,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-05T10:44:12.430Z"
-          }
+            "nextReviewAt": "2026-12-05T11:42:01.411Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 566,
+              "head": "9aeb85b1da2f69359576d74657770d0ce134a103",
+              "run": 47508299533,
+              "job": 145637526576,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-05T10:44:12.430Z",
+              "status": "superseded",
+              "observedAt": "2026-12-05T11:12:01.411Z",
+              "reason": "main-source-changed-exact-head-rebuilt",
+              "terminalValidation": {
+                "head": "9aeb85b1da2f69359576d74657770d0ce134a103",
+                "run": 47508299533,
+                "job": 145637526576,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-05T11:11:43.642Z"
+              }
+            }
+          ]
         }
       },
       {
