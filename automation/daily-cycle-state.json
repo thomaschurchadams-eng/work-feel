@@ -7,8 +7,8 @@
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
-    "outcomeSlot": 2,
-    "updatedAt": "2026-12-05T10:09:43.861Z",
+    "outcomeSlot": 3,
+    "updatedAt": "2026-12-05T10:10:18.378Z",
     "evaluatedCandidateCount": 25,
     "beatsSearched": [
       "credit-union-industry",
@@ -285,11 +285,11 @@
       },
       {
         "candidateId": "cocc-treasury-training",
-        "title": "COCC Expands Treasury Services Training and Consulting",
+        "title": "COCC Adds Consulting to Its Treasury Training Partnership",
         "sourceUrl": "https://www.cuinsight.com/press-release/cocc-expands-treasury-education-and-consulting-initiatives-with-turningpoint-communications/",
         "sourcePublishedAt": "2026-12-04",
         "score": 69.2,
-        "status": "selected",
+        "status": "prepared",
         "reasons": []
       },
       {
@@ -624,6 +624,29 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-05T10:39:43.861Z"
+          }
+        }
+      },
+      {
+        "slot": 3,
+        "status": "prepared",
+        "candidateTitle": "COCC Adds Consulting to Its Treasury Training Partnership",
+        "url": "https://creditunionainews.com/news/cocc-turningpoint-treasury-training-consulting.html",
+        "accountableOwner": "daily-publisher",
+        "nextReviewAt": "2026-12-05T10:55:18.378Z",
+        "nextAction": "Build checked atomic article and open exact PR review.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "cocc-treasury-training",
+            "eventKey": "cocc-treasury-training",
+            "sourceUrl": "https://www.cuinsight.com/press-release/cocc-expands-treasury-education-and-consulting-initiatives-with-turningpoint-communications/",
+            "sourcePublishedAt": "2026-12-04"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-05T10:10:18.378Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union treasury services, commercial payments and training leaders",
+            "sourceReview": "Announcement by COCC, not independent proof of demand, performance, client uptake or new software."
           }
         }
       }
