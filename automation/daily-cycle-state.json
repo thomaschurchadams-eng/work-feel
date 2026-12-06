@@ -4,12 +4,16 @@
   "current": {
     "date": "2026-12-06",
     "status": "in-progress",
-    "fullArticleCount": 1,
+    "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/ncua-stablecoin-standards-oira.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/ireland-payment-scam-investigations.html"
       }
     ],
     "evaluatedCandidateCount": 23,
@@ -608,7 +612,7 @@
       },
       {
         "slot": 2,
-        "status": "validated",
+        "status": "live-verified",
         "candidateTitle": "Irish Review Finds Gaps in Payment Scam Investigations",
         "url": "https://creditunionainews.com/news/ireland-payment-scam-investigations.html",
         "accountableOwner": "daily-publisher",
@@ -687,7 +691,9 @@
             "visualReviewedAt": "2026-12-06T11:17:29.401Z",
             "observation": "Inspected the full exact article at 390px and 1440px plus the News lead card at both widths. The headline, shortened deck, art focal point and read-more link fit; the article’s Irish scope and U.S. implications, source link and both related articles remain readable. The native full listing retains the already-live stablecoin piece immediately below. All 50 rendered checks passed with zero failures and the expected image-error/recovery test passed."
           }
-        }
+        },
+        "productionCommit": "834032c23ab1f8385296f9db63afd0692910e28a",
+        "verifiedAt": "2026-12-06T11:18:38.910Z"
       }
     ],
     "outcomeSlot": 2,
