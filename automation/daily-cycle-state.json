@@ -542,12 +542,12 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "prepared",
+        "status": "pending-validation",
         "candidateTitle": "NCUA’s Stablecoin Standards Reach White House Review",
         "url": "https://creditunionainews.com/news/ncua-stablecoin-standards-oira.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-06T10:26:45.888Z",
-        "nextAction": "Create the single article package, run exact normal checks, then independently verify production.",
+        "nextReviewAt": "2026-12-06T10:30:46.874Z",
+        "nextAction": "Review exact terminal result, then its specific full rendered artifact and visual proof.",
         "evidence": {
           "articleSelection": {
             "candidateId": "ncua-stablecoin-standards-oira",
@@ -560,13 +560,21 @@
             "classification": "High",
             "primaryFunctionalAudience": "Credit-union CFOs, treasury leaders and boards evaluating payment stablecoins",
             "sourceReview": "The December 4 OIRA entry verifies receipt only (RIN 3133-AG10, pending review); linked May proposal supplies context, not final text or authorization. Distinct from October Treasury share-insurance docket and CUTX’s collateralized lending launch."
+          },
+          "pending": {
+            "prNumber": 568,
+            "head": "4014cf4ac5bc97c368b6174ce4d3ce0fa9592ec2",
+            "run": 47637405426,
+            "job": 146043665117,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-06T10:30:46.874Z"
           }
-        },
-        "outcomeScope": "cycle"
+        }
       }
     ],
     "outcomeSlot": 1,
-    "updatedAt": "2026-12-06T10:11:45.887Z"
+    "updatedAt": "2026-12-06T10:15:47.446Z"
   },
   "history": [
     {
