@@ -4,9 +4,14 @@
   "current": {
     "date": "2026-12-06",
     "status": "in-progress",
-    "fullArticleCount": 0,
+    "fullArticleCount": 1,
     "alertCount": 0,
-    "publications": [],
+    "publications": [
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/ncua-stablecoin-standards-oira.html"
+      }
+    ],
     "evaluatedCandidateCount": 23,
     "beatsSearched": [
       "credit-union-industry",
@@ -542,7 +547,7 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "validated",
+        "status": "live-verified",
         "candidateTitle": "NCUA’s Stablecoin Standards Reach White House Review",
         "url": "https://creditunionainews.com/news/ncua-stablecoin-standards-oira.html",
         "accountableOwner": "daily-publisher",
@@ -597,7 +602,9 @@
             "visualReviewedAt": "2026-12-06T10:42:19.366Z",
             "observation": "Personally inspected exact 390px and 1440px article and News captures. Both sizes retain the full headline, deck and pending-review caveat, readable source and related links and clear arch/transaction-tile artwork; the lead card fits and prior cards remain visible. All 50 exact hosted checks passed, including accessibility and expected image-404 and recovery checks."
           }
-        }
+        },
+        "productionCommit": "af461dc523ce0eb34c71b49ce6df56e67c89f253",
+        "verifiedAt": "2026-12-06T10:43:29.369Z"
       },
       {
         "slot": 2,
