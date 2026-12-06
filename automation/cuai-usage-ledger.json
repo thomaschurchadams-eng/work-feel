@@ -7110,6 +7110,33 @@
       ],
       "summary": "4/10 verified; 6 structured editorial holds; Read-only ranking selected https://creditunionainews.com/news/ffiec-camels-material-financial-risk.html among 5 considered; No new reservation or provider submission. Existing HOPE company slot: scheduled for 2026-12-05T12:30:00-05:00. Natural read 47517567820 confirmed 83 complete Buffer rows with historical-destination review still required, 0 operations actions. No claim of public delivery.",
       "usageAttribution": "operational-proxy"
+    },
+    {
+      "eventId": "cuai-20261206-daily-publisher-outcome",
+      "timestamp": "2026-12-06T11:20:32.000Z",
+      "actor": "daily-publisher",
+      "runType": "scheduled",
+      "trigger": "Ordinary December 6 Eastern News edition",
+      "status": "success",
+      "workUnits": {
+        "publisherCandidatesEvaluated": 23,
+        "publisherBeatsSearched": 9,
+        "articlesPublished": 2,
+        "liveArticleChecks": 2,
+        "parallelPreparationPacketsObserved": 1,
+        "socialSchedulingAttempts": 0,
+        "socialSchedulingSuccesses": 0,
+        "specialistSubagentsSpawned": 0
+      },
+      "externalSystemsTouched": [
+        "GitHub",
+        "Vercel",
+        "Buffer",
+        "LinkedIn",
+        "public primary sources"
+      ],
+      "summary": "2/10 reader verified after 23 screened, 2 qualified, 0 backups. Read-only LinkedIn selection: selected https://creditunionainews.com/news/ffiec-camels-material-financial-risk.html. No new LinkedIn reservation or submission. The authenticated earlier natural receipt enumerated 83 Buffer records, all sent, with 82 historical-destination rows still requiring review. Saturday HOPE was reconciled and its public post and exact tracked destination independently matched; the company posts listing returned HTTP 999, so direct-post duplicate clearance could not be completed.",
+      "usageAttribution": "operational-proxy"
     }
   ]
 }
