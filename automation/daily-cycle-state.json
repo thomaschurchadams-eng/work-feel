@@ -612,7 +612,7 @@
         "candidateTitle": "Irish Review Finds Gaps in Payment Scam Investigations",
         "url": "https://creditunionainews.com/news/ireland-payment-scam-investigations.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-06T10:33:47.170Z",
+        "nextReviewAt": "2026-12-06T11:04:03.913Z",
         "nextAction": "Review exact terminal result, then its specific full rendered artifact and visual proof.",
         "evidence": {
           "articleSelection": {
@@ -629,18 +629,42 @@
           },
           "pending": {
             "prNumber": 569,
-            "head": "c2e8bd1b3fdd1f0d585660a646fba832cf22b3c1",
-            "run": 47637747129,
-            "job": 146044753668,
+            "head": "f661d4c21ec99617ab0dc707e3259fcd4828b4bb",
+            "run": 47640116782,
+            "job": 146053370426,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-06T10:33:47.170Z"
-          }
+            "nextReviewAt": "2026-12-06T11:04:03.913Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 569,
+              "head": "c2e8bd1b3fdd1f0d585660a646fba832cf22b3c1",
+              "run": 47637747129,
+              "job": 146044753668,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-06T10:33:47.170Z",
+              "status": "superseded",
+              "observedAt": "2026-12-06T10:49:04.455Z",
+              "terminalValidation": {
+                "head": "c2e8bd1b3fdd1f0d585660a646fba832cf22b3c1",
+                "run": 47637747129,
+                "job": 146044753668,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "cancelled",
+                "jobConclusion": "cancelled",
+                "observedAt": "2026-12-06T10:48:58.329Z"
+              },
+              "reason": "Replaced by separately verified exact hosted attempt."
+            }
+          ]
         }
       }
     ],
-    "outcomeSlot": 1,
-    "updatedAt": "2026-12-06T10:42:19.366Z"
+    "outcomeSlot": 2,
+    "updatedAt": "2026-12-06T10:49:04.455Z"
   },
   "history": [
     {
