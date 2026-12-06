@@ -608,12 +608,12 @@
       },
       {
         "slot": 2,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "Irish Review Finds Gaps in Payment Scam Investigations",
         "url": "https://creditunionainews.com/news/ireland-payment-scam-investigations.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-06T11:04:03.913Z",
-        "nextAction": "Review exact terminal result, then its specific full rendered artifact and visual proof.",
+        "nextAction": "Merge only its exact reviewed tree; verify the public article, image and listings.",
         "evidence": {
           "articleSelection": {
             "candidateId": "ireland-payment-scam-investigations",
@@ -659,12 +659,39 @@
               },
               "reason": "Replaced by separately verified exact hosted attempt."
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "f661d4c21ec99617ab0dc707e3259fcd4828b4bb",
+            "run": 47640116782,
+            "job": 146053370426,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-06T11:17:28.444Z"
+          },
+          "terminalAcceptance": {
+            "head": "f661d4c21ec99617ab0dc707e3259fcd4828b4bb",
+            "run": 47640116782,
+            "job": 146053370426,
+            "runAttempt": 1,
+            "artifactId": 15984532260,
+            "artifactSha256": "f03fe60ba48b6772a57c856f72a6bbedc86472953d0f817b7acfd8ea96b45a60",
+            "artifactSizeBytes": 144677005,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "visualReviewedAt": "2026-12-06T11:17:29.401Z",
+            "observation": "Inspected the full exact article at 390px and 1440px plus the News lead card at both widths. The headline, shortened deck, art focal point and read-more link fit; the article’s Irish scope and U.S. implications, source link and both related articles remain readable. The native full listing retains the already-live stablecoin piece immediately below. All 50 rendered checks passed with zero failures and the expected image-error/recovery test passed."
+          }
         }
       }
     ],
     "outcomeSlot": 2,
-    "updatedAt": "2026-12-06T10:49:04.455Z"
+    "updatedAt": "2026-12-06T11:17:29.401Z"
   },
   "history": [
     {
