@@ -542,12 +542,12 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "NCUA’s Stablecoin Standards Reach White House Review",
         "url": "https://creditunionainews.com/news/ncua-stablecoin-standards-oira.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-06T10:30:46.874Z",
-        "nextAction": "Review exact terminal result, then its specific full rendered artifact and visual proof.",
+        "nextAction": "Merge only its exact reviewed tree; verify the public article, image and listings.",
         "evidence": {
           "articleSelection": {
             "candidateId": "ncua-stablecoin-standards-oira",
@@ -569,6 +569,33 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-06T10:30:46.874Z"
+          },
+          "terminalValidation": {
+            "head": "4014cf4ac5bc97c368b6174ce4d3ce0fa9592ec2",
+            "run": 47637405426,
+            "job": 146043665117,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-06T10:42:17.956Z"
+          },
+          "terminalAcceptance": {
+            "head": "4014cf4ac5bc97c368b6174ce4d3ce0fa9592ec2",
+            "run": 47637405426,
+            "job": 146043665117,
+            "runAttempt": 1,
+            "artifactId": 15983442451,
+            "artifactSha256": "713e46f3d7aa8cc734f0a5e5368b2cf37a59e61bf470d09ba7e53f02379a4974",
+            "artifactSizeBytes": 145679645,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "visualReviewedAt": "2026-12-06T10:42:19.366Z",
+            "observation": "Personally inspected exact 390px and 1440px article and News captures. Both sizes retain the full headline, deck and pending-review caveat, readable source and related links and clear arch/transaction-tile artwork; the lead card fits and prior cards remain visible. All 50 exact hosted checks passed, including accessibility and expected image-404 and recovery checks."
           }
         }
       },
@@ -605,8 +632,8 @@
         }
       }
     ],
-    "outcomeSlot": 2,
-    "updatedAt": "2026-12-06T10:18:47.803Z"
+    "outcomeSlot": 1,
+    "updatedAt": "2026-12-06T10:42:19.366Z"
   },
   "history": [
     {
