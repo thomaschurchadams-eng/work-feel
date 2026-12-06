@@ -255,7 +255,7 @@
         "sourceUrl": "https://www.centralbank.ie/news/article/press-release-firms-must-do-more-to-protect-customers-as-payment-fraud-continues-to-rise-4-december-2026",
         "sourcePublishedAt": "2026-12-04",
         "score": 74.1,
-        "status": "selected",
+        "status": "prepared",
         "reasons": []
       },
       {
@@ -571,10 +571,33 @@
             "nextReviewAt": "2026-12-06T10:30:46.874Z"
           }
         }
+      },
+      {
+        "slot": 2,
+        "status": "prepared",
+        "candidateTitle": "Irish Review Finds Gaps in Payment Scam Investigations",
+        "url": "https://creditunionainews.com/news/ireland-payment-scam-investigations.html",
+        "accountableOwner": "daily-publisher",
+        "nextReviewAt": "2026-12-06T10:31:26.159Z",
+        "nextAction": "Create the single article package, run exact normal checks, then independently verify production.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "ireland-payment-scam-investigations",
+            "eventKey": "ireland-payment-scam-investigations",
+            "sourceUrl": "https://www.centralbank.ie/news/article/press-release-firms-must-do-more-to-protect-customers-as-payment-fraud-continues-to-rise-4-december-2026",
+            "sourcePublishedAt": "2026-12-04"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-06T10:16:26.159Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union fraud operations leads, payment investigators and member-service supervisors",
+            "sourceReview": "December 4 Central Bank of Ireland findings cover selected Irish retail banks and payment firms. Investigation begins at initial report, not only a complaint; documented decisions and recovery follow-up are testable. This is not a U.S. legal standard; distinct from CUAI’s FedNow fraud-reporting deadlines and fraud-screening coverage."
+          }
+        }
       }
     ],
-    "outcomeSlot": 1,
-    "updatedAt": "2026-12-06T10:15:47.446Z"
+    "outcomeSlot": 2,
+    "updatedAt": "2026-12-06T10:16:26.159Z"
   },
   "history": [
     {
