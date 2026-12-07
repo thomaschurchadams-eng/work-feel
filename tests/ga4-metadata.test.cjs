@@ -92,6 +92,36 @@ test('failed and truncated publication breakdowns preserve uncertainty and healt
   assert.equal(output.reports.familyAudience.metadata.subjectToThresholding, true);
 });
 
+test('multi-range completeness respects GA4 group counts, the request limit and the raw referral groups', async () => {
+  const ranges = ['sevenDay', 'twentyEightDay'];
+  const rowsFor = (name, values) => ranges.flatMap(dateRange =>
+    values.map(value => ({ dateRange, [name]: value, eventCount: 1 })));
+  const output = await publicationReports(async requests => requests.map(request => {
+    const field = request.dimensions?.[0].name;
+    let rows = [], rowCount = 0;
+    if (field === 'sessionDefaultChannelGroup') {
+      rows = rowsFor(field, ['Direct', 'Organic Search']);
+      rowCount = 2;
+    } else if (field === 'pageReferrer') {
+      rows = rowsFor(field, ['https://creditunionainews.com/money/a', 'https://creditunionainews.com/money/b']);
+      rowCount = 2;
+    } else if (field === 'hostName') {
+      const groups = Array.from({ length: Number(request.limit) / 2 }, (_, i) => 'group-' + i);
+      rows = rowsFor(field, groups);
+      rowCount = Number(request.limit);
+    } else if (field === 'contentGroup') {
+      rows = rowsFor(field, Array.from({ length: Number(request.limit) }, (_, i) => 'group-' + i));
+      rowCount = Number(request.limit) + 1;
+    }
+    return { rows, rowCount, metadata: {} };
+  }));
+  assert.equal(output.reports.familyAcquisition.allRowsReturned, true);
+  assert.equal(output.reports.newsReferredViews.rows.length, 2);
+  assert.equal(output.reports.newsReferredViews.allRowsReturned, true);
+  assert.equal(output.reports.citySponsorshipEntries.allRowsReturned, false);
+  assert.equal(output.reports.sponsorshipInquiryIntents.allRowsReturned, false);
+});
+
 test('referral aggregation distinguishes Money, city and redacted main origin without returning URLs', async () => {
   const refs = [
     ['https://creditunionainews.com/money/a-story/?x=private', 2],
