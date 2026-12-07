@@ -600,12 +600,12 @@
       },
       {
         "slot": 2,
-        "status": "technical-failure",
+        "status": "pending-validation",
         "candidateTitle": "UK Sets a 2028 Target for Tokenised Securities Settlement",
         "url": "https://creditunionainews.com/news/uk-tokenised-settlement-roadmap.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-07T11:07:20.770Z",
-        "nextAction": "Same publisher reconciles this saved checkpoint when the exact blocking operation is available.",
+        "nextReviewAt": "2026-12-07T11:07:56.512Z",
+        "nextAction": "Read exact hosted design-checks terminal status and verify the exact artifact, then review the actual layouts.",
         "evidence": {
           "articleSelection": {
             "candidateId": "uk-tokenised-settlement-roadmap",
@@ -623,10 +623,10 @@
             "prNumber": 572,
             "head": "c118dc15c60b07a3a176eecbdfa4f0674b5168f3",
             "run": 47798444805,
-            "job": 146565712950,
-            "runAttempt": 1,
+            "job": 146567504435,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-07T11:05:03.296Z"
+            "nextReviewAt": "2026-12-07T11:07:56.512Z"
           },
           "validationHistory": [
             {
@@ -650,18 +650,30 @@
                 "jobConclusion": "success",
                 "observedAt": "2026-12-07T10:30:05.724Z"
               }
+            },
+            {
+              "prNumber": 572,
+              "head": "c118dc15c60b07a3a176eecbdfa4f0674b5168f3",
+              "run": 47798444805,
+              "job": 146565712950,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-07T11:05:03.296Z",
+              "status": "superseded",
+              "observedAt": "2026-12-07T10:32:58.082Z",
+              "reason": "A different exact article revision or approved review attempt needs its own validation; this earlier result is not release evidence.",
+              "terminalValidation": {
+                "head": "c118dc15c60b07a3a176eecbdfa4f0674b5168f3",
+                "run": 47798444805,
+                "job": 146565712950,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-07T10:31:57.919Z"
+              }
             }
           ],
-          "terminalValidation": {
-            "head": "c118dc15c60b07a3a176eecbdfa4f0674b5168f3",
-            "run": 47798444805,
-            "job": 146565712950,
-            "runAttempt": 1,
-            "conclusion": "failure",
-            "runConclusion": "failure",
-            "jobConclusion": "failure",
-            "observedAt": "2026-12-07T10:31:57.919Z"
-          },
           "releaseBlocker": {
             "observedAt": "2026-12-07T10:32:20.770Z",
             "reason": "PR #572 run 47798444805 attempt 1: hosted checkout observed the preceding checkpoint before exact-head bind (canonical-checkpoint-does-not-match-review-head).",
@@ -714,7 +726,7 @@
       }
     ],
     "outcomeSlot": 2,
-    "updatedAt": "2026-12-07T10:32:20.770Z"
+    "updatedAt": "2026-12-07T10:32:58.082Z"
   },
   "history": [
     {
