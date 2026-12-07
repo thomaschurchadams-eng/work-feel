@@ -571,7 +571,7 @@
         "candidateTitle": "Fiserv Finds Small-Business Sales Rose as Transactions Fell",
         "url": "https://creditunionainews.com/news/fiserv-november-merchant-traffic.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-07T10:43:14.237Z",
+        "nextReviewAt": "2026-12-07T11:09:37.061Z",
         "nextAction": "Read exact hosted design-checks terminal status and verify the exact artifact, then review the actual layouts.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -589,13 +589,37 @@
           },
           "pending": {
             "prNumber": 571,
-            "head": "20bd2b4ff7a5286cdb1df0ff8a3bd01246633e44",
-            "run": 47796935830,
-            "job": 146552935201,
+            "head": "ad4eb41b3b2554049f9df10b690ed95da880f7e9",
+            "run": 47798362736,
+            "job": 146568490672,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-07T10:43:14.237Z"
-          }
+            "nextReviewAt": "2026-12-07T11:09:37.061Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 571,
+              "head": "20bd2b4ff7a5286cdb1df0ff8a3bd01246633e44",
+              "run": 47796935830,
+              "job": 146552935201,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-07T10:43:14.237Z",
+              "status": "superseded",
+              "observedAt": "2026-12-07T10:34:38.830Z",
+              "reason": "A different exact article revision or approved review attempt needs its own validation; this earlier result is not release evidence.",
+              "terminalValidation": {
+                "head": "20bd2b4ff7a5286cdb1df0ff8a3bd01246633e44",
+                "run": 47796935830,
+                "job": 146552935201,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-07T10:34:38.830Z"
+              }
+            }
+          ]
         }
       },
       {
@@ -749,8 +773,8 @@
         }
       }
     ],
-    "outcomeSlot": 3,
-    "updatedAt": "2026-12-07T10:33:29.932Z"
+    "outcomeSlot": 1,
+    "updatedAt": "2026-12-07T10:34:38.830Z"
   },
   "history": [
     {
