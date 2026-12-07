@@ -110,6 +110,7 @@ async function serve() {
         const failed = [];
         if (response.status() !== 200 || facts.blank || facts.mainCount !== 1 || facts.h1Count !== 1) failed.push('page-structure');
         if (JSON.stringify(facts.primaryNavigation) !== JSON.stringify(contract.primaryNavigation)) failed.push('canonical-navigation');
+        if (await page.locator('.footer-links a[href="/episodes.html"]').count()) failed.push('episodes-in-footer');
         if (facts.titleSize < contract.pageTitleMinimumPx || facts.ordinaryCardSizes.some(n => n > contract.ordinaryCardTitleMaximumPx || n >= facts.titleSize)) failed.push('typography-hierarchy');
         if (facts.overflow || facts.overruns.length) failed.push('text-layout');
         if (facts.brokenImages.length || errors.length) failed.push('images-or-page-errors');
