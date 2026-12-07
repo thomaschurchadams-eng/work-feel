@@ -44,9 +44,29 @@
       <div class="container">
         <p class="eyebrow">Sponsorships &amp; partnerships</p>
         <h1 class="page-title">Advertise with CUAI</h1>
-        <p class="lead">Put your expertise in front of credit unions, fintechs and the partners they work with.</p>
-        <p class="offer-intro">Show how your solution tackles a problem readers are working on, from applying AI to improving member service and operations.</p>
-        <p class="offer-intro"><strong>+139%</strong> Website sessions · October vs. September 2026</p>
+        <p class="lead">Reach credit union professionals, household money readers or a local community.</p>
+        <p class="offer-intro">Choose your audience to ask about a campaign.</p>
+        <div class="sponsor-inquiry-fields" id="sponsor-inquiry-fields" hidden>
+          <div class="sponsor-selects">
+            <label for="sponsor-audience">Who would you like to reach?
+              <select id="sponsor-audience">
+                <option value="news">Credit union professionals · CUAI News</option>
+                <option value="money">Household money readers · CUAI Money</option>
+                <option value="local">Local readers · CUAI Local</option>
+              </select>
+            </label>
+            <label for="sponsor-market" id="sponsor-market-field" hidden>Which local market?
+              <select id="sponsor-market">
+                <option value="">Help me choose a market</option>
+                <option value="atlanta">Atlanta</option>
+                <option value="dfw">Dallas–Fort Worth</option>
+                <option value="portland">Portland</option>
+                <option value="multiple">Multiple markets</option>
+              </select>
+            </label>
+          </div>
+          <p id="sponsor-availability" aria-live="polite"></p>
+        </div>
         <div class="button-row">
           <a class="btn btn-outline sponsor-email" data-house-link="inquiry" href="mailto:info@creditunionainews.com?subject=CUAI%20media%20kit%20and%20campaign%20recommendation">Get the media kit and a campaign recommendation</a>
           <a class="btn sponsor-email" data-cuai-sponsor-chatgpt href="https://chatgpt.com/b/creditunionai-news" target="_blank" rel="noopener noreferrer">Ask CUAI on ChatGPT</a>
@@ -58,6 +78,7 @@
       <div class="container">
         <p class="eyebrow">Core offerings</p>
         <h2 class="section-title" id="offer-heading">Choose how to tell your story</h2>
+        <p>These packages are for CreditUnionAI News. Its website sessions grew 139% in October compared with September 2026.</p>
         <div class="offer-grid offer-grid--core">
           <article class="card sponsor-card"><h3 class="card-title">Sponsored article or Q&amp;A</h3><p>Explain what your solution does and where it helps. Share evidence or practical examples, then link readers to your chosen destination. Includes six months of hosting.</p></article>
           <article class="card sponsor-card"><h3 class="card-title">Homepage placement</h3><p>Feature your creative and destination link in a clearly labeled sponsor card for 30 days. We’ll agree on the position and campaign dates together.</p></article>
@@ -133,5 +154,6 @@
   </footer>
   <script src="../assets/app.js"></script>
   <script src="/assets/cuai-sponsor-chatgpt.js" defer></script>
+  <script src="/assets/sponsor-audience.js" defer></script>
 </body>
 </html>
