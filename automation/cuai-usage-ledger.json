@@ -7137,6 +7137,37 @@
       ],
       "summary": "2/10 reader verified after 23 screened, 2 qualified, 0 backups. Read-only LinkedIn selection: selected https://creditunionainews.com/news/ffiec-camels-material-financial-risk.html. No new LinkedIn reservation or submission. The authenticated earlier natural receipt enumerated 83 Buffer records, all sent, with 82 historical-destination rows still requiring review. Saturday HOPE was reconciled and its public post and exact tracked destination independently matched; the company posts listing returned HTTP 999, so direct-post duplicate clearance could not be completed.",
       "usageAttribution": "operational-proxy"
+    },
+    {
+      "eventId": "cuai-20261207-daily-publisher-outcome",
+      "timestamp": "2026-12-07T11:51:18.820Z",
+      "actor": "daily-publisher",
+      "runType": "scheduled",
+      "trigger": "Ordinary December 7 Eastern News edition",
+      "status": "success",
+      "workUnits": {
+        "publisherCandidatesEvaluated": 24,
+        "publisherDiscoveryDirections": 5,
+        "publisherBeatsSearched": 9,
+        "articlesPublished": 3,
+        "liveArticleChecks": 3,
+        "productionDeploymentsVerified": 3,
+        "articleCheckpointsPrepared": 3,
+        "existingArticleReviewsOwned": 3,
+        "parallelPreparationPacketsObserved": 1,
+        "socialSchedulingAttempts": 0,
+        "socialSchedulingSuccesses": 0
+      },
+      "externalSystemsTouched": [
+        "GitHub",
+        "Vercel",
+        "CreditUnionAI News",
+        "LinkedIn",
+        "primary editorial sources",
+        "Buffer read-only"
+      ],
+      "summary": "3/10 reader-verified, 7 editorial hold(s); 24 screened across five directions/nine beats, 3 qualified, no backups. Ranked https://creditunionainews.com/insight-core-processor-invoice-reconciliation.html; No new reservation, submission or public LinkedIn post. Company feed returned HTTP 999, preventing direct-post duplicate clearance; Buffer run 47809285009 enumerated 83 sent records and still requires historical destination review.",
+      "usageAttribution": "operational-proxy"
     }
   ]
 }
