@@ -655,7 +655,7 @@
         "candidateTitle": "UK Sets a 2028 Target for Tokenised Securities Settlement",
         "url": "https://creditunionainews.com/news/uk-tokenised-settlement-roadmap.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-07T11:07:56.512Z",
+        "nextReviewAt": "2026-12-07T11:33:03.202Z",
         "nextAction": "Read exact hosted design-checks terminal status and verify the exact artifact, then review the actual layouts.",
         "evidence": {
           "articleSelection": {
@@ -672,12 +672,12 @@
           },
           "pending": {
             "prNumber": 572,
-            "head": "c118dc15c60b07a3a176eecbdfa4f0674b5168f3",
-            "run": 47798444805,
-            "job": 146567504435,
-            "runAttempt": 2,
+            "head": "5a24a6812d8484fe3cd30047b45ab373216de4e7",
+            "run": 47805324302,
+            "job": 146581650187,
+            "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-07T11:07:56.512Z"
+            "nextReviewAt": "2026-12-07T11:33:03.202Z"
           },
           "validationHistory": [
             {
@@ -722,6 +722,28 @@
                 "runConclusion": "failure",
                 "jobConclusion": "failure",
                 "observedAt": "2026-12-07T10:31:57.919Z"
+              }
+            },
+            {
+              "prNumber": 572,
+              "head": "c118dc15c60b07a3a176eecbdfa4f0674b5168f3",
+              "run": 47798444805,
+              "job": 146567504435,
+              "runAttempt": 2,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-07T11:07:56.512Z",
+              "status": "superseded",
+              "observedAt": "2026-12-07T10:58:05.523Z",
+              "reason": "A different exact article revision or approved review attempt needs its own validation; this earlier result is not release evidence.",
+              "terminalValidation": {
+                "head": "c118dc15c60b07a3a176eecbdfa4f0674b5168f3",
+                "run": 47798444805,
+                "job": 146567504435,
+                "runAttempt": 2,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-07T10:58:05.523Z"
               }
             }
           ],
@@ -829,8 +851,8 @@
         "verifiedAt": "2026-12-07T10:55:44.799Z"
       }
     ],
-    "outcomeSlot": 1,
-    "updatedAt": "2026-12-07T10:57:05.696Z"
+    "outcomeSlot": 2,
+    "updatedAt": "2026-12-07T10:58:05.523Z"
   },
   "history": [
     {
