@@ -698,7 +698,7 @@
         "candidateTitle": "How to Audit a Core Processor Invoice Before Renewal",
         "url": "https://creditunionainews.com/insight-core-processor-invoice-reconciliation.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-07T10:48:05.925Z",
+        "nextReviewAt": "2026-12-07T11:08:27.783Z",
         "nextAction": "Read exact hosted design-checks terminal status and verify the exact artifact, then review the actual layouts.",
         "evidence": {
           "articleSelection": {
@@ -715,18 +715,42 @@
           },
           "pending": {
             "prNumber": 573,
-            "head": "a51e1505ac3fdb907f32384737306438a7289784",
-            "run": 47797765592,
-            "job": 146555737153,
+            "head": "2dde113481a2da3b45c682cb49e3c0647f60a273",
+            "run": 47798516052,
+            "job": 146567791284,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-07T10:48:05.925Z"
-          }
+            "nextReviewAt": "2026-12-07T11:08:27.783Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 573,
+              "head": "a51e1505ac3fdb907f32384737306438a7289784",
+              "run": 47797765592,
+              "job": 146555737153,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-07T10:48:05.925Z",
+              "status": "superseded",
+              "observedAt": "2026-12-07T10:33:29.932Z",
+              "reason": "A different exact article revision or approved review attempt needs its own validation; this earlier result is not release evidence.",
+              "terminalValidation": {
+                "head": "a51e1505ac3fdb907f32384737306438a7289784",
+                "run": 47797765592,
+                "job": 146555737153,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-07T10:33:29.932Z"
+              }
+            }
+          ]
         }
       }
     ],
-    "outcomeSlot": 2,
-    "updatedAt": "2026-12-07T10:32:58.082Z"
+    "outcomeSlot": 3,
+    "updatedAt": "2026-12-07T10:33:29.932Z"
   },
   "history": [
     {
