@@ -1,5 +1,9 @@
   (function () {
   const pagePath = window.location.pathname;
+  // Published article HTML stays byte-identical to its editorial receipt.
+  for (const link of document.querySelectorAll('#primary-navigation a[href="/episodes.html"], .footer-links a[href="/episodes.html"]')) {
+    link.remove();
+  }
   // Historical article verification includes the saved HTML. Add shared Money
   // navigation at render time so those verified files keep their original bytes.
   for (const [selector, placement] of [

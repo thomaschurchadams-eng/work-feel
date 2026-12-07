@@ -183,6 +183,12 @@ img {
   color: #243852;
 }
 
+/* Remove the archived Episodes link from navigation even before scripts run. */
+#primary-navigation a[href="/episodes.html"],
+.footer-links a[href="/episodes.html"] {
+  display: none;
+}
+
 .nav-links a.active,
 .nav-links a:hover {
   background: rgba(31, 182, 170, 0.12);

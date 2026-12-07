@@ -1,6 +1,9 @@
 'use strict';
 const $=id=>document.getElementById(id);
 const standaloneROI=document.body.classList.contains('standalone-roi');
+for (const link of document.querySelectorAll('#primary-navigation a[href="/episodes.html"], .footer-links a[href="/episodes.html"]')) {
+  link.remove();
+}
 const toggle=document.querySelector('.nav-toggle');
 toggle?.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));document.querySelector('.nav-links').classList.toggle('open',open);});
 if($('roi-form')){
