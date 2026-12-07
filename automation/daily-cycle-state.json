@@ -576,12 +576,12 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "Fiserv Finds Small-Business Sales Rose as Transactions Fell",
         "url": "https://creditunionainews.com/news/fiserv-november-merchant-traffic.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-07T12:01:43.303Z",
-        "nextAction": "Read exact hosted design-checks terminal status and verify the exact artifact, then review the actual layouts.",
+        "nextAction": "Merge only after fresh release and preview checks, then verify the public article, image, listing and homepage.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -672,7 +672,34 @@
                 "observedAt": "2026-12-07T11:26:44.919Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "004a8ce9d57cc03a86018821aee164277c2b0b18",
+            "run": 47809397235,
+            "job": 146598087752,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-07T11:49:00.692Z"
+          },
+          "terminalAcceptance": {
+            "head": "004a8ce9d57cc03a86018821aee164277c2b0b18",
+            "run": 47809397235,
+            "job": 146598087752,
+            "runAttempt": 1,
+            "artifactId": 16056422664,
+            "artifactSha256": "9c92d1b6f7ed004de8d87467d15953d437b6e485626ea16049df97f20695b10a",
+            "artifactSizeBytes": 145910503,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "visualReviewedAt": "2026-12-07T11:49:02.931Z",
+            "observation": "Personally inspected the exact complete 390px and 1440px article and corresponding News and homepage lead cards. The headline, numeric deck, counter illustration, original-source link, scope and portfolio cautions, single Briefing invitation and related links remain readable with no clipping. The two previous December 7 stories remain in the homepage grid. Fifty rendered checks, accessibility and artwork normal/expected-404/recovery passed."
+          }
         }
       },
       {
@@ -907,7 +934,7 @@
       }
     ],
     "outcomeSlot": 1,
-    "updatedAt": "2026-12-07T11:26:44.919Z"
+    "updatedAt": "2026-12-07T11:49:02.931Z"
   },
   "history": [
     {
