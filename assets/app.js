@@ -2300,6 +2300,21 @@
     renderTableLore(sendEvent);
   };
 
-  initPublicationAnalytics();
+  // Historical articles retain the HTML verified at publication. Their response policy
+  // disables the old inline config; reuse the tag already in that HTML after applying
+  // the same visitor checks that protect the current article templates.
+  const archivedReader = /^\/(?:news\/|insight-)/.test(pagePath);
+  const directTag = archivedReader && document.querySelector('script[src="https://www.googletagmanager.com/gtag/js?id=G-RF6EFK06G5"]');
+  const alreadyConfigured = directTag && window.dataLayer?.some(command => command?.[0] === 'config' && command[1] === 'G-RF6EFK06G5');
+  if (directTag && !window.CUAIMeasurementConfigured && !alreadyConfigured) {
+    const bootstrap = document.createElement('script');
+    bootstrap.src = '/assets/measurement-bootstrap.js';
+    bootstrap.dataset.existingGoogleTag = 'true';
+    bootstrap.onload = initPublicationAnalytics;
+    bootstrap.onerror = initPublicationAnalytics;
+    document.head.appendChild(bootstrap);
+  } else {
+    initPublicationAnalytics();
+  }
 
 })();

@@ -21,6 +21,7 @@
   } else {
     root.gtag('config', measurement);
   }
+  if (tags && tags.existingGoogleTag === 'true') return;
   const script = document.createElement('script');
   script.async = true;
   script.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurement;

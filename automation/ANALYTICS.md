@@ -130,3 +130,7 @@ In editorial review, compare 7-day and 28-day query/page evidence for recurring 
 API behavior reference: https://developers.google.com/webmaster-tools/v1/searchanalytics/query
 
 The operations runner strips each query string from saved Search Console receipts before their existing GitHub Actions artifact upload. Aggregate/page fields, detail metrics and availability evidence remain; `queryTextPersistence` marks the omission. Query text is available only in the authorized endpoint response, not in public pages, client code, logs, or uploaded receipts. The patch does not introduce another privileged query consumer or change scheduled prompts.
+
+## Archived article measurement
+
+News and Insight article HTML is retained byte for byte so earlier publication receipts can still be verified. On these routes the production response policy blocks the historical inline Google configuration. The shared reader script applies the current visitor checks before enabling measurement. An archived page can still download the public Google tag for a marked internal visit without sending an Analytics event. The browser storage marker applies to the origin where the operator sets it. Use intercepted requests for synthetic reader tests and check Google’s authenticated report for actual readership.
