@@ -718,12 +718,12 @@
       },
       {
         "slot": 3,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "How to Audit a Core Processor Invoice Before Renewal",
         "url": "https://creditunionainews.com/insight-core-processor-invoice-reconciliation.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-07T11:08:27.783Z",
-        "nextAction": "Read exact hosted design-checks terminal status and verify the exact artifact, then review the actual layouts.",
+        "nextAction": "Merge only after fresh release and preview checks, then verify the public article, image, listing and homepage.",
         "evidence": {
           "articleSelection": {
             "candidateId": "core-processor-invoice-reconciliation",
@@ -769,12 +769,39 @@
                 "observedAt": "2026-12-07T10:33:29.932Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "2dde113481a2da3b45c682cb49e3c0647f60a273",
+            "run": 47798516052,
+            "job": 146567791284,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-07T10:54:40.392Z"
+          },
+          "terminalAcceptance": {
+            "head": "2dde113481a2da3b45c682cb49e3c0647f60a273",
+            "run": 47798516052,
+            "job": 146567791284,
+            "runAttempt": 1,
+            "artifactId": 16052553829,
+            "artifactSha256": "7be6298b0b4b69b7464f9603be0363ce507d2af4d1d79201a2227480f76664f9",
+            "artifactSizeBytes": 145213608,
+            "viewports": [
+              390,
+              1440
+            ],
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "visualReviewedAt": "2026-12-07T10:54:43.028Z",
+            "observation": "Personally inspected the exact 390px and 1440px full article, Insights listing, and homepage lead card. The headline, form illustration, sourced scope caveat, labelled $70 worked example, one Weekly Briefing invitation and related links remain readable; prior cards stay visible. Fifty hosted route checks and artwork normal/expected-404/recovery checks passed."
+          }
         }
       }
     ],
-    "outcomeSlot": 1,
-    "updatedAt": "2026-12-07T10:34:38.830Z"
+    "outcomeSlot": 3,
+    "updatedAt": "2026-12-07T10:54:43.028Z"
   },
   "history": [
     {
