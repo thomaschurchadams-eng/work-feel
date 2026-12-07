@@ -1,4 +1,18 @@
 {
+  "headers": [
+    {
+      "source": "/news/:path*",
+      "headers": [
+        { "key": "Content-Security-Policy", "value": "script-src-elem 'self' https://www.googletagmanager.com" }
+      ]
+    },
+    {
+      "source": "/:story(insight-[^/]+)",
+      "headers": [
+        { "key": "Content-Security-Policy", "value": "script-src-elem 'self' https://www.googletagmanager.com" }
+      ]
+    }
+  ],
   "redirects": [
     {
       "source": "/subscribe.html",

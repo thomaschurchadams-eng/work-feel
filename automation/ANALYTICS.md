@@ -59,6 +59,10 @@ Buffer refreshes post metrics approximately daily. A recent post with no metrics
 
 The read-only endpoint `/api/ga4-metrics?commitSha=<CURRENT_PRODUCTION_COMMIT_SHA>` queries the Google Analytics Data API and returns privacy-safe aggregate 7-day and 28-day views for the CEO/growth loop.
 
+The same private receipt includes `publications` for CUAI News/main site, Money, Atlanta, Dallas–Fort Worth, Portland and their combined reach. The two named rolling windows include today in the property's timezone. Each audience and acquisition report uses a production hostname filter. The Money path on the parent is `/money` or `/money/…`. The rest of the parent, including its shared directory and sponsorship page, is the main site. Use `familyAudience` for total reach. People and sessions can appear in more than one publication, so adding the publication rows overstates reach.
+
+`citySponsorshipEntries` counts clicks from a city reader into sponsorship information. `sponsorshipInquiryIntents` counts openings of the email draft, with the selected audience when available. Legacy or unlabeled inquiries remain unattributed. An inbox receipt or commercial record supplies evidence of an inquiry received, a booking or a sale. Referred views summarize observed navigation between publications without retaining referral URLs. When a city receives only the main origin, News versus Money is unknown. Missing or truncated referrers prevent complete journey counts. Aggregates include source completeness flags. Interpret empty rows, omitted coverage, the local instrumentation start and internal-traffic settings when considering sponsor claims.
+
 It reports:
 
 - site active users, new users, sessions, engaged sessions, engagement rate and page views;
@@ -126,3 +130,7 @@ In editorial review, compare 7-day and 28-day query/page evidence for recurring 
 API behavior reference: https://developers.google.com/webmaster-tools/v1/searchanalytics/query
 
 The operations runner strips each query string from saved Search Console receipts before their existing GitHub Actions artifact upload. Aggregate/page fields, detail metrics and availability evidence remain; `queryTextPersistence` marks the omission. Query text is available only in the authorized endpoint response, not in public pages, client code, logs, or uploaded receipts. The patch does not introduce another privileged query consumer or change scheduled prompts.
+
+## Archived article measurement
+
+News and Insight article HTML is retained byte for byte so earlier publication receipts can still be verified. On these routes the production response policy blocks the historical inline Google configuration. The shared reader script applies the current visitor checks before enabling measurement. An archived page can still download the public Google tag for a marked internal visit without sending an Analytics event. The browser storage marker applies to the origin where the operator sets it. Use intercepted requests for synthetic reader tests and check Google’s authenticated report for actual readership.

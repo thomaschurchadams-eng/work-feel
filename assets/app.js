@@ -2105,13 +2105,26 @@
       });
     });
     let inquirySent = false;
+    // Classify the audience selected for this email draft, including a change after arrival.
+    const sponsorGroups = new Map([
+      ['news', 'CUAI News'],
+      ['money', 'CUAI Money'],
+      ['local', 'CUAI Local'],
+      ['atlanta', 'CUAI Local · Atlanta'],
+      ['dfw', 'CUAI Local · Dallas–Fort Worth'],
+      ['portland', 'CUAI Local · Portland'],
+      ['multiple', 'CUAI Local · Multiple markets']
+    ]);
     document.querySelectorAll('[data-house-link="inquiry"]').forEach(link => {
       link.addEventListener('click', () => {
         if (inquirySent) return;
         inquirySent = true;
         const location = link.closest?.('[data-house-placement]')?.dataset.housePlacement;
         const placement = location === 'site-footer' ? 'site-footer' : 'sponsorship-page';
-        sendEvent('cuai_sponsor_inquiry_intent', { campaign_id: 'cuai-reader-sponsor-2026-11', placement });
+        const params = { campaign_id: 'cuai-reader-sponsor-2026-11', placement };
+        const group = sponsorGroups.get(link.dataset.sponsorAudience);
+        if (group) params.content_group = 'Sponsorship inquiry · ' + group;
+        sendEvent('cuai_sponsor_inquiry_intent', params);
       });
     });
 
@@ -2287,6 +2300,21 @@
     renderTableLore(sendEvent);
   };
 
-  initPublicationAnalytics();
+  // Historical articles retain the HTML verified at publication. Their response policy
+  // disables the old inline config; reuse the tag already in that HTML after applying
+  // the same visitor checks that protect the current article templates.
+  const archivedReader = /^\/(?:news\/|insight-)/.test(pagePath);
+  const directTag = archivedReader && document.querySelector('script[src="https://www.googletagmanager.com/gtag/js?id=G-RF6EFK06G5"]');
+  const alreadyConfigured = directTag && window.dataLayer?.some(command => command?.[0] === 'config' && command[1] === 'G-RF6EFK06G5');
+  if (directTag && !window.CUAIMeasurementConfigured && !alreadyConfigured) {
+    const bootstrap = document.createElement('script');
+    bootstrap.src = '/assets/measurement-bootstrap.js';
+    bootstrap.dataset.existingGoogleTag = 'true';
+    bootstrap.onload = initPublicationAnalytics;
+    bootstrap.onerror = initPublicationAnalytics;
+    document.head.appendChild(bootstrap);
+  } else {
+    initPublicationAnalytics();
+  }
 
 })();
