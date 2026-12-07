@@ -43,6 +43,7 @@
     }
     for (const link of links) {
       link.href = destination;
+      link.dataset.sponsorAudience = local ? (market.value || 'local') : selected;
       link.textContent = selected === 'news' ? 'Get the media kit and a campaign recommendation' : 'Open a sponsorship inquiry email';
     }
   }

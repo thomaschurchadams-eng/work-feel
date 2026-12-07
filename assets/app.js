@@ -2105,13 +2105,26 @@
       });
     });
     let inquirySent = false;
+    // Classify the audience selected for this email draft, including a change after arrival.
+    const sponsorGroups = new Map([
+      ['news', 'CUAI News'],
+      ['money', 'CUAI Money'],
+      ['local', 'CUAI Local'],
+      ['atlanta', 'CUAI Local · Atlanta'],
+      ['dfw', 'CUAI Local · Dallas–Fort Worth'],
+      ['portland', 'CUAI Local · Portland'],
+      ['multiple', 'CUAI Local · Multiple markets']
+    ]);
     document.querySelectorAll('[data-house-link="inquiry"]').forEach(link => {
       link.addEventListener('click', () => {
         if (inquirySent) return;
         inquirySent = true;
         const location = link.closest?.('[data-house-placement]')?.dataset.housePlacement;
         const placement = location === 'site-footer' ? 'site-footer' : 'sponsorship-page';
-        sendEvent('cuai_sponsor_inquiry_intent', { campaign_id: 'cuai-reader-sponsor-2026-11', placement });
+        const params = { campaign_id: 'cuai-reader-sponsor-2026-11', placement };
+        const group = sponsorGroups.get(link.dataset.sponsorAudience);
+        if (group) params.content_group = 'Sponsorship inquiry · ' + group;
+        sendEvent('cuai_sponsor_inquiry_intent', params);
       });
     });
 

@@ -4,6 +4,7 @@ const crypto = require('node:crypto');
 const TOKEN_URL = 'https://oauth2.googleapis.com/token';
 const DATA_API_BASE = 'https://analyticsdata.googleapis.com/v1beta';
 const ANALYTICS_READ_SCOPE = 'https://www.googleapis.com/auth/analytics.readonly';
+const { publicationReports } = require('../lib/publication-reports.cjs');
 const CUAI_EVENTS = Object.keys(require('../automation/analytics-measurement.json').events);
 
 function requestValue(req, key) {
@@ -155,14 +156,15 @@ function reportEvidence(report) {
   };
 }
 
-async function runReport(config, token, body) {
-  const response = await fetch(`${DATA_API_BASE}/properties/${config.propertyId}:runReport`, {
+async function requestDataApi(config, token, method, body, signal) {
+  const response = await fetch(`${DATA_API_BASE}/properties/${config.propertyId}:${method}`, {
     method: 'POST',
     headers: {
       Authorization: `Bearer ${token}`,
       'Content-Type': 'application/json'
     },
-    body: JSON.stringify(body)
+    body: JSON.stringify(body),
+    signal
   });
   const payload = await response.json().catch(() => null);
   if (!response.ok || !payload) {
@@ -172,7 +174,11 @@ async function runReport(config, token, body) {
     error.code = response.status === 403 ? 'ga4_property_access_denied' : 'ga4_data_api_error';
     throw error;
   }
-  return mapReport(payload);
+  return payload;
+}
+
+async function runReport(config, token, body) {
+  return mapReport(await requestDataApi(config, token, 'runReport', body));
 }
 
 function dateRange(days) {
@@ -349,6 +355,11 @@ module.exports = async function handler(req, res) {
       queryWindow(config, token, 28)
     ]);
 
+    const publications = await publicationReports(async (requests, signal) => {
+      const batch = await requestDataApi(config, token, 'batchRunReports', { requests }, signal);
+      return batch.reports.map(mapReport);
+    });
+
     return res.status(200).json({
       ok: true,
       generatedAt: new Date().toISOString(),
@@ -359,7 +370,8 @@ module.exports = async function handler(req, res) {
       internalTrafficExclusion: 'not verified by this aggregate endpoint',
       confirmedSubscriptionCollection: 'unconnected; email requests are not confirmed enrollments',
       privacy: 'Aggregate reporting only. The endpoint does not return names, emails, form values, client IDs, user IDs or free-form reader input.',
-      windows: { sevenDay, twentyEightDay }
+      windows: { sevenDay, twentyEightDay },
+      publications
     });
   } catch (error) {
     const status = error.code === 'ga4_property_access_denied' ? 403 : 502;
