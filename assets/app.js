@@ -15,6 +15,14 @@
       anchor.after(entry);
     }
   }
+  for (const anchor of document.querySelectorAll('#primary-navigation [data-money-entry], .footer-links [data-money-entry]')) {
+    if (anchor.parentElement.querySelector('a[href="/local/"]')) continue;
+    const entry = document.createElement('a');
+    entry.href = '/local/';
+    entry.dataset.localEntry = anchor.dataset.moneyEntry;
+    entry.textContent = 'CUAI Local';
+    anchor.after(entry);
+  }
   const isNewsArticle = pagePath.startsWith('/news/');
   const isInsightArticle = pagePath.startsWith('/insight-');
   if (isNewsArticle || isInsightArticle) {
