@@ -24,18 +24,24 @@ async function serveCandidate(route) {
 
 async function checkPage(page) {
   assert.equal(await page.locator('h1').count(), 1);
-  const news = page.locator('header').getByRole('link', { name: 'Back to CUAI News', exact: true });
-  assert.equal(await news.count(), 1);
-  assert.equal(await news.getAttribute('href'), '/');
-  const box = await news.boundingBox();
   const viewport = page.viewportSize();
-  assert(box && box.width > 0 && box.height >= 44 && box.x >= 0 && box.y >= 0
-    && box.x + box.width <= viewport.width && box.y + box.height <= viewport.height,
-    'The link back to News must be visible and tappable without scrolling');
-  assert(await news.evaluate(link => {
-    const rect = link.getBoundingClientRect();
-    return link.contains(document.elementFromPoint(rect.x + rect.width / 2, rect.y + rect.height / 2));
-  }), 'Another element covers the link back to News');
+  for (const [name, href] of [['Back to CUAI News', '/'], ['CUAI Local', '/local/']]) {
+    const publication = page.locator('header').getByRole('link', { name, exact: true });
+    assert.equal(await publication.count(), 1);
+    assert.equal(await publication.getAttribute('href'), href);
+    const box = await publication.boundingBox();
+    assert(box && box.width > 0 && box.height >= 44 && box.x >= 0 && box.y >= 0
+      && box.x + box.width <= viewport.width && box.y + box.height <= viewport.height,
+      name + ' must be visible and tappable without scrolling');
+    assert(await publication.evaluate(link => {
+      const rect = link.getBoundingClientRect();
+      return link.contains(document.elementFromPoint(rect.x + rect.width / 2, rect.y + rect.height / 2));
+    }), 'Another element covers ' + name);
+    await publication.focus();
+    assert(await publication.evaluate(link => link === document.activeElement), name + ' must accept focus');
+  }
+  const sponsor = page.locator('footer').getByRole('link', { name: 'Advertise with CUAI', exact: true });
+  assert.equal(await sponsor.getAttribute('href'), '/sponsorships/?publication=money');
   await page.evaluate(async () => {
     await Promise.all(Array.from(document.images, image => image.decode()));
     if (document.documentElement.scrollWidth > innerWidth + 1) throw Error('Page exceeds viewport width');
