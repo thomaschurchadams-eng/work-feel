@@ -607,7 +607,7 @@
         "candidateTitle": "Households See Tighter Credit Access, New York Fed Survey Finds",
         "url": "https://creditunionainews.com/news/nyfed-november-2026-credit-access-sentiment.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T12:17:23.000Z",
+        "nextReviewAt": "2026-12-08T12:47:38.038Z",
         "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -625,12 +625,12 @@
           },
           "pending": {
             "prNumber": 584,
-            "head": "0ed5b27b80cf940e4df51de364c1edefb9b03fac",
-            "run": 48050714635,
-            "job": 147423408585,
+            "head": "29b9b721a7b630dcbd47f7923f1c59f386657fd1",
+            "run": 48052138774,
+            "job": 147440070689,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-08T12:17:23.000Z"
+            "nextReviewAt": "2026-12-08T12:47:38.038Z"
           },
           "validationHistory": [
             {
@@ -653,6 +653,28 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-08T11:31:58.407Z"
+              }
+            },
+            {
+              "prNumber": 584,
+              "head": "0ed5b27b80cf940e4df51de364c1edefb9b03fac",
+              "run": 48050714635,
+              "job": 147423408585,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-08T12:17:23.000Z",
+              "status": "superseded",
+              "observedAt": "2026-12-08T12:02:38.037Z",
+              "reason": "A new exact article revision or approved attempt needs its own validation.",
+              "terminalValidation": {
+                "head": "0ed5b27b80cf940e4df51de364c1edefb9b03fac",
+                "run": 48050714635,
+                "job": 147423408585,
+                "runAttempt": 1,
+                "conclusion": "cancelled",
+                "runConclusion": "cancelled",
+                "jobConclusion": "cancelled",
+                "observedAt": "2026-12-08T12:02:36.801Z"
               }
             }
           ]
@@ -1069,8 +1091,8 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
-    "outcomeSlot": 6,
-    "updatedAt": "2026-12-08T11:59:28.915Z"
+    "outcomeSlot": 4,
+    "updatedAt": "2026-12-08T12:02:38.037Z"
   },
   "history": [
     {
