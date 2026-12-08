@@ -358,12 +358,12 @@
       },
       {
         "slot": 2,
-        "status": "prepared",
+        "status": "pending-validation",
         "candidateTitle": "Payments Canada Confirms Its Rails Were Unaffected by Interac Incident",
         "url": "https://creditunionainews.com/news/interac-reporting-tools-payments-canada.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T10:59:42.352Z",
-        "nextAction": "Run the exact article package through normal hosted validation and personally inspect both viewport widths.",
+        "nextReviewAt": "2026-12-08T11:01:03.122Z",
+        "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -377,6 +377,15 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union third-party risk, payments operations and incident response leads",
             "sourceReview": "U.S. credit unions can distinguish an affected reporting portal's access/data from transaction availability during a vendor incident. Canadian incident, no U.S. impact claimed."
+          },
+          "pending": {
+            "prNumber": 582,
+            "head": "9dc5c1e671e113a9789698ed543a4e1bdfd41e41",
+            "run": 48037819113,
+            "job": 147379005210,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-08T11:01:03.122Z"
           }
         }
       },
@@ -644,8 +653,8 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
-    "outcomeSlot": 3,
-    "updatedAt": "2026-12-08T10:15:29.062Z"
+    "outcomeSlot": 2,
+    "updatedAt": "2026-12-08T10:16:03.122Z"
   },
   "history": [
     {
