@@ -34,7 +34,7 @@
         "sourceUrl": "https://www.payments.ca/payment-systems-unaffected-interac-data-security-incident",
         "sourcePublishedAt": "2026-12-07",
         "score": 72,
-        "status": "qualified",
+        "status": "prepared",
         "reasons": []
       },
       {
@@ -355,6 +355,30 @@
             "nextReviewAt": "2026-12-08T10:59:07.548Z"
           }
         }
+      },
+      {
+        "slot": 2,
+        "status": "prepared",
+        "candidateTitle": "Payments Canada Confirms Its Rails Were Unaffected by Interac Incident",
+        "url": "https://creditunionainews.com/news/interac-reporting-tools-payments-canada.html",
+        "accountableOwner": "daily-publisher",
+        "nextReviewAt": "2026-12-08T10:59:42.352Z",
+        "nextAction": "Run the exact article package through normal hosted validation and personally inspect both viewport widths.",
+        "outcomeScope": "cycle",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "interac-reporting-tools-payments-canada",
+            "eventKey": "interac-reporting-tools-payments-canada",
+            "sourceUrl": "https://www.payments.ca/payment-systems-unaffected-interac-data-security-incident",
+            "sourcePublishedAt": "2026-12-07"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-08T10:14:42.352Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union third-party risk, payments operations and incident response leads",
+            "sourceReview": "U.S. credit unions can distinguish an affected reporting portal's access/data from transaction availability during a vendor incident. Canadian incident, no U.S. impact claimed."
+          }
+        }
       }
     ],
     "publications": [],
@@ -596,8 +620,8 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
-    "outcomeSlot": 1,
-    "updatedAt": "2026-12-08T10:14:07.547Z"
+    "outcomeSlot": 2,
+    "updatedAt": "2026-12-08T10:14:42.352Z"
   },
   "history": [
     {
