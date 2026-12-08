@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-08",
     "status": "in-progress",
-    "fullArticleCount": 0,
+    "fullArticleCount": 1,
     "alertCount": 0,
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
@@ -325,7 +325,7 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "validated",
+        "status": "live-verified",
         "candidateTitle": "Glia Adds Reusable Authentication Rules for AI Workflows",
         "url": "https://creditunionainews.com/news/glia-reusable-authentication-workflows.html",
         "accountableOwner": "daily-publisher",
@@ -381,7 +381,9 @@
             "visualReviewedAt": "2026-12-08T10:36:18.348Z",
             "observation": "Personally inspected the complete 390px and 1440px article, matching lead News/home cards and preserved Fiserv/UK settlement cards. Title, date, deck, full hero, vendor limits, useful staff test, single newsletter invitation and links remain readable. Expected-404 text-only fallback is legible at both widths; normal/recovery and accessibility passed (50 rendered checks)."
           }
-        }
+        },
+        "productionCommit": "0ea3f955a406777990a193badc076d45836e9188",
+        "verifiedAt": "2026-12-08T10:37:27.422Z"
       },
       {
         "slot": 2,
@@ -549,7 +551,12 @@
         }
       }
     ],
-    "publications": [],
+    "publications": [
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/glia-reusable-authentication-workflows.html"
+      }
+    ],
     "discoveryCoverage": {
       "date": "2026-12-08",
       "verifiedStructure": true,
