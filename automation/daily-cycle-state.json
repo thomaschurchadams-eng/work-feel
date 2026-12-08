@@ -794,7 +794,7 @@
         "candidateTitle": "TRUE Community Credit Union Opens Saline Branch With Video Teller Service",
         "url": "https://creditunionainews.com/news/true-saline-video-tellers.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T13:09:20.452Z",
+        "nextReviewAt": "2026-12-08T13:10:10.586Z",
         "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -814,10 +814,10 @@
             "prNumber": 586,
             "head": "8a6f59c0332414d9c79316bc25fb7ca35cc1c921",
             "run": 48059200645,
-            "job": 147452545069,
-            "runAttempt": 1,
+            "job": 147453316192,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-08T13:09:20.452Z"
+            "nextReviewAt": "2026-12-08T13:10:10.586Z"
           },
           "validationHistory": [
             {
@@ -884,6 +884,28 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-08T12:24:19.381Z"
+              }
+            },
+            {
+              "prNumber": 586,
+              "head": "8a6f59c0332414d9c79316bc25fb7ca35cc1c921",
+              "run": 48059200645,
+              "job": 147452545069,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-08T13:09:20.452Z",
+              "status": "superseded",
+              "observedAt": "2026-12-08T12:25:10.585Z",
+              "reason": "A new exact article revision or approved attempt needs its own validation.",
+              "terminalValidation": {
+                "head": "8a6f59c0332414d9c79316bc25fb7ca35cc1c921",
+                "run": 48059200645,
+                "job": 147452545069,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-08T12:25:00.898Z"
               }
             }
           ]
@@ -1147,7 +1169,7 @@
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
     "outcomeSlot": 6,
-    "updatedAt": "2026-12-08T12:24:20.452Z"
+    "updatedAt": "2026-12-08T12:25:10.585Z"
   },
   "history": [
     {
