@@ -532,12 +532,12 @@
       },
       {
         "slot": 5,
-        "status": "pending-validation",
+        "status": "technical-failure",
         "candidateTitle": "U of I Community Credit Union Agrees to Buy Heritage Bank of Schaumburg",
         "url": "https://creditunionainews.com/news/uiccu-heritage-schaumburg-agreement.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T11:04:45.994Z",
-        "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
+        "nextReviewAt": "2026-12-08T11:35:06.420Z",
+        "nextAction": "Earlier head's exact design job was cancelled in rendered acceptance at the 30-minute job deadline, leaving only a partial artifact. Preserve the PR and reconcile it against current published listings before a new normal exact-head review.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -560,6 +560,16 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-08T11:04:45.994Z"
+          },
+          "terminalValidation": {
+            "head": "4fcc0c34b42031456706e217515c5fb4ce4aee6d",
+            "run": 48038464974,
+            "job": 147381229039,
+            "runAttempt": 1,
+            "conclusion": "failure",
+            "runConclusion": "cancelled",
+            "jobConclusion": "cancelled",
+            "observedAt": "2026-12-08T10:49:47.835Z"
           }
         }
       },
@@ -841,8 +851,8 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
-    "outcomeSlot": 2,
-    "updatedAt": "2026-12-08T10:40:27.259Z"
+    "outcomeSlot": 5,
+    "updatedAt": "2026-12-08T10:50:06.420Z"
   },
   "history": [
     {
