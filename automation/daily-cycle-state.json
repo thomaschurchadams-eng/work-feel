@@ -424,12 +424,12 @@
       },
       {
         "slot": 4,
-        "status": "prepared",
+        "status": "pending-validation",
         "candidateTitle": "Households See Tighter Credit Access, New York Fed Survey Finds",
         "url": "https://creditunionainews.com/news/nyfed-november-2026-credit-access-sentiment.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T11:02:36.443Z",
-        "nextAction": "Run the exact article package through normal hosted validation and personally inspect both viewport widths.",
+        "nextReviewAt": "2026-12-08T11:03:59.454Z",
+        "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -443,6 +443,15 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union consumer lending, member service and collections leads",
             "sourceReview": "National perceptions point to checking member application friction before changing underwriting."
+          },
+          "pending": {
+            "prNumber": 584,
+            "head": "4e85a9f60045385d5aa2cd8f3d37cbe68bab15ae",
+            "run": 48038335515,
+            "job": 147380788182,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-08T11:03:59.454Z"
           }
         }
       },
@@ -710,8 +719,8 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
-    "outcomeSlot": 5,
-    "updatedAt": "2026-12-08T10:18:13.378Z"
+    "outcomeSlot": 4,
+    "updatedAt": "2026-12-08T10:18:59.454Z"
   },
   "history": [
     {
