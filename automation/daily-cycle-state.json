@@ -325,12 +325,12 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "prepared",
+        "status": "pending-validation",
         "candidateTitle": "Glia Adds Reusable Authentication Rules for AI Workflows",
         "url": "https://creditunionainews.com/news/glia-reusable-authentication-workflows.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T10:56:20.464Z",
-        "nextAction": "Run the exact article package through normal hosted validation and personally inspect both viewport widths.",
+        "nextReviewAt": "2026-12-08T10:59:07.548Z",
+        "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -344,6 +344,15 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union IT security, digital banking and contact-center leads",
             "sourceReview": "The first question for IT and member service: where a prior identity check can carry over, and where the next action requires a new check."
+          },
+          "pending": {
+            "prNumber": 581,
+            "head": "3008f6f04ec2cc3651f68e63e1bf065236812de2",
+            "run": 48037465333,
+            "job": 147377804624,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-08T10:59:07.548Z"
           }
         }
       }
@@ -588,7 +597,7 @@
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
     "outcomeSlot": 1,
-    "updatedAt": "2026-12-08T10:11:20.464Z"
+    "updatedAt": "2026-12-08T10:14:07.547Z"
   },
   "history": [
     {
