@@ -495,12 +495,12 @@
       },
       {
         "slot": 3,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "Credit Union Group Seeks Equal Priority in Rural Facility Financing",
         "url": "https://creditunionainews.com/news/dcuc-farm-bill-rural-facilities-priority.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T11:53:50.916Z",
-        "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
+        "nextReviewAt": "2026-12-08T12:24:42.564Z",
+        "nextAction": "Run fresh release and preview gates, then verify the production article, image, News listing and homepage.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -569,7 +569,34 @@
                 "observedAt": "2026-12-08T11:08:00.578Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "101abbf42fe968a4cc4107dd9e7213c1d7a72376",
+            "run": 48046508984,
+            "job": 147410029897,
+            "runAttempt": 2,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-08T11:38:53.024Z"
+          },
+          "terminalAcceptance": {
+            "head": "101abbf42fe968a4cc4107dd9e7213c1d7a72376",
+            "run": 48046508984,
+            "job": 147410029897,
+            "runAttempt": 2,
+            "artifactId": 16162659017,
+            "artifactSha256": "f3a4521fb53fbd126be148d3a1c7be175e7141d1ba50ae6b69d4878670120535",
+            "artifactSizeBytes": 147370849,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-08T11:39:41.507Z",
+            "observation": "Personally read the complete article at 390px and 1440px: headline, dated primary links, draft-versus-enacted disclosure, practical decision and briefing CTA fit, and related coverage remains intact. The blank rural red firehouse illustration with broad vehicle bay is distinct in both hero and card crops; the new homepage placement retains the prior Interac and Glia cards. Checked both News placements and visible text/Read More in the actual simulated 404 card, with successful artwork recovery in evidence."
+          }
         }
       },
       {
@@ -992,8 +1019,8 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
-    "outcomeSlot": 6,
-    "updatedAt": "2026-12-08T11:36:34.120Z"
+    "outcomeSlot": 3,
+    "updatedAt": "2026-12-08T11:39:42.564Z"
   },
   "history": [
     {
