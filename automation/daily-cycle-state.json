@@ -631,12 +631,12 @@
       },
       {
         "slot": 5,
-        "status": "technical-failure",
+        "status": "pending-validation",
         "candidateTitle": "U of I Community Credit Union Agrees to Buy Heritage Bank of Schaumburg",
         "url": "https://creditunionainews.com/news/uiccu-heritage-schaumburg-agreement.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T11:35:06.420Z",
-        "nextAction": "Earlier head's exact design job was cancelled in rendered acceptance at the 30-minute job deadline, leaving only a partial artifact. Preserve the PR and reconcile it against current published listings before a new normal exact-head review.",
+        "nextReviewAt": "2026-12-08T12:20:42.927Z",
+        "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -653,23 +653,37 @@
           },
           "pending": {
             "prNumber": 585,
-            "head": "4fcc0c34b42031456706e217515c5fb4ce4aee6d",
-            "run": 48038464974,
-            "job": 147381229039,
+            "head": "8d66e19502c659106c9359a025df48eda531bba5",
+            "run": 48051252581,
+            "job": 147425237744,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-08T11:04:45.994Z"
+            "nextReviewAt": "2026-12-08T12:20:42.927Z"
           },
-          "terminalValidation": {
-            "head": "4fcc0c34b42031456706e217515c5fb4ce4aee6d",
-            "run": 48038464974,
-            "job": 147381229039,
-            "runAttempt": 1,
-            "conclusion": "failure",
-            "runConclusion": "cancelled",
-            "jobConclusion": "cancelled",
-            "observedAt": "2026-12-08T10:49:47.835Z"
-          }
+          "validationHistory": [
+            {
+              "prNumber": 585,
+              "head": "4fcc0c34b42031456706e217515c5fb4ce4aee6d",
+              "run": 48038464974,
+              "job": 147381229039,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-08T11:04:45.994Z",
+              "status": "superseded",
+              "observedAt": "2026-12-08T11:35:42.927Z",
+              "reason": "A new exact article revision or approved attempt needs its own validation.",
+              "terminalValidation": {
+                "head": "4fcc0c34b42031456706e217515c5fb4ce4aee6d",
+                "run": 48038464974,
+                "job": 147381229039,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "cancelled",
+                "jobConclusion": "cancelled",
+                "observedAt": "2026-12-08T10:49:47.835Z"
+              }
+            }
+          ]
         }
       },
       {
@@ -954,8 +968,8 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
-    "outcomeSlot": 4,
-    "updatedAt": "2026-12-08T11:32:23.000Z"
+    "outcomeSlot": 5,
+    "updatedAt": "2026-12-08T11:35:42.927Z"
   },
   "history": [
     {
