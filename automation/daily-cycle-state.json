@@ -391,7 +391,7 @@
         "candidateTitle": "Payments Canada Confirms Its Rails Were Unaffected by Interac Incident",
         "url": "https://creditunionainews.com/news/interac-reporting-tools-payments-canada.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T11:24:27.174Z",
+        "nextReviewAt": "2026-12-08T11:25:27.259Z",
         "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -411,10 +411,10 @@
             "prNumber": 582,
             "head": "288cf5526b119ee3b8e078dca2a6ff0e9d06c7af",
             "run": 48041633024,
-            "job": 147392715081,
-            "runAttempt": 1,
+            "job": 147393769046,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-08T11:24:27.174Z"
+            "nextReviewAt": "2026-12-08T11:25:27.259Z"
           },
           "validationHistory": [
             {
@@ -437,6 +437,28 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-08T10:39:26.130Z"
+              }
+            },
+            {
+              "prNumber": 582,
+              "head": "288cf5526b119ee3b8e078dca2a6ff0e9d06c7af",
+              "run": 48041633024,
+              "job": 147392715081,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-08T11:24:27.174Z",
+              "status": "superseded",
+              "observedAt": "2026-12-08T10:40:27.259Z",
+              "reason": "A new exact article revision or approved attempt needs its own validation.",
+              "terminalValidation": {
+                "head": "288cf5526b119ee3b8e078dca2a6ff0e9d06c7af",
+                "run": 48041633024,
+                "job": 147392715081,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-08T10:40:15.491Z"
               }
             }
           ]
@@ -820,7 +842,7 @@
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
     "outcomeSlot": 2,
-    "updatedAt": "2026-12-08T10:39:27.174Z"
+    "updatedAt": "2026-12-08T10:40:27.259Z"
   },
   "history": [
     {
