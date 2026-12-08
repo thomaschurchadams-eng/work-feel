@@ -52,7 +52,7 @@
         "sourceUrl": "https://www.newyorkfed.org/newsevents/news/research/2026/20261207",
         "sourcePublishedAt": "2026-12-07",
         "score": 69,
-        "status": "qualified",
+        "status": "prepared",
         "reasons": []
       },
       {
@@ -421,6 +421,30 @@
             "nextReviewAt": "2026-12-08T11:01:55.613Z"
           }
         }
+      },
+      {
+        "slot": 4,
+        "status": "prepared",
+        "candidateTitle": "Households See Tighter Credit Access, New York Fed Survey Finds",
+        "url": "https://creditunionainews.com/news/nyfed-november-2026-credit-access-sentiment.html",
+        "accountableOwner": "daily-publisher",
+        "nextReviewAt": "2026-12-08T11:02:36.443Z",
+        "nextAction": "Run the exact article package through normal hosted validation and personally inspect both viewport widths.",
+        "outcomeScope": "cycle",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "nyfed-november-2026-credit-access-sentiment",
+            "eventKey": "nyfed-november-2026-credit-access-sentiment",
+            "sourceUrl": "https://www.newyorkfed.org/newsevents/news/research/2026/20261207",
+            "sourcePublishedAt": "2026-12-07"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-08T10:17:36.443Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union consumer lending, member service and collections leads",
+            "sourceReview": "National perceptions point to checking member application friction before changing underwriting."
+          }
+        }
       }
     ],
     "publications": [],
@@ -662,8 +686,8 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
-    "outcomeSlot": 3,
-    "updatedAt": "2026-12-08T10:16:55.612Z"
+    "outcomeSlot": 4,
+    "updatedAt": "2026-12-08T10:17:36.443Z"
   },
   "history": [
     {
