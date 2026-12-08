@@ -682,12 +682,12 @@
       },
       {
         "slot": 5,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "U of I Community Credit Union Agrees to Buy Heritage Bank of Schaumburg",
         "url": "https://creditunionainews.com/news/uiccu-heritage-schaumburg-agreement.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T12:42:12.640Z",
-        "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
+        "nextReviewAt": "2026-12-08T13:07:35.796Z",
+        "nextAction": "Run fresh release and preview gates, then verify the production article, image, News listing and homepage.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -756,7 +756,34 @@
                 "observedAt": "2026-12-08T11:57:11.578Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "7a3fae74fc42b8913bf199745f1d2f3ceb051928",
+            "run": 48054014193,
+            "job": 147437042241,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-08T12:21:57.196Z"
+          },
+          "terminalAcceptance": {
+            "head": "7a3fae74fc42b8913bf199745f1d2f3ceb051928",
+            "run": 48054014193,
+            "job": 147437042241,
+            "runAttempt": 1,
+            "artifactId": 16164884884,
+            "artifactSha256": "6fb40c513bd8d7f9bab7b66b1bc50ab2ddad07082eeb9051393999129819a318",
+            "artifactSizeBytes": 148946697,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-08T12:22:34.807Z",
+            "observation": "Personally inspected both complete article widths, including the readable headline, pending approvals and conversion caveats, the briefing CTA and both related links. The two unbranded storefronts remain distinct in hero and listing crops. Confirmed News cards at both widths and preserved the earlier rural finance and Interac homepage placements; the simulated image 404 produces readable title, text and Read More at both widths with recovered art verified in the hosted results."
+          }
         }
       },
       {
@@ -1091,8 +1118,8 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
-    "outcomeSlot": 4,
-    "updatedAt": "2026-12-08T12:02:38.037Z"
+    "outcomeSlot": 5,
+    "updatedAt": "2026-12-08T12:22:35.796Z"
   },
   "history": [
     {
