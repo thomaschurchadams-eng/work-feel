@@ -391,12 +391,12 @@
       },
       {
         "slot": 3,
-        "status": "prepared",
+        "status": "pending-validation",
         "candidateTitle": "Credit Union Group Seeks Equal Priority in Rural Facility Financing",
         "url": "https://creditunionainews.com/news/dcuc-farm-bill-rural-facilities-priority.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T11:00:29.062Z",
-        "nextAction": "Run the exact article package through normal hosted validation and personally inspect both viewport widths.",
+        "nextReviewAt": "2026-12-08T11:01:55.613Z",
+        "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -410,6 +410,15 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union regulatory affairs, rural business lending and community development leads",
             "sourceReview": "December 6 letter published December 7; exact Senate draft reviewed. Distinguish a local lender's chance to receive an offer from a requirement to fund."
+          },
+          "pending": {
+            "prNumber": 583,
+            "head": "162dbda43c2b805662eebb7f41d750857b8be7fb",
+            "run": 48037950864,
+            "job": 147379461389,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-08T11:01:55.613Z"
           }
         }
       }
@@ -653,8 +662,8 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
-    "outcomeSlot": 2,
-    "updatedAt": "2026-12-08T10:16:03.122Z"
+    "outcomeSlot": 3,
+    "updatedAt": "2026-12-08T10:16:55.612Z"
   },
   "history": [
     {
