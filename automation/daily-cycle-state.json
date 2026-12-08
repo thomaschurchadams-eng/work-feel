@@ -325,12 +325,12 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "Glia Adds Reusable Authentication Rules for AI Workflows",
         "url": "https://creditunionainews.com/news/glia-reusable-authentication-workflows.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T10:59:07.548Z",
-        "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
+        "nextReviewAt": "2026-12-08T11:21:19.415Z",
+        "nextAction": "Run fresh release and preview gates, then verify the production article, image, News listing and homepage.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -353,6 +353,33 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-08T10:59:07.548Z"
+          },
+          "terminalValidation": {
+            "head": "3008f6f04ec2cc3651f68e63e1bf065236812de2",
+            "run": 48037465333,
+            "job": 147377804624,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-08T10:35:20.838Z"
+          },
+          "terminalAcceptance": {
+            "head": "3008f6f04ec2cc3651f68e63e1bf065236812de2",
+            "run": 48037465333,
+            "job": 147377804624,
+            "runAttempt": 1,
+            "artifactId": 16159386380,
+            "artifactSha256": "08210d59af174f10b04d5d29b351feb6ec43706b222feae79c168a21bfa7b7a4",
+            "artifactSizeBytes": 146599050,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-08T10:36:18.348Z",
+            "observation": "Personally inspected the complete 390px and 1440px article, matching lead News/home cards and preserved Fiserv/UK settlement cards. Title, date, deck, full hero, vendor limits, useful staff test, single newsletter invitation and links remain readable. Expected-404 text-only fallback is legible at both widths; normal/recovery and accessibility passed (50 rendered checks)."
           }
         }
       },
@@ -761,8 +788,8 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
-    "outcomeSlot": 6,
-    "updatedAt": "2026-12-08T10:20:58.481Z"
+    "outcomeSlot": 1,
+    "updatedAt": "2026-12-08T10:36:19.414Z"
   },
   "history": [
     {
