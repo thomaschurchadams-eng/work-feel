@@ -692,7 +692,7 @@
         "candidateTitle": "TRUE Community Credit Union Opens Saline Branch With Video Teller Service",
         "url": "https://creditunionainews.com/news/true-saline-video-tellers.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T11:05:58.482Z",
+        "nextReviewAt": "2026-12-08T12:21:34.121Z",
         "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -710,13 +710,37 @@
           },
           "pending": {
             "prNumber": 586,
-            "head": "3f80a158d6fb4d921af89b73ebd3b6d26e563255",
-            "run": 48038724566,
-            "job": 147382113096,
+            "head": "c03d48acba22e98769d7a24e37cc82cf221818c7",
+            "run": 48051385925,
+            "job": 147425697564,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-08T11:05:58.482Z"
-          }
+            "nextReviewAt": "2026-12-08T12:21:34.121Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 586,
+              "head": "3f80a158d6fb4d921af89b73ebd3b6d26e563255",
+              "run": 48038724566,
+              "job": 147382113096,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-08T11:05:58.482Z",
+              "status": "superseded",
+              "observedAt": "2026-12-08T11:36:34.120Z",
+              "reason": "A new exact article revision or approved attempt needs its own validation.",
+              "terminalValidation": {
+                "head": "3f80a158d6fb4d921af89b73ebd3b6d26e563255",
+                "run": 48038724566,
+                "job": 147382113096,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-08T11:36:06.589Z"
+              }
+            }
+          ]
         }
       }
     ],
@@ -968,8 +992,8 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
-    "outcomeSlot": 5,
-    "updatedAt": "2026-12-08T11:35:42.927Z"
+    "outcomeSlot": 6,
+    "updatedAt": "2026-12-08T11:36:34.120Z"
   },
   "history": [
     {
