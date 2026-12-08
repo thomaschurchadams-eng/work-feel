@@ -499,7 +499,7 @@
         "candidateTitle": "Credit Union Group Seeks Equal Priority in Rural Facility Financing",
         "url": "https://creditunionainews.com/news/dcuc-farm-bill-rural-facilities-priority.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T11:01:55.613Z",
+        "nextReviewAt": "2026-12-08T11:52:24.068Z",
         "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -517,13 +517,37 @@
           },
           "pending": {
             "prNumber": 583,
-            "head": "162dbda43c2b805662eebb7f41d750857b8be7fb",
-            "run": 48037950864,
-            "job": 147379461389,
+            "head": "101abbf42fe968a4cc4107dd9e7213c1d7a72376",
+            "run": 48046508984,
+            "job": 147408954833,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-08T11:01:55.613Z"
-          }
+            "nextReviewAt": "2026-12-08T11:52:24.068Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 583,
+              "head": "162dbda43c2b805662eebb7f41d750857b8be7fb",
+              "run": 48037950864,
+              "job": 147379461389,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-08T11:01:55.613Z",
+              "status": "superseded",
+              "observedAt": "2026-12-08T11:07:24.067Z",
+              "reason": "A new exact article revision or approved attempt needs its own validation.",
+              "terminalValidation": {
+                "head": "162dbda43c2b805662eebb7f41d750857b8be7fb",
+                "run": 48037950864,
+                "job": 147379461389,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-08T11:06:23.693Z"
+              }
+            }
+          ]
         }
       },
       {
@@ -884,8 +908,8 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
-    "outcomeSlot": 2,
-    "updatedAt": "2026-12-08T11:05:34.211Z"
+    "outcomeSlot": 3,
+    "updatedAt": "2026-12-08T11:07:24.067Z"
   },
   "history": [
     {
