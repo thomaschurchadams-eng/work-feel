@@ -490,12 +490,12 @@
       },
       {
         "slot": 6,
-        "status": "prepared",
+        "status": "pending-validation",
         "candidateTitle": "TRUE Community Credit Union Opens Saline Branch With Video Teller Service",
         "url": "https://creditunionainews.com/news/true-saline-video-tellers.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T11:05:05.781Z",
-        "nextAction": "Run the exact article package through normal hosted validation and personally inspect both viewport widths.",
+        "nextReviewAt": "2026-12-08T11:05:58.482Z",
+        "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -509,6 +509,15 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union branch operations, contact-center and member access leads",
             "sourceReview": "Named opening and supported teller transactions; decision on queue/routing and service alternatives without inferring hours or volume."
+          },
+          "pending": {
+            "prNumber": 586,
+            "head": "3f80a158d6fb4d921af89b73ebd3b6d26e563255",
+            "run": 48038724566,
+            "job": 147382113096,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-08T11:05:58.482Z"
           }
         }
       }
@@ -753,7 +762,7 @@
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
     "outcomeSlot": 6,
-    "updatedAt": "2026-12-08T10:20:05.781Z"
+    "updatedAt": "2026-12-08T10:20:58.481Z"
   },
   "history": [
     {
