@@ -387,12 +387,12 @@
       },
       {
         "slot": 2,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "Payments Canada Confirms Its Rails Were Unaffected by Interac Incident",
         "url": "https://creditunionainews.com/news/interac-reporting-tools-payments-canada.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T11:25:27.259Z",
-        "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
+        "nextReviewAt": "2026-12-08T11:50:34.212Z",
+        "nextAction": "Run fresh release and preview gates, then verify the production article, image, News listing and homepage.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -461,7 +461,34 @@
                 "observedAt": "2026-12-08T10:40:15.491Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "288cf5526b119ee3b8e078dca2a6ff0e9d06c7af",
+            "run": 48041633024,
+            "job": 147393769046,
+            "runAttempt": 2,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-08T11:03:07.787Z"
+          },
+          "terminalAcceptance": {
+            "head": "288cf5526b119ee3b8e078dca2a6ff0e9d06c7af",
+            "run": 48041633024,
+            "job": 147393769046,
+            "runAttempt": 2,
+            "artifactId": 16160738689,
+            "artifactSha256": "7c79a87e390f7c9cf07eb3d90a49e4a6a89084f4e6177c4dbd3d80312284bee5",
+            "artifactSizeBytes": 146099286,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-08T11:05:33.096Z",
+            "observation": "Inspected the full article at 390px and 1440px, including the wrapped headline, separately illustrated reporting and payment pathways, sources, practical tabletop question, CTA and related coverage. News and homepage render the same illustration and readable card; the two preceding Glia and Fiserv homepage cards remain intact. Simulated card-art 404 preserves text, summary and Read More without a broken image at both widths."
+          }
         }
       },
       {
@@ -851,8 +878,8 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
-    "outcomeSlot": 5,
-    "updatedAt": "2026-12-08T10:50:06.420Z"
+    "outcomeSlot": 2,
+    "updatedAt": "2026-12-08T11:05:34.211Z"
   },
   "history": [
     {
