@@ -103,7 +103,7 @@ module.exports = async function verifyDateHeader(browser, base, out) {
         if (clock.includes('11T')) { await card.locator('.alert-meta').scrollIntoViewIfNeeded(); await page.screenshot({ path: path.join(out, `alert-dates-${width}.png`) }); }
         await page.goto(new URL('/', base).href);
         const home = await page.locator('#latest-alert').innerText();
-        assert.equal(home.includes('FinCEN Orders'), fresh, 'verified CUAI posting time must control the 72-hour window');
+        assert.equal(home.includes(boundaryRecord.headline), fresh, 'verified CUAI posting time must control the 72-hour window');
         assert.equal(await page.locator('#alerts-ticker a[href="/alerts/#fincen-mexc-global-transfer-prohibition"]').count() > 0, fresh);
         let dateContrastViolations = [];
         if (fresh) {
