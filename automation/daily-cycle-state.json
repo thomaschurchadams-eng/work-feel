@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-08",
     "status": "in-progress",
-    "fullArticleCount": 1,
+    "fullArticleCount": 2,
     "alertCount": 0,
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
@@ -387,7 +387,7 @@
       },
       {
         "slot": 2,
-        "status": "validated",
+        "status": "live-verified",
         "candidateTitle": "Payments Canada Confirms Its Rails Were Unaffected by Interac Incident",
         "url": "https://creditunionainews.com/news/interac-reporting-tools-payments-canada.html",
         "accountableOwner": "daily-publisher",
@@ -489,7 +489,9 @@
             "visualReviewedAt": "2026-12-08T11:05:33.096Z",
             "observation": "Inspected the full article at 390px and 1440px, including the wrapped headline, separately illustrated reporting and payment pathways, sources, practical tabletop question, CTA and related coverage. News and homepage render the same illustration and readable card; the two preceding Glia and Fiserv homepage cards remain intact. Simulated card-art 404 preserves text, summary and Read More without a broken image at both widths."
           }
-        }
+        },
+        "productionCommit": "526b543d110832d5b15d570704e7df721407e8b0",
+        "verifiedAt": "2026-12-08T11:06:33.197Z"
       },
       {
         "slot": 3,
@@ -638,6 +640,10 @@
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/glia-reusable-authentication-workflows.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/interac-reporting-tools-payments-canada.html"
       }
     ],
     "discoveryCoverage": {
