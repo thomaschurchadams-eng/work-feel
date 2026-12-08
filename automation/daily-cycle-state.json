@@ -578,7 +578,7 @@
         "candidateTitle": "Households See Tighter Credit Access, New York Fed Survey Finds",
         "url": "https://creditunionainews.com/news/nyfed-november-2026-credit-access-sentiment.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T11:03:59.454Z",
+        "nextReviewAt": "2026-12-08T12:17:23.000Z",
         "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -596,13 +596,37 @@
           },
           "pending": {
             "prNumber": 584,
-            "head": "4e85a9f60045385d5aa2cd8f3d37cbe68bab15ae",
-            "run": 48038335515,
-            "job": 147380788182,
+            "head": "0ed5b27b80cf940e4df51de364c1edefb9b03fac",
+            "run": 48050714635,
+            "job": 147423408585,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-08T11:03:59.454Z"
-          }
+            "nextReviewAt": "2026-12-08T12:17:23.000Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 584,
+              "head": "4e85a9f60045385d5aa2cd8f3d37cbe68bab15ae",
+              "run": 48038335515,
+              "job": 147380788182,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-08T11:03:59.454Z",
+              "status": "superseded",
+              "observedAt": "2026-12-08T11:32:23.000Z",
+              "reason": "A new exact article revision or approved attempt needs its own validation.",
+              "terminalValidation": {
+                "head": "4e85a9f60045385d5aa2cd8f3d37cbe68bab15ae",
+                "run": 48038335515,
+                "job": 147380788182,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-08T11:31:58.407Z"
+              }
+            }
+          ]
         }
       },
       {
@@ -930,8 +954,8 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
-    "outcomeSlot": 3,
-    "updatedAt": "2026-12-08T11:08:50.916Z"
+    "outcomeSlot": 4,
+    "updatedAt": "2026-12-08T11:32:23.000Z"
   },
   "history": [
     {
