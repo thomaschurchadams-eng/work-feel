@@ -794,7 +794,7 @@
         "candidateTitle": "TRUE Community Credit Union Opens Saline Branch With Video Teller Service",
         "url": "https://creditunionainews.com/news/true-saline-video-tellers.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T12:44:28.915Z",
+        "nextReviewAt": "2026-12-08T13:09:20.452Z",
         "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -812,12 +812,12 @@
           },
           "pending": {
             "prNumber": 586,
-            "head": "c8614203360ae81e5a26c6fa259e3fc2e51572b3",
-            "run": 48054248813,
-            "job": 147438355871,
+            "head": "8a6f59c0332414d9c79316bc25fb7ca35cc1c921",
+            "run": 48059200645,
+            "job": 147452545069,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-08T12:44:28.915Z"
+            "nextReviewAt": "2026-12-08T13:09:20.452Z"
           },
           "validationHistory": [
             {
@@ -862,6 +862,28 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-08T11:59:27.754Z"
+              }
+            },
+            {
+              "prNumber": 586,
+              "head": "c8614203360ae81e5a26c6fa259e3fc2e51572b3",
+              "run": 48054248813,
+              "job": 147438355871,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-08T12:44:28.915Z",
+              "status": "superseded",
+              "observedAt": "2026-12-08T12:24:20.452Z",
+              "reason": "A new exact article revision or approved attempt needs its own validation.",
+              "terminalValidation": {
+                "head": "c8614203360ae81e5a26c6fa259e3fc2e51572b3",
+                "run": 48054248813,
+                "job": 147438355871,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-08T12:24:19.381Z"
               }
             }
           ]
@@ -1124,8 +1146,8 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
-    "outcomeSlot": 5,
-    "updatedAt": "2026-12-08T12:22:35.796Z"
+    "outcomeSlot": 6,
+    "updatedAt": "2026-12-08T12:24:20.452Z"
   },
   "history": [
     {
