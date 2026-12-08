@@ -812,12 +812,12 @@
       },
       {
         "slot": 6,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "TRUE Community Credit Union Opens Saline Branch With Video Teller Service",
         "url": "https://creditunionainews.com/news/true-saline-video-tellers.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T13:10:10.586Z",
-        "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
+        "nextReviewAt": "2026-12-08T13:36:52.472Z",
+        "nextAction": "Run fresh release and preview gates, then verify the production article, image, News listing and homepage.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -930,7 +930,34 @@
                 "observedAt": "2026-12-08T12:25:00.898Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "8a6f59c0332414d9c79316bc25fb7ca35cc1c921",
+            "run": 48059200645,
+            "job": 147453316192,
+            "runAttempt": 2,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-08T12:51:11.076Z"
+          },
+          "terminalAcceptance": {
+            "head": "8a6f59c0332414d9c79316bc25fb7ca35cc1c921",
+            "run": 48059200645,
+            "job": 147453316192,
+            "runAttempt": 2,
+            "artifactId": 16167089762,
+            "artifactSha256": "ecb841941e95f694fc163b694c9a2374113230f81ba3412a7410cae9481dc67e",
+            "artifactSizeBytes": 148518296,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-08T12:51:51.334Z",
+            "observation": "Personally inspected complete article and mobile/desktop headline, dated source and service limits, staffing/fallback decision, briefing CTA and related links. The unbranded teller unit and curb stay recognizable in both hero and card crops. Checked homepage placement and prior Illinois acquisition and rural finance cards, both News layouts, and the simulated 404 showing readable title, summary and Read More with artwork recovery confirmed in the exact hosted results."
+          }
         }
       }
     ],
@@ -1190,8 +1217,8 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
-    "outcomeSlot": 4,
-    "updatedAt": "2026-12-08T12:31:13.942Z"
+    "outcomeSlot": 6,
+    "updatedAt": "2026-12-08T12:51:52.471Z"
   },
   "history": [
     {
