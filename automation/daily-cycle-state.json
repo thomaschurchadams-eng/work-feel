@@ -391,7 +391,7 @@
         "candidateTitle": "Payments Canada Confirms Its Rails Were Unaffected by Interac Incident",
         "url": "https://creditunionainews.com/news/interac-reporting-tools-payments-canada.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T11:01:03.122Z",
+        "nextReviewAt": "2026-12-08T11:24:27.174Z",
         "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -409,13 +409,37 @@
           },
           "pending": {
             "prNumber": 582,
-            "head": "9dc5c1e671e113a9789698ed543a4e1bdfd41e41",
-            "run": 48037819113,
-            "job": 147379005210,
+            "head": "288cf5526b119ee3b8e078dca2a6ff0e9d06c7af",
+            "run": 48041633024,
+            "job": 147392715081,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-08T11:01:03.122Z"
-          }
+            "nextReviewAt": "2026-12-08T11:24:27.174Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 582,
+              "head": "9dc5c1e671e113a9789698ed543a4e1bdfd41e41",
+              "run": 48037819113,
+              "job": 147379005210,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-08T11:01:03.122Z",
+              "status": "superseded",
+              "observedAt": "2026-12-08T10:39:27.174Z",
+              "reason": "A new exact article revision or approved attempt needs its own validation.",
+              "terminalValidation": {
+                "head": "9dc5c1e671e113a9789698ed543a4e1bdfd41e41",
+                "run": 48037819113,
+                "job": 147379005210,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-08T10:39:26.130Z"
+              }
+            }
+          ]
         }
       },
       {
@@ -795,8 +819,8 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
     },
-    "outcomeSlot": 1,
-    "updatedAt": "2026-12-08T10:36:19.414Z"
+    "outcomeSlot": 2,
+    "updatedAt": "2026-12-08T10:39:27.174Z"
   },
   "history": [
     {
