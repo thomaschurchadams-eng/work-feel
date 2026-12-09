@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T12:17:50.084Z",
+    "updatedAt": "2026-12-09T12:18:18Z",
     "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
@@ -553,8 +553,8 @@
         "candidateTitle": "Robins Financial Deposits More Than $20 Million in Member Rebates",
         "url": "https://creditunionainews.com/news/robins-member-rebate-eligibility.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-09T12:44:57.000Z",
-        "nextAction": "Retry once with canonical C in place; previous terminal failure preserved.",
+        "nextReviewAt": "2026-12-09T12:48:18.000Z",
+        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -573,10 +573,10 @@
             "prNumber": 593,
             "head": "0d74720b60cbb0a3dcae76a0009a65734ebf2749",
             "run": 48299459402,
-            "job": 148287564550,
-            "runAttempt": 1,
+            "job": 148289816644,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-09T12:44:57.000Z"
+            "nextReviewAt": "2026-12-09T12:48:18.000Z"
           },
           "sourceReconciliation": {
             "status": "rebuild-required",
@@ -607,22 +607,37 @@
               },
               "supersededAt": "2026-12-09T12:14:57Z",
               "reason": "Source or CI identity changed; candidate reevaluated against current main."
+            },
+            {
+              "prNumber": 593,
+              "head": "0d74720b60cbb0a3dcae76a0009a65734ebf2749",
+              "run": 48299459402,
+              "job": 148287564550,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-09T12:44:57.000Z",
+              "status": "superseded",
+              "observedAt": "2026-12-09T12:18:18Z",
+              "terminalValidation": {
+                "head": "0d74720b60cbb0a3dcae76a0009a65734ebf2749",
+                "run": 48299459402,
+                "job": 148287564550,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-09T12:17:19.743Z"
+              },
+              "supersededAt": "2026-12-09T12:18:18Z",
+              "reason": "Source or CI identity changed; candidate reevaluated against current main."
             }
           ],
-          "terminalValidation": {
-            "head": "0d74720b60cbb0a3dcae76a0009a65734ebf2749",
-            "run": 48299459402,
-            "job": 148287564550,
-            "runAttempt": 1,
-            "conclusion": "failure",
-            "runConclusion": "failure",
-            "jobConclusion": "failure",
-            "observedAt": "2026-12-09T12:17:19.743Z"
-          },
           "retryBasis": {
             "observedAt": "2026-12-09T12:17:19.743Z",
             "reason": "Runner used the previous checkpoint at checkout; same rebuilt head admitted by released validator after the new canonical C.",
-            "triggered": false
+            "triggered": true,
+            "retryRun": 48299459402,
+            "retryAttempt": 2
           }
         }
       },
@@ -1323,7 +1338,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 7
+    "outcomeSlot": 6
   },
   "history": [
     {
