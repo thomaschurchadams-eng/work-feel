@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T12:14:57Z",
+    "updatedAt": "2026-12-09T12:15:31Z",
     "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
@@ -196,12 +196,12 @@
       },
       {
         "slot": 3,
-        "status": "pending-validation",
+        "status": "technical-failure",
         "candidateTitle": "Q2 Adds AI-Guided Intake to Its Dispute Platform",
         "url": "https://creditunionainews.com/news/q2-dispute-intake-resolution-insights.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-09T12:14:16.000Z",
-        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
+        "nextReviewAt": "2026-12-09T12:45:31.000Z",
+        "nextAction": "Daily Publisher: diagnose this exact gate; relaunch the same-day candidate only on a corrected or supported exact revision, and verify before release.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -325,7 +325,23 @@
             "triggered": true,
             "retryRun": 48294136513,
             "retryAttempt": 2
+          },
+          "terminalValidation": {
+            "head": "d31b37b6cba27418a00d0d7a045bb55144d735f7",
+            "run": 48294136513,
+            "job": 148269900760,
+            "runAttempt": 2,
+            "conclusion": "failure",
+            "runConclusion": "cancelled",
+            "jobConclusion": "cancelled",
+            "observedAt": "2026-12-09T12:15:26.986Z"
           }
+        },
+        "blocker": {
+          "reason": "Refreshed Q2 attempt 2 was canceled at the existing hosted 30-minute cap during rendering (12:14:18Z); no complete exact artifact for the latest homepage/News source. Masked neither earlier green old-source proof nor the prior head checkpoint race.",
+          "observedAt": "2026-12-09T12:15:31Z",
+          "stage": "hosted-validation",
+          "nextAction": "Daily Publisher: diagnose this exact gate; relaunch the same-day candidate only on a corrected or supported exact revision, and verify before release."
         }
       },
       {
@@ -1253,7 +1269,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 6
+    "outcomeSlot": 3
   },
   "history": [
     {
