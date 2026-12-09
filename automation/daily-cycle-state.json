@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T12:16:47Z",
+    "updatedAt": "2026-12-09T12:17:19.743Z",
     "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
@@ -554,7 +554,7 @@
         "url": "https://creditunionainews.com/news/robins-member-rebate-eligibility.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-09T12:44:57.000Z",
-        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
+        "nextAction": "Retry once with canonical C in place; previous terminal failure preserved.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -608,7 +608,22 @@
               "supersededAt": "2026-12-09T12:14:57Z",
               "reason": "Source or CI identity changed; candidate reevaluated against current main."
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "0d74720b60cbb0a3dcae76a0009a65734ebf2749",
+            "run": 48299459402,
+            "job": 148287564550,
+            "runAttempt": 1,
+            "conclusion": "failure",
+            "runConclusion": "failure",
+            "jobConclusion": "failure",
+            "observedAt": "2026-12-09T12:17:19.743Z"
+          },
+          "retryBasis": {
+            "observedAt": "2026-12-09T12:17:19.743Z",
+            "reason": "Runner used the previous checkpoint at checkout; same rebuilt head admitted by released validator after the new canonical C.",
+            "triggered": false
+          }
         }
       },
       {
@@ -1293,7 +1308,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 8
+    "outcomeSlot": 6
   },
   "history": [
     {
