@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T12:44:14Z",
+    "updatedAt": "2026-12-09T12:45:23.604Z",
     "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
@@ -659,7 +659,7 @@
         "url": "https://creditunionainews.com/news/nfib-november-expansion-intentions.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-09T13:14:14.000Z",
-        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
+        "nextAction": "Retry once with canonical C in place; previous terminal failure preserved.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -761,11 +761,19 @@
             }
           ],
           "retryBasis": {
-            "observedAt": "2026-12-09T12:17:50.084Z",
+            "observedAt": "2026-12-09T12:45:23.604Z",
             "reason": "Runner used the previous checkpoint at checkout; same rebuilt head admitted by released validator after the new canonical C.",
-            "triggered": true,
-            "retryRun": 48299724854,
-            "retryAttempt": 2
+            "triggered": false
+          },
+          "terminalValidation": {
+            "head": "81917fca2af37b3380560734c7d92480a3d98de7",
+            "run": 48304573366,
+            "job": 148305461869,
+            "runAttempt": 1,
+            "conclusion": "failure",
+            "runConclusion": "failure",
+            "jobConclusion": "failure",
+            "observedAt": "2026-12-09T12:45:23.604Z"
           }
         }
       },
