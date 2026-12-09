@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T10:38:33Z",
+    "updatedAt": "2026-12-09T10:39:28.739Z",
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -95,7 +95,7 @@
         "url": "https://creditunionainews.com/news/nist-privacy-framework-11.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-09T10:47:33.000Z",
-        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
+        "nextAction": "The prior exact attempt failed before rendering. Start one bounded retry of the same confirmed head and preserve attempt-1 failure on supersession.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -143,7 +143,22 @@
               "supersededAt": "2026-12-09T10:38:33Z",
               "reason": "Source or CI identity changed; candidate reevaluated against current main."
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "c789d1165909f6c6ca571b33eebc0dc5165c63d6",
+            "run": 48283117728,
+            "job": 148230630779,
+            "runAttempt": 1,
+            "conclusion": "failure",
+            "runConclusion": "failure",
+            "jobConclusion": "failure",
+            "observedAt": "2026-12-09T10:39:28.739Z"
+          },
+          "retryBasis": {
+            "observedAt": "2026-12-09T10:39:28.739Z",
+            "reason": "The hosted runner observed the preceding head's checkpoint; fresh released CI admission helper now accepts the same exact code head against current canonical main. One same-job retry; approval and visual checks unchanged.",
+            "triggered": false
+          }
         }
       },
       {
