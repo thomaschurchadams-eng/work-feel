@@ -2,1253 +2,1821 @@
   "version": 1,
   "timezone": "America/New_York",
   "current": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "status": "in-progress",
-    "fullArticleCount": 5,
+    "updatedAt": "2026-12-09T10:05:25Z",
+    "fullArticleCount": 0,
     "alertCount": 0,
-    "evaluatedCandidateCount": 24,
-    "beatsSearched": [
-      "credit-union-industry",
-      "regulation-policy",
-      "regional-cu-primary",
-      "financial-reporting",
-      "payments-core-fintech",
-      "security-fraud",
-      "workforce-household-data",
-      "international-comparisons",
-      "ai-research-platforms"
-    ],
-    "candidateEvaluations": [
-      {
-        "candidateId": "glia-reusable-authentication-workflows",
-        "title": "Glia Adds Reusable Authentication Rules for AI Workflows",
-        "sourceUrl": "https://www.glia.com/news/glia-removes-key-authentication-barrier-to-scaling-agentic-ai-in-banking",
-        "sourcePublishedAt": "2026-12-07",
-        "score": 86.5,
-        "status": "prepared",
-        "reasons": []
-      },
-      {
-        "candidateId": "interac-reporting-tools-payments-canada",
-        "title": "Payments Canada Confirms Its Rails Were Unaffected by Interac Incident",
-        "sourceUrl": "https://www.payments.ca/payment-systems-unaffected-interac-data-security-incident",
-        "sourcePublishedAt": "2026-12-07",
-        "score": 72,
-        "status": "prepared",
-        "reasons": []
-      },
-      {
-        "candidateId": "dcuc-farm-bill-rural-facilities-priority",
-        "title": "Credit Union Group Seeks Equal Priority in Rural Facility Financing",
-        "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-congress-to-give-credit-unions-equal-priority-in-farm-bill-financing-for-rural-facilities/",
-        "sourcePublishedAt": "2026-12-07",
-        "score": 69.8,
-        "status": "prepared",
-        "reasons": []
-      },
-      {
-        "candidateId": "nyfed-november-2026-credit-access-sentiment",
-        "title": "Households See Tighter Credit Access, New York Fed Survey Finds",
-        "sourceUrl": "https://www.newyorkfed.org/newsevents/news/research/2026/20261207",
-        "sourcePublishedAt": "2026-12-07",
-        "score": 69,
-        "status": "prepared",
-        "reasons": []
-      },
-      {
-        "candidateId": "uiccu-heritage-schaumburg-agreement",
-        "title": "U of I Community Credit Union Agrees to Buy Heritage Bank of Schaumburg",
-        "sourceUrl": "https://www.cuinsight.com/press-release/university-of-illinois-community-credit-union-to-acquire-heritage-bank-of-schaumburg-expanding-membership-reach-into-suburban-chicago/",
-        "sourcePublishedAt": "2026-12-07",
-        "score": 67.4,
-        "status": "prepared",
-        "reasons": []
-      },
-      {
-        "candidateId": "true-saline-video-tellers",
-        "title": "TRUE Community Credit Union Opens Saline Branch With Video Teller Service",
-        "sourceUrl": "https://www.cuinsight.com/press-release/true-community-credit-union-opens-larger-branch-in-downtown-saline/",
-        "sourcePublishedAt": "2026-12-07",
-        "score": 66.4,
-        "status": "prepared",
-        "reasons": []
-      },
-      {
-        "candidateId": "fbi-denver-holiday-impersonation",
-        "title": "Colorado FBI office repeats holiday impersonation warning",
-        "sourceUrl": "https://www.fbi.gov/contact-us/field-offices/denver/news/fbi-dcso-be-on-the-lookout-for-scams-during-the-holidays",
-        "sourcePublishedAt": "2026-12-07",
-        "score": 64.2,
-        "status": "rejected",
-        "reasons": [
-          "confidence-below-0.7",
-          "Useful callback reminder but evergreen pattern with prior-year losses and no new measured control or trend in CU data."
-        ]
-      },
-      {
-        "candidateId": "federal-reserve-g19-october-credit",
-        "title": "Federal Reserve monthly consumer credit tables",
-        "sourceUrl": "https://www.federalreserve.gov/RELEASES/g19/",
-        "sourcePublishedAt": "2026-12-07T15:00:00-05:00",
-        "score": 63.4,
-        "status": "rejected",
-        "reasons": [
-          "confidence-below-0.7",
-          "Broad aggregate data and publication-change notice; New York Fed story offers a clearer operational question; no standalone credit-union change authenticated."
-        ]
-      },
-      {
-        "candidateId": "luminate-zealyst-louisiana",
-        "title": "Louisiana league announces leadership development partnership",
-        "sourceUrl": "https://www.cuinsight.com/press-release/luminate-and-zealyst-announce-partnership-to-help-louisianas-credit-unions-attract-develop-and-lead-great-teams/",
-        "sourcePublishedAt": "2026-12-07",
-        "score": 62.3,
-        "status": "rejected",
-        "reasons": [
-          "confidence-below-0.7",
-          "Closely repeats recently published Zealyst league training model; no outcomes or substantially different implementation established."
-        ]
-      },
-      {
-        "candidateId": "advia-clinton-township-branch",
-        "title": "Advia opens a Clinton Township branch",
-        "sourceUrl": "https://creditunions.com/press_releases/advia-credit-union-builds-on-michigan-growth-with-new-clinton-township-branch/",
-        "sourcePublishedAt": "2026-12-07",
-        "score": 58.5,
-        "status": "rejected",
-        "reasons": [
-          "confidence-below-0.7",
-          "score-below-minimum",
-          "Branch expansion only; TRUE's named transactions and member-facing operating distinctions offer stronger separate evidence."
-        ]
-      },
-      {
-        "candidateId": "federal-reserve-h15-dec7",
-        "title": "Federal Reserve daily selected interest rates",
-        "sourceUrl": "https://www.federalreserve.gov/releases/h15/current/Default.htm",
-        "sourcePublishedAt": "2026-12-07T16:15:00-05:00",
-        "score": 56.6,
-        "status": "rejected",
-        "reasons": [
-          "confidence-below-0.7",
-          "score-below-minimum",
-          "Routine publication; unchanged prime and effective federal funds figures across observed dates."
-        ]
-      },
-      {
-        "candidateId": "acusu-funding-week-agenda",
-        "title": "America’s Credit Unions outlines year-end funding agenda",
-        "sourceUrl": "https://www.americascreditunions.org/news-media/news/week-government-funding-deadline-approaches",
-        "sourcePublishedAt": "2026-12-07",
-        "score": 55.2,
-        "status": "rejected",
-        "reasons": [
-          "confidence-below-0.7",
-          "score-below-minimum",
-          "Trade agenda narrowly duplicates active year-end advocacy; not an enacted or sufficiently distinct credit-union decision."
-        ]
-      },
-      {
-        "candidateId": "arvest-visa-dps-credit",
-        "title": "Arvest selects Visa DPS for credit processing",
-        "sourceUrl": "https://investor.visa.com/news/news-details/2026/Arvest-Bank-Selects-Visa-DPS-to-Power-Credit-Processing/default.aspx",
-        "sourcePublishedAt": "2026-12-01",
-        "score": 53.7,
-        "status": "rejected",
-        "reasons": [
-          "confidence-below-0.7",
-          "invalid-or-stale-source-date",
-          "score-below-minimum",
-          "The bank pilot is dated December 1, not the December 7 roundup date."
-        ]
-      },
-      {
-        "candidateId": "bis-fsi-frontier-cyber",
-        "title": "BIS authors' paper on financial-sector AI cyber risk",
-        "sourceUrl": "https://www.bis.org/publications/fsi-paper-28-when-machines-attack-frontier-ai-cyber-threats-and-policy-responses-financial-sector",
-        "sourcePublishedAt": "2026-09-09",
-        "score": 52.9,
-        "status": "rejected",
-        "reasons": [
-          "confidence-below-0.7",
-          "invalid-or-stale-source-date",
-          "score-below-minimum",
-          "September nonbinding research, no December triggering change. Prior coverage addressed shared dependencies."
-        ]
-      },
-      {
-        "candidateId": "qualstar-executive-succession",
-        "title": "Qualstar announces CEO succession",
-        "sourceUrl": "https://www.cuinsight.com/press-release/qualstar-credit-union-ceo-mike-elfstrom-to-retire-after-34-years-michael-bishop-named-successor/",
-        "sourcePublishedAt": "2026-12-07",
-        "score": 51.8,
-        "status": "rejected",
-        "reasons": [
-          "confidence-below-0.7",
-          "score-below-minimum",
-          "Routine succession without a new governance decision for readers."
-        ]
-      },
-      {
-        "candidateId": "rtp-interac-prelaunch-fraud-description",
-        "title": "Interac describes fraud layering on Canada's Real-Time Rail",
-        "sourceUrl": "https://www.interac.ca/en/content/business/how-interac-is-guarding-against-fraud-on-canadas-real-time-rail-and-beyond/",
-        "sourcePublishedAt": "2026-11-09",
-        "score": 50,
-        "status": "rejected",
-        "reasons": [
-          "confidence-below-0.7",
-          "invalid-or-stale-source-date",
-          "score-below-minimum",
-          "December 7 update date does not identify a new control; use original November 9 date."
-        ]
-      },
-      {
-        "candidateId": "interra-lender-personnel",
-        "title": "Interra announces agribusiness lender appointment",
-        "sourceUrl": "https://www.cuinsight.com/press-release/interra-credit-union-announces-agribusiness-lender-lily-cutter/",
-        "sourcePublishedAt": "2026-12-07",
-        "score": 48.3,
-        "status": "rejected",
-        "reasons": [
-          "confidence-below-0.7",
-          "score-below-minimum",
-          "Routine appointment, no new lending policy or operating results."
-        ]
-      },
-      {
-        "candidateId": "fbi-san-diego-impersonation",
-        "title": "FBI San Diego warns about agency impersonation",
-        "sourceUrl": "https://www.fbi.gov/contact-us/field-offices/sandiego/news/fbi-san-diego-warns-of-ongoing-fbi-agent-impersonation-scams",
-        "sourcePublishedAt": "2026-12-02",
-        "score": 48,
-        "status": "rejected",
-        "reasons": [
-          "confidence-below-0.7",
-          "invalid-or-stale-source-date",
-          "score-below-minimum",
-          "December 2 public warning, outside freshness window."
-        ]
-      },
-      {
-        "candidateId": "occ-bsa-outage-notification",
-        "title": "OCC republishes interagency BSA service-disruption statement",
-        "sourceUrl": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-59.html",
-        "sourcePublishedAt": "2026-11-25",
-        "score": 44.1,
-        "status": "rejected",
-        "reasons": [
-          "confidence-below-0.7",
-          "invalid-or-stale-source-date",
-          "score-below-minimum",
-          "Older, substantially covered by existing CUAI BSA outage guide."
-        ]
-      },
-      {
-        "candidateId": "uk-tokenised-settlement-roadmap",
-        "title": "UK Sets a 2028 Target for Tokenised Securities Settlement",
-        "sourceUrl": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
-        "sourcePublishedAt": "2026-12-07",
-        "score": 41.7,
-        "status": "rejected",
-        "reasons": [
-          "confidence-below-0.7",
-          "duplicate-or-near-duplicate",
-          "duplicate-or-near-duplicate",
-          "score-below-minimum",
-          "Covered in December 7 CUAI edition."
-        ]
-      },
-      {
-        "candidateId": "australia-psp-licensing-draft1",
-        "title": "Australia publishes tranche one payment licensing draft",
-        "sourceUrl": "https://consult.treasury.gov.au/c2026-746108",
-        "sourcePublishedAt": "2026-03-12",
-        "score": 41.6,
-        "status": "rejected",
-        "reasons": [
-          "confidence-below-0.7",
-          "invalid-or-stale-source-date",
-          "score-below-minimum",
-          "March draft; no fresh Treasury change verified."
-        ]
-      },
-      {
-        "candidateId": "ffiec-camels-materiality",
-        "title": "FFIEC Refocuses CAMELS Ratings on Material Financial Risk",
-        "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/other20261204a.htm",
-        "sourcePublishedAt": "2026-12-04",
-        "score": 35.8,
-        "status": "rejected",
-        "reasons": [
-          "confidence-below-0.7",
-          "invalid-or-stale-source-date",
-          "duplicate-or-near-duplicate",
-          "duplicate-or-near-duplicate",
-          "score-below-minimum",
-          "Covered December 5. December 7 advocacy coverage is not a second event."
-        ]
-      },
-      {
-        "candidateId": "cutx-crypto-collateral-2026-12-01",
-        "title": "Credit Union of Texas Launches Crypto-Backed Loans",
-        "sourceUrl": "https://www.newswire.com/newsroom/en/banking-and-financial-services/credit-union-of-texas-partners-with-banksocial-to-launch-cutx-unloc-crypto-1547497",
-        "sourcePublishedAt": "2026-12-01",
-        "score": 32.6,
-        "status": "rejected",
-        "reasons": [
-          "confidence-below-0.7",
-          "invalid-or-stale-source-date",
-          "duplicate-or-near-duplicate",
-          "duplicate-or-near-duplicate",
-          "score-below-minimum",
-          "Same program already covered on December 2; December 7 trade-site release not an independent milestone."
-        ]
-      },
-      {
-        "candidateId": "cefcu-2026-12-01",
-        "title": "CEFCU Distributes $58 Million Extraordinary Dividend",
-        "sourceUrl": "https://news.cefcu.com/news/2026-extraordinary-dividend",
-        "sourcePublishedAt": "2026-12-01",
-        "score": 31.6,
-        "status": "rejected",
-        "reasons": [
-          "confidence-below-0.7",
-          "invalid-or-stale-source-date",
-          "duplicate-or-near-duplicate",
-          "duplicate-or-near-duplicate",
-          "score-below-minimum",
-          "Already covered December 3."
-        ]
-      }
-    ],
+    "publications": [],
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "live-verified",
-        "candidateTitle": "Glia Adds Reusable Authentication Rules for AI Workflows",
-        "url": "https://creditunionainews.com/news/glia-reusable-authentication-workflows.html",
+        "status": "prepared",
+        "candidateTitle": "House Funding Bill Puts December Military Payday in Focus",
+        "url": "https://creditunionainews.com/news/house-stopgap-military-pay-december.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T11:21:19.415Z",
-        "nextAction": "Run fresh release and preview gates, then verify the production article, image, News listing and homepage.",
+        "nextReviewAt": "2026-12-09T10:50:25.000Z",
+        "nextAction": "Prepare complete exact-head package and run normal hosted checks; inspect article, placements and image recovery at mobile and desktop widths.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
+            "candidateId": "house-stopgap-military-pay-december",
+            "eventKey": "house-stopgap-military-pay-december",
+            "sourceUrl": "https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year",
+            "sourcePublishedAt": "2026-12-08"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-09T10:05:25Z",
+            "classification": "High",
+            "primaryFunctionalAudience": "Military-serving credit union lending, collections and member support leaders",
+            "sourceReview": "House proposal, not law; dated text and DCUC confirm distinct contingency decision for affected credit unions."
+          }
+        }
+      }
+    ],
+    "evaluatedCandidateCount": 24,
+    "beatsSearched": [
+      "regulation-policy",
+      "payments-core-fintech",
+      "regional-cu-primary",
+      "financial-reporting",
+      "workforce-household-data",
+      "international-comparisons",
+      "credit-union-industry",
+      "security-fraud",
+      "ai-research-platforms"
+    ],
+    "discoveryCoverage": {
+      "date": "2026-12-09",
+      "candidateCount": 24,
+      "beatsSearched": [
+        "regulation-policy",
+        "payments-core-fintech",
+        "regional-cu-primary",
+        "financial-reporting",
+        "workforce-household-data",
+        "international-comparisons",
+        "credit-union-industry",
+        "security-fraud",
+        "ai-research-platforms"
+      ],
+      "directions": [
+        {
+          "id": "regional-cu-leagues-regulators",
+          "status": "searched",
+          "observedAt": "2026-12-09T10:03:19Z",
+          "queryOrRead": "NCUA latest news, house funding, regional releases and independent CU announcements",
+          "sourceUrls": [
+            "https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year",
+            "https://vystarcu.org/personal/resources/news/vystar-credit-union-and-sharonview-federal-credit-union-announce-intent-to-merge",
+            "https://www.robinsfcu.org/member-rebate",
+            "https://www.soundcu.com/blog/sound-credit-union-to-begin-construction-on-new-key-center-branch/",
+            "https://www.cuinsight.com/press-release/dcuc-asks-ncua-to-add-a-no-activity-option-to-stablecoin-reporting/",
+            "https://www.cuinsight.com/press-release/amfirst-awards-more-than-50000-in-grants-to-12-alabama-organizations/",
+            "https://www.cuinsight.com/press-release/dcuc-asks-congress-to-hear-first-from-the-bankers-who-chose-credit-unions/",
+            "https://www.cuinsight.com/press-release/reliant-credit-union-donates-2000-to-literacy-rochester/"
+          ]
+        },
+        {
+          "id": "function-problem",
+          "status": "searched",
+          "observedAt": "2026-12-09T10:03:19Z",
+          "queryOrRead": "Vendor primary Q2 dispute, NIST and FedNow statements and FinCEN public status",
+          "sourceUrls": [
+            "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+            "https://www.q2.com/company/news/pr/q2-introduces-resolution-insights-intelligent-intake-and-investigation-for-dispute-management",
+            "https://bsaefiling.fincen.gov/",
+            "https://www.cuinsight.com/press-release/quinte-enhances-casehub-platform-with-modernized-experience-and-expanded-integrations/",
+            "https://www.cuinsight.com/press-release/narmi-appoints-kevin-pettet-as-svp-and-head-of-growth-to-help-more-banks-and-credit-unions-bring-ai-powered-banking-to-their-customers/",
+            "https://www.cuinsight.com/press-release/il-group-releases-new-whitepaper-examining-the-forces-reshaping-lender-placed-insurance-heading-into-2027/",
+            "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/"
+          ]
+        },
+        {
+          "id": "independent-data-research",
+          "status": "searched",
+          "observedAt": "2026-12-09T10:03:19Z",
+          "queryOrRead": "Federal Reserve G19, NFIB November, BLS revised productivity",
+          "sourceUrls": [
+            "https://www.federalreserve.gov/releases/g19/20261207/",
+            "https://www.nfib.com/news/press-release/new-nfib-survey-small-business-optimism-declines-in-november/",
+            "https://www.bls.gov/news.release/archives/prod2_12082026.htm"
+          ]
+        },
+        {
+          "id": "international-comparisons",
+          "status": "searched",
+          "observedAt": "2026-12-09T10:03:19Z",
+          "queryOrRead": "ECB actual December 7 remarks and December 9 RBI Q-SAFE official release and report",
+          "sourceUrls": [
+            "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154",
+            "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261207~701f447c30.pl.html"
+          ]
+        },
+        {
+          "id": "practical-synthesis",
+          "status": "searched",
+          "observedAt": "2026-12-09T10:03:19Z",
+          "queryOrRead": "CFPB electronic error resolution and NCUA exam/fraud resources; compare with existing CUAI operations coverage",
+          "sourceUrls": [
+            "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+            "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/fraud-prevention-resources"
+          ]
+        }
+      ],
+      "practicalSynthesis": {
+        "question": "What should credit union intake staff retain when software suggests an electronic transfer dispute category?",
+        "noCandidateReason": "CFPB and NCUA define existing regulatory scope and fraud controls, but no distinct measured workflow, independent implementation evidence or new usable synthesis beyond the Q2 event and existing scam/dispute operating coverage."
+      },
+      "verifiedStructure": true,
+      "completeCoverage": true,
+      "accessBlocked": [],
+      "candidateInventory": [
+        {
+          "candidateId": "nist-privacy-framework-11",
+          "eventKey": "nist-privacy-framework-11",
+          "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+          "sourcePublishedAt": "2026-12-08"
+        },
+        {
+          "candidateId": "house-stopgap-military-pay-december",
+          "eventKey": "house-stopgap-military-pay-december",
+          "sourceUrl": "https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year",
+          "sourcePublishedAt": "2026-12-08"
+        },
+        {
+          "candidateId": "q2-dispute-intake-resolution-insights",
+          "eventKey": "q2-dispute-intake-resolution-insights",
+          "sourceUrl": "https://www.q2.com/company/news/pr/q2-introduces-resolution-insights-intelligent-intake-and-investigation-for-dispute-management",
+          "sourcePublishedAt": "2026-12-08"
+        },
+        {
+          "candidateId": "vystar-sharonview-merger-intent",
+          "eventKey": "vystar-sharonview-merger-intent",
+          "sourceUrl": "https://vystarcu.org/personal/resources/news/vystar-credit-union-and-sharonview-federal-credit-union-announce-intent-to-merge",
+          "sourcePublishedAt": "2026-12-08"
+        },
+        {
+          "candidateId": "federal-reserve-october-consumer-credit",
+          "eventKey": "federal-reserve-october-consumer-credit",
+          "sourceUrl": "https://www.federalreserve.gov/releases/g19/20261207/",
+          "sourcePublishedAt": "2026-12-07"
+        },
+        {
+          "candidateId": "nfib-november-expansion-intentions",
+          "eventKey": "nfib-november-expansion-intentions",
+          "sourceUrl": "https://www.nfib.com/news/press-release/new-nfib-survey-small-business-optimism-declines-in-november/",
+          "sourcePublishedAt": "2026-12-08"
+        },
+        {
+          "candidateId": "robins-member-rebate-eligibility",
+          "eventKey": "robins-member-rebate-eligibility",
+          "sourceUrl": "https://www.robinsfcu.org/member-rebate",
+          "sourcePublishedAt": "2026-12-08"
+        },
+        {
+          "candidateId": "india-rbi-quantum-readiness-consultation",
+          "eventKey": "india-rbi-quantum-readiness-consultation",
+          "sourceUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154",
+          "sourcePublishedAt": "2026-12-09"
+        },
+        {
+          "candidateId": "ecb-bank-cyber-response-plans",
+          "eventKey": "ecb-bank-cyber-response-plans",
+          "sourceUrl": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261207~701f447c30.pl.html",
+          "sourcePublishedAt": "2026-12-07"
+        },
+        {
+          "candidateId": "sound-key-center-branch-construction",
+          "eventKey": "sound-key-center-branch-construction",
+          "sourceUrl": "https://www.soundcu.com/blog/sound-credit-union-to-begin-construction-on-new-key-center-branch/",
+          "sourcePublishedAt": "2026-12-08"
+        },
+        {
+          "candidateId": "fincen-sdtm-december-restore-target",
+          "eventKey": "fincen-sdtm-december-restore-target",
+          "sourceUrl": "https://bsaefiling.fincen.gov/",
+          "sourcePublishedAt": null
+        },
+        {
+          "candidateId": "dcuc-stablecoin-no-activity",
+          "eventKey": "dcuc-stablecoin-no-activity",
+          "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-asks-ncua-to-add-a-no-activity-option-to-stablecoin-reporting/",
+          "sourcePublishedAt": "2026-12-08"
+        },
+        {
+          "candidateId": "quinte-casehub-integration",
+          "eventKey": "quinte-casehub-integration",
+          "sourceUrl": "https://www.cuinsight.com/press-release/quinte-enhances-casehub-platform-with-modernized-experience-and-expanded-integrations/",
+          "sourcePublishedAt": "2026-12-08"
+        },
+        {
+          "candidateId": "amfirst-alabama-grants",
+          "eventKey": "amfirst-alabama-grants",
+          "sourceUrl": "https://www.cuinsight.com/press-release/amfirst-awards-more-than-50000-in-grants-to-12-alabama-organizations/",
+          "sourcePublishedAt": null
+        },
+        {
+          "candidateId": "dcuc-bank-acquirer-testimony",
+          "eventKey": "dcuc-bank-acquirer-testimony",
+          "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-asks-congress-to-hear-first-from-the-bankers-who-chose-credit-unions/",
+          "sourcePublishedAt": "2026-12-08"
+        },
+        {
+          "candidateId": "reliant-literacy-donation",
+          "eventKey": "reliant-literacy-donation",
+          "sourceUrl": "https://www.cuinsight.com/press-release/reliant-credit-union-donates-2000-to-literacy-rochester/",
+          "sourcePublishedAt": null
+        },
+        {
+          "candidateId": "narmi-growth-executive",
+          "eventKey": "narmi-growth-executive",
+          "sourceUrl": "https://www.cuinsight.com/press-release/narmi-appoints-kevin-pettet-as-svp-and-head-of-growth-to-help-more-banks-and-credit-unions-bring-ai-powered-banking-to-their-customers/",
+          "sourcePublishedAt": "2026-12-08"
+        },
+        {
+          "candidateId": "ilgroup-lender-placed-insurance-outlook",
+          "eventKey": "ilgroup-lender-placed-insurance-outlook",
+          "sourceUrl": "https://www.cuinsight.com/press-release/il-group-releases-new-whitepaper-examining-the-forces-reshaping-lender-placed-insurance-heading-into-2027/",
+          "sourcePublishedAt": "2026-12-08"
+        },
+        {
+          "candidateId": "sdccu-poinsettia-sponsorship",
+          "eventKey": "sdccu-poinsettia-sponsorship",
+          "sourceUrl": "https://www.cuinsight.com/press-release/sdccu-poinsettia-bowl-announces-2026-matchup/",
+          "sourcePublishedAt": null
+        },
+        {
+          "candidateId": "starlight-capital-one-resident-grant",
+          "eventKey": "starlight-capital-one-resident-grant",
+          "sourceUrl": "https://www.cuinsight.com/press-release/starlight-receives-grant-from-capital-one-to-expand-resident-services-in-washington-d-c/",
+          "sourcePublishedAt": null
+        },
+        {
+          "candidateId": "affinity-holiday-giving",
+          "eventKey": "affinity-holiday-giving",
+          "sourceUrl": "https://www.cuinsight.com/press-release/affinity-federal-credit-union-employees-continue-five-year-tradition-of-giving-back-during-the-holidays/",
+          "sourcePublishedAt": null
+        },
+        {
+          "candidateId": "bls-quarter-three-labor-productivity",
+          "eventKey": "bls-quarter-three-labor-productivity",
+          "sourceUrl": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+          "sourcePublishedAt": "2026-12-08"
+        },
+        {
+          "candidateId": "fednow-january-cross-border-dated",
+          "eventKey": "fednow-january-cross-border-dated",
+          "sourceUrl": "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/",
+          "sourcePublishedAt": "2026-12-04"
+        },
+        {
+          "candidateId": "sky-on-tap-merger-member-vote",
+          "eventKey": "sky-on-tap-merger-member-vote",
+          "sourceUrl": "https://www.cuinsight.com/press-release/sky-federal-credit-union-and-on-tap-credit-union-reach-important-milestone-in-merger-partnership/",
+          "sourcePublishedAt": "2026-12-03"
+        }
+      ],
+      "candidateTarget": 24,
+      "candidateShortfallReason": null,
+      "releaseReady": false
+    },
+    "candidateEvaluations": [
+      {
+        "candidateId": "nist-privacy-framework-11",
+        "title": "NIST Brings Its Privacy Framework Closer to Its Cybersecurity Framework",
+        "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+        "sourcePublishedAt": "2026-12-08",
+        "status": "selected",
+        "reasons": [],
+        "editorialNote": "NIST voluntary final framework and separate CSF basis; choose where a legitimate data use still creates a privacy risk.",
+        "score": 81.9
+      },
+      {
+        "candidateId": "house-stopgap-military-pay-december",
+        "title": "House Funding Bill Puts December Military Payday in Focus",
+        "sourceUrl": "https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year",
+        "sourcePublishedAt": "2026-12-08",
+        "status": "prepared",
+        "reasons": [],
+        "editorialNote": "House proposal, not law; dated text and DCUC confirm distinct contingency decision for affected credit unions.",
+        "score": 74.7
+      },
+      {
+        "candidateId": "q2-dispute-intake-resolution-insights",
+        "title": "Q2 Adds AI-Guided Intake to Its Dispute Platform",
+        "sourceUrl": "https://www.q2.com/company/news/pr/q2-introduces-resolution-insights-intelligent-intake-and-investigation-for-dispute-management",
+        "sourcePublishedAt": "2026-12-08",
+        "status": "selected",
+        "reasons": [],
+        "editorialNote": "Early Adopter for Q2-hosted institutions, not generally available or measured. Test when a reviewer can override the proposed reason and what is retained.",
+        "score": 74.7
+      },
+      {
+        "candidateId": "vystar-sharonview-merger-intent",
+        "title": "VyStar and Sharonview Announce Intent to Merge",
+        "sourceUrl": "https://vystarcu.org/personal/resources/news/vystar-credit-union-and-sharonview-federal-credit-union-announce-intent-to-merge",
+        "sourcePublishedAt": "2026-12-08",
+        "status": "selected",
+        "reasons": [],
+        "editorialNote": "Joint release plus Sharonview member FAQ. Keep current service channels, not a completed deal; source does not supply integration date.",
+        "score": 73
+      },
+      {
+        "candidateId": "federal-reserve-october-consumer-credit",
+        "title": "Fed Data Show Revolving Credit Fell in October",
+        "sourceUrl": "https://www.federalreserve.gov/releases/g19/20261207/",
+        "sourcePublishedAt": "2026-12-07",
+        "status": "selected",
+        "reasons": [],
+        "editorialNote": "National G19 balances, not rejection or delinquency; isolate local balances and payments before changing line strategy.",
+        "score": 68.1
+      },
+      {
+        "candidateId": "nfib-november-expansion-intentions",
+        "title": "NFIB Survey Shows Fewer Small Firms Plan to Expand",
+        "sourceUrl": "https://www.nfib.com/news/press-release/new-nfib-survey-small-business-optimism-declines-in-november/",
+        "sourcePublishedAt": "2026-12-08",
+        "status": "selected",
+        "reasons": [],
+        "editorialNote": "Owner-reported expectations distinct from last week's Fiserv merchant transaction measures. Useful for pipeline follow-up, not underwriting.",
+        "score": 69.8
+      },
+      {
+        "candidateId": "robins-member-rebate-eligibility",
+        "title": "Robins Financial Deposits More Than $20 Million in Member Rebates",
+        "sourceUrl": "https://www.robinsfcu.org/member-rebate",
+        "sourcePublishedAt": "2026-12-08",
+        "status": "selected",
+        "reasons": [],
+        "editorialNote": "Actual payment plus treatment of tenure, product use and balances; distinct from CEFCU's dividend-allocation mechanics.",
+        "score": 69.5
+      },
+      {
+        "candidateId": "india-rbi-quantum-readiness-consultation",
+        "title": "India Opens Comment on a Quantum Readiness Roadmap for Financial Firms",
+        "sourceUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154",
+        "sourcePublishedAt": "2026-12-09",
+        "status": "selected",
+        "reasons": [],
+        "editorialNote": "India consultation through Dec 22, not U.S. rules. Concrete vendor inventory and replacement ownership comparison; not a claim that encryption is broken.",
+        "score": 81.6
+      },
+      {
+        "candidateId": "ecb-bank-cyber-response-plans",
+        "title": "ECB Reviews Banks’ Action Plans for Frontier AI Cyber Risks",
+        "sourceUrl": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261207~701f447c30.pl.html",
+        "sourcePublishedAt": "2026-12-07",
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7"
+        ],
+        "editorialNote": "Comparative signal but no findings or new control in source; overlap with recent UK risk reporting and stronger distinct privacy and crypto coverage."
+      },
+      {
+        "candidateId": "sound-key-center-branch-construction",
+        "title": "Sound Plans Replacement Key Center Branch",
+        "sourceUrl": "https://www.soundcu.com/blog/sound-credit-union-to-begin-construction-on-new-key-center-branch/",
+        "sourcePublishedAt": "2026-12-08",
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7",
+          "score-below-minimum"
+        ],
+        "editorialNote": "Construction announcement; insufficient new service and continuity operating evidence compared with prior edition's branch access story."
+      },
+      {
+        "candidateId": "fincen-sdtm-december-restore-target",
+        "title": "FinCEN Targets December 14 for Batch Filing Restoration",
+        "sourceUrl": "https://bsaefiling.fincen.gov/",
+        "sourcePublishedAt": null,
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7",
+          "invalid-or-stale-source-date"
+        ],
+        "editorialNote": "Official status banner is undated and not restoration; dated December 8 corroboration from ABA cannot freeze exact original source date."
+      },
+      {
+        "candidateId": "dcuc-stablecoin-no-activity",
+        "title": "DCUC Requests No-Activity Stablecoin Reporting Option",
+        "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-asks-ncua-to-add-a-no-activity-option-to-stablecoin-reporting/",
+        "sourcePublishedAt": "2026-12-08",
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7"
+        ],
+        "editorialNote": "Individual advocate's request on known Schedule J; no new NCUA action or implementation permission."
+      },
+      {
+        "candidateId": "quinte-casehub-integration",
+        "title": "Quinte Refreshes CaseHUB Integrations",
+        "sourceUrl": "https://www.cuinsight.com/press-release/quinte-enhances-casehub-platform-with-modernized-experience-and-expanded-integrations/",
+        "sourcePublishedAt": "2026-12-08",
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7"
+        ],
+        "editorialNote": "Vendor refresh without independently substantiated performance; Q2's specified review path is materially stronger."
+      },
+      {
+        "candidateId": "amfirst-alabama-grants",
+        "title": "AmFirst Awards Alabama Community Grants",
+        "sourceUrl": "https://www.cuinsight.com/press-release/amfirst-awards-more-than-50000-in-grants-to-12-alabama-organizations/",
+        "sourcePublishedAt": null,
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7",
+          "invalid-or-stale-source-date",
+          "score-below-minimum"
+        ],
+        "editorialNote": "Routine grants promotion; ceremony December 3; no distinct operational change."
+      },
+      {
+        "candidateId": "dcuc-bank-acquirer-testimony",
+        "title": "DCUC Asks Congress to Hear Former Bank Chairs",
+        "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-asks-congress-to-hear-first-from-the-bankers-who-chose-credit-unions/",
+        "sourcePublishedAt": "2026-12-08",
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7",
+          "score-below-minimum"
+        ],
+        "editorialNote": "Advocacy restates completed transactions; no hearing scheduled in source or new transaction terms."
+      },
+      {
+        "candidateId": "reliant-literacy-donation",
+        "title": "Reliant Donates to Literacy Rochester",
+        "sourceUrl": "https://www.cuinsight.com/press-release/reliant-credit-union-donates-2000-to-literacy-rochester/",
+        "sourcePublishedAt": null,
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7",
+          "invalid-or-stale-source-date",
+          "score-below-minimum"
+        ],
+        "editorialNote": "Routine grant, not a supported broader outcome."
+      },
+      {
+        "candidateId": "narmi-growth-executive",
+        "title": "Narmi Names Growth Executive",
+        "sourceUrl": "https://www.cuinsight.com/press-release/narmi-appoints-kevin-pettet-as-svp-and-head-of-growth-to-help-more-banks-and-credit-unions-bring-ai-powered-banking-to-their-customers/",
+        "sourcePublishedAt": "2026-12-08",
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7",
+          "score-below-minimum"
+        ],
+        "editorialNote": "Personnel announcement, no new CU adoption or product evidence."
+      },
+      {
+        "candidateId": "ilgroup-lender-placed-insurance-outlook",
+        "title": "IL Group Releases Lender-Placed Insurance Outlook",
+        "sourceUrl": "https://www.cuinsight.com/press-release/il-group-releases-new-whitepaper-examining-the-forces-reshaping-lender-placed-insurance-heading-into-2027/",
+        "sourcePublishedAt": "2026-12-08",
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7",
+          "score-below-minimum"
+        ],
+        "editorialNote": "Broker predictions and older GSE guidance; no independent current evidence of modeled impact."
+      },
+      {
+        "candidateId": "sdccu-poinsettia-sponsorship",
+        "title": "SDCCU Announces Sponsored Bowl Matchup",
+        "sourceUrl": "https://www.cuinsight.com/press-release/sdccu-poinsettia-bowl-announces-2026-matchup/",
+        "sourcePublishedAt": null,
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7",
+          "invalid-or-stale-source-date",
+          "score-below-minimum"
+        ],
+        "editorialNote": "Sponsor promotion, no distinct financial services development."
+      },
+      {
+        "candidateId": "starlight-capital-one-resident-grant",
+        "title": "Capital One Gives Starlight a Resident Services Grant",
+        "sourceUrl": "https://www.cuinsight.com/press-release/starlight-receives-grant-from-capital-one-to-expand-resident-services-in-washington-d-c/",
+        "sourcePublishedAt": null,
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7",
+          "invalid-or-stale-source-date",
+          "score-below-minimum"
+        ],
+        "editorialNote": "Bank grant announcement, no established credit-union path or outcomes."
+      },
+      {
+        "candidateId": "affinity-holiday-giving",
+        "title": "Affinity Employees Continue Holiday Giving",
+        "sourceUrl": "https://www.cuinsight.com/press-release/affinity-federal-credit-union-employees-continue-five-year-tradition-of-giving-back-during-the-holidays/",
+        "sourcePublishedAt": null,
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7",
+          "invalid-or-stale-source-date",
+          "score-below-minimum"
+        ],
+        "editorialNote": "Employee volunteer promotion, not workforce operations evidence."
+      },
+      {
+        "candidateId": "bls-quarter-three-labor-productivity",
+        "title": "BLS Revises Third Quarter Productivity",
+        "sourceUrl": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+        "sourcePublishedAt": "2026-12-08",
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7"
+        ],
+        "editorialNote": "Aggregate nonfarm data unsuitable as credit-union staffing or AI productivity benchmark."
+      },
+      {
+        "candidateId": "fednow-january-cross-border-dated",
+        "title": "FedNow Announces U.S. Leg Cross-Border Processing",
+        "sourceUrl": "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/",
+        "sourcePublishedAt": "2026-12-04",
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7",
+          "invalid-or-stale-source-date"
+        ],
+        "editorialNote": "December 4 original outside 72-hour window; January implementation does not reset source date."
+      },
+      {
+        "candidateId": "sky-on-tap-merger-member-vote",
+        "title": "Sky and On Tap Advance to a Member Merger Vote",
+        "sourceUrl": "https://www.cuinsight.com/press-release/sky-federal-credit-union-and-on-tap-credit-union-reach-important-milestone-in-merger-partnership/",
+        "sourcePublishedAt": "2026-12-03",
+        "status": "rejected",
+        "reasons": [
+          "confidence-below-0.7",
+          "invalid-or-stale-source-date",
+          "duplicate-or-near-duplicate",
+          "duplicate-or-near-duplicate",
+          "score-below-minimum"
+        ],
+        "editorialNote": "Already published and December 3 source outside window."
+      }
+    ],
+    "browserReadiness": {
+      "status": "blocked",
+      "commit": "1f18f886a6794408ea3db4edc8254123588550eb",
+      "observedAt": "2026-12-09T10:00:09.379Z",
+      "code": "browser-launch-or-smoke-failed",
+      "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
+      "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
+    },
+    "outcomeSlot": 1
+  },
+  "history": [
+    {
+      "date": "2026-12-08",
+      "status": "in-progress",
+      "fullArticleCount": 5,
+      "alertCount": 0,
+      "evaluatedCandidateCount": 24,
+      "beatsSearched": [
+        "credit-union-industry",
+        "regulation-policy",
+        "regional-cu-primary",
+        "financial-reporting",
+        "payments-core-fintech",
+        "security-fraud",
+        "workforce-household-data",
+        "international-comparisons",
+        "ai-research-platforms"
+      ],
+      "candidateEvaluations": [
+        {
+          "candidateId": "glia-reusable-authentication-workflows",
+          "title": "Glia Adds Reusable Authentication Rules for AI Workflows",
+          "sourceUrl": "https://www.glia.com/news/glia-removes-key-authentication-barrier-to-scaling-agentic-ai-in-banking",
+          "sourcePublishedAt": "2026-12-07",
+          "score": 86.5,
+          "status": "prepared",
+          "reasons": []
+        },
+        {
+          "candidateId": "interac-reporting-tools-payments-canada",
+          "title": "Payments Canada Confirms Its Rails Were Unaffected by Interac Incident",
+          "sourceUrl": "https://www.payments.ca/payment-systems-unaffected-interac-data-security-incident",
+          "sourcePublishedAt": "2026-12-07",
+          "score": 72,
+          "status": "prepared",
+          "reasons": []
+        },
+        {
+          "candidateId": "dcuc-farm-bill-rural-facilities-priority",
+          "title": "Credit Union Group Seeks Equal Priority in Rural Facility Financing",
+          "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-congress-to-give-credit-unions-equal-priority-in-farm-bill-financing-for-rural-facilities/",
+          "sourcePublishedAt": "2026-12-07",
+          "score": 69.8,
+          "status": "prepared",
+          "reasons": []
+        },
+        {
+          "candidateId": "nyfed-november-2026-credit-access-sentiment",
+          "title": "Households See Tighter Credit Access, New York Fed Survey Finds",
+          "sourceUrl": "https://www.newyorkfed.org/newsevents/news/research/2026/20261207",
+          "sourcePublishedAt": "2026-12-07",
+          "score": 69,
+          "status": "prepared",
+          "reasons": []
+        },
+        {
+          "candidateId": "uiccu-heritage-schaumburg-agreement",
+          "title": "U of I Community Credit Union Agrees to Buy Heritage Bank of Schaumburg",
+          "sourceUrl": "https://www.cuinsight.com/press-release/university-of-illinois-community-credit-union-to-acquire-heritage-bank-of-schaumburg-expanding-membership-reach-into-suburban-chicago/",
+          "sourcePublishedAt": "2026-12-07",
+          "score": 67.4,
+          "status": "prepared",
+          "reasons": []
+        },
+        {
+          "candidateId": "true-saline-video-tellers",
+          "title": "TRUE Community Credit Union Opens Saline Branch With Video Teller Service",
+          "sourceUrl": "https://www.cuinsight.com/press-release/true-community-credit-union-opens-larger-branch-in-downtown-saline/",
+          "sourcePublishedAt": "2026-12-07",
+          "score": 66.4,
+          "status": "prepared",
+          "reasons": []
+        },
+        {
+          "candidateId": "fbi-denver-holiday-impersonation",
+          "title": "Colorado FBI office repeats holiday impersonation warning",
+          "sourceUrl": "https://www.fbi.gov/contact-us/field-offices/denver/news/fbi-dcso-be-on-the-lookout-for-scams-during-the-holidays",
+          "sourcePublishedAt": "2026-12-07",
+          "score": 64.2,
+          "status": "rejected",
+          "reasons": [
+            "confidence-below-0.7",
+            "Useful callback reminder but evergreen pattern with prior-year losses and no new measured control or trend in CU data."
+          ]
+        },
+        {
+          "candidateId": "federal-reserve-g19-october-credit",
+          "title": "Federal Reserve monthly consumer credit tables",
+          "sourceUrl": "https://www.federalreserve.gov/RELEASES/g19/",
+          "sourcePublishedAt": "2026-12-07T15:00:00-05:00",
+          "score": 63.4,
+          "status": "rejected",
+          "reasons": [
+            "confidence-below-0.7",
+            "Broad aggregate data and publication-change notice; New York Fed story offers a clearer operational question; no standalone credit-union change authenticated."
+          ]
+        },
+        {
+          "candidateId": "luminate-zealyst-louisiana",
+          "title": "Louisiana league announces leadership development partnership",
+          "sourceUrl": "https://www.cuinsight.com/press-release/luminate-and-zealyst-announce-partnership-to-help-louisianas-credit-unions-attract-develop-and-lead-great-teams/",
+          "sourcePublishedAt": "2026-12-07",
+          "score": 62.3,
+          "status": "rejected",
+          "reasons": [
+            "confidence-below-0.7",
+            "Closely repeats recently published Zealyst league training model; no outcomes or substantially different implementation established."
+          ]
+        },
+        {
+          "candidateId": "advia-clinton-township-branch",
+          "title": "Advia opens a Clinton Township branch",
+          "sourceUrl": "https://creditunions.com/press_releases/advia-credit-union-builds-on-michigan-growth-with-new-clinton-township-branch/",
+          "sourcePublishedAt": "2026-12-07",
+          "score": 58.5,
+          "status": "rejected",
+          "reasons": [
+            "confidence-below-0.7",
+            "score-below-minimum",
+            "Branch expansion only; TRUE's named transactions and member-facing operating distinctions offer stronger separate evidence."
+          ]
+        },
+        {
+          "candidateId": "federal-reserve-h15-dec7",
+          "title": "Federal Reserve daily selected interest rates",
+          "sourceUrl": "https://www.federalreserve.gov/releases/h15/current/Default.htm",
+          "sourcePublishedAt": "2026-12-07T16:15:00-05:00",
+          "score": 56.6,
+          "status": "rejected",
+          "reasons": [
+            "confidence-below-0.7",
+            "score-below-minimum",
+            "Routine publication; unchanged prime and effective federal funds figures across observed dates."
+          ]
+        },
+        {
+          "candidateId": "acusu-funding-week-agenda",
+          "title": "America’s Credit Unions outlines year-end funding agenda",
+          "sourceUrl": "https://www.americascreditunions.org/news-media/news/week-government-funding-deadline-approaches",
+          "sourcePublishedAt": "2026-12-07",
+          "score": 55.2,
+          "status": "rejected",
+          "reasons": [
+            "confidence-below-0.7",
+            "score-below-minimum",
+            "Trade agenda narrowly duplicates active year-end advocacy; not an enacted or sufficiently distinct credit-union decision."
+          ]
+        },
+        {
+          "candidateId": "arvest-visa-dps-credit",
+          "title": "Arvest selects Visa DPS for credit processing",
+          "sourceUrl": "https://investor.visa.com/news/news-details/2026/Arvest-Bank-Selects-Visa-DPS-to-Power-Credit-Processing/default.aspx",
+          "sourcePublishedAt": "2026-12-01",
+          "score": 53.7,
+          "status": "rejected",
+          "reasons": [
+            "confidence-below-0.7",
+            "invalid-or-stale-source-date",
+            "score-below-minimum",
+            "The bank pilot is dated December 1, not the December 7 roundup date."
+          ]
+        },
+        {
+          "candidateId": "bis-fsi-frontier-cyber",
+          "title": "BIS authors' paper on financial-sector AI cyber risk",
+          "sourceUrl": "https://www.bis.org/publications/fsi-paper-28-when-machines-attack-frontier-ai-cyber-threats-and-policy-responses-financial-sector",
+          "sourcePublishedAt": "2026-09-09",
+          "score": 52.9,
+          "status": "rejected",
+          "reasons": [
+            "confidence-below-0.7",
+            "invalid-or-stale-source-date",
+            "score-below-minimum",
+            "September nonbinding research, no December triggering change. Prior coverage addressed shared dependencies."
+          ]
+        },
+        {
+          "candidateId": "qualstar-executive-succession",
+          "title": "Qualstar announces CEO succession",
+          "sourceUrl": "https://www.cuinsight.com/press-release/qualstar-credit-union-ceo-mike-elfstrom-to-retire-after-34-years-michael-bishop-named-successor/",
+          "sourcePublishedAt": "2026-12-07",
+          "score": 51.8,
+          "status": "rejected",
+          "reasons": [
+            "confidence-below-0.7",
+            "score-below-minimum",
+            "Routine succession without a new governance decision for readers."
+          ]
+        },
+        {
+          "candidateId": "rtp-interac-prelaunch-fraud-description",
+          "title": "Interac describes fraud layering on Canada's Real-Time Rail",
+          "sourceUrl": "https://www.interac.ca/en/content/business/how-interac-is-guarding-against-fraud-on-canadas-real-time-rail-and-beyond/",
+          "sourcePublishedAt": "2026-11-09",
+          "score": 50,
+          "status": "rejected",
+          "reasons": [
+            "confidence-below-0.7",
+            "invalid-or-stale-source-date",
+            "score-below-minimum",
+            "December 7 update date does not identify a new control; use original November 9 date."
+          ]
+        },
+        {
+          "candidateId": "interra-lender-personnel",
+          "title": "Interra announces agribusiness lender appointment",
+          "sourceUrl": "https://www.cuinsight.com/press-release/interra-credit-union-announces-agribusiness-lender-lily-cutter/",
+          "sourcePublishedAt": "2026-12-07",
+          "score": 48.3,
+          "status": "rejected",
+          "reasons": [
+            "confidence-below-0.7",
+            "score-below-minimum",
+            "Routine appointment, no new lending policy or operating results."
+          ]
+        },
+        {
+          "candidateId": "fbi-san-diego-impersonation",
+          "title": "FBI San Diego warns about agency impersonation",
+          "sourceUrl": "https://www.fbi.gov/contact-us/field-offices/sandiego/news/fbi-san-diego-warns-of-ongoing-fbi-agent-impersonation-scams",
+          "sourcePublishedAt": "2026-12-02",
+          "score": 48,
+          "status": "rejected",
+          "reasons": [
+            "confidence-below-0.7",
+            "invalid-or-stale-source-date",
+            "score-below-minimum",
+            "December 2 public warning, outside freshness window."
+          ]
+        },
+        {
+          "candidateId": "occ-bsa-outage-notification",
+          "title": "OCC republishes interagency BSA service-disruption statement",
+          "sourceUrl": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-59.html",
+          "sourcePublishedAt": "2026-11-25",
+          "score": 44.1,
+          "status": "rejected",
+          "reasons": [
+            "confidence-below-0.7",
+            "invalid-or-stale-source-date",
+            "score-below-minimum",
+            "Older, substantially covered by existing CUAI BSA outage guide."
+          ]
+        },
+        {
+          "candidateId": "uk-tokenised-settlement-roadmap",
+          "title": "UK Sets a 2028 Target for Tokenised Securities Settlement",
+          "sourceUrl": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+          "sourcePublishedAt": "2026-12-07",
+          "score": 41.7,
+          "status": "rejected",
+          "reasons": [
+            "confidence-below-0.7",
+            "duplicate-or-near-duplicate",
+            "duplicate-or-near-duplicate",
+            "score-below-minimum",
+            "Covered in December 7 CUAI edition."
+          ]
+        },
+        {
+          "candidateId": "australia-psp-licensing-draft1",
+          "title": "Australia publishes tranche one payment licensing draft",
+          "sourceUrl": "https://consult.treasury.gov.au/c2026-746108",
+          "sourcePublishedAt": "2026-03-12",
+          "score": 41.6,
+          "status": "rejected",
+          "reasons": [
+            "confidence-below-0.7",
+            "invalid-or-stale-source-date",
+            "score-below-minimum",
+            "March draft; no fresh Treasury change verified."
+          ]
+        },
+        {
+          "candidateId": "ffiec-camels-materiality",
+          "title": "FFIEC Refocuses CAMELS Ratings on Material Financial Risk",
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/other20261204a.htm",
+          "sourcePublishedAt": "2026-12-04",
+          "score": 35.8,
+          "status": "rejected",
+          "reasons": [
+            "confidence-below-0.7",
+            "invalid-or-stale-source-date",
+            "duplicate-or-near-duplicate",
+            "duplicate-or-near-duplicate",
+            "score-below-minimum",
+            "Covered December 5. December 7 advocacy coverage is not a second event."
+          ]
+        },
+        {
+          "candidateId": "cutx-crypto-collateral-2026-12-01",
+          "title": "Credit Union of Texas Launches Crypto-Backed Loans",
+          "sourceUrl": "https://www.newswire.com/newsroom/en/banking-and-financial-services/credit-union-of-texas-partners-with-banksocial-to-launch-cutx-unloc-crypto-1547497",
+          "sourcePublishedAt": "2026-12-01",
+          "score": 32.6,
+          "status": "rejected",
+          "reasons": [
+            "confidence-below-0.7",
+            "invalid-or-stale-source-date",
+            "duplicate-or-near-duplicate",
+            "duplicate-or-near-duplicate",
+            "score-below-minimum",
+            "Same program already covered on December 2; December 7 trade-site release not an independent milestone."
+          ]
+        },
+        {
+          "candidateId": "cefcu-2026-12-01",
+          "title": "CEFCU Distributes $58 Million Extraordinary Dividend",
+          "sourceUrl": "https://news.cefcu.com/news/2026-extraordinary-dividend",
+          "sourcePublishedAt": "2026-12-01",
+          "score": 31.6,
+          "status": "rejected",
+          "reasons": [
+            "confidence-below-0.7",
+            "invalid-or-stale-source-date",
+            "duplicate-or-near-duplicate",
+            "duplicate-or-near-duplicate",
+            "score-below-minimum",
+            "Already covered December 3."
+          ]
+        }
+      ],
+      "regularPublicationSlots": [
+        {
+          "slot": 1,
+          "status": "live-verified",
+          "candidateTitle": "Glia Adds Reusable Authentication Rules for AI Workflows",
+          "url": "https://creditunionainews.com/news/glia-reusable-authentication-workflows.html",
+          "accountableOwner": "daily-publisher",
+          "nextReviewAt": "2026-12-08T11:21:19.415Z",
+          "nextAction": "Run fresh release and preview gates, then verify the production article, image, News listing and homepage.",
+          "outcomeScope": "cycle",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "glia-reusable-authentication-workflows",
+              "eventKey": "glia-reusable-authentication-workflows",
+              "sourceUrl": "https://www.glia.com/news/glia-removes-key-authentication-barrier-to-scaling-agentic-ai-in-banking",
+              "sourcePublishedAt": "2026-12-07"
+            },
+            "preparation": {
+              "preparedAt": "2026-12-08T10:11:20.464Z",
+              "classification": "Standard",
+              "primaryFunctionalAudience": "Credit-union IT security, digital banking and contact-center leads",
+              "sourceReview": "The first question for IT and member service: where a prior identity check can carry over, and where the next action requires a new check."
+            },
+            "pending": {
+              "prNumber": 581,
+              "head": "3008f6f04ec2cc3651f68e63e1bf065236812de2",
+              "run": 48037465333,
+              "job": 147377804624,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-08T10:59:07.548Z"
+            },
+            "terminalValidation": {
+              "head": "3008f6f04ec2cc3651f68e63e1bf065236812de2",
+              "run": 48037465333,
+              "job": 147377804624,
+              "runAttempt": 1,
+              "conclusion": "success",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "observedAt": "2026-12-08T10:35:20.838Z"
+            },
+            "terminalAcceptance": {
+              "head": "3008f6f04ec2cc3651f68e63e1bf065236812de2",
+              "run": 48037465333,
+              "job": 147377804624,
+              "runAttempt": 1,
+              "artifactId": 16159386380,
+              "artifactSha256": "08210d59af174f10b04d5d29b351feb6ec43706b222feae79c168a21bfa7b7a4",
+              "artifactSizeBytes": 146599050,
+              "renderedChecks": 50,
+              "failedChecks": 0,
+              "viewports": [
+                390,
+                1440
+              ],
+              "visualReviewedAt": "2026-12-08T10:36:18.348Z",
+              "observation": "Personally inspected the complete 390px and 1440px article, matching lead News/home cards and preserved Fiserv/UK settlement cards. Title, date, deck, full hero, vendor limits, useful staff test, single newsletter invitation and links remain readable. Expected-404 text-only fallback is legible at both widths; normal/recovery and accessibility passed (50 rendered checks)."
+            }
+          },
+          "productionCommit": "0ea3f955a406777990a193badc076d45836e9188",
+          "verifiedAt": "2026-12-08T10:37:27.422Z"
+        },
+        {
+          "slot": 2,
+          "status": "live-verified",
+          "candidateTitle": "Payments Canada Confirms Its Rails Were Unaffected by Interac Incident",
+          "url": "https://creditunionainews.com/news/interac-reporting-tools-payments-canada.html",
+          "accountableOwner": "daily-publisher",
+          "nextReviewAt": "2026-12-08T11:50:34.212Z",
+          "nextAction": "Run fresh release and preview gates, then verify the production article, image, News listing and homepage.",
+          "outcomeScope": "cycle",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "interac-reporting-tools-payments-canada",
+              "eventKey": "interac-reporting-tools-payments-canada",
+              "sourceUrl": "https://www.payments.ca/payment-systems-unaffected-interac-data-security-incident",
+              "sourcePublishedAt": "2026-12-07"
+            },
+            "preparation": {
+              "preparedAt": "2026-12-08T10:14:42.352Z",
+              "classification": "Standard",
+              "primaryFunctionalAudience": "Credit-union third-party risk, payments operations and incident response leads",
+              "sourceReview": "U.S. credit unions can distinguish an affected reporting portal's access/data from transaction availability during a vendor incident. Canadian incident, no U.S. impact claimed."
+            },
+            "pending": {
+              "prNumber": 582,
+              "head": "288cf5526b119ee3b8e078dca2a6ff0e9d06c7af",
+              "run": 48041633024,
+              "job": 147393769046,
+              "runAttempt": 2,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-08T11:25:27.259Z"
+            },
+            "validationHistory": [
+              {
+                "prNumber": 582,
+                "head": "9dc5c1e671e113a9789698ed543a4e1bdfd41e41",
+                "run": 48037819113,
+                "job": 147379005210,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-08T11:01:03.122Z",
+                "status": "superseded",
+                "observedAt": "2026-12-08T10:39:27.174Z",
+                "reason": "A new exact article revision or approved attempt needs its own validation.",
+                "terminalValidation": {
+                  "head": "9dc5c1e671e113a9789698ed543a4e1bdfd41e41",
+                  "run": 48037819113,
+                  "job": 147379005210,
+                  "runAttempt": 1,
+                  "conclusion": "success",
+                  "runConclusion": "success",
+                  "jobConclusion": "success",
+                  "observedAt": "2026-12-08T10:39:26.130Z"
+                }
+              },
+              {
+                "prNumber": 582,
+                "head": "288cf5526b119ee3b8e078dca2a6ff0e9d06c7af",
+                "run": 48041633024,
+                "job": 147392715081,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-08T11:24:27.174Z",
+                "status": "superseded",
+                "observedAt": "2026-12-08T10:40:27.259Z",
+                "reason": "A new exact article revision or approved attempt needs its own validation.",
+                "terminalValidation": {
+                  "head": "288cf5526b119ee3b8e078dca2a6ff0e9d06c7af",
+                  "run": 48041633024,
+                  "job": 147392715081,
+                  "runAttempt": 1,
+                  "conclusion": "failure",
+                  "runConclusion": "failure",
+                  "jobConclusion": "failure",
+                  "observedAt": "2026-12-08T10:40:15.491Z"
+                }
+              }
+            ],
+            "terminalValidation": {
+              "head": "288cf5526b119ee3b8e078dca2a6ff0e9d06c7af",
+              "run": 48041633024,
+              "job": 147393769046,
+              "runAttempt": 2,
+              "conclusion": "success",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "observedAt": "2026-12-08T11:03:07.787Z"
+            },
+            "terminalAcceptance": {
+              "head": "288cf5526b119ee3b8e078dca2a6ff0e9d06c7af",
+              "run": 48041633024,
+              "job": 147393769046,
+              "runAttempt": 2,
+              "artifactId": 16160738689,
+              "artifactSha256": "7c79a87e390f7c9cf07eb3d90a49e4a6a89084f4e6177c4dbd3d80312284bee5",
+              "artifactSizeBytes": 146099286,
+              "renderedChecks": 50,
+              "failedChecks": 0,
+              "viewports": [
+                390,
+                1440
+              ],
+              "visualReviewedAt": "2026-12-08T11:05:33.096Z",
+              "observation": "Inspected the full article at 390px and 1440px, including the wrapped headline, separately illustrated reporting and payment pathways, sources, practical tabletop question, CTA and related coverage. News and homepage render the same illustration and readable card; the two preceding Glia and Fiserv homepage cards remain intact. Simulated card-art 404 preserves text, summary and Read More without a broken image at both widths."
+            }
+          },
+          "productionCommit": "526b543d110832d5b15d570704e7df721407e8b0",
+          "verifiedAt": "2026-12-08T11:06:33.197Z"
+        },
+        {
+          "slot": 3,
+          "status": "live-verified",
+          "candidateTitle": "Credit Union Group Seeks Equal Priority in Rural Facility Financing",
+          "url": "https://creditunionainews.com/news/dcuc-farm-bill-rural-facilities-priority.html",
+          "accountableOwner": "daily-publisher",
+          "nextReviewAt": "2026-12-08T12:24:42.564Z",
+          "nextAction": "Run fresh release and preview gates, then verify the production article, image, News listing and homepage.",
+          "outcomeScope": "cycle",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "dcuc-farm-bill-rural-facilities-priority",
+              "eventKey": "dcuc-farm-bill-rural-facilities-priority",
+              "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-congress-to-give-credit-unions-equal-priority-in-farm-bill-financing-for-rural-facilities/",
+              "sourcePublishedAt": "2026-12-07"
+            },
+            "preparation": {
+              "preparedAt": "2026-12-08T10:15:29.062Z",
+              "classification": "Standard",
+              "primaryFunctionalAudience": "Credit-union regulatory affairs, rural business lending and community development leads",
+              "sourceReview": "December 6 letter published December 7; exact Senate draft reviewed. Distinguish a local lender's chance to receive an offer from a requirement to fund."
+            },
+            "pending": {
+              "prNumber": 583,
+              "head": "101abbf42fe968a4cc4107dd9e7213c1d7a72376",
+              "run": 48046508984,
+              "job": 147410029897,
+              "runAttempt": 2,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-08T11:53:50.916Z"
+            },
+            "validationHistory": [
+              {
+                "prNumber": 583,
+                "head": "162dbda43c2b805662eebb7f41d750857b8be7fb",
+                "run": 48037950864,
+                "job": 147379461389,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-08T11:01:55.613Z",
+                "status": "superseded",
+                "observedAt": "2026-12-08T11:07:24.067Z",
+                "reason": "A new exact article revision or approved attempt needs its own validation.",
+                "terminalValidation": {
+                  "head": "162dbda43c2b805662eebb7f41d750857b8be7fb",
+                  "run": 48037950864,
+                  "job": 147379461389,
+                  "runAttempt": 1,
+                  "conclusion": "success",
+                  "runConclusion": "success",
+                  "jobConclusion": "success",
+                  "observedAt": "2026-12-08T11:06:23.693Z"
+                }
+              },
+              {
+                "prNumber": 583,
+                "head": "101abbf42fe968a4cc4107dd9e7213c1d7a72376",
+                "run": 48046508984,
+                "job": 147408954833,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-08T11:52:24.068Z",
+                "status": "superseded",
+                "observedAt": "2026-12-08T11:08:50.916Z",
+                "reason": "A new exact article revision or approved attempt needs its own validation.",
+                "terminalValidation": {
+                  "head": "101abbf42fe968a4cc4107dd9e7213c1d7a72376",
+                  "run": 48046508984,
+                  "job": 147408954833,
+                  "runAttempt": 1,
+                  "conclusion": "failure",
+                  "runConclusion": "failure",
+                  "jobConclusion": "failure",
+                  "observedAt": "2026-12-08T11:08:00.578Z"
+                }
+              }
+            ],
+            "terminalValidation": {
+              "head": "101abbf42fe968a4cc4107dd9e7213c1d7a72376",
+              "run": 48046508984,
+              "job": 147410029897,
+              "runAttempt": 2,
+              "conclusion": "success",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "observedAt": "2026-12-08T11:38:53.024Z"
+            },
+            "terminalAcceptance": {
+              "head": "101abbf42fe968a4cc4107dd9e7213c1d7a72376",
+              "run": 48046508984,
+              "job": 147410029897,
+              "runAttempt": 2,
+              "artifactId": 16162659017,
+              "artifactSha256": "f3a4521fb53fbd126be148d3a1c7be175e7141d1ba50ae6b69d4878670120535",
+              "artifactSizeBytes": 147370849,
+              "renderedChecks": 50,
+              "failedChecks": 0,
+              "viewports": [
+                390,
+                1440
+              ],
+              "visualReviewedAt": "2026-12-08T11:39:41.507Z",
+              "observation": "Personally read the complete article at 390px and 1440px: headline, dated primary links, draft-versus-enacted disclosure, practical decision and briefing CTA fit, and related coverage remains intact. The blank rural red firehouse illustration with broad vehicle bay is distinct in both hero and card crops; the new homepage placement retains the prior Interac and Glia cards. Checked both News placements and visible text/Read More in the actual simulated 404 card, with successful artwork recovery in evidence."
+            }
+          },
+          "productionCommit": "cbd09fcd05fc122837f7d0d89bf4b2e377559cdb",
+          "verifiedAt": "2026-12-08T11:40:36.570Z"
+        },
+        {
+          "slot": 4,
+          "status": "pending-validation",
+          "candidateTitle": "Households See Tighter Credit Access, New York Fed Survey Finds",
+          "url": "https://creditunionainews.com/news/nyfed-november-2026-credit-access-sentiment.html",
+          "accountableOwner": "daily-publisher",
+          "nextReviewAt": "2026-12-08T13:39:36.924Z",
+          "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
+          "outcomeScope": "cycle",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "nyfed-november-2026-credit-access-sentiment",
+              "eventKey": "nyfed-november-2026-credit-access-sentiment",
+              "sourceUrl": "https://www.newyorkfed.org/newsevents/news/research/2026/20261207",
+              "sourcePublishedAt": "2026-12-07"
+            },
+            "preparation": {
+              "preparedAt": "2026-12-08T10:17:36.443Z",
+              "classification": "Standard",
+              "primaryFunctionalAudience": "Credit-union consumer lending, member service and collections leads",
+              "sourceReview": "National perceptions point to checking member application friction before changing underwriting."
+            },
+            "pending": {
+              "prNumber": 584,
+              "head": "473f42d17e2e49ef85576d18f3ad52cc98c3299f",
+              "run": 48064221260,
+              "job": 147470713379,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-08T13:39:36.924Z"
+            },
+            "validationHistory": [
+              {
+                "prNumber": 584,
+                "head": "4e85a9f60045385d5aa2cd8f3d37cbe68bab15ae",
+                "run": 48038335515,
+                "job": 147380788182,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-08T11:03:59.454Z",
+                "status": "superseded",
+                "observedAt": "2026-12-08T11:32:23.000Z",
+                "reason": "A new exact article revision or approved attempt needs its own validation.",
+                "terminalValidation": {
+                  "head": "4e85a9f60045385d5aa2cd8f3d37cbe68bab15ae",
+                  "run": 48038335515,
+                  "job": 147380788182,
+                  "runAttempt": 1,
+                  "conclusion": "success",
+                  "runConclusion": "success",
+                  "jobConclusion": "success",
+                  "observedAt": "2026-12-08T11:31:58.407Z"
+                }
+              },
+              {
+                "prNumber": 584,
+                "head": "0ed5b27b80cf940e4df51de364c1edefb9b03fac",
+                "run": 48050714635,
+                "job": 147423408585,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-08T12:17:23.000Z",
+                "status": "superseded",
+                "observedAt": "2026-12-08T12:02:38.037Z",
+                "reason": "A new exact article revision or approved attempt needs its own validation.",
+                "terminalValidation": {
+                  "head": "0ed5b27b80cf940e4df51de364c1edefb9b03fac",
+                  "run": 48050714635,
+                  "job": 147423408585,
+                  "runAttempt": 1,
+                  "conclusion": "cancelled",
+                  "runConclusion": "cancelled",
+                  "jobConclusion": "cancelled",
+                  "observedAt": "2026-12-08T12:02:36.801Z"
+                }
+              },
+              {
+                "prNumber": 584,
+                "head": "29b9b721a7b630dcbd47f7923f1c59f386657fd1",
+                "run": 48052138774,
+                "job": 147440070689,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-08T12:47:38.038Z",
+                "status": "superseded",
+                "observedAt": "2026-12-08T12:31:13.942Z",
+                "reason": "A new exact article revision or approved attempt needs its own validation.",
+                "terminalValidation": {
+                  "head": "29b9b721a7b630dcbd47f7923f1c59f386657fd1",
+                  "run": 48052138774,
+                  "job": 147440070689,
+                  "runAttempt": 1,
+                  "conclusion": "success",
+                  "runConclusion": "success",
+                  "jobConclusion": "success",
+                  "observedAt": "2026-12-08T12:31:12.844Z"
+                }
+              },
+              {
+                "prNumber": 584,
+                "head": "5e3130513051835c801b84f720ac5fc2d00cf8c2",
+                "run": 48059286974,
+                "job": 147456834057,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-08T13:16:13.942Z",
+                "status": "superseded",
+                "observedAt": "2026-12-08T12:54:36.924Z",
+                "reason": "A new exact article revision or approved attempt needs its own validation.",
+                "terminalValidation": {
+                  "head": "5e3130513051835c801b84f720ac5fc2d00cf8c2",
+                  "run": 48059286974,
+                  "job": 147456834057,
+                  "runAttempt": 1,
+                  "conclusion": "success",
+                  "runConclusion": "success",
+                  "jobConclusion": "success",
+                  "observedAt": "2026-12-08T12:54:35.942Z"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "slot": 5,
+          "status": "live-verified",
+          "candidateTitle": "U of I Community Credit Union Agrees to Buy Heritage Bank of Schaumburg",
+          "url": "https://creditunionainews.com/news/uiccu-heritage-schaumburg-agreement.html",
+          "accountableOwner": "daily-publisher",
+          "nextReviewAt": "2026-12-08T13:07:35.796Z",
+          "nextAction": "Run fresh release and preview gates, then verify the production article, image, News listing and homepage.",
+          "outcomeScope": "cycle",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "uiccu-heritage-schaumburg-agreement",
+              "eventKey": "uiccu-heritage-schaumburg-agreement",
+              "sourceUrl": "https://www.cuinsight.com/press-release/university-of-illinois-community-credit-union-to-acquire-heritage-bank-of-schaumburg-expanding-membership-reach-into-suburban-chicago/",
+              "sourcePublishedAt": "2026-12-07"
+            },
+            "preparation": {
+              "preparedAt": "2026-12-08T10:18:13.378Z",
+              "classification": "Standard",
+              "primaryFunctionalAudience": "Credit-union boards, commercial lending and member conversion leads",
+              "sourceReview": "Joint announcement plus transaction adviser independently confirms date and pending close. Board and integration teams can separate commitments from conversion decisions."
+            },
+            "pending": {
+              "prNumber": 585,
+              "head": "7a3fae74fc42b8913bf199745f1d2f3ceb051928",
+              "run": 48054014193,
+              "job": 147437042241,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-08T12:42:12.640Z"
+            },
+            "validationHistory": [
+              {
+                "prNumber": 585,
+                "head": "4fcc0c34b42031456706e217515c5fb4ce4aee6d",
+                "run": 48038464974,
+                "job": 147381229039,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-08T11:04:45.994Z",
+                "status": "superseded",
+                "observedAt": "2026-12-08T11:35:42.927Z",
+                "reason": "A new exact article revision or approved attempt needs its own validation.",
+                "terminalValidation": {
+                  "head": "4fcc0c34b42031456706e217515c5fb4ce4aee6d",
+                  "run": 48038464974,
+                  "job": 147381229039,
+                  "runAttempt": 1,
+                  "conclusion": "failure",
+                  "runConclusion": "cancelled",
+                  "jobConclusion": "cancelled",
+                  "observedAt": "2026-12-08T10:49:47.835Z"
+                }
+              },
+              {
+                "prNumber": 585,
+                "head": "8d66e19502c659106c9359a025df48eda531bba5",
+                "run": 48051252581,
+                "job": 147425237744,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-08T12:20:42.927Z",
+                "status": "superseded",
+                "observedAt": "2026-12-08T11:57:12.640Z",
+                "reason": "A new exact article revision or approved attempt needs its own validation.",
+                "terminalValidation": {
+                  "head": "8d66e19502c659106c9359a025df48eda531bba5",
+                  "run": 48051252581,
+                  "job": 147425237744,
+                  "runAttempt": 1,
+                  "conclusion": "success",
+                  "runConclusion": "success",
+                  "jobConclusion": "success",
+                  "observedAt": "2026-12-08T11:57:11.578Z"
+                }
+              }
+            ],
+            "terminalValidation": {
+              "head": "7a3fae74fc42b8913bf199745f1d2f3ceb051928",
+              "run": 48054014193,
+              "job": 147437042241,
+              "runAttempt": 1,
+              "conclusion": "success",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "observedAt": "2026-12-08T12:21:57.196Z"
+            },
+            "terminalAcceptance": {
+              "head": "7a3fae74fc42b8913bf199745f1d2f3ceb051928",
+              "run": 48054014193,
+              "job": 147437042241,
+              "runAttempt": 1,
+              "artifactId": 16164884884,
+              "artifactSha256": "6fb40c513bd8d7f9bab7b66b1bc50ab2ddad07082eeb9051393999129819a318",
+              "artifactSizeBytes": 148946697,
+              "renderedChecks": 50,
+              "failedChecks": 0,
+              "viewports": [
+                390,
+                1440
+              ],
+              "visualReviewedAt": "2026-12-08T12:22:34.807Z",
+              "observation": "Personally inspected both complete article widths, including the readable headline, pending approvals and conversion caveats, the briefing CTA and both related links. The two unbranded storefronts remain distinct in hero and listing crops. Confirmed News cards at both widths and preserved the earlier rural finance and Interac homepage placements; the simulated image 404 produces readable title, text and Read More at both widths with recovered art verified in the hosted results."
+            }
+          },
+          "productionCommit": "421c26c143fcf6bbdadd1c74e430c9f19b3b74f1",
+          "verifiedAt": "2026-12-08T12:23:29.474Z"
+        },
+        {
+          "slot": 6,
+          "status": "live-verified",
+          "candidateTitle": "TRUE Community Credit Union Opens Saline Branch With Video Teller Service",
+          "url": "https://creditunionainews.com/news/true-saline-video-tellers.html",
+          "accountableOwner": "daily-publisher",
+          "nextReviewAt": "2026-12-08T13:36:52.472Z",
+          "nextAction": "Run fresh release and preview gates, then verify the production article, image, News listing and homepage.",
+          "outcomeScope": "cycle",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "true-saline-video-tellers",
+              "eventKey": "true-saline-video-tellers",
+              "sourceUrl": "https://www.cuinsight.com/press-release/true-community-credit-union-opens-larger-branch-in-downtown-saline/",
+              "sourcePublishedAt": "2026-12-07"
+            },
+            "preparation": {
+              "preparedAt": "2026-12-08T10:20:05.781Z",
+              "classification": "Standard",
+              "primaryFunctionalAudience": "Credit-union branch operations, contact-center and member access leads",
+              "sourceReview": "Named opening and supported teller transactions; decision on queue/routing and service alternatives without inferring hours or volume."
+            },
+            "pending": {
+              "prNumber": 586,
+              "head": "8a6f59c0332414d9c79316bc25fb7ca35cc1c921",
+              "run": 48059200645,
+              "job": 147453316192,
+              "runAttempt": 2,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-08T13:10:10.586Z"
+            },
+            "validationHistory": [
+              {
+                "prNumber": 586,
+                "head": "3f80a158d6fb4d921af89b73ebd3b6d26e563255",
+                "run": 48038724566,
+                "job": 147382113096,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-08T11:05:58.482Z",
+                "status": "superseded",
+                "observedAt": "2026-12-08T11:36:34.120Z",
+                "reason": "A new exact article revision or approved attempt needs its own validation.",
+                "terminalValidation": {
+                  "head": "3f80a158d6fb4d921af89b73ebd3b6d26e563255",
+                  "run": 48038724566,
+                  "job": 147382113096,
+                  "runAttempt": 1,
+                  "conclusion": "success",
+                  "runConclusion": "success",
+                  "jobConclusion": "success",
+                  "observedAt": "2026-12-08T11:36:06.589Z"
+                }
+              },
+              {
+                "prNumber": 586,
+                "head": "c03d48acba22e98769d7a24e37cc82cf221818c7",
+                "run": 48051385925,
+                "job": 147425697564,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-08T12:21:34.121Z",
+                "status": "superseded",
+                "observedAt": "2026-12-08T11:59:28.915Z",
+                "reason": "A new exact article revision or approved attempt needs its own validation.",
+                "terminalValidation": {
+                  "head": "c03d48acba22e98769d7a24e37cc82cf221818c7",
+                  "run": 48051385925,
+                  "job": 147425697564,
+                  "runAttempt": 1,
+                  "conclusion": "success",
+                  "runConclusion": "success",
+                  "jobConclusion": "success",
+                  "observedAt": "2026-12-08T11:59:27.754Z"
+                }
+              },
+              {
+                "prNumber": 586,
+                "head": "c8614203360ae81e5a26c6fa259e3fc2e51572b3",
+                "run": 48054248813,
+                "job": 147438355871,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-08T12:44:28.915Z",
+                "status": "superseded",
+                "observedAt": "2026-12-08T12:24:20.452Z",
+                "reason": "A new exact article revision or approved attempt needs its own validation.",
+                "terminalValidation": {
+                  "head": "c8614203360ae81e5a26c6fa259e3fc2e51572b3",
+                  "run": 48054248813,
+                  "job": 147438355871,
+                  "runAttempt": 1,
+                  "conclusion": "success",
+                  "runConclusion": "success",
+                  "jobConclusion": "success",
+                  "observedAt": "2026-12-08T12:24:19.381Z"
+                }
+              },
+              {
+                "prNumber": 586,
+                "head": "8a6f59c0332414d9c79316bc25fb7ca35cc1c921",
+                "run": 48059200645,
+                "job": 147452545069,
+                "runAttempt": 1,
+                "accountableOwner": "daily-publisher",
+                "nextReviewAt": "2026-12-08T13:09:20.452Z",
+                "status": "superseded",
+                "observedAt": "2026-12-08T12:25:10.585Z",
+                "reason": "A new exact article revision or approved attempt needs its own validation.",
+                "terminalValidation": {
+                  "head": "8a6f59c0332414d9c79316bc25fb7ca35cc1c921",
+                  "run": 48059200645,
+                  "job": 147452545069,
+                  "runAttempt": 1,
+                  "conclusion": "failure",
+                  "runConclusion": "failure",
+                  "jobConclusion": "failure",
+                  "observedAt": "2026-12-08T12:25:00.898Z"
+                }
+              }
+            ],
+            "terminalValidation": {
+              "head": "8a6f59c0332414d9c79316bc25fb7ca35cc1c921",
+              "run": 48059200645,
+              "job": 147453316192,
+              "runAttempt": 2,
+              "conclusion": "success",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "observedAt": "2026-12-08T12:51:11.076Z"
+            },
+            "terminalAcceptance": {
+              "head": "8a6f59c0332414d9c79316bc25fb7ca35cc1c921",
+              "run": 48059200645,
+              "job": 147453316192,
+              "runAttempt": 2,
+              "artifactId": 16167089762,
+              "artifactSha256": "ecb841941e95f694fc163b694c9a2374113230f81ba3412a7410cae9481dc67e",
+              "artifactSizeBytes": 148518296,
+              "renderedChecks": 50,
+              "failedChecks": 0,
+              "viewports": [
+                390,
+                1440
+              ],
+              "visualReviewedAt": "2026-12-08T12:51:51.334Z",
+              "observation": "Personally inspected complete article and mobile/desktop headline, dated source and service limits, staffing/fallback decision, briefing CTA and related links. The unbranded teller unit and curb stay recognizable in both hero and card crops. Checked homepage placement and prior Illinois acquisition and rural finance cards, both News layouts, and the simulated 404 showing readable title, summary and Read More with artwork recovery confirmed in the exact hosted results."
+            }
+          },
+          "productionCommit": "e94f431bbe1c8487e95f244e5375be75ad264d4d",
+          "verifiedAt": "2026-12-08T12:52:43.836Z"
+        }
+      ],
+      "publications": [
+        {
+          "type": "article",
+          "url": "https://creditunionainews.com/news/glia-reusable-authentication-workflows.html"
+        },
+        {
+          "type": "article",
+          "url": "https://creditunionainews.com/news/interac-reporting-tools-payments-canada.html"
+        },
+        {
+          "type": "article",
+          "url": "https://creditunionainews.com/news/dcuc-farm-bill-rural-facilities-priority.html"
+        },
+        {
+          "type": "article",
+          "url": "https://creditunionainews.com/news/uiccu-heritage-schaumburg-agreement.html"
+        },
+        {
+          "type": "article",
+          "url": "https://creditunionainews.com/news/true-saline-video-tellers.html"
+        }
+      ],
+      "discoveryCoverage": {
+        "date": "2026-12-08",
+        "verifiedStructure": true,
+        "completeCoverage": true,
+        "releaseReady": false,
+        "accessBlocked": [],
+        "candidateCount": 24,
+        "candidateTarget": 24,
+        "candidateShortfallReason": null,
+        "candidateInventory": [
+          {
             "candidateId": "glia-reusable-authentication-workflows",
             "eventKey": "glia-reusable-authentication-workflows",
             "sourceUrl": "https://www.glia.com/news/glia-removes-key-authentication-barrier-to-scaling-agentic-ai-in-banking",
             "sourcePublishedAt": "2026-12-07"
           },
-          "preparation": {
-            "preparedAt": "2026-12-08T10:11:20.464Z",
-            "classification": "Standard",
-            "primaryFunctionalAudience": "Credit-union IT security, digital banking and contact-center leads",
-            "sourceReview": "The first question for IT and member service: where a prior identity check can carry over, and where the next action requires a new check."
-          },
-          "pending": {
-            "prNumber": 581,
-            "head": "3008f6f04ec2cc3651f68e63e1bf065236812de2",
-            "run": 48037465333,
-            "job": 147377804624,
-            "runAttempt": 1,
-            "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-08T10:59:07.548Z"
-          },
-          "terminalValidation": {
-            "head": "3008f6f04ec2cc3651f68e63e1bf065236812de2",
-            "run": 48037465333,
-            "job": 147377804624,
-            "runAttempt": 1,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-12-08T10:35:20.838Z"
-          },
-          "terminalAcceptance": {
-            "head": "3008f6f04ec2cc3651f68e63e1bf065236812de2",
-            "run": 48037465333,
-            "job": 147377804624,
-            "runAttempt": 1,
-            "artifactId": 16159386380,
-            "artifactSha256": "08210d59af174f10b04d5d29b351feb6ec43706b222feae79c168a21bfa7b7a4",
-            "artifactSizeBytes": 146599050,
-            "renderedChecks": 50,
-            "failedChecks": 0,
-            "viewports": [
-              390,
-              1440
-            ],
-            "visualReviewedAt": "2026-12-08T10:36:18.348Z",
-            "observation": "Personally inspected the complete 390px and 1440px article, matching lead News/home cards and preserved Fiserv/UK settlement cards. Title, date, deck, full hero, vendor limits, useful staff test, single newsletter invitation and links remain readable. Expected-404 text-only fallback is legible at both widths; normal/recovery and accessibility passed (50 rendered checks)."
-          }
-        },
-        "productionCommit": "0ea3f955a406777990a193badc076d45836e9188",
-        "verifiedAt": "2026-12-08T10:37:27.422Z"
-      },
-      {
-        "slot": 2,
-        "status": "live-verified",
-        "candidateTitle": "Payments Canada Confirms Its Rails Were Unaffected by Interac Incident",
-        "url": "https://creditunionainews.com/news/interac-reporting-tools-payments-canada.html",
-        "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T11:50:34.212Z",
-        "nextAction": "Run fresh release and preview gates, then verify the production article, image, News listing and homepage.",
-        "outcomeScope": "cycle",
-        "evidence": {
-          "articleSelection": {
-            "candidateId": "interac-reporting-tools-payments-canada",
-            "eventKey": "interac-reporting-tools-payments-canada",
-            "sourceUrl": "https://www.payments.ca/payment-systems-unaffected-interac-data-security-incident",
-            "sourcePublishedAt": "2026-12-07"
-          },
-          "preparation": {
-            "preparedAt": "2026-12-08T10:14:42.352Z",
-            "classification": "Standard",
-            "primaryFunctionalAudience": "Credit-union third-party risk, payments operations and incident response leads",
-            "sourceReview": "U.S. credit unions can distinguish an affected reporting portal's access/data from transaction availability during a vendor incident. Canadian incident, no U.S. impact claimed."
-          },
-          "pending": {
-            "prNumber": 582,
-            "head": "288cf5526b119ee3b8e078dca2a6ff0e9d06c7af",
-            "run": 48041633024,
-            "job": 147393769046,
-            "runAttempt": 2,
-            "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-08T11:25:27.259Z"
-          },
-          "validationHistory": [
-            {
-              "prNumber": 582,
-              "head": "9dc5c1e671e113a9789698ed543a4e1bdfd41e41",
-              "run": 48037819113,
-              "job": 147379005210,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-08T11:01:03.122Z",
-              "status": "superseded",
-              "observedAt": "2026-12-08T10:39:27.174Z",
-              "reason": "A new exact article revision or approved attempt needs its own validation.",
-              "terminalValidation": {
-                "head": "9dc5c1e671e113a9789698ed543a4e1bdfd41e41",
-                "run": 48037819113,
-                "job": 147379005210,
-                "runAttempt": 1,
-                "conclusion": "success",
-                "runConclusion": "success",
-                "jobConclusion": "success",
-                "observedAt": "2026-12-08T10:39:26.130Z"
-              }
-            },
-            {
-              "prNumber": 582,
-              "head": "288cf5526b119ee3b8e078dca2a6ff0e9d06c7af",
-              "run": 48041633024,
-              "job": 147392715081,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-08T11:24:27.174Z",
-              "status": "superseded",
-              "observedAt": "2026-12-08T10:40:27.259Z",
-              "reason": "A new exact article revision or approved attempt needs its own validation.",
-              "terminalValidation": {
-                "head": "288cf5526b119ee3b8e078dca2a6ff0e9d06c7af",
-                "run": 48041633024,
-                "job": 147392715081,
-                "runAttempt": 1,
-                "conclusion": "failure",
-                "runConclusion": "failure",
-                "jobConclusion": "failure",
-                "observedAt": "2026-12-08T10:40:15.491Z"
-              }
-            }
-          ],
-          "terminalValidation": {
-            "head": "288cf5526b119ee3b8e078dca2a6ff0e9d06c7af",
-            "run": 48041633024,
-            "job": 147393769046,
-            "runAttempt": 2,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-12-08T11:03:07.787Z"
-          },
-          "terminalAcceptance": {
-            "head": "288cf5526b119ee3b8e078dca2a6ff0e9d06c7af",
-            "run": 48041633024,
-            "job": 147393769046,
-            "runAttempt": 2,
-            "artifactId": 16160738689,
-            "artifactSha256": "7c79a87e390f7c9cf07eb3d90a49e4a6a89084f4e6177c4dbd3d80312284bee5",
-            "artifactSizeBytes": 146099286,
-            "renderedChecks": 50,
-            "failedChecks": 0,
-            "viewports": [
-              390,
-              1440
-            ],
-            "visualReviewedAt": "2026-12-08T11:05:33.096Z",
-            "observation": "Inspected the full article at 390px and 1440px, including the wrapped headline, separately illustrated reporting and payment pathways, sources, practical tabletop question, CTA and related coverage. News and homepage render the same illustration and readable card; the two preceding Glia and Fiserv homepage cards remain intact. Simulated card-art 404 preserves text, summary and Read More without a broken image at both widths."
-          }
-        },
-        "productionCommit": "526b543d110832d5b15d570704e7df721407e8b0",
-        "verifiedAt": "2026-12-08T11:06:33.197Z"
-      },
-      {
-        "slot": 3,
-        "status": "live-verified",
-        "candidateTitle": "Credit Union Group Seeks Equal Priority in Rural Facility Financing",
-        "url": "https://creditunionainews.com/news/dcuc-farm-bill-rural-facilities-priority.html",
-        "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T12:24:42.564Z",
-        "nextAction": "Run fresh release and preview gates, then verify the production article, image, News listing and homepage.",
-        "outcomeScope": "cycle",
-        "evidence": {
-          "articleSelection": {
-            "candidateId": "dcuc-farm-bill-rural-facilities-priority",
-            "eventKey": "dcuc-farm-bill-rural-facilities-priority",
-            "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-congress-to-give-credit-unions-equal-priority-in-farm-bill-financing-for-rural-facilities/",
-            "sourcePublishedAt": "2026-12-07"
-          },
-          "preparation": {
-            "preparedAt": "2026-12-08T10:15:29.062Z",
-            "classification": "Standard",
-            "primaryFunctionalAudience": "Credit-union regulatory affairs, rural business lending and community development leads",
-            "sourceReview": "December 6 letter published December 7; exact Senate draft reviewed. Distinguish a local lender's chance to receive an offer from a requirement to fund."
-          },
-          "pending": {
-            "prNumber": 583,
-            "head": "101abbf42fe968a4cc4107dd9e7213c1d7a72376",
-            "run": 48046508984,
-            "job": 147410029897,
-            "runAttempt": 2,
-            "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-08T11:53:50.916Z"
-          },
-          "validationHistory": [
-            {
-              "prNumber": 583,
-              "head": "162dbda43c2b805662eebb7f41d750857b8be7fb",
-              "run": 48037950864,
-              "job": 147379461389,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-08T11:01:55.613Z",
-              "status": "superseded",
-              "observedAt": "2026-12-08T11:07:24.067Z",
-              "reason": "A new exact article revision or approved attempt needs its own validation.",
-              "terminalValidation": {
-                "head": "162dbda43c2b805662eebb7f41d750857b8be7fb",
-                "run": 48037950864,
-                "job": 147379461389,
-                "runAttempt": 1,
-                "conclusion": "success",
-                "runConclusion": "success",
-                "jobConclusion": "success",
-                "observedAt": "2026-12-08T11:06:23.693Z"
-              }
-            },
-            {
-              "prNumber": 583,
-              "head": "101abbf42fe968a4cc4107dd9e7213c1d7a72376",
-              "run": 48046508984,
-              "job": 147408954833,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-08T11:52:24.068Z",
-              "status": "superseded",
-              "observedAt": "2026-12-08T11:08:50.916Z",
-              "reason": "A new exact article revision or approved attempt needs its own validation.",
-              "terminalValidation": {
-                "head": "101abbf42fe968a4cc4107dd9e7213c1d7a72376",
-                "run": 48046508984,
-                "job": 147408954833,
-                "runAttempt": 1,
-                "conclusion": "failure",
-                "runConclusion": "failure",
-                "jobConclusion": "failure",
-                "observedAt": "2026-12-08T11:08:00.578Z"
-              }
-            }
-          ],
-          "terminalValidation": {
-            "head": "101abbf42fe968a4cc4107dd9e7213c1d7a72376",
-            "run": 48046508984,
-            "job": 147410029897,
-            "runAttempt": 2,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-12-08T11:38:53.024Z"
-          },
-          "terminalAcceptance": {
-            "head": "101abbf42fe968a4cc4107dd9e7213c1d7a72376",
-            "run": 48046508984,
-            "job": 147410029897,
-            "runAttempt": 2,
-            "artifactId": 16162659017,
-            "artifactSha256": "f3a4521fb53fbd126be148d3a1c7be175e7141d1ba50ae6b69d4878670120535",
-            "artifactSizeBytes": 147370849,
-            "renderedChecks": 50,
-            "failedChecks": 0,
-            "viewports": [
-              390,
-              1440
-            ],
-            "visualReviewedAt": "2026-12-08T11:39:41.507Z",
-            "observation": "Personally read the complete article at 390px and 1440px: headline, dated primary links, draft-versus-enacted disclosure, practical decision and briefing CTA fit, and related coverage remains intact. The blank rural red firehouse illustration with broad vehicle bay is distinct in both hero and card crops; the new homepage placement retains the prior Interac and Glia cards. Checked both News placements and visible text/Read More in the actual simulated 404 card, with successful artwork recovery in evidence."
-          }
-        },
-        "productionCommit": "cbd09fcd05fc122837f7d0d89bf4b2e377559cdb",
-        "verifiedAt": "2026-12-08T11:40:36.570Z"
-      },
-      {
-        "slot": 4,
-        "status": "pending-validation",
-        "candidateTitle": "Households See Tighter Credit Access, New York Fed Survey Finds",
-        "url": "https://creditunionainews.com/news/nyfed-november-2026-credit-access-sentiment.html",
-        "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T13:39:36.924Z",
-        "nextAction": "Inspect matching hosted validation, full screenshot artifact, and both viewports; no release before terminal exact-head acceptance.",
-        "outcomeScope": "cycle",
-        "evidence": {
-          "articleSelection": {
-            "candidateId": "nyfed-november-2026-credit-access-sentiment",
-            "eventKey": "nyfed-november-2026-credit-access-sentiment",
-            "sourceUrl": "https://www.newyorkfed.org/newsevents/news/research/2026/20261207",
-            "sourcePublishedAt": "2026-12-07"
-          },
-          "preparation": {
-            "preparedAt": "2026-12-08T10:17:36.443Z",
-            "classification": "Standard",
-            "primaryFunctionalAudience": "Credit-union consumer lending, member service and collections leads",
-            "sourceReview": "National perceptions point to checking member application friction before changing underwriting."
-          },
-          "pending": {
-            "prNumber": 584,
-            "head": "473f42d17e2e49ef85576d18f3ad52cc98c3299f",
-            "run": 48064221260,
-            "job": 147470713379,
-            "runAttempt": 1,
-            "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-08T13:39:36.924Z"
-          },
-          "validationHistory": [
-            {
-              "prNumber": 584,
-              "head": "4e85a9f60045385d5aa2cd8f3d37cbe68bab15ae",
-              "run": 48038335515,
-              "job": 147380788182,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-08T11:03:59.454Z",
-              "status": "superseded",
-              "observedAt": "2026-12-08T11:32:23.000Z",
-              "reason": "A new exact article revision or approved attempt needs its own validation.",
-              "terminalValidation": {
-                "head": "4e85a9f60045385d5aa2cd8f3d37cbe68bab15ae",
-                "run": 48038335515,
-                "job": 147380788182,
-                "runAttempt": 1,
-                "conclusion": "success",
-                "runConclusion": "success",
-                "jobConclusion": "success",
-                "observedAt": "2026-12-08T11:31:58.407Z"
-              }
-            },
-            {
-              "prNumber": 584,
-              "head": "0ed5b27b80cf940e4df51de364c1edefb9b03fac",
-              "run": 48050714635,
-              "job": 147423408585,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-08T12:17:23.000Z",
-              "status": "superseded",
-              "observedAt": "2026-12-08T12:02:38.037Z",
-              "reason": "A new exact article revision or approved attempt needs its own validation.",
-              "terminalValidation": {
-                "head": "0ed5b27b80cf940e4df51de364c1edefb9b03fac",
-                "run": 48050714635,
-                "job": 147423408585,
-                "runAttempt": 1,
-                "conclusion": "cancelled",
-                "runConclusion": "cancelled",
-                "jobConclusion": "cancelled",
-                "observedAt": "2026-12-08T12:02:36.801Z"
-              }
-            },
-            {
-              "prNumber": 584,
-              "head": "29b9b721a7b630dcbd47f7923f1c59f386657fd1",
-              "run": 48052138774,
-              "job": 147440070689,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-08T12:47:38.038Z",
-              "status": "superseded",
-              "observedAt": "2026-12-08T12:31:13.942Z",
-              "reason": "A new exact article revision or approved attempt needs its own validation.",
-              "terminalValidation": {
-                "head": "29b9b721a7b630dcbd47f7923f1c59f386657fd1",
-                "run": 48052138774,
-                "job": 147440070689,
-                "runAttempt": 1,
-                "conclusion": "success",
-                "runConclusion": "success",
-                "jobConclusion": "success",
-                "observedAt": "2026-12-08T12:31:12.844Z"
-              }
-            },
-            {
-              "prNumber": 584,
-              "head": "5e3130513051835c801b84f720ac5fc2d00cf8c2",
-              "run": 48059286974,
-              "job": 147456834057,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-08T13:16:13.942Z",
-              "status": "superseded",
-              "observedAt": "2026-12-08T12:54:36.924Z",
-              "reason": "A new exact article revision or approved attempt needs its own validation.",
-              "terminalValidation": {
-                "head": "5e3130513051835c801b84f720ac5fc2d00cf8c2",
-                "run": 48059286974,
-                "job": 147456834057,
-                "runAttempt": 1,
-                "conclusion": "success",
-                "runConclusion": "success",
-                "jobConclusion": "success",
-                "observedAt": "2026-12-08T12:54:35.942Z"
-              }
-            }
-          ]
-        }
-      },
-      {
-        "slot": 5,
-        "status": "live-verified",
-        "candidateTitle": "U of I Community Credit Union Agrees to Buy Heritage Bank of Schaumburg",
-        "url": "https://creditunionainews.com/news/uiccu-heritage-schaumburg-agreement.html",
-        "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T13:07:35.796Z",
-        "nextAction": "Run fresh release and preview gates, then verify the production article, image, News listing and homepage.",
-        "outcomeScope": "cycle",
-        "evidence": {
-          "articleSelection": {
+          {
             "candidateId": "uiccu-heritage-schaumburg-agreement",
             "eventKey": "uiccu-heritage-schaumburg-agreement",
             "sourceUrl": "https://www.cuinsight.com/press-release/university-of-illinois-community-credit-union-to-acquire-heritage-bank-of-schaumburg-expanding-membership-reach-into-suburban-chicago/",
             "sourcePublishedAt": "2026-12-07"
           },
-          "preparation": {
-            "preparedAt": "2026-12-08T10:18:13.378Z",
-            "classification": "Standard",
-            "primaryFunctionalAudience": "Credit-union boards, commercial lending and member conversion leads",
-            "sourceReview": "Joint announcement plus transaction adviser independently confirms date and pending close. Board and integration teams can separate commitments from conversion decisions."
+          {
+            "candidateId": "dcuc-farm-bill-rural-facilities-priority",
+            "eventKey": "dcuc-farm-bill-rural-facilities-priority",
+            "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-congress-to-give-credit-unions-equal-priority-in-farm-bill-financing-for-rural-facilities/",
+            "sourcePublishedAt": "2026-12-07"
           },
-          "pending": {
-            "prNumber": 585,
-            "head": "7a3fae74fc42b8913bf199745f1d2f3ceb051928",
-            "run": 48054014193,
-            "job": 147437042241,
-            "runAttempt": 1,
-            "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-08T12:42:12.640Z"
+          {
+            "candidateId": "interac-reporting-tools-payments-canada",
+            "eventKey": "interac-reporting-tools-payments-canada",
+            "sourceUrl": "https://www.payments.ca/payment-systems-unaffected-interac-data-security-incident",
+            "sourcePublishedAt": "2026-12-07"
           },
-          "validationHistory": [
-            {
-              "prNumber": 585,
-              "head": "4fcc0c34b42031456706e217515c5fb4ce4aee6d",
-              "run": 48038464974,
-              "job": 147381229039,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-08T11:04:45.994Z",
-              "status": "superseded",
-              "observedAt": "2026-12-08T11:35:42.927Z",
-              "reason": "A new exact article revision or approved attempt needs its own validation.",
-              "terminalValidation": {
-                "head": "4fcc0c34b42031456706e217515c5fb4ce4aee6d",
-                "run": 48038464974,
-                "job": 147381229039,
-                "runAttempt": 1,
-                "conclusion": "failure",
-                "runConclusion": "cancelled",
-                "jobConclusion": "cancelled",
-                "observedAt": "2026-12-08T10:49:47.835Z"
-              }
-            },
-            {
-              "prNumber": 585,
-              "head": "8d66e19502c659106c9359a025df48eda531bba5",
-              "run": 48051252581,
-              "job": 147425237744,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-08T12:20:42.927Z",
-              "status": "superseded",
-              "observedAt": "2026-12-08T11:57:12.640Z",
-              "reason": "A new exact article revision or approved attempt needs its own validation.",
-              "terminalValidation": {
-                "head": "8d66e19502c659106c9359a025df48eda531bba5",
-                "run": 48051252581,
-                "job": 147425237744,
-                "runAttempt": 1,
-                "conclusion": "success",
-                "runConclusion": "success",
-                "jobConclusion": "success",
-                "observedAt": "2026-12-08T11:57:11.578Z"
-              }
-            }
-          ],
-          "terminalValidation": {
-            "head": "7a3fae74fc42b8913bf199745f1d2f3ceb051928",
-            "run": 48054014193,
-            "job": 147437042241,
-            "runAttempt": 1,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-12-08T12:21:57.196Z"
+          {
+            "candidateId": "nyfed-november-2026-credit-access-sentiment",
+            "eventKey": "nyfed-november-2026-credit-access-sentiment",
+            "sourceUrl": "https://www.newyorkfed.org/newsevents/news/research/2026/20261207",
+            "sourcePublishedAt": "2026-12-07"
           },
-          "terminalAcceptance": {
-            "head": "7a3fae74fc42b8913bf199745f1d2f3ceb051928",
-            "run": 48054014193,
-            "job": 147437042241,
-            "runAttempt": 1,
-            "artifactId": 16164884884,
-            "artifactSha256": "6fb40c513bd8d7f9bab7b66b1bc50ab2ddad07082eeb9051393999129819a318",
-            "artifactSizeBytes": 148946697,
-            "renderedChecks": 50,
-            "failedChecks": 0,
-            "viewports": [
-              390,
-              1440
-            ],
-            "visualReviewedAt": "2026-12-08T12:22:34.807Z",
-            "observation": "Personally inspected both complete article widths, including the readable headline, pending approvals and conversion caveats, the briefing CTA and both related links. The two unbranded storefronts remain distinct in hero and listing crops. Confirmed News cards at both widths and preserved the earlier rural finance and Interac homepage placements; the simulated image 404 produces readable title, text and Read More at both widths with recovered art verified in the hosted results."
-          }
-        },
-        "productionCommit": "421c26c143fcf6bbdadd1c74e430c9f19b3b74f1",
-        "verifiedAt": "2026-12-08T12:23:29.474Z"
-      },
-      {
-        "slot": 6,
-        "status": "live-verified",
-        "candidateTitle": "TRUE Community Credit Union Opens Saline Branch With Video Teller Service",
-        "url": "https://creditunionainews.com/news/true-saline-video-tellers.html",
-        "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-08T13:36:52.472Z",
-        "nextAction": "Run fresh release and preview gates, then verify the production article, image, News listing and homepage.",
-        "outcomeScope": "cycle",
-        "evidence": {
-          "articleSelection": {
+          {
             "candidateId": "true-saline-video-tellers",
             "eventKey": "true-saline-video-tellers",
             "sourceUrl": "https://www.cuinsight.com/press-release/true-community-credit-union-opens-larger-branch-in-downtown-saline/",
             "sourcePublishedAt": "2026-12-07"
           },
-          "preparation": {
-            "preparedAt": "2026-12-08T10:20:05.781Z",
-            "classification": "Standard",
-            "primaryFunctionalAudience": "Credit-union branch operations, contact-center and member access leads",
-            "sourceReview": "Named opening and supported teller transactions; decision on queue/routing and service alternatives without inferring hours or volume."
+          {
+            "candidateId": "fbi-denver-holiday-impersonation",
+            "eventKey": "fbi-denver-holiday-impersonation",
+            "sourceUrl": "https://www.fbi.gov/contact-us/field-offices/denver/news/fbi-dcso-be-on-the-lookout-for-scams-during-the-holidays",
+            "sourcePublishedAt": "2026-12-07"
           },
-          "pending": {
-            "prNumber": 586,
-            "head": "8a6f59c0332414d9c79316bc25fb7ca35cc1c921",
-            "run": 48059200645,
-            "job": 147453316192,
-            "runAttempt": 2,
-            "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-08T13:10:10.586Z"
+          {
+            "candidateId": "federal-reserve-g19-october-credit",
+            "eventKey": "federal-reserve-g19-october-credit",
+            "sourceUrl": "https://www.federalreserve.gov/RELEASES/g19/",
+            "sourcePublishedAt": "2026-12-07T15:00:00-05:00"
           },
-          "validationHistory": [
-            {
-              "prNumber": 586,
-              "head": "3f80a158d6fb4d921af89b73ebd3b6d26e563255",
-              "run": 48038724566,
-              "job": 147382113096,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-08T11:05:58.482Z",
-              "status": "superseded",
-              "observedAt": "2026-12-08T11:36:34.120Z",
-              "reason": "A new exact article revision or approved attempt needs its own validation.",
-              "terminalValidation": {
-                "head": "3f80a158d6fb4d921af89b73ebd3b6d26e563255",
-                "run": 48038724566,
-                "job": 147382113096,
-                "runAttempt": 1,
-                "conclusion": "success",
-                "runConclusion": "success",
-                "jobConclusion": "success",
-                "observedAt": "2026-12-08T11:36:06.589Z"
-              }
-            },
-            {
-              "prNumber": 586,
-              "head": "c03d48acba22e98769d7a24e37cc82cf221818c7",
-              "run": 48051385925,
-              "job": 147425697564,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-08T12:21:34.121Z",
-              "status": "superseded",
-              "observedAt": "2026-12-08T11:59:28.915Z",
-              "reason": "A new exact article revision or approved attempt needs its own validation.",
-              "terminalValidation": {
-                "head": "c03d48acba22e98769d7a24e37cc82cf221818c7",
-                "run": 48051385925,
-                "job": 147425697564,
-                "runAttempt": 1,
-                "conclusion": "success",
-                "runConclusion": "success",
-                "jobConclusion": "success",
-                "observedAt": "2026-12-08T11:59:27.754Z"
-              }
-            },
-            {
-              "prNumber": 586,
-              "head": "c8614203360ae81e5a26c6fa259e3fc2e51572b3",
-              "run": 48054248813,
-              "job": 147438355871,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-08T12:44:28.915Z",
-              "status": "superseded",
-              "observedAt": "2026-12-08T12:24:20.452Z",
-              "reason": "A new exact article revision or approved attempt needs its own validation.",
-              "terminalValidation": {
-                "head": "c8614203360ae81e5a26c6fa259e3fc2e51572b3",
-                "run": 48054248813,
-                "job": 147438355871,
-                "runAttempt": 1,
-                "conclusion": "success",
-                "runConclusion": "success",
-                "jobConclusion": "success",
-                "observedAt": "2026-12-08T12:24:19.381Z"
-              }
-            },
-            {
-              "prNumber": 586,
-              "head": "8a6f59c0332414d9c79316bc25fb7ca35cc1c921",
-              "run": 48059200645,
-              "job": 147452545069,
-              "runAttempt": 1,
-              "accountableOwner": "daily-publisher",
-              "nextReviewAt": "2026-12-08T13:09:20.452Z",
-              "status": "superseded",
-              "observedAt": "2026-12-08T12:25:10.585Z",
-              "reason": "A new exact article revision or approved attempt needs its own validation.",
-              "terminalValidation": {
-                "head": "8a6f59c0332414d9c79316bc25fb7ca35cc1c921",
-                "run": 48059200645,
-                "job": 147452545069,
-                "runAttempt": 1,
-                "conclusion": "failure",
-                "runConclusion": "failure",
-                "jobConclusion": "failure",
-                "observedAt": "2026-12-08T12:25:00.898Z"
-              }
-            }
-          ],
-          "terminalValidation": {
-            "head": "8a6f59c0332414d9c79316bc25fb7ca35cc1c921",
-            "run": 48059200645,
-            "job": 147453316192,
-            "runAttempt": 2,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-12-08T12:51:11.076Z"
+          {
+            "candidateId": "advia-clinton-township-branch",
+            "eventKey": "advia-clinton-township-branch",
+            "sourceUrl": "https://creditunions.com/press_releases/advia-credit-union-builds-on-michigan-growth-with-new-clinton-township-branch/",
+            "sourcePublishedAt": "2026-12-07"
           },
-          "terminalAcceptance": {
-            "head": "8a6f59c0332414d9c79316bc25fb7ca35cc1c921",
-            "run": 48059200645,
-            "job": 147453316192,
-            "runAttempt": 2,
-            "artifactId": 16167089762,
-            "artifactSha256": "ecb841941e95f694fc163b694c9a2374113230f81ba3412a7410cae9481dc67e",
-            "artifactSizeBytes": 148518296,
-            "renderedChecks": 50,
-            "failedChecks": 0,
-            "viewports": [
-              390,
-              1440
-            ],
-            "visualReviewedAt": "2026-12-08T12:51:51.334Z",
-            "observation": "Personally inspected complete article and mobile/desktop headline, dated source and service limits, staffing/fallback decision, briefing CTA and related links. The unbranded teller unit and curb stay recognizable in both hero and card crops. Checked homepage placement and prior Illinois acquisition and rural finance cards, both News layouts, and the simulated 404 showing readable title, summary and Read More with artwork recovery confirmed in the exact hosted results."
+          {
+            "candidateId": "luminate-zealyst-louisiana",
+            "eventKey": "luminate-zealyst-louisiana",
+            "sourceUrl": "https://www.cuinsight.com/press-release/luminate-and-zealyst-announce-partnership-to-help-louisianas-credit-unions-attract-develop-and-lead-great-teams/",
+            "sourcePublishedAt": "2026-12-07"
+          },
+          {
+            "candidateId": "interra-lender-personnel",
+            "eventKey": "interra-lender-personnel",
+            "sourceUrl": "https://www.cuinsight.com/press-release/interra-credit-union-announces-agribusiness-lender-lily-cutter/",
+            "sourcePublishedAt": "2026-12-07"
+          },
+          {
+            "candidateId": "qualstar-executive-succession",
+            "eventKey": "qualstar-executive-succession",
+            "sourceUrl": "https://www.cuinsight.com/press-release/qualstar-credit-union-ceo-mike-elfstrom-to-retire-after-34-years-michael-bishop-named-successor/",
+            "sourcePublishedAt": "2026-12-07"
+          },
+          {
+            "candidateId": "ffiec-camels-materiality",
+            "eventKey": "ffiec-camels-materiality",
+            "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/other20261204a.htm",
+            "sourcePublishedAt": "2026-12-04"
+          },
+          {
+            "candidateId": "cutx-crypto-collateral-2026-12-01",
+            "eventKey": "cutx-crypto-collateral-2026-12-01",
+            "sourceUrl": "https://www.newswire.com/newsroom/en/banking-and-financial-services/credit-union-of-texas-partners-with-banksocial-to-launch-cutx-unloc-crypto-1547497",
+            "sourcePublishedAt": "2026-12-01"
+          },
+          {
+            "candidateId": "uk-tokenised-settlement-roadmap",
+            "eventKey": "uk-tokenised-settlement-roadmap",
+            "sourceUrl": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+            "sourcePublishedAt": "2026-12-07"
+          },
+          {
+            "candidateId": "cefcu-2026-12-01",
+            "eventKey": "cefcu-2026-12-01",
+            "sourceUrl": "https://news.cefcu.com/news/2026-extraordinary-dividend",
+            "sourcePublishedAt": "2026-12-01"
+          },
+          {
+            "candidateId": "arvest-visa-dps-credit",
+            "eventKey": "arvest-visa-dps-credit",
+            "sourceUrl": "https://investor.visa.com/news/news-details/2026/Arvest-Bank-Selects-Visa-DPS-to-Power-Credit-Processing/default.aspx",
+            "sourcePublishedAt": "2026-12-01"
+          },
+          {
+            "candidateId": "fbi-san-diego-impersonation",
+            "eventKey": "fbi-san-diego-impersonation",
+            "sourceUrl": "https://www.fbi.gov/contact-us/field-offices/sandiego/news/fbi-san-diego-warns-of-ongoing-fbi-agent-impersonation-scams",
+            "sourcePublishedAt": "2026-12-02"
+          },
+          {
+            "candidateId": "federal-reserve-h15-dec7",
+            "eventKey": "federal-reserve-h15-dec7",
+            "sourceUrl": "https://www.federalreserve.gov/releases/h15/current/Default.htm",
+            "sourcePublishedAt": "2026-12-07T16:15:00-05:00"
+          },
+          {
+            "candidateId": "australia-psp-licensing-draft1",
+            "eventKey": "australia-psp-licensing-draft1",
+            "sourceUrl": "https://consult.treasury.gov.au/c2026-746108",
+            "sourcePublishedAt": "2026-03-12"
+          },
+          {
+            "candidateId": "bis-fsi-frontier-cyber",
+            "eventKey": "bis-fsi-frontier-cyber",
+            "sourceUrl": "https://www.bis.org/publications/fsi-paper-28-when-machines-attack-frontier-ai-cyber-threats-and-policy-responses-financial-sector",
+            "sourcePublishedAt": "2026-09-09"
+          },
+          {
+            "candidateId": "acusu-funding-week-agenda",
+            "eventKey": "acusu-funding-week-agenda",
+            "sourceUrl": "https://www.americascreditunions.org/news-media/news/week-government-funding-deadline-approaches",
+            "sourcePublishedAt": "2026-12-07"
+          },
+          {
+            "candidateId": "rtp-interac-prelaunch-fraud-description",
+            "eventKey": "rtp-interac-prelaunch-fraud-description",
+            "sourceUrl": "https://www.interac.ca/en/content/business/how-interac-is-guarding-against-fraud-on-canadas-real-time-rail-and-beyond/",
+            "sourcePublishedAt": "2026-11-09"
+          },
+          {
+            "candidateId": "occ-bsa-outage-notification",
+            "eventKey": "occ-bsa-outage-notification",
+            "sourceUrl": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-59.html",
+            "sourcePublishedAt": "2026-11-25"
           }
-        },
-        "productionCommit": "e94f431bbe1c8487e95f244e5375be75ad264d4d",
-        "verifiedAt": "2026-12-08T12:52:43.836Z"
-      }
-    ],
-    "publications": [
-      {
-        "type": "article",
-        "url": "https://creditunionainews.com/news/glia-reusable-authentication-workflows.html"
-      },
-      {
-        "type": "article",
-        "url": "https://creditunionainews.com/news/interac-reporting-tools-payments-canada.html"
-      },
-      {
-        "type": "article",
-        "url": "https://creditunionainews.com/news/dcuc-farm-bill-rural-facilities-priority.html"
-      },
-      {
-        "type": "article",
-        "url": "https://creditunionainews.com/news/uiccu-heritage-schaumburg-agreement.html"
-      },
-      {
-        "type": "article",
-        "url": "https://creditunionainews.com/news/true-saline-video-tellers.html"
-      }
-    ],
-    "discoveryCoverage": {
-      "date": "2026-12-08",
-      "verifiedStructure": true,
-      "completeCoverage": true,
-      "releaseReady": false,
-      "accessBlocked": [],
-      "candidateCount": 24,
-      "candidateTarget": 24,
-      "candidateShortfallReason": null,
-      "candidateInventory": [
-        {
-          "candidateId": "glia-reusable-authentication-workflows",
-          "eventKey": "glia-reusable-authentication-workflows",
-          "sourceUrl": "https://www.glia.com/news/glia-removes-key-authentication-barrier-to-scaling-agentic-ai-in-banking",
-          "sourcePublishedAt": "2026-12-07"
-        },
-        {
-          "candidateId": "uiccu-heritage-schaumburg-agreement",
-          "eventKey": "uiccu-heritage-schaumburg-agreement",
-          "sourceUrl": "https://www.cuinsight.com/press-release/university-of-illinois-community-credit-union-to-acquire-heritage-bank-of-schaumburg-expanding-membership-reach-into-suburban-chicago/",
-          "sourcePublishedAt": "2026-12-07"
-        },
-        {
-          "candidateId": "dcuc-farm-bill-rural-facilities-priority",
-          "eventKey": "dcuc-farm-bill-rural-facilities-priority",
-          "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-urges-congress-to-give-credit-unions-equal-priority-in-farm-bill-financing-for-rural-facilities/",
-          "sourcePublishedAt": "2026-12-07"
-        },
-        {
-          "candidateId": "interac-reporting-tools-payments-canada",
-          "eventKey": "interac-reporting-tools-payments-canada",
-          "sourceUrl": "https://www.payments.ca/payment-systems-unaffected-interac-data-security-incident",
-          "sourcePublishedAt": "2026-12-07"
-        },
-        {
-          "candidateId": "nyfed-november-2026-credit-access-sentiment",
-          "eventKey": "nyfed-november-2026-credit-access-sentiment",
-          "sourceUrl": "https://www.newyorkfed.org/newsevents/news/research/2026/20261207",
-          "sourcePublishedAt": "2026-12-07"
-        },
-        {
-          "candidateId": "true-saline-video-tellers",
-          "eventKey": "true-saline-video-tellers",
-          "sourceUrl": "https://www.cuinsight.com/press-release/true-community-credit-union-opens-larger-branch-in-downtown-saline/",
-          "sourcePublishedAt": "2026-12-07"
-        },
-        {
-          "candidateId": "fbi-denver-holiday-impersonation",
-          "eventKey": "fbi-denver-holiday-impersonation",
-          "sourceUrl": "https://www.fbi.gov/contact-us/field-offices/denver/news/fbi-dcso-be-on-the-lookout-for-scams-during-the-holidays",
-          "sourcePublishedAt": "2026-12-07"
-        },
-        {
-          "candidateId": "federal-reserve-g19-october-credit",
-          "eventKey": "federal-reserve-g19-october-credit",
-          "sourceUrl": "https://www.federalreserve.gov/RELEASES/g19/",
-          "sourcePublishedAt": "2026-12-07T15:00:00-05:00"
-        },
-        {
-          "candidateId": "advia-clinton-township-branch",
-          "eventKey": "advia-clinton-township-branch",
-          "sourceUrl": "https://creditunions.com/press_releases/advia-credit-union-builds-on-michigan-growth-with-new-clinton-township-branch/",
-          "sourcePublishedAt": "2026-12-07"
-        },
-        {
-          "candidateId": "luminate-zealyst-louisiana",
-          "eventKey": "luminate-zealyst-louisiana",
-          "sourceUrl": "https://www.cuinsight.com/press-release/luminate-and-zealyst-announce-partnership-to-help-louisianas-credit-unions-attract-develop-and-lead-great-teams/",
-          "sourcePublishedAt": "2026-12-07"
-        },
-        {
-          "candidateId": "interra-lender-personnel",
-          "eventKey": "interra-lender-personnel",
-          "sourceUrl": "https://www.cuinsight.com/press-release/interra-credit-union-announces-agribusiness-lender-lily-cutter/",
-          "sourcePublishedAt": "2026-12-07"
-        },
-        {
-          "candidateId": "qualstar-executive-succession",
-          "eventKey": "qualstar-executive-succession",
-          "sourceUrl": "https://www.cuinsight.com/press-release/qualstar-credit-union-ceo-mike-elfstrom-to-retire-after-34-years-michael-bishop-named-successor/",
-          "sourcePublishedAt": "2026-12-07"
-        },
-        {
-          "candidateId": "ffiec-camels-materiality",
-          "eventKey": "ffiec-camels-materiality",
-          "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/other20261204a.htm",
-          "sourcePublishedAt": "2026-12-04"
-        },
-        {
-          "candidateId": "cutx-crypto-collateral-2026-12-01",
-          "eventKey": "cutx-crypto-collateral-2026-12-01",
-          "sourceUrl": "https://www.newswire.com/newsroom/en/banking-and-financial-services/credit-union-of-texas-partners-with-banksocial-to-launch-cutx-unloc-crypto-1547497",
-          "sourcePublishedAt": "2026-12-01"
-        },
-        {
-          "candidateId": "uk-tokenised-settlement-roadmap",
-          "eventKey": "uk-tokenised-settlement-roadmap",
-          "sourceUrl": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
-          "sourcePublishedAt": "2026-12-07"
-        },
-        {
-          "candidateId": "cefcu-2026-12-01",
-          "eventKey": "cefcu-2026-12-01",
-          "sourceUrl": "https://news.cefcu.com/news/2026-extraordinary-dividend",
-          "sourcePublishedAt": "2026-12-01"
-        },
-        {
-          "candidateId": "arvest-visa-dps-credit",
-          "eventKey": "arvest-visa-dps-credit",
-          "sourceUrl": "https://investor.visa.com/news/news-details/2026/Arvest-Bank-Selects-Visa-DPS-to-Power-Credit-Processing/default.aspx",
-          "sourcePublishedAt": "2026-12-01"
-        },
-        {
-          "candidateId": "fbi-san-diego-impersonation",
-          "eventKey": "fbi-san-diego-impersonation",
-          "sourceUrl": "https://www.fbi.gov/contact-us/field-offices/sandiego/news/fbi-san-diego-warns-of-ongoing-fbi-agent-impersonation-scams",
-          "sourcePublishedAt": "2026-12-02"
-        },
-        {
-          "candidateId": "federal-reserve-h15-dec7",
-          "eventKey": "federal-reserve-h15-dec7",
-          "sourceUrl": "https://www.federalreserve.gov/releases/h15/current/Default.htm",
-          "sourcePublishedAt": "2026-12-07T16:15:00-05:00"
-        },
-        {
-          "candidateId": "australia-psp-licensing-draft1",
-          "eventKey": "australia-psp-licensing-draft1",
-          "sourceUrl": "https://consult.treasury.gov.au/c2026-746108",
-          "sourcePublishedAt": "2026-03-12"
-        },
-        {
-          "candidateId": "bis-fsi-frontier-cyber",
-          "eventKey": "bis-fsi-frontier-cyber",
-          "sourceUrl": "https://www.bis.org/publications/fsi-paper-28-when-machines-attack-frontier-ai-cyber-threats-and-policy-responses-financial-sector",
-          "sourcePublishedAt": "2026-09-09"
-        },
-        {
-          "candidateId": "acusu-funding-week-agenda",
-          "eventKey": "acusu-funding-week-agenda",
-          "sourceUrl": "https://www.americascreditunions.org/news-media/news/week-government-funding-deadline-approaches",
-          "sourcePublishedAt": "2026-12-07"
-        },
-        {
-          "candidateId": "rtp-interac-prelaunch-fraud-description",
-          "eventKey": "rtp-interac-prelaunch-fraud-description",
-          "sourceUrl": "https://www.interac.ca/en/content/business/how-interac-is-guarding-against-fraud-on-canadas-real-time-rail-and-beyond/",
-          "sourcePublishedAt": "2026-11-09"
-        },
-        {
-          "candidateId": "occ-bsa-outage-notification",
-          "eventKey": "occ-bsa-outage-notification",
-          "sourceUrl": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-59.html",
-          "sourcePublishedAt": "2026-11-25"
+        ],
+        "directions": [
+          {
+            "id": "regional-cu-leagues-regulators",
+            "queryOrRead": "Dated CUInsight and CreditUnions.com press; NCUA, state/league, sponsor and Congress checks",
+            "sourceUrls": [
+              "https://www.cuinsight.com/press-release/university-of-illinois-community-credit-union-to-acquire-heritage-bank-of-schaumburg-expanding-membership-reach-into-suburban-chicago/",
+              "https://www.cuinsight.com/press-release/dcuc-urges-congress-to-give-credit-unions-equal-priority-in-farm-bill-financing-for-rural-facilities/",
+              "https://www.cuinsight.com/press-release/true-community-credit-union-opens-larger-branch-in-downtown-saline/",
+              "https://creditunions.com/press_releases/advia-credit-union-builds-on-michigan-growth-with-new-clinton-township-branch/",
+              "https://www.cuinsight.com/press-release/luminate-and-zealyst-announce-partnership-to-help-louisianas-credit-unions-attract-develop-and-lead-great-teams/",
+              "https://www.cuinsight.com/press-release/interra-credit-union-announces-agribusiness-lender-lily-cutter/",
+              "https://www.cuinsight.com/press-release/qualstar-credit-union-ceo-mike-elfstrom-to-retire-after-34-years-michael-bishop-named-successor/",
+              "https://www.federalreserve.gov/newsevents/pressreleases/other20261204a.htm",
+              "https://www.newswire.com/newsroom/en/banking-and-financial-services/credit-union-of-texas-partners-with-banksocial-to-launch-cutx-unloc-crypto-1547497",
+              "https://news.cefcu.com/news/2026-extraordinary-dividend",
+              "https://www.americascreditunions.org/news-media/news/week-government-funding-deadline-approaches",
+              "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-59.html"
+            ],
+            "observedAt": "2026-12-08T10:08:00Z",
+            "status": "searched"
+          },
+          {
+            "id": "function-problem",
+            "queryOrRead": "Credit-union authentication, lending/payment operations, FTC/FBI impersonation and card processing",
+            "sourceUrls": [
+              "https://www.glia.com/news/glia-removes-key-authentication-barrier-to-scaling-agentic-ai-in-banking",
+              "https://www.fbi.gov/contact-us/field-offices/denver/news/fbi-dcso-be-on-the-lookout-for-scams-during-the-holidays",
+              "https://investor.visa.com/news/news-details/2026/Arvest-Bank-Selects-Visa-DPS-to-Power-Credit-Processing/default.aspx",
+              "https://www.fbi.gov/contact-us/field-offices/sandiego/news/fbi-san-diego-warns-of-ongoing-fbi-agent-impersonation-scams"
+            ],
+            "observedAt": "2026-12-08T10:08:00Z",
+            "status": "searched"
+          },
+          {
+            "id": "independent-data-research",
+            "queryOrRead": "New York Fed survey methodology, Federal Reserve G.19/H.15 and BLS/Census December calendars",
+            "sourceUrls": [
+              "https://www.newyorkfed.org/newsevents/news/research/2026/20261207",
+              "https://www.federalreserve.gov/RELEASES/g19/",
+              "https://www.federalreserve.gov/releases/h15/current/Default.htm"
+            ],
+            "observedAt": "2026-12-08T10:08:00Z",
+            "status": "searched"
+          },
+          {
+            "id": "international-comparisons",
+            "queryOrRead": "Bank of England, Canadian network vs rail operator, BIS and Australia official sources",
+            "sourceUrls": [
+              "https://www.payments.ca/payment-systems-unaffected-interac-data-security-incident",
+              "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+              "https://consult.treasury.gov.au/c2026-746108",
+              "https://www.bis.org/publications/fsi-paper-28-when-machines-attack-frontier-ai-cyber-threats-and-policy-responses-financial-sector",
+              "https://www.interac.ca/en/content/business/how-interac-is-guarding-against-fraud-on-canadas-real-time-rail-and-beyond/"
+            ],
+            "observedAt": "2026-12-08T10:08:00Z",
+            "status": "searched"
+          },
+          {
+            "id": "practical-synthesis",
+            "queryOrRead": "Whether initial member scam callbacks need a new guide; checked CFPB EFT FAQ and existing CUAI account recovery, card dispute clock and Irish case handling",
+            "sourceUrls": [
+              "https://www.consumerfinance.gov/compliance/compliance-resources/deposit-accounts-resources/electronic-fund-transfers/electronic-fund-transfers-faqs/",
+              "https://www.consumerfinance.gov/rules-policy/regulations/1005/6/",
+              "https://creditunionainews.com/insight-credit-union-account-recovery-evidence-record.html",
+              "https://creditunionainews.com/insight-credit-union-ai-card-dispute-evidence-clock.html"
+            ],
+            "observedAt": "2026-12-08T10:08:00Z",
+            "status": "searched"
+          }
+        ],
+        "practicalSynthesis": {
+          "question": "What should the branch or contact center capture on an independently verified scam callback before handing off to dispute operations?",
+          "noCandidateReason": "Primary sources establish existing requirements and preventive guidance; the same evidence and timing decision is already served by CUAI account recovery, card dispute evidence clock, and the recent Ireland payment scam investigation comparison; no independent gap supported for a new guide."
         }
-      ],
-      "directions": [
-        {
-          "id": "regional-cu-leagues-regulators",
-          "queryOrRead": "Dated CUInsight and CreditUnions.com press; NCUA, state/league, sponsor and Congress checks",
-          "sourceUrls": [
-            "https://www.cuinsight.com/press-release/university-of-illinois-community-credit-union-to-acquire-heritage-bank-of-schaumburg-expanding-membership-reach-into-suburban-chicago/",
-            "https://www.cuinsight.com/press-release/dcuc-urges-congress-to-give-credit-unions-equal-priority-in-farm-bill-financing-for-rural-facilities/",
-            "https://www.cuinsight.com/press-release/true-community-credit-union-opens-larger-branch-in-downtown-saline/",
-            "https://creditunions.com/press_releases/advia-credit-union-builds-on-michigan-growth-with-new-clinton-township-branch/",
-            "https://www.cuinsight.com/press-release/luminate-and-zealyst-announce-partnership-to-help-louisianas-credit-unions-attract-develop-and-lead-great-teams/",
-            "https://www.cuinsight.com/press-release/interra-credit-union-announces-agribusiness-lender-lily-cutter/",
-            "https://www.cuinsight.com/press-release/qualstar-credit-union-ceo-mike-elfstrom-to-retire-after-34-years-michael-bishop-named-successor/",
-            "https://www.federalreserve.gov/newsevents/pressreleases/other20261204a.htm",
-            "https://www.newswire.com/newsroom/en/banking-and-financial-services/credit-union-of-texas-partners-with-banksocial-to-launch-cutx-unloc-crypto-1547497",
-            "https://news.cefcu.com/news/2026-extraordinary-dividend",
-            "https://www.americascreditunions.org/news-media/news/week-government-funding-deadline-approaches",
-            "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-59.html"
-          ],
-          "observedAt": "2026-12-08T10:08:00Z",
-          "status": "searched"
-        },
-        {
-          "id": "function-problem",
-          "queryOrRead": "Credit-union authentication, lending/payment operations, FTC/FBI impersonation and card processing",
-          "sourceUrls": [
-            "https://www.glia.com/news/glia-removes-key-authentication-barrier-to-scaling-agentic-ai-in-banking",
-            "https://www.fbi.gov/contact-us/field-offices/denver/news/fbi-dcso-be-on-the-lookout-for-scams-during-the-holidays",
-            "https://investor.visa.com/news/news-details/2026/Arvest-Bank-Selects-Visa-DPS-to-Power-Credit-Processing/default.aspx",
-            "https://www.fbi.gov/contact-us/field-offices/sandiego/news/fbi-san-diego-warns-of-ongoing-fbi-agent-impersonation-scams"
-          ],
-          "observedAt": "2026-12-08T10:08:00Z",
-          "status": "searched"
-        },
-        {
-          "id": "independent-data-research",
-          "queryOrRead": "New York Fed survey methodology, Federal Reserve G.19/H.15 and BLS/Census December calendars",
-          "sourceUrls": [
-            "https://www.newyorkfed.org/newsevents/news/research/2026/20261207",
-            "https://www.federalreserve.gov/RELEASES/g19/",
-            "https://www.federalreserve.gov/releases/h15/current/Default.htm"
-          ],
-          "observedAt": "2026-12-08T10:08:00Z",
-          "status": "searched"
-        },
-        {
-          "id": "international-comparisons",
-          "queryOrRead": "Bank of England, Canadian network vs rail operator, BIS and Australia official sources",
-          "sourceUrls": [
-            "https://www.payments.ca/payment-systems-unaffected-interac-data-security-incident",
-            "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
-            "https://consult.treasury.gov.au/c2026-746108",
-            "https://www.bis.org/publications/fsi-paper-28-when-machines-attack-frontier-ai-cyber-threats-and-policy-responses-financial-sector",
-            "https://www.interac.ca/en/content/business/how-interac-is-guarding-against-fraud-on-canadas-real-time-rail-and-beyond/"
-          ],
-          "observedAt": "2026-12-08T10:08:00Z",
-          "status": "searched"
-        },
-        {
-          "id": "practical-synthesis",
-          "queryOrRead": "Whether initial member scam callbacks need a new guide; checked CFPB EFT FAQ and existing CUAI account recovery, card dispute clock and Irish case handling",
-          "sourceUrls": [
-            "https://www.consumerfinance.gov/compliance/compliance-resources/deposit-accounts-resources/electronic-fund-transfers/electronic-fund-transfers-faqs/",
-            "https://www.consumerfinance.gov/rules-policy/regulations/1005/6/",
-            "https://creditunionainews.com/insight-credit-union-account-recovery-evidence-record.html",
-            "https://creditunionainews.com/insight-credit-union-ai-card-dispute-evidence-clock.html"
-          ],
-          "observedAt": "2026-12-08T10:08:00Z",
-          "status": "searched"
-        }
-      ],
-      "practicalSynthesis": {
-        "question": "What should the branch or contact center capture on an independently verified scam callback before handing off to dispute operations?",
-        "noCandidateReason": "Primary sources establish existing requirements and preventive guidance; the same evidence and timing decision is already served by CUAI account recovery, card dispute evidence clock, and the recent Ireland payment scam investigation comparison; no independent gap supported for a new guide."
-      }
+      },
+      "browserReadiness": {
+        "status": "blocked",
+        "commit": "654baa05d82b15ce3f91b7ea7a5c1896ce43b1c5",
+        "observedAt": "2026-12-08T10:05:06.736Z",
+        "code": "browser-launch-or-smoke-failed",
+        "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
+        "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
+      },
+      "outcomeSlot": 4,
+      "updatedAt": "2026-12-08T12:54:36.924Z"
     },
-    "browserReadiness": {
-      "status": "blocked",
-      "commit": "654baa05d82b15ce3f91b7ea7a5c1896ce43b1c5",
-      "observedAt": "2026-12-08T10:05:06.736Z",
-      "code": "browser-launch-or-smoke-failed",
-      "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
-      "fallback": "Exact hosted CUAI verified operations design-checks, followed by actual visual review"
-    },
-    "outcomeSlot": 4,
-    "updatedAt": "2026-12-08T12:54:36.924Z"
-  },
-  "history": [
     {
       "date": "2026-11-13",
       "fullArticleCount": 5,
