@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T11:14:39Z",
+    "updatedAt": "2026-12-09T11:15:16Z",
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -338,12 +338,12 @@
       },
       {
         "slot": 5,
-        "status": "pending-validation",
+        "status": "late-validation",
         "candidateTitle": "VyStar and Sharonview Announce Intent to Merge",
         "url": "https://creditunionainews.com/news/vystar-sharonview-merger-intent.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-09T10:28:00.000Z",
-        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
+        "nextReviewAt": "2026-12-09T12:00:16.000Z",
+        "nextAction": "Rebuild in this existing PR against then-current main; preserve the initial result; validate and inspect the new head. Do not merge the old head.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -365,7 +365,23 @@
             "job": 148219035608,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-09T10:28:00.000Z"
+            "nextReviewAt": "2026-12-09T12:00:16.000Z"
+          },
+          "terminalValidation": {
+            "head": "c1b82d7af40b1f3e52aa88dd4f7a2dd98c24ee52",
+            "run": 48279802938,
+            "job": 148219035608,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-09T11:15:12.604Z"
+          },
+          "sourceReconciliation": {
+            "status": "rebuild-required",
+            "observedAt": "2026-12-09T11:15:16Z",
+            "main": "486af090c174245b2b40e5fa2137e626f257b657",
+            "reason": "House military-pay release changed the homepage, News listing and ledgers after this exact initial head. Its green run cannot authorize a merge."
           }
         }
       },
@@ -1044,7 +1060,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 3
+    "outcomeSlot": 5
   },
   "history": [
     {
