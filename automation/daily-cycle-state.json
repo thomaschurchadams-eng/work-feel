@@ -4,19 +4,19 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T10:25:44.690Z",
+    "updatedAt": "2026-12-09T10:36:54Z",
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "late-validation",
+        "status": "validated",
         "candidateTitle": "House Funding Bill Puts December Military Payday in Focus",
         "url": "https://creditunionainews.com/news/house-stopgap-military-pay-december.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-09T10:42:00Z",
-        "nextAction": "Continue reading same exact attempt; it is still running the canonical shell/regression suite; no terminal failure or repeat run. Inspect its artifact before release.",
+        "nextAction": "Merge only this reviewed head while no source moved, then verify the exact production deployment and public reader surfaces.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -45,6 +45,39 @@
             "stage": "Check canonical shell and existing regressions",
             "firstReviewAt": "2026-12-09T10:21:39.000Z",
             "conclusion": null
+          },
+          "terminalValidation": {
+            "head": "572e6341fde82777459e323c57214c0bdee1f791",
+            "run": 48278614924,
+            "job": 148214892132,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-09T10:36:51.143Z"
+          },
+          "terminalAcceptance": {
+            "head": "572e6341fde82777459e323c57214c0bdee1f791",
+            "run": 48278614924,
+            "job": 148214892132,
+            "runAttempt": 1,
+            "artifactId": 16272391970,
+            "artifactSha256": "f2cd24ae7d7290475aecadac968ba2f2bd80dc03bc1d9220dbd1f5aad7dedb66",
+            "artifactSizeBytes": 149533107,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-09T10:36:50Z",
+            "observation": "Personally reviewed all article slices, authored hero, date/links, News and homepage latest card plus both prior homepage cards on 390/1440. No clipping, cropping issue or substituted art. Expected 404 pixels show readable original title/dek/link and no broken-image box, with normal and recovered image state clean. Exact scroll checks confirm static title and source links unobstructed. Clerk’s floor record rechecked before release."
+          },
+          "preview": {
+            "target": "preview",
+            "id": "dpl_3zsxmKbLtfzkDBRGhPWH7fZKiwuP",
+            "state": "READY",
+            "commit": "572e6341fde82777459e323c57214c0bdee1f791"
           }
         }
       },
