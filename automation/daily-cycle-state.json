@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T10:14:52Z",
+    "updatedAt": "2026-12-09T10:15:30Z",
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
@@ -77,12 +77,12 @@
       },
       {
         "slot": 3,
-        "status": "prepared",
+        "status": "pending-validation",
         "candidateTitle": "Q2 Adds AI-Guided Intake to Its Dispute Platform",
         "url": "https://creditunionainews.com/news/q2-dispute-intake-resolution-insights.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-09T10:59:12.000Z",
-        "nextAction": "Prepare complete exact-head package and run normal hosted checks; inspect article, placements and image recovery at mobile and desktop widths.",
+        "nextReviewAt": "2026-12-09T10:24:30.000Z",
+        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -96,6 +96,15 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union disputes, payments and frontline operations managers",
             "sourceReview": "Early Adopter for Q2-hosted institutions, not generally available or measured. Test when a reviewer can override the proposed reason and what is retained."
+          },
+          "pending": {
+            "prNumber": 590,
+            "head": "d1efaf2826defc3be77d5b23020c4082c08c7eeb",
+            "run": 48279138074,
+            "job": 148216711822,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-09T10:24:30.000Z"
           }
         }
       }
@@ -633,7 +642,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 2
+    "outcomeSlot": 3
   },
   "history": [
     {
