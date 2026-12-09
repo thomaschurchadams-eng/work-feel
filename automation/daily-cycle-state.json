@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T12:16:02Z",
+    "updatedAt": "2026-12-09T12:16:47Z",
     "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
@@ -677,12 +677,12 @@
       },
       {
         "slot": 8,
-        "status": "technical-failure",
+        "status": "pending-validation",
         "candidateTitle": "Fed Data Show Revolving Credit Fell in October",
         "url": "https://creditunionainews.com/news/federal-reserve-october-consumer-credit.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-09T11:25:06.000Z",
-        "nextAction": "Daily Publisher: diagnose this exact gate; relaunch the same-day candidate only on a corrected or supported exact revision, and verify before release.",
+        "nextReviewAt": "2026-12-09T12:46:47.000Z",
+        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -699,29 +699,38 @@
           },
           "pending": {
             "prNumber": 595,
-            "head": "1cf374e6ccd90ea230bc45bd2f358fda29b55fe8",
-            "run": 48280651821,
-            "job": 148222005190,
+            "head": "63f66d6149fdef9504269c7d5695a9f3a2a7e75e",
+            "run": 48299899186,
+            "job": 148289084411,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-09T10:32:59.000Z"
+            "nextReviewAt": "2026-12-09T12:46:47.000Z"
           },
-          "terminalValidation": {
-            "head": "1cf374e6ccd90ea230bc45bd2f358fda29b55fe8",
-            "run": 48280651821,
-            "job": 148222005190,
-            "runAttempt": 1,
-            "conclusion": "failure",
-            "runConclusion": "cancelled",
-            "jobConclusion": "cancelled",
-            "observedAt": "2026-12-09T10:55:04.907Z"
-          }
-        },
-        "blocker": {
-          "reason": "Initial Fed data brief design-checks attempt was cancelled at its configured 30-minute limit, just as rendering began. Hosted log says 'The operation was canceled'; no passing rendered artifact. The head also predates the House source merge, so rebuild against current listings before a new exact check.",
-          "observedAt": "2026-12-09T10:55:06Z",
-          "stage": "hosted-validation",
-          "nextAction": "Daily Publisher: diagnose this exact gate; relaunch the same-day candidate only on a corrected or supported exact revision, and verify before release."
+          "validationHistory": [
+            {
+              "prNumber": 595,
+              "head": "1cf374e6ccd90ea230bc45bd2f358fda29b55fe8",
+              "run": 48280651821,
+              "job": 148222005190,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-09T10:32:59.000Z",
+              "status": "superseded",
+              "observedAt": "2026-12-09T12:16:47Z",
+              "terminalValidation": {
+                "head": "1cf374e6ccd90ea230bc45bd2f358fda29b55fe8",
+                "run": 48280651821,
+                "job": 148222005190,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "cancelled",
+                "jobConclusion": "cancelled",
+                "observedAt": "2026-12-09T10:55:04.907Z"
+              },
+              "supersededAt": "2026-12-09T12:16:47Z",
+              "reason": "Source or CI identity changed; candidate reevaluated against current main."
+            }
+          ]
         }
       },
       {
@@ -1284,7 +1293,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 7
+    "outcomeSlot": 8
   },
   "history": [
     {
