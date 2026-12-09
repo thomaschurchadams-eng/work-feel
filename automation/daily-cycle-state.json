@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T12:13:27Z",
+    "updatedAt": "2026-12-09T12:14:57Z",
     "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
@@ -533,12 +533,12 @@
       },
       {
         "slot": 6,
-        "status": "late-validation",
+        "status": "pending-validation",
         "candidateTitle": "Robins Financial Deposits More Than $20 Million in Member Rebates",
         "url": "https://creditunionainews.com/news/robins-member-rebate-eligibility.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-09T12:00:41.000Z",
-        "nextAction": "Rebuild in this existing PR against then-current main; preserve the initial result; validate and inspect the new head. Do not merge the old head.",
+        "nextReviewAt": "2026-12-09T12:44:57.000Z",
+        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -555,29 +555,44 @@
           },
           "pending": {
             "prNumber": 593,
-            "head": "14ae0f14df34fc230c8030ea2b829b50e8525b18",
-            "run": 48280053710,
-            "job": 148219909874,
+            "head": "0d74720b60cbb0a3dcae76a0009a65734ebf2749",
+            "run": 48299459402,
+            "job": 148287564550,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-09T12:00:41.000Z"
-          },
-          "terminalValidation": {
-            "head": "14ae0f14df34fc230c8030ea2b829b50e8525b18",
-            "run": 48280053710,
-            "job": 148219909874,
-            "runAttempt": 1,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-12-09T11:15:12.617Z"
+            "nextReviewAt": "2026-12-09T12:44:57.000Z"
           },
           "sourceReconciliation": {
             "status": "rebuild-required",
             "observedAt": "2026-12-09T11:15:41Z",
             "main": "d29e5e3dc9940ca243edcb5c285d144432514aff",
             "reason": "House military-pay release changed the homepage, News listing and ledgers after this exact initial head. Its green run cannot authorize a merge."
-          }
+          },
+          "validationHistory": [
+            {
+              "prNumber": 593,
+              "head": "14ae0f14df34fc230c8030ea2b829b50e8525b18",
+              "run": 48280053710,
+              "job": 148219909874,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-09T12:00:41.000Z",
+              "status": "superseded",
+              "observedAt": "2026-12-09T12:14:57Z",
+              "terminalValidation": {
+                "head": "14ae0f14df34fc230c8030ea2b829b50e8525b18",
+                "run": 48280053710,
+                "job": 148219909874,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-09T11:15:12.617Z"
+              },
+              "supersededAt": "2026-12-09T12:14:57Z",
+              "reason": "Source or CI identity changed; candidate reevaluated against current main."
+            }
+          ]
         }
       },
       {
@@ -1238,7 +1253,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 5
+    "outcomeSlot": 6
   },
   "history": [
     {
