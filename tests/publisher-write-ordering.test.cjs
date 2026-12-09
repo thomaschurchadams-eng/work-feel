@@ -25,7 +25,7 @@ function fixture(t, { checkoutTransport = false } = {}) {
   t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
   const run = (exe, args, options = {}) => spawnSync(exe, args, { cwd: dir, encoding: 'utf8', ...options, env: { ...process.env, GIT_AUTHOR_DATE: stamp, GIT_COMMITTER_DATE: stamp, ...(options.env || {}) } });
   const git = (...args) => { const r = run('git', args); assert.equal(r.status, 0, r.stderr); return r.stdout.trim(); };
-  assert.equal(run('git', ['clone', '--quiet', '--no-hardlinks', root, '.']).status, 0);
+  // Reuse immutable source objects; each fixture still owns its refs, worktree\n  // and newly created objects inside this disposable clone.\n  assert.equal(run('git', ['clone', '--quiet', '--shared', root, '.']).status, 0);
   git('config', 'user.name', 'Isolated publisher'); git('config', 'user.email', 'publisher@example.invalid');
   git('config', 'commit.gpgsign', 'false'); git('config', 'core.hooksPath', path.join(dir, 'no-hooks'));
   git('checkout', '-B', 'main');
