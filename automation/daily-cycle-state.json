@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T12:46:25Z",
+    "updatedAt": "2026-12-09T12:47:48.424Z",
     "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
@@ -103,7 +103,7 @@
         "url": "https://creditunionainews.com/news/nist-privacy-framework-11.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-09T13:16:25.000Z",
-        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
+        "nextAction": "Retry once with canonical C in place; previous terminal failure preserved.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -222,9 +222,19 @@
             }
           ],
           "retryBasis": {
-            "observedAt": "2026-12-09T10:39:28.739Z",
-            "reason": "The hosted runner observed the preceding head's checkpoint; fresh released CI admission helper now accepts the same exact code head against current canonical main. One same-job retry; approval and visual checks unchanged.",
+            "observedAt": "2026-12-09T12:47:48.424Z",
+            "reason": "Runner used the previous checkpoint at checkout; same rebuilt head admitted by released validator after the new canonical C.",
             "triggered": false
+          },
+          "terminalValidation": {
+            "head": "a885bbb4a2e0f3d927aa2551af22f6085417574b",
+            "run": 48305009790,
+            "job": 148306974805,
+            "runAttempt": 1,
+            "conclusion": "failure",
+            "runConclusion": "failure",
+            "jobConclusion": "failure",
+            "observedAt": "2026-12-09T12:47:48.424Z"
           }
         }
       },
