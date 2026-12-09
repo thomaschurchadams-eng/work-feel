@@ -4,19 +4,19 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T10:24:31Z",
+    "updatedAt": "2026-12-09T10:25:44.690Z",
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "pending-validation",
+        "status": "late-validation",
         "candidateTitle": "House Funding Bill Puts December Military Payday in Focus",
         "url": "https://creditunionainews.com/news/house-stopgap-military-pay-december.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-09T10:21:39.000Z",
-        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
+        "nextReviewAt": "2026-12-09T10:42:00Z",
+        "nextAction": "Continue reading same exact attempt; it is still running the canonical shell/regression suite; no terminal failure or repeat run. Inspect its artifact before release.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -38,7 +38,13 @@
             "job": 148214892132,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-09T10:21:39.000Z"
+            "nextReviewAt": "2026-12-09T10:42:00Z"
+          },
+          "ongoingObservation": {
+            "observedAt": "2026-12-09T10:25:44.690Z",
+            "stage": "Check canonical shell and existing regressions",
+            "firstReviewAt": "2026-12-09T10:21:39.000Z",
+            "conclusion": null
           }
         }
       },
@@ -833,7 +839,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 10
+    "outcomeSlot": 1
   },
   "history": [
     {
