@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T10:19:00Z",
+    "updatedAt": "2026-12-09T10:19:26Z",
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
@@ -171,6 +171,30 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-09T10:28:00.000Z"
+          }
+        }
+      },
+      {
+        "slot": 6,
+        "status": "prepared",
+        "candidateTitle": "Robins Financial Deposits More Than $20 Million in Member Rebates",
+        "url": "https://creditunionainews.com/news/robins-member-rebate-eligibility.html",
+        "accountableOwner": "daily-publisher",
+        "nextReviewAt": "2026-12-09T11:04:26.000Z",
+        "nextAction": "Prepare complete exact-head package and run normal hosted checks; inspect article, placements and image recovery at mobile and desktop widths.",
+        "outcomeScope": "cycle",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "robins-member-rebate-eligibility",
+            "eventKey": "robins-member-rebate-eligibility",
+            "sourceUrl": "https://www.robinsfcu.org/member-rebate",
+            "sourcePublishedAt": "2026-12-08"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-09T10:19:26Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union finance, deposit strategy and member communication leads",
+            "sourceReview": "Actual payment plus treatment of tenure, product use and balances; distinct from CEFCU's dividend-allocation mechanics."
           }
         }
       }
@@ -488,7 +512,7 @@
         "title": "Robins Financial Deposits More Than $20 Million in Member Rebates",
         "sourceUrl": "https://www.robinsfcu.org/member-rebate",
         "sourcePublishedAt": "2026-12-08",
-        "status": "selected",
+        "status": "prepared",
         "reasons": [],
         "editorialNote": "Actual payment plus treatment of tenure, product use and balances; distinct from CEFCU's dividend-allocation mechanics.",
         "score": 69.5
@@ -708,7 +732,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 5
+    "outcomeSlot": 6
   },
   "history": [
     {
