@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T12:18:18Z",
+    "updatedAt": "2026-12-09T12:18:40Z",
     "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
@@ -647,8 +647,8 @@
         "candidateTitle": "Fewer Small-Business Owners See a Good Time to Expand, NFIB Finds",
         "url": "https://creditunionainews.com/news/nfib-november-expansion-intentions.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-09T12:46:02.000Z",
-        "nextAction": "Retry once with canonical C in place; previous terminal failure preserved.",
+        "nextReviewAt": "2026-12-09T12:48:40.000Z",
+        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -667,10 +667,10 @@
             "prNumber": 594,
             "head": "150dbc037b0db55ad69c8f31cbbbb97360f2775b",
             "run": 48299724854,
-            "job": 148288466959,
-            "runAttempt": 1,
+            "job": 148290090471,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-09T12:46:02.000Z"
+            "nextReviewAt": "2026-12-09T12:48:40.000Z"
           },
           "sourceReconciliation": {
             "status": "rebuild-required",
@@ -701,22 +701,37 @@
               },
               "supersededAt": "2026-12-09T12:16:02Z",
               "reason": "Source or CI identity changed; candidate reevaluated against current main."
+            },
+            {
+              "prNumber": 594,
+              "head": "150dbc037b0db55ad69c8f31cbbbb97360f2775b",
+              "run": 48299724854,
+              "job": 148288466959,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-09T12:46:02.000Z",
+              "status": "superseded",
+              "observedAt": "2026-12-09T12:18:40Z",
+              "terminalValidation": {
+                "head": "150dbc037b0db55ad69c8f31cbbbb97360f2775b",
+                "run": 48299724854,
+                "job": 148288466959,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-09T12:17:50.084Z"
+              },
+              "supersededAt": "2026-12-09T12:18:40Z",
+              "reason": "Source or CI identity changed; candidate reevaluated against current main."
             }
           ],
-          "terminalValidation": {
-            "head": "150dbc037b0db55ad69c8f31cbbbb97360f2775b",
-            "run": 48299724854,
-            "job": 148288466959,
-            "runAttempt": 1,
-            "conclusion": "failure",
-            "runConclusion": "failure",
-            "jobConclusion": "failure",
-            "observedAt": "2026-12-09T12:17:50.084Z"
-          },
           "retryBasis": {
             "observedAt": "2026-12-09T12:17:50.084Z",
             "reason": "Runner used the previous checkpoint at checkout; same rebuilt head admitted by released validator after the new canonical C.",
-            "triggered": false
+            "triggered": true,
+            "retryRun": 48299724854,
+            "retryAttempt": 2
           }
         }
       },
@@ -1338,7 +1353,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 6
+    "outcomeSlot": 7
   },
   "history": [
     {
