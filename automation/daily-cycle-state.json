@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T12:18:40Z",
+    "updatedAt": "2026-12-09T12:19:35Z",
     "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
@@ -94,12 +94,12 @@
       },
       {
         "slot": 2,
-        "status": "technical-failure",
+        "status": "pending-validation",
         "candidateTitle": "NIST Brings Its Privacy Framework Closer to Its Cybersecurity Framework",
         "url": "https://creditunionainews.com/news/nist-privacy-framework-11.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-09T11:42:12.000Z",
-        "nextAction": "Daily Publisher: diagnose this exact gate; relaunch the same-day candidate only on a corrected or supported exact revision, and verify before release.",
+        "nextReviewAt": "2026-12-09T12:49:35.000Z",
+        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -116,12 +116,12 @@
           },
           "pending": {
             "prNumber": 589,
-            "head": "c789d1165909f6c6ca571b33eebc0dc5165c63d6",
-            "run": 48283117728,
-            "job": 148232606719,
-            "runAttempt": 2,
+            "head": "cb9c178ead64a6a70037cd4aef3ab8a86cd22d19",
+            "run": 48300389014,
+            "job": 148290819529,
+            "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-09T10:50:21.000Z"
+            "nextReviewAt": "2026-12-09T12:49:35.000Z"
           },
           "validationHistory": [
             {
@@ -169,29 +169,36 @@
               },
               "supersededAt": "2026-12-09T10:41:21Z",
               "reason": "Source or CI identity changed; candidate reevaluated against current main."
+            },
+            {
+              "prNumber": 589,
+              "head": "c789d1165909f6c6ca571b33eebc0dc5165c63d6",
+              "run": 48283117728,
+              "job": 148232606719,
+              "runAttempt": 2,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-09T10:50:21.000Z",
+              "status": "superseded",
+              "observedAt": "2026-12-09T12:19:35Z",
+              "terminalValidation": {
+                "head": "c789d1165909f6c6ca571b33eebc0dc5165c63d6",
+                "run": 48283117728,
+                "job": 148232606719,
+                "runAttempt": 2,
+                "conclusion": "failure",
+                "runConclusion": "cancelled",
+                "jobConclusion": "cancelled",
+                "observedAt": "2026-12-09T11:12:10.388Z"
+              },
+              "supersededAt": "2026-12-09T12:19:35Z",
+              "reason": "Source or CI identity changed; candidate reevaluated against current main."
             }
           ],
           "retryBasis": {
             "observedAt": "2026-12-09T10:39:28.739Z",
             "reason": "The hosted runner observed the preceding head's checkpoint; fresh released CI admission helper now accepts the same exact code head against current canonical main. One same-job retry; approval and visual checks unchanged.",
             "triggered": false
-          },
-          "terminalValidation": {
-            "head": "c789d1165909f6c6ca571b33eebc0dc5165c63d6",
-            "run": 48283117728,
-            "job": 148232606719,
-            "runAttempt": 2,
-            "conclusion": "failure",
-            "runConclusion": "cancelled",
-            "jobConclusion": "cancelled",
-            "observedAt": "2026-12-09T11:12:10.388Z"
           }
-        },
-        "blocker": {
-          "reason": "The refreshed NIST attempt 2 reached rendered checks but was canceled at the existing 30-minute hosted cap (11:11:23Z UTC in the job log); no complete exact review artifact. Attempt 1 source-checkpoint race is preserved separately. No unchanged timeout retry.",
-          "observedAt": "2026-12-09T11:12:12Z",
-          "stage": "hosted-validation",
-          "nextAction": "Daily Publisher: diagnose this exact gate; relaunch the same-day candidate only on a corrected or supported exact revision, and verify before release."
         }
       },
       {
@@ -1353,7 +1360,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 7
+    "outcomeSlot": 2
   },
   "history": [
     {
