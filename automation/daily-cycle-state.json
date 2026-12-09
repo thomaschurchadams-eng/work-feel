@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T12:48:23Z",
+    "updatedAt": "2026-12-09T12:48:47Z",
     "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
@@ -608,12 +608,12 @@
       },
       {
         "slot": 6,
-        "status": "pending-validation",
+        "status": "technical-failure",
         "candidateTitle": "Robins Financial Deposits More Than $20 Million in Member Rebates",
         "url": "https://creditunionainews.com/news/robins-member-rebate-eligibility.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-09T12:48:18.000Z",
-        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
+        "nextReviewAt": "2026-12-09T13:18:47.000Z",
+        "nextAction": "Daily Publisher: diagnose this exact gate; relaunch the same-day candidate only on a corrected or supported exact revision, and verify before release.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -697,7 +697,23 @@
             "triggered": true,
             "retryRun": 48299459402,
             "retryAttempt": 2
+          },
+          "terminalValidation": {
+            "head": "0d74720b60cbb0a3dcae76a0009a65734ebf2749",
+            "run": 48299459402,
+            "job": 148289816644,
+            "runAttempt": 2,
+            "conclusion": "failure",
+            "runConclusion": "cancelled",
+            "jobConclusion": "cancelled",
+            "observedAt": "2026-12-09T12:48:46.177Z"
           }
+        },
+        "blocker": {
+          "reason": "Refreshed Robins attempt 2 canceled at the existing 30-minute hosted cap (12:47:53Z); no complete rendered-review artifact. The reviewed source also predates the Fed release, so the old head cannot be merged.",
+          "observedAt": "2026-12-09T12:48:47Z",
+          "stage": "hosted-validation",
+          "nextAction": "Daily Publisher: diagnose this exact gate; relaunch the same-day candidate only on a corrected or supported exact revision, and verify before release."
         }
       },
       {
@@ -1493,7 +1509,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 2
+    "outcomeSlot": 6
   },
   "history": [
     {
