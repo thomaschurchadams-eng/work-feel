@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T10:41:21Z",
+    "updatedAt": "2026-12-09T10:55:06Z",
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -341,12 +341,12 @@
       },
       {
         "slot": 8,
-        "status": "pending-validation",
+        "status": "technical-failure",
         "candidateTitle": "Fed Data Show Revolving Credit Fell in October",
         "url": "https://creditunionainews.com/news/federal-reserve-october-consumer-credit.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-09T10:32:59.000Z",
-        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
+        "nextReviewAt": "2026-12-09T11:25:06.000Z",
+        "nextAction": "Daily Publisher: diagnose this exact gate; relaunch the same-day candidate only on a corrected or supported exact revision, and verify before release.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -369,7 +369,23 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-09T10:32:59.000Z"
+          },
+          "terminalValidation": {
+            "head": "1cf374e6ccd90ea230bc45bd2f358fda29b55fe8",
+            "run": 48280651821,
+            "job": 148222005190,
+            "runAttempt": 1,
+            "conclusion": "failure",
+            "runConclusion": "cancelled",
+            "jobConclusion": "cancelled",
+            "observedAt": "2026-12-09T10:55:04.907Z"
           }
+        },
+        "blocker": {
+          "reason": "Initial Fed data brief design-checks attempt was cancelled at its configured 30-minute limit, just as rendering began. Hosted log says 'The operation was canceled'; no passing rendered artifact. The head also predates the House source merge, so rebuild against current listings before a new exact check.",
+          "observedAt": "2026-12-09T10:55:06Z",
+          "stage": "hosted-validation",
+          "nextAction": "Daily Publisher: diagnose this exact gate; relaunch the same-day candidate only on a corrected or supported exact revision, and verify before release."
         }
       },
       {
@@ -932,7 +948,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 2
+    "outcomeSlot": 8
   },
   "history": [
     {
