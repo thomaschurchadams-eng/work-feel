@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T11:12:39Z",
+    "updatedAt": "2026-12-09T11:13:36Z",
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -254,7 +254,7 @@
         "candidateTitle": "India Opens Comment on a Quantum Readiness Roadmap for Financial Firms",
         "url": "https://creditunionainews.com/news/india-rbi-quantum-readiness-consultation.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-09T10:26:29.000Z",
+        "nextReviewAt": "2026-12-09T11:43:36.000Z",
         "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -272,13 +272,38 @@
           },
           "pending": {
             "prNumber": 591,
-            "head": "4b58d0bc4be2b3c3d3b2c00371f882730a48450b",
-            "run": 48279460577,
-            "job": 148217816035,
+            "head": "ba9cc68ae8c0d4ba4e20129367ff1d9efea194a6",
+            "run": 48289180253,
+            "job": 148251813998,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-09T10:26:29.000Z"
-          }
+            "nextReviewAt": "2026-12-09T11:43:36.000Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 591,
+              "head": "4b58d0bc4be2b3c3d3b2c00371f882730a48450b",
+              "run": 48279460577,
+              "job": 148217816035,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-09T10:26:29.000Z",
+              "status": "superseded",
+              "observedAt": "2026-12-09T11:13:36Z",
+              "terminalValidation": {
+                "head": "4b58d0bc4be2b3c3d3b2c00371f882730a48450b",
+                "run": 48279460577,
+                "job": 148217816035,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-09T11:12:46.390Z"
+              },
+              "supersededAt": "2026-12-09T11:13:36Z",
+              "reason": "Source or CI identity changed; candidate reevaluated against current main."
+            }
+          ]
         }
       },
       {
@@ -989,7 +1014,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 3
+    "outcomeSlot": 4
   },
   "history": [
     {
