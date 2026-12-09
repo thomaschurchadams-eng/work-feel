@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T10:22:26Z",
+    "updatedAt": "2026-12-09T10:22:55Z",
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
@@ -237,6 +237,30 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-09T10:31:26.000Z"
+          }
+        }
+      },
+      {
+        "slot": 8,
+        "status": "prepared",
+        "candidateTitle": "Fed Data Show Revolving Credit Fell in October",
+        "url": "https://creditunionainews.com/news/federal-reserve-october-consumer-credit.html",
+        "accountableOwner": "daily-publisher",
+        "nextReviewAt": "2026-12-09T11:07:55.000Z",
+        "nextAction": "Prepare complete exact-head package and run normal hosted checks; inspect article, placements and image recovery at mobile and desktop widths.",
+        "outcomeScope": "cycle",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "federal-reserve-october-consumer-credit",
+            "eventKey": "federal-reserve-october-consumer-credit",
+            "sourceUrl": "https://www.federalreserve.gov/releases/g19/20261207/",
+            "sourcePublishedAt": "2026-12-07"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-09T10:22:55Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union consumer lending, card product and collections leaders",
+            "sourceReview": "National G19 balances, not rejection or delinquency; isolate local balances and payments before changing line strategy."
           }
         }
       }
@@ -534,7 +558,7 @@
         "title": "Fed Data Show Revolving Credit Fell in October",
         "sourceUrl": "https://www.federalreserve.gov/releases/g19/20261207/",
         "sourcePublishedAt": "2026-12-07",
-        "status": "selected",
+        "status": "prepared",
         "reasons": [],
         "editorialNote": "National G19 balances, not rejection or delinquency; isolate local balances and payments before changing line strategy.",
         "score": 68.1
@@ -774,7 +798,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 7
+    "outcomeSlot": 8
   },
   "history": [
     {
