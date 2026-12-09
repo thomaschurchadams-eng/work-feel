@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T12:45:59Z",
+    "updatedAt": "2026-12-09T12:46:25Z",
     "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
@@ -102,7 +102,7 @@
         "candidateTitle": "NIST Brings Its Privacy Framework Closer to Its Cybersecurity Framework",
         "url": "https://creditunionainews.com/news/nist-privacy-framework-11.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-09T12:49:35.000Z",
+        "nextReviewAt": "2026-12-09T13:16:25.000Z",
         "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
         "outcomeScope": "cycle",
         "evidence": {
@@ -120,12 +120,12 @@
           },
           "pending": {
             "prNumber": 589,
-            "head": "cb9c178ead64a6a70037cd4aef3ab8a86cd22d19",
-            "run": 48300389014,
-            "job": 148290819529,
+            "head": "a885bbb4a2e0f3d927aa2551af22f6085417574b",
+            "run": 48305009790,
+            "job": 148306974805,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-09T12:49:35.000Z"
+            "nextReviewAt": "2026-12-09T13:16:25.000Z"
           },
           "validationHistory": [
             {
@@ -195,6 +195,29 @@
                 "observedAt": "2026-12-09T11:12:10.388Z"
               },
               "supersededAt": "2026-12-09T12:19:35Z",
+              "reason": "Source or CI identity changed; candidate reevaluated against current main."
+            },
+            {
+              "prNumber": 589,
+              "head": "cb9c178ead64a6a70037cd4aef3ab8a86cd22d19",
+              "run": 48300389014,
+              "job": 148290819529,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-09T12:49:35.000Z",
+              "status": "superseded",
+              "observedAt": "2026-12-09T12:46:25Z",
+              "terminalValidation": {
+                "head": "cb9c178ead64a6a70037cd4aef3ab8a86cd22d19",
+                "run": 48300389014,
+                "job": 148290819529,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-09T12:45:30.479Z"
+              },
+              "supersededAt": "2026-12-09T12:46:25Z",
               "reason": "Source or CI identity changed; candidate reevaluated against current main."
             }
           ],
@@ -1445,7 +1468,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 7
+    "outcomeSlot": 2
   },
   "history": [
     {
