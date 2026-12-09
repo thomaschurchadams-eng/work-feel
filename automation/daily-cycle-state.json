@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T11:40:39Z",
+    "updatedAt": "2026-12-09T11:42:05.746Z",
     "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
@@ -382,7 +382,7 @@
         "url": "https://creditunionainews.com/news/vystar-sharonview-merger-intent.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-09T12:10:39.000Z",
-        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
+        "nextAction": "Retry once with canonical C in place; previous terminal failure preserved.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -436,7 +436,22 @@
               "supersededAt": "2026-12-09T11:40:39Z",
               "reason": "Source or CI identity changed; candidate reevaluated against current main."
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "a6ce6e903f7a78237fa7e4864dfe80bb8e11c5c7",
+            "run": 48293734690,
+            "job": 148267594783,
+            "runAttempt": 1,
+            "conclusion": "failure",
+            "runConclusion": "failure",
+            "jobConclusion": "failure",
+            "observedAt": "2026-12-09T11:42:05.746Z"
+          },
+          "retryBasis": {
+            "observedAt": "2026-12-09T11:42:05.746Z",
+            "reason": "Runner used the previous checkpoint at checkout; same rebuilt head admitted by released validator after the new canonical C.",
+            "triggered": false
+          }
         }
       },
       {
