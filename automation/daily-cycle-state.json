@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T11:16:03Z",
+    "updatedAt": "2026-12-09T11:38:55Z",
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -280,12 +280,12 @@
       },
       {
         "slot": 4,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "India Opens Comment on a Quantum Readiness Roadmap for Financial Firms",
         "url": "https://creditunionainews.com/news/india-rbi-quantum-readiness-consultation.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-09T11:43:36.000Z",
-        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
+        "nextAction": "Merge only this reviewed head while no source moved, then verify the exact production deployment and public reader surfaces.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -333,7 +333,40 @@
               "supersededAt": "2026-12-09T11:13:36Z",
               "reason": "Source or CI identity changed; candidate reevaluated against current main."
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "ba9cc68ae8c0d4ba4e20129367ff1d9efea194a6",
+            "run": 48289180253,
+            "job": 148251813998,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-09T11:38:51.524Z"
+          },
+          "terminalAcceptance": {
+            "head": "ba9cc68ae8c0d4ba4e20129367ff1d9efea194a6",
+            "run": 48289180253,
+            "job": 148251813998,
+            "runAttempt": 1,
+            "artifactId": 16277567887,
+            "artifactSha256": "4f398fa43f27e30f048d57edf9707168daaf3903f9243525d8129d056363cb27",
+            "artifactSizeBytes": 150359927,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-09T11:38:50Z",
+            "observation": "Personally reviewed complete feature, story-specific amber module illustration, News and homepage featured placements, and preceding House and TRUE cards at 390/1440. Headline and vendor checklist remain readable, including 404 text-only controls; the recovery checks restore the correct art without overflow or placeholder. Exact scroll checks show no title obstruction."
+          },
+          "preview": {
+            "target": "preview",
+            "id": "dpl_ALcRyRNXHVEy6qty44cXDJQcADfg",
+            "state": "READY",
+            "commit": "ba9cc68ae8c0d4ba4e20129367ff1d9efea194a6"
+          }
         }
       },
       {
@@ -1092,7 +1125,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 7
+    "outcomeSlot": 4
   },
   "history": [
     {
