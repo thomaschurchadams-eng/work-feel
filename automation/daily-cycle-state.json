@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T11:13:36Z",
+    "updatedAt": "2026-12-09T11:14:03.385Z",
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -197,7 +197,7 @@
         "url": "https://creditunionainews.com/news/q2-dispute-intake-resolution-insights.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-09T11:42:39.000Z",
-        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
+        "nextAction": "Retry once with canonical C in place; previous terminal failure preserved.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -245,7 +245,22 @@
               "supersededAt": "2026-12-09T11:12:39Z",
               "reason": "Source or CI identity changed; candidate reevaluated against current main."
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "859e392a8264c9d72702710ef583a5e11d12f5e3",
+            "run": 48288973332,
+            "job": 148251094428,
+            "runAttempt": 1,
+            "conclusion": "failure",
+            "runConclusion": "failure",
+            "jobConclusion": "failure",
+            "observedAt": "2026-12-09T11:14:03.385Z"
+          },
+          "retryBasis": {
+            "observedAt": "2026-12-09T11:14:03.385Z",
+            "reason": "Runner used the previous checkpoint at checkout; same rebuilt head admitted by released validator after the new canonical C.",
+            "triggered": false
+          }
         }
       },
       {
@@ -1014,7 +1029,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 4
+    "outcomeSlot": 3
   },
   "history": [
     {
