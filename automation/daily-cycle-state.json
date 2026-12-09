@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T11:44:16Z",
+    "updatedAt": "2026-12-09T12:13:27Z",
     "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
@@ -423,12 +423,12 @@
       },
       {
         "slot": 5,
-        "status": "pending-validation",
+        "status": "technical-failure",
         "candidateTitle": "VyStar and Sharonview Announce Intent to Merge",
         "url": "https://creditunionainews.com/news/vystar-sharonview-merger-intent.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-09T12:12:45.000Z",
-        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
+        "nextReviewAt": "2026-12-09T12:43:27.000Z",
+        "nextAction": "Daily Publisher: diagnose this exact gate; relaunch the same-day candidate only on a corrected or supported exact revision, and verify before release.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -512,7 +512,23 @@
             "triggered": true,
             "retryRun": 48293734690,
             "retryAttempt": 2
+          },
+          "terminalValidation": {
+            "head": "a6ce6e903f7a78237fa7e4864dfe80bb8e11c5c7",
+            "run": 48293734690,
+            "job": 148268965512,
+            "runAttempt": 2,
+            "conclusion": "failure",
+            "runConclusion": "cancelled",
+            "jobConclusion": "cancelled",
+            "observedAt": "2026-12-09T12:13:25.871Z"
           }
+        },
+        "blocker": {
+          "reason": "Refreshed VyStar attempt 2 canceled at the existing hosted 30-minute cap during rendered checks; no complete exact artifact. First pre-render checkpoint race and initial old-source success are preserved.",
+          "observedAt": "2026-12-09T12:13:27Z",
+          "stage": "hosted-validation",
+          "nextAction": "Daily Publisher: diagnose this exact gate; relaunch the same-day candidate only on a corrected or supported exact revision, and verify before release."
         }
       },
       {
@@ -1222,7 +1238,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 3
+    "outcomeSlot": 5
   },
   "history": [
     {
