@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T10:17:29Z",
+    "updatedAt": "2026-12-09T10:17:59Z",
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
@@ -138,6 +138,30 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-09T10:26:29.000Z"
+          }
+        }
+      },
+      {
+        "slot": 5,
+        "status": "prepared",
+        "candidateTitle": "VyStar and Sharonview Announce Intent to Merge",
+        "url": "https://creditunionainews.com/news/vystar-sharonview-merger-intent.html",
+        "accountableOwner": "daily-publisher",
+        "nextReviewAt": "2026-12-09T11:02:59.000Z",
+        "nextAction": "Prepare complete exact-head package and run normal hosted checks; inspect article, placements and image recovery at mobile and desktop widths.",
+        "outcomeScope": "cycle",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "vystar-sharonview-merger-intent",
+            "eventKey": "vystar-sharonview-merger-intent",
+            "sourceUrl": "https://vystarcu.org/personal/resources/news/vystar-credit-union-and-sharonview-federal-credit-union-announce-intent-to-merge",
+            "sourcePublishedAt": "2026-12-08"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-09T10:17:59Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union member communications, integration and branch operations leads",
+            "sourceReview": "Joint release plus Sharonview member FAQ. Keep current service channels, not a completed deal; source does not supply integration date."
           }
         }
       }
@@ -425,7 +449,7 @@
         "title": "VyStar and Sharonview Announce Intent to Merge",
         "sourceUrl": "https://vystarcu.org/personal/resources/news/vystar-credit-union-and-sharonview-federal-credit-union-announce-intent-to-merge",
         "sourcePublishedAt": "2026-12-08",
-        "status": "selected",
+        "status": "prepared",
         "reasons": [],
         "editorialNote": "Joint release plus Sharonview member FAQ. Keep current service channels, not a completed deal; source does not supply integration date.",
         "score": 73
@@ -675,7 +699,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 4
+    "outcomeSlot": 5
   },
   "history": [
     {
