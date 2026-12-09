@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T11:43:13Z",
+    "updatedAt": "2026-12-09T11:43:47.822Z",
     "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
@@ -201,7 +201,7 @@
         "url": "https://creditunionainews.com/news/q2-dispute-intake-resolution-insights.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-09T12:13:13.000Z",
-        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
+        "nextAction": "Retry once with canonical C in place; previous terminal failure preserved.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -297,11 +297,19 @@
             }
           ],
           "retryBasis": {
-            "observedAt": "2026-12-09T11:14:03.385Z",
+            "observedAt": "2026-12-09T11:43:47.822Z",
             "reason": "Runner used the previous checkpoint at checkout; same rebuilt head admitted by released validator after the new canonical C.",
-            "triggered": true,
-            "retryRun": 48288973332,
-            "retryAttempt": 2
+            "triggered": false
+          },
+          "terminalValidation": {
+            "head": "d31b37b6cba27418a00d0d7a045bb55144d735f7",
+            "run": 48294136513,
+            "job": 148268965290,
+            "runAttempt": 1,
+            "conclusion": "failure",
+            "runConclusion": "failure",
+            "jobConclusion": "failure",
+            "observedAt": "2026-12-09T11:43:47.822Z"
           }
         }
       },
