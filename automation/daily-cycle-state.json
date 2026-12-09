@@ -4,19 +4,19 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T10:12:06Z",
+    "updatedAt": "2026-12-09T10:12:39Z",
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "prepared",
+        "status": "pending-validation",
         "candidateTitle": "House Funding Bill Puts December Military Payday in Focus",
         "url": "https://creditunionainews.com/news/house-stopgap-military-pay-december.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-09T10:50:25.000Z",
-        "nextAction": "Prepare complete exact-head package and run normal hosted checks; inspect article, placements and image recovery at mobile and desktop widths.",
+        "nextReviewAt": "2026-12-09T10:21:39.000Z",
+        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -30,6 +30,15 @@
             "classification": "High",
             "primaryFunctionalAudience": "Military-serving credit union lending, collections and member support leaders",
             "sourceReview": "House proposal, not law; dated text and DCUC confirm distinct contingency decision for affected credit unions."
+          },
+          "pending": {
+            "prNumber": 588,
+            "head": "572e6341fde82777459e323c57214c0bdee1f791",
+            "run": 48278614924,
+            "job": 148214892132,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-09T10:21:39.000Z"
           }
         }
       },
@@ -591,7 +600,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 2
+    "outcomeSlot": 1
   },
   "history": [
     {
