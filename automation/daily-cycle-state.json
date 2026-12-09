@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T10:20:48Z",
+    "updatedAt": "2026-12-09T10:21:28Z",
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
@@ -204,6 +204,30 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-09T10:29:48.000Z"
+          }
+        }
+      },
+      {
+        "slot": 7,
+        "status": "prepared",
+        "candidateTitle": "Fewer Small-Business Owners See a Good Time to Expand, NFIB Finds",
+        "url": "https://creditunionainews.com/news/nfib-november-expansion-intentions.html",
+        "accountableOwner": "daily-publisher",
+        "nextReviewAt": "2026-12-09T11:06:28.000Z",
+        "nextAction": "Prepare complete exact-head package and run normal hosted checks; inspect article, placements and image recovery at mobile and desktop widths.",
+        "outcomeScope": "cycle",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "nfib-november-expansion-intentions",
+            "eventKey": "nfib-november-expansion-intentions",
+            "sourceUrl": "https://www.nfib.com/news/press-release/new-nfib-survey-small-business-optimism-declines-in-november/",
+            "sourcePublishedAt": "2026-12-08"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-09T10:21:28Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union small-business lenders and portfolio managers",
+            "sourceReview": "Owner-reported expectations distinct from last week's Fiserv merchant transaction measures. Useful for pipeline follow-up, not underwriting."
           }
         }
       }
@@ -511,7 +535,7 @@
         "title": "NFIB Survey Shows Fewer Small Firms Plan to Expand",
         "sourceUrl": "https://www.nfib.com/news/press-release/new-nfib-survey-small-business-optimism-declines-in-november/",
         "sourcePublishedAt": "2026-12-08",
-        "status": "selected",
+        "status": "prepared",
         "reasons": [],
         "editorialNote": "Owner-reported expectations distinct from last week's Fiserv merchant transaction measures. Useful for pipeline follow-up, not underwriting.",
         "score": 69.8
@@ -741,7 +765,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 6
+    "outcomeSlot": 7
   },
   "history": [
     {
