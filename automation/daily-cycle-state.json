@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T12:47:48.424Z",
+    "updatedAt": "2026-12-09T12:48:23Z",
     "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
@@ -102,8 +102,8 @@
         "candidateTitle": "NIST Brings Its Privacy Framework Closer to Its Cybersecurity Framework",
         "url": "https://creditunionainews.com/news/nist-privacy-framework-11.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-09T13:16:25.000Z",
-        "nextAction": "Retry once with canonical C in place; previous terminal failure preserved.",
+        "nextReviewAt": "2026-12-09T13:18:23.000Z",
+        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -122,10 +122,10 @@
             "prNumber": 589,
             "head": "a885bbb4a2e0f3d927aa2551af22f6085417574b",
             "run": 48305009790,
-            "job": 148306974805,
-            "runAttempt": 1,
+            "job": 148308357494,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-09T13:16:25.000Z"
+            "nextReviewAt": "2026-12-09T13:18:23.000Z"
           },
           "validationHistory": [
             {
@@ -219,22 +219,37 @@
               },
               "supersededAt": "2026-12-09T12:46:25Z",
               "reason": "Source or CI identity changed; candidate reevaluated against current main."
+            },
+            {
+              "prNumber": 589,
+              "head": "a885bbb4a2e0f3d927aa2551af22f6085417574b",
+              "run": 48305009790,
+              "job": 148306974805,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-09T13:16:25.000Z",
+              "status": "superseded",
+              "observedAt": "2026-12-09T12:48:23Z",
+              "terminalValidation": {
+                "head": "a885bbb4a2e0f3d927aa2551af22f6085417574b",
+                "run": 48305009790,
+                "job": 148306974805,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-09T12:47:48.424Z"
+              },
+              "supersededAt": "2026-12-09T12:48:23Z",
+              "reason": "Source or CI identity changed; candidate reevaluated against current main."
             }
           ],
           "retryBasis": {
             "observedAt": "2026-12-09T12:47:48.424Z",
             "reason": "Runner used the previous checkpoint at checkout; same rebuilt head admitted by released validator after the new canonical C.",
-            "triggered": false
-          },
-          "terminalValidation": {
-            "head": "a885bbb4a2e0f3d927aa2551af22f6085417574b",
-            "run": 48305009790,
-            "job": 148306974805,
-            "runAttempt": 1,
-            "conclusion": "failure",
-            "runConclusion": "failure",
-            "jobConclusion": "failure",
-            "observedAt": "2026-12-09T12:47:48.424Z"
+            "triggered": true,
+            "retryRun": 48305009790,
+            "retryAttempt": 2
           }
         }
       },
