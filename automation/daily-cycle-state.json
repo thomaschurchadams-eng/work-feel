@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T10:14:12Z",
+    "updatedAt": "2026-12-09T10:14:52Z",
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
@@ -44,12 +44,12 @@
       },
       {
         "slot": 2,
-        "status": "prepared",
+        "status": "pending-validation",
         "candidateTitle": "NIST Brings Its Privacy Framework Closer to Its Cybersecurity Framework",
         "url": "https://creditunionainews.com/news/nist-privacy-framework-11.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-09T10:57:06.000Z",
-        "nextAction": "Prepare complete exact-head package and run normal hosted checks; inspect article, placements and image recovery at mobile and desktop widths.",
+        "nextReviewAt": "2026-12-09T10:23:52.000Z",
+        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -63,6 +63,15 @@
             "classification": "Standard",
             "primaryFunctionalAudience": "Credit-union CISOs, privacy officers and executive risk sponsors",
             "sourceReview": "NIST voluntary final framework and separate CSF basis; choose where a legitimate data use still creates a privacy risk."
+          },
+          "pending": {
+            "prNumber": 589,
+            "head": "2403b22cfdae7d90a06e0f825ed0e6dbc7c4197f",
+            "run": 48278865342,
+            "job": 148215761668,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-09T10:23:52.000Z"
           }
         }
       },
@@ -624,7 +633,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 3
+    "outcomeSlot": 2
   },
   "history": [
     {
