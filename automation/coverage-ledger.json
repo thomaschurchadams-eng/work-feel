@@ -3,6 +3,38 @@
   "description": "Append one normalized record after each production publication. The scoring engine uses the trailing 28 and 90 days to prevent repetition and identify coverage gaps.",
   "articles": [
     {
+      "id": "federal-reserve-october-consumer-credit",
+      "title": "Fed Data Show Revolving Credit Fell in October",
+      "url": "/news/federal-reserve-october-consumer-credit.html",
+      "publishedAt": "2026-12-09",
+      "publicationTimeBasis": "Eastern edition date; actual public verification recorded separately.",
+      "section": "news",
+      "beat": "financial-reporting",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "data-decisioning"
+      ],
+      "format": "data-brief",
+      "audience": "functional-leader",
+      "primaryAudience": "Credit-union consumer lending, card product and collections leaders",
+      "maturity": "emerging",
+      "promotionPriority": "Standard",
+      "socialDecision": "website-only-no-reservation",
+      "homepageTreatment": "latest-news-first-card",
+      "internalLinkTargets": [
+        "/news/fed-bank-consumer-loans-nonbank-transfer-november-2026.html",
+        "/news/fiserv-november-merchant-traffic.html"
+      ],
+      "sourceTier": 1,
+      "score": 68.1,
+      "eventKey": "federal-reserve-october-consumer-credit",
+      "sourceUrl": "https://www.federalreserve.gov/releases/g19/20261207/",
+      "sourcePublishedAt": "2026-12-07",
+      "sourceLimit": "The G.19 describes national outstanding consumer credit. The October estimates are preliminary and rates are annualized, not actual one-month percentage changes."
+    },
+    {
       "id": "true-saline-video-tellers",
       "title": "TRUE Community Credit Union Opens Saline Branch With Video Teller Service",
       "url": "/news/true-saline-video-tellers.html",
