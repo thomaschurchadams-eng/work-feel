@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T10:15:30Z",
+    "updatedAt": "2026-12-09T10:16:02Z",
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
@@ -105,6 +105,30 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-09T10:24:30.000Z"
+          }
+        }
+      },
+      {
+        "slot": 4,
+        "status": "prepared",
+        "candidateTitle": "India Opens Comment on a Quantum Readiness Roadmap for Financial Firms",
+        "url": "https://creditunionainews.com/news/india-rbi-quantum-readiness-consultation.html",
+        "accountableOwner": "daily-publisher",
+        "nextReviewAt": "2026-12-09T11:01:02.000Z",
+        "nextAction": "Prepare complete exact-head package and run normal hosted checks; inspect article, placements and image recovery at mobile and desktop widths.",
+        "outcomeScope": "cycle",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "india-rbi-quantum-readiness-consultation",
+            "eventKey": "india-rbi-quantum-readiness-consultation",
+            "sourceUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154",
+            "sourcePublishedAt": "2026-12-09"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-09T10:16:02Z",
+            "classification": "Standard",
+            "primaryFunctionalAudience": "Credit-union IT security, vendor risk and technology finance leaders",
+            "sourceReview": "India consultation through Dec 22, not U.S. rules. Concrete vendor inventory and replacement ownership comparison; not a claim that encryption is broken."
           }
         }
       }
@@ -432,7 +456,7 @@
         "title": "India Opens Comment on a Quantum Readiness Roadmap for Financial Firms",
         "sourceUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154",
         "sourcePublishedAt": "2026-12-09",
-        "status": "selected",
+        "status": "prepared",
         "reasons": [],
         "editorialNote": "India consultation through Dec 22, not U.S. rules. Concrete vendor inventory and replacement ownership comparison; not a claim that encryption is broken.",
         "score": 81.6
@@ -642,7 +666,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 3
+    "outcomeSlot": 4
   },
   "history": [
     {
