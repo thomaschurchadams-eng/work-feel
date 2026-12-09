@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T12:15:31Z",
+    "updatedAt": "2026-12-09T12:16:02Z",
     "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
@@ -613,12 +613,12 @@
       },
       {
         "slot": 7,
-        "status": "late-validation",
+        "status": "pending-validation",
         "candidateTitle": "Fewer Small-Business Owners See a Good Time to Expand, NFIB Finds",
         "url": "https://creditunionainews.com/news/nfib-november-expansion-intentions.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-09T12:01:03.000Z",
-        "nextAction": "Rebuild in this existing PR against then-current main; preserve the initial result; validate and inspect the new head. Do not merge the old head.",
+        "nextReviewAt": "2026-12-09T12:46:02.000Z",
+        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -635,29 +635,44 @@
           },
           "pending": {
             "prNumber": 594,
-            "head": "8aa80148ee2063c422b38796bd30f2bb702c95c3",
-            "run": 48280408218,
-            "job": 148221147484,
+            "head": "150dbc037b0db55ad69c8f31cbbbb97360f2775b",
+            "run": 48299724854,
+            "job": 148288466959,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-09T12:01:03.000Z"
-          },
-          "terminalValidation": {
-            "head": "8aa80148ee2063c422b38796bd30f2bb702c95c3",
-            "run": 48280408218,
-            "job": 148221147484,
-            "runAttempt": 1,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-12-09T11:15:12.657Z"
+            "nextReviewAt": "2026-12-09T12:46:02.000Z"
           },
           "sourceReconciliation": {
             "status": "rebuild-required",
             "observedAt": "2026-12-09T11:16:03Z",
             "main": "6cf4a9350c57b1366fb4cbd3d892c2063668c0bd",
             "reason": "House military-pay release changed the homepage, News listing and ledgers after this exact initial head. Its green run cannot authorize a merge."
-          }
+          },
+          "validationHistory": [
+            {
+              "prNumber": 594,
+              "head": "8aa80148ee2063c422b38796bd30f2bb702c95c3",
+              "run": 48280408218,
+              "job": 148221147484,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-09T12:01:03.000Z",
+              "status": "superseded",
+              "observedAt": "2026-12-09T12:16:02Z",
+              "terminalValidation": {
+                "head": "8aa80148ee2063c422b38796bd30f2bb702c95c3",
+                "run": 48280408218,
+                "job": 148221147484,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-09T11:15:12.657Z"
+              },
+              "supersededAt": "2026-12-09T12:16:02Z",
+              "reason": "Source or CI identity changed; candidate reevaluated against current main."
+            }
+          ]
         }
       },
       {
@@ -1269,7 +1284,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 3
+    "outcomeSlot": 7
   },
   "history": [
     {
