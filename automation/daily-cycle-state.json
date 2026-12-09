@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-09",
     "status": "in-progress",
-    "updatedAt": "2026-12-09T12:19:35Z",
+    "updatedAt": "2026-12-09T12:42:18Z",
     "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
@@ -744,12 +744,12 @@
       },
       {
         "slot": 8,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "Fed Data Show Revolving Credit Fell in October",
         "url": "https://creditunionainews.com/news/federal-reserve-october-consumer-credit.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-09T12:46:47.000Z",
-        "nextAction": "Read exact attempt, verify artifact and inspect screenshots at mobile and desktop widths before merge.",
+        "nextAction": "Merge only this reviewed head while no source moved, then verify the exact production deployment and public reader surfaces.",
         "outcomeScope": "cycle",
         "evidence": {
           "articleSelection": {
@@ -797,7 +797,40 @@
               "supersededAt": "2026-12-09T12:16:47Z",
               "reason": "Source or CI identity changed; candidate reevaluated against current main."
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "63f66d6149fdef9504269c7d5695a9f3a2a7e75e",
+            "run": 48299899186,
+            "job": 148289084411,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-09T12:42:14.188Z"
+          },
+          "terminalAcceptance": {
+            "head": "63f66d6149fdef9504269c7d5695a9f3a2a7e75e",
+            "run": 48299899186,
+            "job": 148289084411,
+            "runAttempt": 1,
+            "artifactId": 16283583587,
+            "artifactSha256": "75bc343560965a5e5e371f8c832de106273a5bb7e3bf93718ebd5b609ffc910f",
+            "artifactSizeBytes": 150178696,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-09T12:42:13Z",
+            "observation": "Reviewed full mobile and desktop article, 1200x630 payment-card art, News and homepage headings/deks/links, and both preceding RBI and House cards. Card 404 is intentionally text-only and readable with original link; normal and recovery facts clean, without a substitute. Exact scroll results show title remains static and source links are not obstructed."
+          },
+          "preview": {
+            "target": "preview",
+            "id": "dpl_2VLEogTa4QaNt8BSijVFNsWmCZQ4",
+            "state": "READY",
+            "commit": "63f66d6149fdef9504269c7d5695a9f3a2a7e75e"
+          }
         }
       },
       {
@@ -1360,7 +1393,7 @@
       "reason": "Pinned Chromium headless shell missing; local cache unchanged.",
       "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
     },
-    "outcomeSlot": 2
+    "outcomeSlot": 8
   },
   "history": [
     {
