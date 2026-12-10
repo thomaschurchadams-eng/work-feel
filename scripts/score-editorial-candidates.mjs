@@ -161,8 +161,14 @@ if (morning) {
   const backupCandidates=distinct.slice(0,morning.backupTarget).map(c=>({
     ...c, selectionRole:'backup', primarySourceReadRequired:true
   }));
+  const remainingSlots = Math.max(0, Math.min(coreTarget - alreadyPublishedToday, weeklyMaximum - week.length));
+  const beforeFreezeRefill = discovery.beforeFreezeRefill({
+    profile: morning, candidateCount: candidates.length, selectedCount: selected.length,
+    backupCount: backupCandidates.length, remainingSlots, locked: Array.isArray(lockedInventory),
+    registry, directions: discoveryReceipt.directions
+  });
   process.stdout.write(JSON.stringify({generatedAt:now.toISOString(),weekStart,weeklyMaximum,alreadyPublishedThisWeek:week.length,alreadyPublishedToday,
-    coreTarget,dailyMaximum,discoveryCoverage,releaseReady:false,...(afternoon ? {afternoon} : {}),selected,backupCandidates,
+    coreTarget,dailyMaximum,discoveryCoverage,beforeFreezeRefill,releaseReady:false,...(afternoon ? {afternoon} : {}),selected,backupCandidates,
     backupTarget:morning.backupTarget,backupShortfall:Math.max(0,morning.backupTarget-backupCandidates.length),
     rejectedDistinctness,rejected:scored.filter(c=>c.rejected),ranked:scored},null,2)+'\n');
 } else {
