@@ -54,11 +54,22 @@ function run(args) {
     } catch { unavailableInputs.push({ name, reason: 'invalid-json' }); return null; }
   }
   const started = performance.now();
+  const historyNames = Object.keys(manifest.inputs || {}).filter(name => name.startsWith('moneyHistory_')).sort();
+  const moneyHistory = historyNames.map(name => {
+    if (!/^moneyHistory_\d{8}$/.test(name)) throw new Error('Malformed Money history input key: ' + name);
+    const item = manifest.inputs[name];
+    if (!item.repositoryPath) throw new Error('Money history requires its exact repository path: ' + name);
+    const feed = readInput(name);
+    if (!feed) throw new Error('Money history input unavailable; preserve prior asset: ' + name);
+    return { repositoryPath: item.repositoryPath, feed };
+  });
   const catalogue = buildCatalogue({
     coverage: readInput('coverage'), moneyFeed: readInput('moneyFeed'),
+    moneyHistory,
     vendorRegistry: readInput('vendorRegistry'),
     sourceRevision: manifest.sourceRevision, observedAt: manifest.observedAt
   });
+  if (catalogue.moneyHistoryCoverage.acceptedSnapshots !== historyNames.length) throw new Error('Money history snapshots invalid; preserve prior asset');
   const ledger = readInput('improvementLedger', true);
   const assessments = ledger ? reviewLedger(ledger, manifest.currentCapabilityContexts || {}) : [];
   const sourceDigest = sha(Buffer.from(JSON.stringify(snapshots)));
@@ -67,7 +78,7 @@ function run(args) {
   const payload = {
     schemaVersion: 1, kind: 'cuai-internal-evidence-asset',
     sourceRevision: manifest.sourceRevision, sourceDigest,
-    generatorVersion: 'cuai-innermost-loop-v1',
+    generatorVersion: 'cuai-innermost-loop-v1.1',
     generatorProvenance: { repository: 'thomaschurchadams-eng/work-feel', commit: manifest.generatorRevision || null, fileSha256: generatorHashes },
     observedAt: manifest.observedAt,
     provenance: { snapshots, unavailableInputs, originalSourcesReverified: false },
@@ -77,6 +88,7 @@ function run(args) {
       publicReleaseAuthorized: false, marketAdoptionIndex: false,
       scheduledConsumptionVerified: false, customerOutcomeVerified: false,
       canonicalImprovementLedger: 'thomaschurchadams-eng/work-feel:automation/improvement-ledger.json',
+      moneyHistory: { suppliedDatedFeeds: historyNames.length, completeArchiveVerified: false },
       localMarkets: { atlanta: 'not-ingested', dfw: 'not-ingested', portland: 'not-ingested' }
     }
   };
@@ -86,13 +98,20 @@ function run(args) {
   const expected = options['--expected-output-sha'];
   if (existed && !expected) throw new Error('Existing output requires --expected-output-sha; never overwrite unknown work');
   if (expected && (!/^[a-f0-9]{64}$/.test(expected) || !previous || sha(previous) !== expected)) throw new Error('Output changed; reread before retrying');
+  if (previous) {
+    let prior;
+    try { prior = JSON.parse(previous); } catch { throw new Error('Existing output is not a valid asset; preserve and inspect it'); }
+    const priorPaths = Object.values(prior.provenance?.snapshots || {}).map(x => x.repositoryPath).filter(p => /^money\/\d{4}-\d{2}-\d{2}\/feed\.json$/.test(p || ''));
+    const newPaths = new Set(moneyHistory.map(x => x.repositoryPath));
+    if (priorPaths.some(p => !newPaths.has(p))) throw new Error('Previously ingested Money history paths are missing; preserve prior asset');
+  }
   const unchanged = previous && previous.equals(bytes);
   if (!unchanged) {
     const temp = output + '.tmp-' + crypto.randomUUID();
     const fd = fs.openSync(temp, 'wx', 0o600);
     try { fs.writeFileSync(fd, bytes); fs.fsyncSync(fd); } finally { fs.closeSync(fd); }
-    // No concurrent local writer can silently replace the final file after a
-    // new-file run; updates use an exclusive sibling lease plus expected digest.
+    // Cooperating local runners use a sibling lease plus expected digest.
+    // This is not a distributed lock or protection from arbitrary editors.
     const lock = output + '.lock';
     let lockFd;
     try {

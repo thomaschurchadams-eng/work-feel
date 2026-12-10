@@ -25,11 +25,14 @@ read these exact paths at that commit. Never mix files read at moving main refs:
 
 - `automation/coverage-ledger.json`
 - `money/latest/feed.json`
+- Retained `money/YYYY-MM-DD/feed.json` files enumerated from the same exact Git tree
 - `automation/vendor-registry.json`
 - `automation/improvement-ledger.json` (optional evidence-assessment input)
 
 Create a manifest with `sourceRevision`, explicit ISO `observedAt`, and `inputs`.
 The input keys are `coverage`, `moneyFeed`, `vendorRegistry`, `improvementLedger`.
+For each retained dated Money feed add `moneyHistory_YYYYMMDD`; its
+`repositoryPath` must be the exact dated feed path, not the latest-feed alias.
 Each supplied input needs its local `path`, byte `sha256`, and `repositoryPath`.
 The host must verify that the GitHub responses actually belong to the recorded
 commit. A caller-supplied SHA or receipt string does not authenticate itself.
@@ -82,6 +85,25 @@ Unavailable or malformed input is reported independently when possible. A byte
 digest mismatch fails the integrity check without replacing the last accepted
 asset. No failure in this pass can pause or mutate a publisher, Alert, social queue,
 provider account or source ledger. The command contains no network/model calls.
+
+## Retaining historical Money references
+
+The history adapter merges only matching stable Money IDs and canonical article
+URLs. A current latest-feed row takes precedence; otherwise the latest validated
+dated-feed path supplies the selected row. Every contributing snapshot retains
+its own path, row hash and selected state. Different row hashes are explicit
+revision differences, not evidence that a claim was corrected or independently
+verified. Identity/URL conflicts remain quarantined. An item absent from the latest
+feed can therefore remain searchable through its dated source.
+
+Include every retained dated feed discovered at the pinned source revision. This
+preserves supplied historical evidence, not a claim of a complete historical archive.
+The runner refuses an unavailable declared history input or a refresh that silently
+omits a previously ingested dated path; it preserves the prior private asset. If a
+source owner retires a historical feed, reconcile its archived source and exact
+revision before changing the adapter or its removal policy. Do not relabel an older
+snapshot as current evidence. Historical inclusion never implies current liveness,
+continued eligibility or new public-release authority.
 
 ## Capability evidence, not self-granted authority
 

@@ -65,3 +65,36 @@ test('input, manifest and hardlink aliases cannot be used as output', t => {
     assert.deepEqual(fs.readFileSync(output), bytes);
   }
 });
+
+test('dated Money input bytes retain their paths and cannot silently disappear on refresh', t => {
+  const f = fixture(t);
+  const history = JSON.stringify({ schema_version: 1, edition_date: '2026-12-01', items: [{ id: 'old-money', title: 'An older savings report', path: '/money/saving/old-money.html', edition_date: '2026-12-01', sources: ['https://example.com/savings'] }] });
+  const historyFile = path.join(f.dir, 'money-history.json'); fs.writeFileSync(historyFile, history);
+  f.manifest.inputs.moneyHistory_20261201 = { path: 'money-history.json', sha256: sha(history), repositoryPath: 'money/2026-12-01/feed.json' };
+  fs.writeFileSync(f.mp, JSON.stringify(f.manifest));
+  const args = ['--manifest', f.mp, '--output', f.out];
+  const first = run(args), bytes = fs.readFileSync(f.out), asset = JSON.parse(bytes);
+  assert.equal(asset.provenance.snapshots.moneyHistory_20261201.repositoryPath, 'money/2026-12-01/feed.json');
+  assert.equal(asset.scope.moneyHistory.suppliedDatedFeeds, 1);
+  assert.equal(asset.scope.moneyHistory.completeArchiveVerified, false);
+  assert.equal(asset.catalogue.records.some(x => x.id === 'cuai-money:old-money'), true);
+  assert.equal(asset.catalogue.summary.historicalMoneyRecordsAbsentFromLatest, 1);
+  delete f.manifest.inputs.moneyHistory_20261201; fs.writeFileSync(f.mp, JSON.stringify(f.manifest));
+  assert.throws(() => run([...args, '--expected-output-sha', first.outputSha256]), /history paths are missing/);
+  assert.deepEqual(fs.readFileSync(f.out), bytes);
+});
+
+test('unavailable or mismatched dated Money inputs preserve the existing asset', t => {
+  const f = fixture(t), args = ['--manifest', f.mp, '--output', f.out]; const first = run(args);
+  const bytes = fs.readFileSync(f.out);
+  f.manifest.inputs.moneyHistory_20261201 = { path: 'absent.json', sha256: 'c'.repeat(64), repositoryPath: 'money/2026-12-01/feed.json' };
+  fs.writeFileSync(f.mp, JSON.stringify(f.manifest));
+  assert.throws(() => run([...args, '--expected-output-sha', first.outputSha256]), /history input unavailable/);
+  assert.deepEqual(fs.readFileSync(f.out), bytes);
+  fs.writeFileSync(path.join(f.dir, 'absent.json'), '{}');
+  assert.throws(() => run([...args, '--expected-output-sha', first.outputSha256]), /digest mismatch/);
+  assert.deepEqual(fs.readFileSync(f.out), bytes);
+  f.manifest.inputs.moneyHistory_20261201.sha256 = sha('{}'); fs.writeFileSync(f.mp, JSON.stringify(f.manifest));
+  assert.throws(() => run([...args, '--expected-output-sha', first.outputSha256]), /history snapshots invalid/);
+  assert.deepEqual(fs.readFileSync(f.out), bytes);
+});

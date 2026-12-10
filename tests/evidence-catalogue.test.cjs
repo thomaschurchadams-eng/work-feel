@@ -6,6 +6,7 @@ const base = { sourceRevision: 'f544e59042167caf54753a7e4fb53d895e1045cb', obser
 const news = () => ({ id: 'loanpro-demo', title: 'LoanPro previews hardship repayment agent', url: '/news/loanpro-demo.html', publishedAt: '2026-12-02', sourcePublishedAt: '2026-12-01', sourceUrl: 'https://example.org/announcement', eventKey: 'loanpro-demo', sourceLimit: 'Demonstration, not measured production outcomes.', functions: ['lending-collections'], technologies: ['agents-automation'] });
 const money = () => ({ id: 'card-statement', title: 'Read the three-year repayment line', url: 'https://creditunionainews.com/money/2026-12-10/card-statement/', edition_date: '2026-12-10', source_date: '2026-12-09', primary_topic: 'Borrowing', source_records: [{ url: 'https://example.org/consumer', date: '2026-12-09' }], sources: ['https://example.org/consumer'] });
 function build(extra = {}) { return buildCatalogue({ ...base, ...extra }); }
+function history(date, items) { return { repositoryPath: `money/${date}/feed.json`, feed: { schema_version: 1, edition_date: date, items } }; }
 
 test('repeated builds are byte-identical, deeply frozen and leave inputs untouched', () => {
   const coverage = { articles: [news()] }, snapshot = structuredClone(coverage);
@@ -109,4 +110,80 @@ test('invalid or missing input degrades independently; common provenance must be
   assert.equal(build({ coverage: { version: 99, articles: [news()] } }).inputs.coverage.status, 'invalid');
   assert.throws(() => buildCatalogue({ sourceRevision: 'main', observedAt: base.observedAt }), /commit SHA/);
   assert.throws(() => buildCatalogue({ sourceRevision: base.sourceRevision }), /timestamp/);
+});
+test('Money keeps an aged-out article from a supplied dated feed with exact provenance', () => {
+  const old = { ...money(), id: 'older-article', title: 'An older useful decision', url: '/money/2026-12-01/older-article/', edition_date: '2026-12-01' };
+  const a = build({ moneyFeed: { items: [money()] }, moneyHistory: [history('2026-12-01', [old])] });
+  assert.equal(a.records.length, 2);
+  const record = a.records.find(x => x.recordId === old.id);
+  assert.equal(record.provenance.input, 'moneyHistory:2026-12-01');
+  assert.equal(a.inputs[record.provenance.input].path, 'money/2026-12-01/feed.json');
+  assert.equal(record.history.presentInLatestFeed, false);
+  assert.equal(record.history.currentPublicationStatus, 'not-reverified');
+  assert.equal(a.summary.historicalMoneyRecordsAbsentFromLatest, 1);
+  assert.equal(a.moneyHistoryCoverage.mode, 'supplied-dated-snapshots');
+  assert.equal(a.moneyHistoryCoverage.completeArchive, false);
+});
+test('latest Money record wins while differing historical revisions remain attributable', () => {
+  const latest = money(), older = { ...money(), title: 'Earlier title' };
+  const a = build({ moneyFeed: { items: [latest] }, moneyHistory: [history('2026-12-09', [older])] });
+  assert.equal(a.records.length, 1);
+  assert.equal(a.records[0].title, latest.title);
+  assert.equal(a.records[0].provenance.input, 'moneyFeed');
+  assert.equal(a.records[0].history.hasDifferentRevisions, true);
+  assert.equal(a.records[0].history.revisions.length, 2);
+  assert.equal(a.records[0].history.revisions[1].repositoryPath, 'money/2026-12-09/feed.json');
+  assert.notEqual(a.records[0].history.revisions[0].recordSha256, a.records[0].history.revisions[1].recordSha256);
+  assert.equal(a.summary.moneyRecordsWithDifferentRevisions, 1);
+});
+test('identical Money rows across snapshots resolve once but retain both input pointers', () => {
+  const a = build({ moneyFeed: { items: [money()] }, moneyHistory: [history('2026-12-10', [money()])] });
+  assert.equal(a.records.length, 1);
+  assert.equal(a.records[0].history.revisions.length, 2);
+  assert.equal(a.records[0].history.hasDifferentRevisions, false);
+});
+test('latest validated dated path wins when absent from latest, independent of input order', () => {
+  const older = { ...money(), title: 'Older wording' }, newer = { ...money(), title: 'Later wording' };
+  const first = history('2026-12-08', [older]), second = history('2026-12-09', [newer]);
+  const a = build({ moneyHistory: [first, second] }), b = build({ moneyHistory: [second, first] });
+  assert.equal(a.records.length, 1);
+  assert.equal(a.records[0].title, newer.title);
+  assert.equal(a.records[0].history.selectedInput, 'moneyHistory:2026-12-09');
+  assert.equal(JSON.stringify(a), JSON.stringify(b));
+  assert.ok(Object.isFrozen(a.records[0].history.revisions));
+});
+test('invalid history paths, calendar dates and feed/path mismatch do not acquire provenance', () => {
+  const a = build({ moneyFeed: { items: [money()] }, moneyHistory: [
+    { repositoryPath: '../money/2026-12-01/feed.json', feed: { items: [money()] } },
+    history('2026-02-30', [money()]),
+    { ...history('2026-12-09', [money()]), feed: { edition_date: '2026-12-08', items: [money()] } },
+  ] });
+  assert.equal(a.records.length, 1);
+  assert.equal(a.moneyHistoryCoverage.acceptedSnapshots, 0);
+  assert.equal(a.summary.quarantinedRecords, 3);
+  assert.ok(a.quarantined.some(x => x.reason === 'history-edition-date-mismatch'));
+});
+test('duplicate history paths fail closed in either order, including identical duplicates', () => {
+  const first = history('2026-12-09', [money()]);
+  const second = history('2026-12-09', [{ ...money(), title: 'Conflict' }]);
+  const a = build({ moneyHistory: [first, second] }), b = build({ moneyHistory: [second, first] });
+  assert.equal(a.records.length, 0);
+  assert.equal(JSON.stringify(a), JSON.stringify(b));
+  assert.equal(a.quarantined[0].reason, 'duplicate-history-path');
+  assert.equal(build({ moneyHistory: [first, first] }).records.length, 0);
+});
+test('same Money ID with another article URL is a conflict, not a historical revision', () => {
+  const changed = { ...money(), url: '/money/2026-12-09/another-article/' };
+  const a = build({ moneyFeed: { items: [money()] }, moneyHistory: [history('2026-12-09', [changed])] });
+  assert.equal(a.records.length, 0);
+  assert.equal(a.quarantined[0].reason, 'conflicting-record-identity');
+  assert.equal(a.quarantined[0].revisions.length, 2);
+});
+test('no supplied history is labeled snapshot-only; historical exclusions cannot reappear', () => {
+  assert.equal(build({ moneyFeed: { items: [money()] } }).moneyHistoryCoverage.mode, 'snapshot-only');
+  assert.equal(build({ moneyHistory: {} }).moneyHistoryCoverage.acceptedSnapshots, 0);
+  const old = { ...money(), title: 'Parent PLUS loan comparison' };
+  const a = build({ moneyFeed: { items: [money()] }, moneyHistory: [history('2026-12-09', [old])] });
+  assert.equal(a.records.length, 0);
+  assert.ok(a.quarantined.some(x => x.reason === 'money-editorial-exclusion-in-snapshot'));
 });
