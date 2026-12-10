@@ -147,3 +147,55 @@ It must not revert public content or overwrite canonical source histories. Merge
 this helper into main, if needed, follows the existing repository/release checks and
 shared-owner coordination. A branch is support-code provenance only, never a replacement
 for current-main editorial or release authority.
+
+## Private product experiment utilities
+
+The existing OS can own a bounded private product experiment when its saved task
+explicitly contains Tom's assignment. Product responsibility includes the user
+question, evidence, prototype, independent evaluation, actual internal use and a
+keep/revise/stop decision. Watney coordinates priorities; temporary specialists
+assist. This source does not itself assign work or activate a retired PM role.
+Use the existing project record and issue160, with one private resume packet for
+the selected experiment. An unavailable optional product never blocks publishing.
+
+`scripts/render-product-explorer.py` uses Python 3 standard library to render an
+offline screening view. It verifies an independently admitted manifest digest,
+the exact sample bytes, catalogue digest, record inventory and holds. This version
+accepts metadata-only records; source audits are separate evaluation evidence.
+It preserves outcome qualifications and source gaps, and searches both titles and
+recorded evidence. No model, network or provider request is made.
+
+```sh
+python3 -m unittest discover -s tests -p test_product_explorer.py -v
+python3 scripts/render-product-explorer.py --sample /private/screening-sample.json --catalogue /private/CUAI-Evidence-Catalogue.json --manifest /private/candidate-manifest.json --expected-manifest-sha ADMITTED_DIGEST --output /private/explorer.html
+```
+
+Supply the expected current output digest for a changed existing output. Same-byte
+replay returns unchanged. The manifest pin must come from the owner's verified
+admission record, not from the candidate being evaluated. Integrity checks do not
+authenticate the owner or prove source truth. Preserve private-file identities and
+use provider version guards on remote saves; never overwrite an uncertain result.
+
+`scripts/product-evaluation/score.py` checks a separately frozen private evaluation
+contract, sample/source binding, reference key, independent review and paired
+timing. Its tests are synthetic, contain no private questions and can run alone:
+
+```sh
+python3 -m unittest discover -s scripts/product-evaluation -p test_score.py -v
+python3 scripts/product-evaluation/score.py --contract /private/evaluation/contract.json --dataset /private/screening-sample.json --source-bundle /private/candidate-manifest.json --scaffold-reference --output /private/reference-key.draft.json
+```
+
+The evaluator materializes its protected questions and reference template beside
+the private contract. Keep them out of builder/tuning context until the candidate
+is frozen. Scaffolding makes unfilled expected fields, not reference answers. A
+full score additionally requires `--reference`, `--review`, `--timing`,
+`--candidate-output` and `--baseline-output`. Missing evidence returns INCOMPLETE;
+no performance claim is inferred. Results do not grant adoption or public authority.
+The script checks declared review evidence and arithmetic, not semantic truth or
+reviewer authentication. The receiving owner must verify those separately.
+
+Actual sample records, research tasks, reference answers, timing evidence and
+private artifact locators stay outside this public repository. A fixed sample is
+not a representative market dataset. A successful local screening demonstration
+is distinct from an audited product comparison, ordinary owner use, repeated
+beneficial adoption and evidence of customer demand.
