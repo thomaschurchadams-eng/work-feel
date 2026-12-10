@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "approvedDate": "2026-12-10",
+  "approvalSource": "CUAI issue #160; Tom's December 10 operating-goal approvals",
+  "status": "approved-targets-not-proof-of-task-consumption-or-production",
+  "timezone": "America/New_York",
+  "authority": {
+    "goals": "automation/agent-system/CUAI_GOALS.md",
+    "rolePolicies": [
+      "automation/scheduled-tasks/publish-cuai-daily-article.md",
+      "automation/scheduled-tasks/cuai-operating-system.md"
+    ],
+    "newsRules": "automation/publishing-rules.json",
+    "socialRules": "automation/media-policy.json",
+    "coordination": "https://github.com/thomaschurchadams-eng/work-feel/issues/160",
+    "noNewAuthority": true
+  },
+  "cases": {
+    "news": {
+      "goalId": "G3",
+      "owner": "daily-publisher",
+      "independentVerifier": "Independent CUAI Editorial Audit",
+      "safeRecoveryOwner": "CUAI Reliability Watch",
+      "dailyTarget": 10,
+      "weeklyOuterMaximum": 70,
+      "validKinds": [
+        "News",
+        "Insights"
+      ],
+      "excludeKinds": [
+        "Alerts",
+        "Money",
+        "Local",
+        "drafts",
+        "CI-only"
+      ],
+      "everyDayCheck": true,
+      "consecutiveDayReliabilityTarget": 7,
+      "requiresWeekend": true,
+      "requiresPublicReaderProof": true,
+      "requiresNoRoutineFounderIntervention": true,
+      "qualityGatesNonnegotiable": true
+    },
+    "linkedin": {
+      "goalId": "G3",
+      "owner": "daily-publisher",
+      "safeRecoveryOwner": "CUAI Reliability Watch",
+      "weeklyQualifiedPublicTarget": 7,
+      "maximumPerEasternDay": 1,
+      "maximumPerMondaySundayWeek": 7,
+      "requiresExactProviderAndPermalink": true,
+      "requiresNoDuplicates": true,
+      "noFiller": true,
+      "oneFullWeekProvisional": true,
+      "twoFullWeeksStrongerEvidence": true
+    },
+    "evolution": {
+      "goalId": "NS1",
+      "owner": "Existing Skills Watch and AI Evolution owners",
+      "weeklyRecommendations": 3,
+      "weeklyReportTask": "Weekly improvement report",
+      "routineUseRequiresComparableJobs": 2,
+      "requiresObservedBenefitNoRegression": true,
+      "noWeeklyInstallQuota": true
+    },
+    "audience": {
+      "goalId": "G1",
+      "owner": "CUAI Operating System analytics owner",
+      "metric": "GA4 rolling 28-day active users for deduplicated eligible public hosts",
+      "searchMetric": "Google Search Console rolling 28-day web clicks",
+      "monthlyTargets": [
+        {
+          "date": "2026-12-31",
+          "activeUsers": 3000,
+          "searchClicks": 200
+        },
+        {
+          "date": "2027-01-31",
+          "activeUsers": 4000,
+          "searchClicks": 300
+        },
+        {
+          "date": "2027-02-28",
+          "activeUsers": 5000,
+          "searchClicks": 450
+        }
+      ],
+      "fridayCheckpoints": [
+        {
+          "date": "2026-12-11",
+          "activeUsers": 2583,
+          "searchClicks": 165
+        },
+        {
+          "date": "2026-12-18",
+          "activeUsers": 2729,
+          "searchClicks": 177
+        },
+        {
+          "date": "2026-12-25",
+          "activeUsers": 2875,
+          "searchClicks": 189
+        },
+        {
+          "date": "2027-01-01",
+          "activeUsers": 3032,
+          "searchClicks": 203
+        },
+        {
+          "date": "2027-01-08",
+          "activeUsers": 3258,
+          "searchClicks": 226
+        },
+        {
+          "date": "2027-01-15",
+          "activeUsers": 3484,
+          "searchClicks": 248
+        },
+        {
+          "date": "2027-01-22",
+          "activeUsers": 3710,
+          "searchClicks": 271
+        },
+        {
+          "date": "2027-01-29",
+          "activeUsers": 3935,
+          "searchClicks": 294
+        },
+        {
+          "date": "2027-02-05",
+          "activeUsers": 4179,
+          "searchClicks": 327
+        },
+        {
+          "date": "2027-02-12",
+          "activeUsers": 4429,
+          "searchClicks": 364
+        },
+        {
+          "date": "2027-02-19",
+          "activeUsers": 4679,
+          "searchClicks": 402
+        },
+        {
+          "date": "2027-02-26",
+          "activeUsers": 4929,
+          "searchClicks": 439
+        }
+      ],
+      "engagement": {
+        "cleanBaselineBy": "2026-12-31",
+        "minRateByJanuaryEnd": 0.28,
+        "minRateByFebruaryEnd": 0.3
+      },
+      "returningReaders": {
+        "cohortBenchmarkBy": "2027-01-31",
+        "improveBy": "2027-02-28"
+      },
+      "confirmedConversionInstrumentationBy": "2027-01-15",
+      "trustworthyDaysBeforeNumericConversionTargets": 14,
+      "requiresCompleteComparableSourceWindows": true,
+      "excludesPreviewAndInternalTesting": true,
+      "unknownIsNotZero": true
+    }
+  },
+  "crossLoop": {
+    "modelEffectivenessMeasured": true,
+    "automaticModelSwitchingAuthorized": false,
+    "automaticSpendingAuthorized": false,
+    "sourcePolicyHashesAreNotRuntimeActivation": true,
+    "requiredEvidenceStages": [
+      "approved",
+      "owner consumed exact released policy",
+      "first real ordinary use",
+      "second comparable beneficial use when applicable",
+      "independent public or business-outcome verification",
+      "recovery and regression recheck"
+    ]
+  },
+  "reporting": {
+    "weeklyFriday": true,
+    "compareEachNewsDay": true,
+    "doNotCountSimulationAsProduction": true,
+    "doNotCreateNewPublisherOrTask": true
+  }
+}

@@ -4,6 +4,7 @@ const root=path.resolve(__dirname,'..');
 test('all existing task roles resolve canonical bytes without claiming review or activation',()=>{
  for(const role of ['daily-publisher','cuai-operating-system','cuai-media-coordinator']){
   const result=resolvePolicy(role);assert.ok(result.sources.every(s=>/^[a-f0-9]{64}$/.test(s.sha256)));
+  for(const required of ['automation/agent-system/CUAI_GOALS.md','automation/agent-system/CUAI_OUTPUT_CADENCE.md','automation/loop-outcome-contract.json'])assert.ok(result.sources.some(s=>s.path===required),required);
   assert.equal(result.endUserReviewVerified,false);assert.equal(result.scheduledActivationVerified,false);assert.equal(result.liveDeliveryVerified,false);
  }
  assert.throws(()=>resolvePolicy('new-manager'),/unknown-operational-role/);
