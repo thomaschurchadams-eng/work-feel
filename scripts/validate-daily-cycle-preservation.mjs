@@ -55,7 +55,7 @@ const acceptedLegacyOutcomeTransitions = new Map([
   ['33a53184da1908e6edd393ec4180de250ff51cc5', '7893f89b4718863d2360821962ae1f484f704f24'],
   ['a8c9a78e617a80e994182cbcabe47689f7ac2ca5', '33a53184da1908e6edd393ec4180de250ff51cc5']
 ]);
-export function validateDailyCyclePreservation(statePath, requestedBaseRef, candidateRef, show = readGitBlob) {
+export function validateDailyCyclePreservation(statePath, requestedBaseRef, candidateRef, show = readGitBlob, cwd) {
   if (candidateRef && !/^[a-f0-9]{40}$/.test(candidateRef)) fail('candidate ref must be an exact commit SHA');
   if (!candidateRef && !fs.existsSync(statePath)) {
     fail(`candidate file is missing: ${statePath}`);
@@ -86,7 +86,7 @@ export function validateDailyCyclePreservation(statePath, requestedBaseRef, cand
 
   let acceptedLegacyOutcome = false;
   if (candidateRef && acceptedLegacyOutcomeTransitions.has(candidateRef)) {
-    const exactBase = execFileSync('git', ['rev-parse', `${baseRef}^{commit}`], { encoding: 'utf8' }).trim();
+    const exactBase = execFileSync('git', ['rev-parse', `${baseRef}^{commit}`], { cwd, encoding: 'utf8' }).trim();
     acceptedLegacyOutcome = exactBase === acceptedLegacyOutcomeTransitions.get(candidateRef);
   }
   try {

@@ -19,13 +19,20 @@ do { fixtureDay.setUTCDate(fixtureDay.getUTCDate() + 1); } while ([0, 6].include
 const fixtureDate = fixtureDay.toISOString().slice(0, 10);
 const stamp = fixtureDate + 'T12:30:00Z', clone = value => JSON.parse(JSON.stringify(value));
 const traces = [];
+let checkFixtureChain;
+test.before(async () => {
+  const { createChainValidator } = await import('../scripts/validate-daily-cycle-chain.mjs');
+  checkFixtureChain = createChainValidator();
+});
 test.after(() => { if (process.env.CUAI_ORDERING_EVIDENCE_PATH) fs.writeFileSync(process.env.CUAI_ORDERING_EVIDENCE_PATH, JSON.stringify({ simulationOnly: true, realGitIdentities: true, traces }, null, 2) + '\n'); });
 function fixture(t, { checkoutTransport = false } = {}) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'cuai-two-ref-'));
   t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
   const run = (exe, args, options = {}) => spawnSync(exe, args, { cwd: dir, encoding: 'utf8', ...options, env: { ...process.env, GIT_AUTHOR_DATE: stamp, GIT_COMMITTER_DATE: stamp, ...(options.env || {}) } });
   const git = (...args) => { const r = run('git', args); assert.equal(r.status, 0, r.stderr); return r.stdout.trim(); };
-  assert.equal(run('git', ['clone', '--quiet', '--no-hardlinks', root, '.']).status, 0);
+  // Reuse immutable source objects; each fixture still owns its refs, worktree
+  // and newly created objects inside this disposable clone.
+  assert.equal(run('git', ['clone', '--quiet', '--shared', root, '.']).status, 0);
   git('config', 'user.name', 'Isolated publisher'); git('config', 'user.email', 'publisher@example.invalid');
   git('config', 'commit.gpgsign', 'false'); git('config', 'core.hooksPath', path.join(dir, 'no-hooks'));
   git('checkout', '-B', 'main');
@@ -73,9 +80,8 @@ function fixture(t, { checkoutTransport = false } = {}) {
     const storedValidation = run(process.execPath, [cli, STATE, before, stored]);
     assert.equal(storedValidation.status, 0, storedValidation.stderr);
     assert.deepEqual(state(stored), exact); assert.equal(readGitBlob(`${stored}:${STATE}`, { cwd: dir }).toString('utf8'), p.candidateJson); assert.equal(blob(stored), blob('main'));
-    const chainResult = run(process.execPath, [path.join(root, 'scripts/validate-daily-cycle-chain.mjs')], { env: { ...process.env, GITHUB_EVENT_NAME: 'push', CUAI_PUSH_BEFORE: before } });
-    assert.equal(chainResult.status, 0, chainResult.stderr);
-    trace.events.push({ label, parent: before, commit: created, tree, stateBlob: blob(created), current: clone(next.current), fetchedStoredCommit: stored, storedValidation: storedValidation.stdout.trim(), mainPushChain: chainResult.stdout.trim() });
+    const mainPushChain = checkFixtureChain({ cwd: dir, eventName: 'push', before });
+    trace.events.push({ label, parent: before, commit: created, tree, stateBlob: blob(created), current: clone(next.current), fetchedStoredCommit: stored, storedValidation: storedValidation.stdout.trim(), mainPushChain });
     return created;
   }
   function prepare(number = 1) {

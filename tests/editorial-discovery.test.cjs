@@ -93,3 +93,20 @@ test('prospective shortlist has 10 core plus 4 source-reviewable backups, contin
   const duplicate=items.slice();duplicate[0]={...duplicate[0],eventKey:duplicate[1].eventKey.toUpperCase()};
   assert.match(run(duplicate).stderr,/distinct-candidate-identities/);
 });
+
+test('provisional discovery uses only the remaining budget before the first freeze', () => {
+  const input = {
+    profile: { candidateMaximum: 30, backupTarget: 4 }, candidateCount: 23,
+    selectedCount: 2, backupCount: 0, remainingSlots: 10, locked: false,
+    registry, directions: [{ sourceUrls: ['https://www.bls.gov/news.release/'] }]
+  };
+  const refill = discovery.beforeFreezeRefill(input);
+  assert.equal(refill.remainingCandidateBudget, 7);
+  assert.equal(refill.missingStories, 8);
+  assert.ok(refill.unvisitedSources.some(source => source.name === 'Fiserv Small Business Index'));
+  assert.ok(!refill.unvisitedSources.some(source => new URL(source.url).hostname === 'www.bls.gov'));
+  assert.equal(discovery.beforeFreezeRefill({ ...input, candidateCount: 26, selectedCount: 10, backupCount: 4 }), null);
+  assert.equal(discovery.beforeFreezeRefill({ ...input, locked: true }), null);
+  assert.equal(discovery.beforeFreezeRefill({ ...input, candidateCount: 30 }), null);
+  assert.equal(discovery.beforeFreezeRefill({ ...input, remainingSlots: 0 }), null);
+});
