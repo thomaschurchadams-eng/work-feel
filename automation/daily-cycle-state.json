@@ -4,18 +4,22 @@
   "current": {
     "date": "2026-12-10",
     "status": "in-progress",
-    "fullArticleCount": 1,
+    "fullArticleCount": 2,
     "alertCount": 0,
     "publications": [
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/q2-dispute-intake-resolution-insights.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/nfib-november-expansion-intentions.html"
       }
     ],
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "validated",
+        "status": "live-verified",
         "candidateTitle": "Fewer Small-Business Owners See a Good Time to Expand, NFIB Finds",
         "url": "https://creditunionainews.com/news/nfib-november-expansion-intentions.html",
         "accountableOwner": "daily-publisher",
@@ -101,7 +105,9 @@
             "visualReviewedAt": "2026-12-11T00:48:23.243Z",
             "observation": "Reviewed exact artifact NFIB full mobile and desktop article, authored hero, source/date links, News listing lead and preceding Q2 card. The hero remains fully legible at both widths; headline, source and linked cards render cleanly without overflow or substituted imagery. Expected 404 and recovered image cases have zero failed rendered checks. Original NFIB December 8 release checked independently; latest complete 50/50 rendered gates passed."
           }
-        }
+        },
+        "productionCommit": "d2b8d4b9ecf77e4852908b656592c5a166abf1e6",
+        "verifiedAt": "2026-12-11T00:50:10.543Z"
       },
       {
         "slot": 2,
