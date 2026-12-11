@@ -17,7 +17,7 @@ if (inputPath === '--plan') {
 }
 
 if (!inputPath) {
-  console.error('Usage: node scripts/score-editorial-candidates.mjs candidates.json discovery-receipt.json [--nov23-afternoon-supplement] | --plan YYYY-MM-DD');
+  console.error('Usage: node scripts/score-editorial-candidates.mjs candidates.json discovery-receipt.json [--nov23-afternoon-supplement | --dec11-website-supplement] | --plan YYYY-MM-DD');
   process.exit(1);
 }
 
@@ -37,12 +37,15 @@ const discoveryCoverage = discovery.validateDiscoveryReceipt(discoveryReceipt, r
 const weeklyMaximum = morning?.weeklyMaximum ?? rules.weeklyTargets.siteStoriesMax;
 const normalize = value => typeof value === 'string' ? value.trim().toLowerCase().replace(/[^a-z0-9]+/g,' ').trim() : '';
 const isPublicHttps = value => typeof value === 'string' && /^https:\/\/[^\s/@]+(?:\/[^\s]*)?$/.test(value);
-const week = ledger.articles.filter(a => Number.isFinite(Date.parse(a.publishedAt)) && new Date(a.publishedAt) <= now && easternDate(a.publishedAt) >= weekStart);
-const alreadyPublishedToday = week.filter(a => easternDate(a.publishedAt) === today).length;
+// Bare dates in the December 11 coverage ledger are Eastern edition dates.
+const editionDate = value => process.argv[4] === '--dec11-website-supplement' && /^\d{4}-\d{2}-\d{2}$/.test(value) ? value : easternDate(value);
+const week = ledger.articles.filter(a => Number.isFinite(Date.parse(a.publishedAt)) && new Date(a.publishedAt) <= now && editionDate(a.publishedAt) >= weekStart);
+const alreadyPublishedToday = week.filter(a => editionDate(a.publishedAt) === today).length;
 const daysAgo = (date) => (now - new Date(date)) / 86400000;
 const recent = ledger.articles.filter((a) => daysAgo(a.publishedAt) <= rules.selection.lookbackDays);
 const mode = process.argv[4];
-if (mode !== undefined && mode !== '--nov23-afternoon-supplement') throw Error('unrecognized-scoring-mode');
+const supplementDates = { '--nov23-afternoon-supplement': '2026-11-23', '--dec11-website-supplement': '2026-12-11' };
+if (mode !== undefined && supplementDates[mode] !== today) throw Error('unrecognized-scoring-mode');
 const afternoon = mode ? cadence.inspectAfternoonSourceInventory(state?.current, discoveryCoverage.candidateInventory, now.toISOString()) : null;
 if (lockedInventory && !afternoon) {
   const keys = rows=>rows.map(row=>JSON.stringify([cadence.candidateInventoryKey(row),row.sourceUrl,row.sourcePublishedAt])).sort();
