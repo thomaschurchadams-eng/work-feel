@@ -33,11 +33,11 @@
       },
       {
         "slot": 2,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "Q2 Adds AI-Guided Intake to Its Dispute Platform",
         "url": "https://creditunionainews.com/news/q2-dispute-intake-resolution-insights.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-10T21:22:38.285Z",
+        "nextReviewAt": "2026-12-11T00:20:48.502Z",
         "evidence": {
           "articleSelection": {
             "candidateId": "q2-dispute-intake-resolution-insights",
@@ -51,6 +51,33 @@
             "run": 48650534363,
             "job": 149524411512,
             "runAttempt": 1
+          },
+          "terminalValidation": {
+            "head": "76c9c2ef8b0d252b8b578ed1e628661ed7769eb6",
+            "run": 48650534363,
+            "job": 149524411512,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-11T00:19:49.171Z"
+          },
+          "terminalAcceptance": {
+            "head": "76c9c2ef8b0d252b8b578ed1e628661ed7769eb6",
+            "run": 48650534363,
+            "job": 149524411512,
+            "runAttempt": 1,
+            "artifactId": 16458811481,
+            "artifactSha256": "0d162d41a96f2df852eb0fc3c45b89087ff3aa12e851ff29afe13574df86e271",
+            "artifactSizeBytes": 151857548,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-11T00:20:48.502Z",
+            "observation": "Reviewed exact run artifact including full Q2 article, hero, News listing at 390px and 1440px, first News card and existing previous item. Text, published date, source links and illustrated hero readable; no visible clipping, overflow, substituted art or broken-image region. Render-completion confirms 50 checks and zero failures. Normal, expected-404 text-only, and recovered card-art conditions passed."
           }
         }
       },
