@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-11",
     "status": "in-progress",
-    "outcomeSlot": 2,
+    "outcomeSlot": 5,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -631,18 +631,27 @@
       },
       {
         "slot": 5,
-        "status": "prepared",
+        "status": "pending-validation",
         "candidateTitle": "Sound and Solarity Propose Credit Union Merger in Washington",
         "url": "https://creditunionainews.com/news/sound-solarity-merger-intent.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-11T10:57:14.125Z",
-        "nextAction": "Submit atomic article PR, then capture exact hosted validation identity.",
+        "nextReviewAt": "2026-12-11T10:53:51.966Z",
+        "nextAction": "Reconcile exact hosted job, inspect actual artifact and readers after successful validation.",
         "evidence": {
           "articleSelection": {
             "candidateId": "sound-solarity-merger-intent",
             "eventKey": "sound-solarity-merger-intent",
             "sourceUrl": "https://www.soundcu.com/blog/sound-and-solarity-announce-intent-to-merge/",
             "sourcePublishedAt": "2026-12-09"
+          },
+          "pending": {
+            "prNumber": 610,
+            "head": "d0b9adc3b5f887f9223c6e908a8f87e92039d432",
+            "run": 48764742546,
+            "job": 149913450272,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-11T10:53:51.966Z"
           }
         }
       },
