@@ -616,7 +616,7 @@
         "candidateTitle": "Dort Financial Adds Lockbox Processing With CheckAlt",
         "url": "https://creditunionainews.com/news/dort-checkalt-lockbox.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-11T11:05:35.749Z",
+        "nextReviewAt": "2026-12-11T11:07:02.860Z",
         "nextAction": "Reconcile exact hosted job, inspect actual artifact and readers after successful validation.",
         "evidence": {
           "articleSelection": {
@@ -629,10 +629,10 @@
             "prNumber": 608,
             "head": "84b4736417aae7514fce65bb193d0713dd868c4b",
             "run": 48766900618,
-            "job": 149920808652,
-            "runAttempt": 1,
+            "job": 149921908971,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-11T11:05:35.749Z"
+            "nextReviewAt": "2026-12-11T11:07:02.860Z"
           },
           "validationHistory": [
             {
@@ -655,6 +655,28 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-11T10:45:05.782Z"
+              }
+            },
+            {
+              "prNumber": 608,
+              "head": "84b4736417aae7514fce65bb193d0713dd868c4b",
+              "run": 48766900618,
+              "job": 149920808652,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-11T11:05:35.749Z",
+              "status": "superseded",
+              "observedAt": "2026-12-11T10:49:02.860Z",
+              "supersededCause": "Attempt 1 exited at canonical-checkpoint-does-not-match-review-head while the revised same-owner C write was being persisted. Current-main planner rechecked the unchanged head successfully before authorized same-job retry.",
+              "terminalValidation": {
+                "head": "84b4736417aae7514fce65bb193d0713dd868c4b",
+                "run": 48766900618,
+                "job": 149920808652,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-11T10:48:20.917Z"
               }
             }
           ]
