@@ -612,12 +612,12 @@
       },
       {
         "slot": 3,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "Dort Financial Adds Lockbox Processing With CheckAlt",
         "url": "https://creditunionainews.com/news/dort-checkalt-lockbox.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-11T11:07:02.860Z",
-        "nextAction": "Reconcile exact hosted job, inspect actual artifact and readers after successful validation.",
+        "nextAction": "Validated exact artwork/layout; recheck fresh main, then normal expected-head merge and independent production readback.",
         "evidence": {
           "articleSelection": {
             "candidateId": "dort-checkalt-lockbox",
@@ -679,7 +679,34 @@
                 "observedAt": "2026-12-11T10:48:20.917Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "84b4736417aae7514fce65bb193d0713dd868c4b",
+            "run": 48766900618,
+            "job": 149921908971,
+            "runAttempt": 2,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-11T10:58:31.340Z"
+          },
+          "terminalAcceptance": {
+            "head": "84b4736417aae7514fce65bb193d0713dd868c4b",
+            "run": 48766900618,
+            "job": 149921908971,
+            "runAttempt": 2,
+            "artifactId": 16512958642,
+            "artifactSha256": "845d654d0837397f214272d5e684fd41391c3a3b2487a97fa286aa101bbdba37",
+            "artifactSizeBytes": 152862917,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-11T10:58:38.038Z",
+            "observation": "Personally inspected 390/1440 full article and listings. Unclipped headline/date/body and related links; envelope, check and sorting tray remain legible in both lead crops; CPI and Fed preceding stories have distinct intact art and text. Both forced 404 renders retain title, summary, link and next cards; exact art recovery and static scrolled-title checks passed."
+          }
         }
       },
       {
