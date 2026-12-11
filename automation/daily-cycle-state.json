@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-11",
     "status": "in-progress",
-    "outcomeSlot": 1,
+    "outcomeSlot": 4,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -559,18 +559,27 @@
       },
       {
         "slot": 4,
-        "status": "prepared",
+        "status": "pending-validation",
         "candidateTitle": "Bank of England Flags Shared Dependencies in Cash Distribution",
         "url": "https://creditunionainews.com/news/bank-england-wholesale-cash-dependencies.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-11T10:48:55.261Z",
-        "nextAction": "Submit atomic article PR, then capture exact hosted validation identity.",
+        "nextReviewAt": "2026-12-11T10:48:48.375Z",
+        "nextAction": "Reconcile exact hosted job, inspect actual artifact and readers after successful validation.",
         "evidence": {
           "articleSelection": {
             "candidateId": "bank-england-wholesale-cash-dependencies",
             "eventKey": "bank-england-wholesale-cash-dependencies",
             "sourceUrl": "https://www.bankofengland.co.uk/banknotes/wholesale-cash-supervision/the-boes-wholesale-cash-distribution-market-oversight-regime-annual-report-2026",
             "sourcePublishedAt": "2026-12-10"
+          },
+          "pending": {
+            "prNumber": 609,
+            "head": "9ad2b5430e885f8738afd303381f3d7d05f52391",
+            "run": 48763494822,
+            "job": 149909163992,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-11T10:48:48.375Z"
           }
         }
       },
