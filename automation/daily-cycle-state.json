@@ -15,11 +15,11 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "Fewer Small-Business Owners See a Good Time to Expand, NFIB Finds",
         "url": "https://creditunionainews.com/news/nfib-november-expansion-intentions.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-11T00:44:17.272Z",
+        "nextReviewAt": "2026-12-11T00:48:23.243Z",
         "evidence": {
           "articleSelection": {
             "candidateId": "nfib-november-expansion-intentions",
@@ -73,7 +73,34 @@
                 "observedAt": "2026-12-11T00:44:17.272Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "6090b4788ec4ce94e0facfe40cc14d4cd08c1ede",
+            "run": 48683337871,
+            "job": 149640341706,
+            "runAttempt": 2,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-11T00:48:12.129Z"
+          },
+          "terminalAcceptance": {
+            "head": "6090b4788ec4ce94e0facfe40cc14d4cd08c1ede",
+            "run": 48683337871,
+            "job": 149640341706,
+            "runAttempt": 2,
+            "artifactId": 16472603254,
+            "artifactSha256": "236c89f7458513cce6b89336c6bf3999d3ef30bbcbef1a48f5af93e3a4bfc35b",
+            "artifactSizeBytes": 151401782,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-11T00:48:23.243Z",
+            "observation": "Reviewed exact artifact NFIB full mobile and desktop article, authored hero, source/date links, News listing lead and preceding Q2 card. The hero remains fully legible at both widths; headline, source and linked cards render cleanly without overflow or substituted imagery. Expected 404 and recovered image cases have zero failed rendered checks. Original NFIB December 8 release checked independently; latest complete 50/50 rendered gates passed."
+          }
         }
       },
       {
