@@ -2,204 +2,60 @@
   "version": 1,
   "timezone": "America/New_York",
   "current": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "status": "in-progress",
-    "fullArticleCount": 2,
+    "outcomeSlot": 1,
+    "outcomeScope": "cycle",
+    "fullArticleCount": 0,
     "alertCount": 0,
-    "publications": [
-      {
-        "type": "article",
-        "url": "https://creditunionainews.com/news/q2-dispute-intake-resolution-insights.html"
-      },
-      {
-        "type": "article",
-        "url": "https://creditunionainews.com/news/nfib-november-expansion-intentions.html"
-      }
+    "publications": [],
+    "evaluatedCandidateCount": 24,
+    "beatsSearched": [
+      "credit-union-industry",
+      "regional-cu-primary",
+      "regulation-policy",
+      "payments-core-fintech",
+      "financial-reporting",
+      "security-fraud",
+      "workforce-household-data",
+      "international-comparisons"
     ],
-    "regularPublicationSlots": [
-      {
-        "slot": 1,
-        "status": "live-verified",
-        "candidateTitle": "Fewer Small-Business Owners See a Good Time to Expand, NFIB Finds",
-        "url": "https://creditunionainews.com/news/nfib-november-expansion-intentions.html",
-        "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-11T00:48:23.243Z",
-        "evidence": {
-          "articleSelection": {
-            "candidateId": "nfib-november-expansion-intentions",
-            "eventKey": "nfib-november-expansion-intentions",
-            "sourceUrl": "https://www.nfib.com/news/press-release/new-nfib-survey-small-business-optimism-declines-in-november/",
-            "sourcePublishedAt": "2026-12-08"
-          },
-          "pending": {
-            "prNumber": 602,
-            "head": "6090b4788ec4ce94e0facfe40cc14d4cd08c1ede",
-            "run": 48683337871,
-            "job": 149640341706,
-            "runAttempt": 2
-          },
-          "validationHistory": [
-            {
-              "prNumber": 602,
-              "head": "04b715bc9c7205059e6ca949df31de25ac28d102",
-              "run": 48646108221,
-              "job": 149508589514,
-              "runAttempt": 1,
-              "status": "superseded",
-              "observedAt": "2026-12-11T00:28:39.928Z"
-            },
-            {
-              "prNumber": 602,
-              "head": "47b84702903cdcff03dcd2f06167af6bacecb782",
-              "run": 48681849894,
-              "job": 149634496280,
-              "runAttempt": 1,
-              "status": "superseded",
-              "observedAt": "2026-12-11T00:38:39.946Z"
-            },
-            {
-              "prNumber": 602,
-              "head": "6090b4788ec4ce94e0facfe40cc14d4cd08c1ede",
-              "run": 48683337871,
-              "job": 149639630416,
-              "runAttempt": 1,
-              "status": "superseded",
-              "observedAt": "2026-12-11T00:44:17.272Z",
-              "terminalValidation": {
-                "prNumber": 602,
-                "head": "6090b4788ec4ce94e0facfe40cc14d4cd08c1ede",
-                "run": 48683337871,
-                "job": 149639630416,
-                "runAttempt": 1,
-                "conclusion": "failure",
-                "runConclusion": "failure",
-                "jobConclusion": "failure",
-                "observedAt": "2026-12-11T00:44:17.272Z"
-              }
-            }
-          ],
-          "terminalValidation": {
-            "head": "6090b4788ec4ce94e0facfe40cc14d4cd08c1ede",
-            "run": 48683337871,
-            "job": 149640341706,
-            "runAttempt": 2,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-12-11T00:48:12.129Z"
-          },
-          "terminalAcceptance": {
-            "head": "6090b4788ec4ce94e0facfe40cc14d4cd08c1ede",
-            "run": 48683337871,
-            "job": 149640341706,
-            "runAttempt": 2,
-            "artifactId": 16472603254,
-            "artifactSha256": "236c89f7458513cce6b89336c6bf3999d3ef30bbcbef1a48f5af93e3a4bfc35b",
-            "artifactSizeBytes": 151401782,
-            "renderedChecks": 50,
-            "failedChecks": 0,
-            "viewports": [
-              390,
-              1440
-            ],
-            "visualReviewedAt": "2026-12-11T00:48:23.243Z",
-            "observation": "Reviewed exact artifact NFIB full mobile and desktop article, authored hero, source/date links, News listing lead and preceding Q2 card. The hero remains fully legible at both widths; headline, source and linked cards render cleanly without overflow or substituted imagery. Expected 404 and recovered image cases have zero failed rendered checks. Original NFIB December 8 release checked independently; latest complete 50/50 rendered gates passed."
-          }
-        },
-        "productionCommit": "d2b8d4b9ecf77e4852908b656592c5a166abf1e6",
-        "verifiedAt": "2026-12-11T00:50:10.543Z"
-      },
-      {
-        "slot": 2,
-        "status": "live-verified",
-        "candidateTitle": "Q2 Adds AI-Guided Intake to Its Dispute Platform",
-        "url": "https://creditunionainews.com/news/q2-dispute-intake-resolution-insights.html",
-        "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-11T00:20:48.502Z",
-        "evidence": {
-          "articleSelection": {
-            "candidateId": "q2-dispute-intake-resolution-insights",
-            "eventKey": "q2-dispute-intake-resolution-insights",
-            "sourceUrl": "https://www.q2.com/company/news/pr/q2-introduces-resolution-insights-intelligent-intake-and-investigation-for-dispute-management",
-            "sourcePublishedAt": "2026-12-08"
-          },
-          "pending": {
-            "prNumber": 605,
-            "head": "76c9c2ef8b0d252b8b578ed1e628661ed7769eb6",
-            "run": 48650534363,
-            "job": 149524411512,
-            "runAttempt": 1
-          },
-          "terminalValidation": {
-            "head": "76c9c2ef8b0d252b8b578ed1e628661ed7769eb6",
-            "run": 48650534363,
-            "job": 149524411512,
-            "runAttempt": 1,
-            "conclusion": "success",
-            "runConclusion": "success",
-            "jobConclusion": "success",
-            "observedAt": "2026-12-11T00:19:49.171Z"
-          },
-          "terminalAcceptance": {
-            "head": "76c9c2ef8b0d252b8b578ed1e628661ed7769eb6",
-            "run": 48650534363,
-            "job": 149524411512,
-            "runAttempt": 1,
-            "artifactId": 16458811481,
-            "artifactSha256": "0d162d41a96f2df852eb0fc3c45b89087ff3aa12e851ff29afe13574df86e271",
-            "artifactSizeBytes": 151857548,
-            "renderedChecks": 50,
-            "failedChecks": 0,
-            "viewports": [
-              390,
-              1440
-            ],
-            "visualReviewedAt": "2026-12-11T00:20:48.502Z",
-            "observation": "Reviewed exact run artifact including full Q2 article, hero, News listing at 390px and 1440px, first News card and existing previous item. Text, published date, source links and illustrated hero readable; no visible clipping, overflow, substituted art or broken-image region. Render-completion confirms 50 checks and zero failures. Normal, expected-404 text-only, and recovered card-art conditions passed."
-          }
-        },
-        "productionCommit": "a0420a28eb0db2585513c87c08f6f43e9c89711e",
-        "verifiedAt": "2026-12-11T00:23:13.091Z"
-      },
-      {
-        "slot": 3,
-        "status": "prepared",
-        "candidateTitle": "NIST Brings Its Privacy Framework Closer to Its Cybersecurity Framework",
-        "url": "https://creditunionainews.com/news/nist-privacy-framework-11.html",
-        "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-10T21:08:08.627Z",
-        "evidence": {
-          "articleSelection": {
-            "candidateId": "nist-privacy-framework-11",
-            "eventKey": "nist-privacy-framework-11",
-            "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
-            "sourcePublishedAt": "2026-12-08"
-          }
-        }
-      }
-    ],
-    "outcomeSlot": 3,
     "discoveryCoverage": {
-      "date": "2026-12-10",
-      "candidateCount": 13,
+      "verifiedStructure": true,
+      "completeCoverage": true,
+      "accessBlocked": [],
+      "date": "2026-12-11",
+      "candidateCount": 24,
       "candidateInventory": [
         {
-          "candidateId": "nfib-november-expansion-intentions",
-          "eventKey": "nfib-november-expansion-intentions",
-          "sourceUrl": "https://www.nfib.com/news/press-release/new-nfib-survey-small-business-optimism-declines-in-november/",
-          "sourcePublishedAt": "2026-12-08"
+          "candidateId": "fed-december-2026-rate-increase",
+          "eventKey": "fed-december-2026-rate-increase",
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "sourcePublishedAt": "2026-12-09T14:00:00-05:00"
         },
         {
-          "candidateId": "nist-privacy-framework-11",
-          "eventKey": "nist-privacy-framework-11",
-          "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
-          "sourcePublishedAt": "2026-12-08"
+          "candidateId": "bls-november-2026-household-inflation",
+          "eventKey": "bls-november-2026-household-inflation",
+          "sourceUrl": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+          "sourcePublishedAt": "2026-12-10T08:30:00-05:00"
         },
         {
-          "candidateId": "q2-dispute-intake-resolution-insights",
-          "eventKey": "q2-dispute-intake-resolution-insights",
-          "sourceUrl": "https://www.q2.com/company/news/pr/q2-introduces-resolution-insights-intelligent-intake-and-investigation-for-dispute-management",
-          "sourcePublishedAt": "2026-12-08"
+          "candidateId": "bank-england-wholesale-cash-dependencies",
+          "eventKey": "bank-england-wholesale-cash-dependencies",
+          "sourceUrl": "https://www.bankofengland.co.uk/banknotes/wholesale-cash-supervision/the-boes-wholesale-cash-distribution-market-oversight-regime-annual-report-2026",
+          "sourcePublishedAt": "2026-12-10"
+        },
+        {
+          "candidateId": "bank-england-systemic-resilience-council",
+          "eventKey": "bank-england-systemic-resilience-council",
+          "sourceUrl": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+          "sourcePublishedAt": "2026-12-09"
+        },
+        {
+          "candidateId": "ncua-december-2026-open-board-agenda",
+          "eventKey": "ncua-december-2026-open-board-agenda",
+          "sourceUrl": "https://ncua.gov/newsroom/press-release/2026/ncua-board-hold-meeting-december-17",
+          "sourcePublishedAt": "2026-12-10"
         },
         {
           "candidateId": "vystar-sharonview-merger-intent",
@@ -208,133 +64,427 @@
           "sourcePublishedAt": "2026-12-08"
         },
         {
-          "candidateId": "robins-member-rebate-eligibility",
-          "eventKey": "robins-member-rebate-eligibility",
-          "sourceUrl": "https://www.robinsfcu.org/member-rebate",
-          "sourcePublishedAt": "2026-12-08"
-        },
-        {
-          "candidateId": "sound-key-center-branch-construction",
-          "eventKey": "sound-key-center-branch-construction",
-          "sourceUrl": "https://www.soundcu.com/blog/sound-credit-union-to-begin-construction-on-new-key-center-branch/",
-          "sourcePublishedAt": "2026-12-08"
-        },
-        {
-          "candidateId": "ecb-bank-cyber-response-plans",
-          "eventKey": "ecb-bank-cyber-response-plans",
-          "sourceUrl": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261207~701f447c30.pl.html",
-          "sourcePublishedAt": "2026-12-07"
-        },
-        {
-          "candidateId": "dcuc-stablecoin-no-activity",
-          "eventKey": "dcuc-stablecoin-no-activity",
-          "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-asks-ncua-to-add-a-no-activity-option-to-stablecoin-reporting/",
-          "sourcePublishedAt": "2026-12-08"
-        },
-        {
-          "candidateId": "dcuc-bank-acquirer-testimony",
-          "eventKey": "dcuc-bank-acquirer-testimony",
-          "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-asks-congress-to-hear-first-from-the-bankers-who-chose-credit-unions/",
-          "sourcePublishedAt": "2026-12-08"
-        },
-        {
-          "candidateId": "bls-quarter-three-labor-productivity",
-          "eventKey": "bls-quarter-three-labor-productivity",
-          "sourceUrl": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
-          "sourcePublishedAt": "2026-12-08"
-        },
-        {
-          "candidateId": "bls-nov-2026-consumer-prices",
-          "eventKey": "bls-nov-2026-consumer-prices",
-          "sourceUrl": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+          "candidateId": "wyoming-data-ownership-draft",
+          "eventKey": "wyoming-data-ownership-draft",
+          "sourceUrl": "https://gowestassociation.org/2026/12/10/wyoming-data-ownership-bill-advances/",
           "sourcePublishedAt": "2026-12-10"
         },
         {
-          "candidateId": "fed-dec-2026-fomc",
-          "eventKey": "fed-dec-2026-fomc",
-          "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+          "candidateId": "acu-october-lending-estimates",
+          "eventKey": "acu-october-lending-estimates",
+          "sourceUrl": "https://www.americascreditunions.org/news-media/news/credit-union-loans-increased-071-october",
+          "sourcePublishedAt": "2026-12-10"
+        },
+        {
+          "candidateId": "paymodum-closed-loop-ach",
+          "eventKey": "paymodum-closed-loop-ach",
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/10/3419059/0/en/paymodum-launches-closed-loop-ach-with-rtp-and-fednow-payouts-for-the-us-market.html",
+          "sourcePublishedAt": "2026-12-10T08:04:00-05:00"
+        },
+        {
+          "candidateId": "us-bank-capital-framework-final-2026",
+          "eventKey": "us-bank-capital-framework-final-2026",
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+          "sourcePublishedAt": "2026-12-10"
+        },
+        {
+          "candidateId": "cu-assisted-impersonation-response-handoff",
+          "eventKey": "cu-assisted-impersonation-response-handoff",
+          "sourceUrl": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-joins-department-of-justice-and-other-federal-partners-in-anti-scam-efforts/",
+          "sourcePublishedAt": "2026-11-25"
+        },
+        {
+          "candidateId": "bank-canada-dec-2026-rate",
+          "eventKey": "bank-canada-dec-2026-rate",
+          "sourceUrl": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
           "sourcePublishedAt": "2026-12-09"
         },
         {
-          "candidateId": "fed-z1-q3-2026",
-          "eventKey": "fed-z1-q3-2026",
+          "candidateId": "sound-solarity-merger-intent",
+          "eventKey": "sound-solarity-merger-intent",
+          "sourceUrl": "https://www.soundcu.com/blog/sound-and-solarity-announce-intent-to-merge/",
+          "sourcePublishedAt": "2026-12-09"
+        },
+        {
+          "candidateId": "affidian-mantl-origination",
+          "eventKey": "affidian-mantl-origination",
+          "sourceUrl": "https://www.alkami.com/news/affidian-credit-union-selects-mantl-to-power-account-origination-unlocking-the-full-value-of-the-alkami-digital-sales-service-platform/",
+          "sourcePublishedAt": "2026-12-09"
+        },
+        {
+          "candidateId": "summit-mahalo-post-core-selection",
+          "eventKey": "summit-mahalo-post-core-selection",
+          "sourceUrl": "https://www.cuinsight.com/press-release/summit-credit-union-selects-mahalo-banking-to-drive-ongoing-digital-banking-innovation/",
+          "sourcePublishedAt": "2026-12-10"
+        },
+        {
+          "candidateId": "fed-z1-q3-2026-household-net-worth",
+          "eventKey": "fed-z1-q3-2026-household-net-worth",
           "sourceUrl": "https://www.federalreserve.gov/RELEASES/z1/current/recent_developments.htm",
+          "sourcePublishedAt": "2026-12-10T12:00:00-05:00"
+        },
+        {
+          "candidateId": "dol-december-10-2026-claims",
+          "eventKey": "dol-december-10-2026-claims",
+          "sourceUrl": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261767.pdf",
+          "sourcePublishedAt": "2026-12-10T08:30:00-05:00"
+        },
+        {
+          "candidateId": "fiserv-november-merchant-traffic",
+          "eventKey": "fiserv-november-merchant-traffic",
+          "sourceUrl": "https://investors.fiserv.com/news-releases/news-release-details/small-business-sales-extend-growth-streak-november-higher",
+          "sourcePublishedAt": "2026-12-04"
+        },
+        {
+          "candidateId": "cross-river-skyfire-agent-checkout",
+          "eventKey": "cross-river-skyfire-agent-checkout",
+          "sourceUrl": "https://santamariatimes.marketminute.com/article/bizwire-2026-12-10-cross-river-and-skyfire-deliver-100-agent-checkout-success-through-know-your-agent",
+          "sourcePublishedAt": "2026-12-10T11:05:00-05:00"
+        },
+        {
+          "candidateId": "bls-november-2026-real-earnings",
+          "eventKey": "bls-november-2026-real-earnings",
+          "sourceUrl": "https://www.bls.gov/news.release/realer.nr0.htm",
+          "sourcePublishedAt": "2026-12-10T08:30:00-05:00"
+        },
+        {
+          "candidateId": "uk-tokenised-settlement-roadmap",
+          "eventKey": "uk-tokenised-settlement-roadmap",
+          "sourceUrl": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+          "sourcePublishedAt": "2026-12-07"
+        },
+        {
+          "candidateId": "dort-checkalt-lockbox",
+          "eventKey": "dort-checkalt-lockbox",
+          "sourceUrl": "https://www.cuinsight.com/press-release/dort-financial-credit-union-expands-19-year-relationship-with-checkalt-to-modernize-receivables-processing/",
+          "sourcePublishedAt": "2026-12-10T08:00:00-05:00"
+        },
+        {
+          "candidateId": "velera-pindrop-award-2026",
+          "eventKey": "velera-pindrop-award-2026",
+          "sourceUrl": "https://www.velera.com/velera-pindrop-business-impact-award-2026",
+          "sourcePublishedAt": "2026-12-09"
+        },
+        {
+          "candidateId": "bcu-cdio-appointment",
+          "eventKey": "bcu-cdio-appointment",
+          "sourceUrl": "https://www.cuinsight.com/press-release/bcu-appoints-bill-lang-as-executive-vice-president-and-chief-digital-information-officer/",
           "sourcePublishedAt": "2026-12-10"
         }
       ],
-      "beatsSearched": [
-        "regulation-policy",
-        "security-fraud",
-        "credit-union-industry",
-        "financial-reporting",
-        "payments-core-fintech",
-        "ai-research-platforms"
-      ],
+      "candidateTarget": 24,
+      "candidateShortfallReason": null,
+      "releaseReady": false,
       "directions": [
         {
           "id": "regional-cu-leagues-regulators",
+          "queryOrRead": "NCUA dated December agenda, CU merger originals and GoWest legislative testimony. Refill checked additional originating sources and dated release records listed here.",
+          "observedAt": "2026-12-11T10:09:12+00:00",
           "status": "searched",
-          "observedAt": "2026-12-10T20:55:08.443Z",
-          "queryOrRead": "Dec 10 primary-source recheck: NCUA latest news, house funding, regional releases and independent CU announcements",
           "sourceUrls": [
+            "https://ncua.gov/newsroom/press-release/2026/ncua-board-hold-meeting-december-17",
             "https://vystarcu.org/personal/resources/news/vystar-credit-union-and-sharonview-federal-credit-union-announce-intent-to-merge",
-            "https://www.robinsfcu.org/member-rebate",
-            "https://www.soundcu.com/blog/sound-credit-union-to-begin-construction-on-new-key-center-branch/",
-            "https://www.cuinsight.com/press-release/dcuc-asks-ncua-to-add-a-no-activity-option-to-stablecoin-reporting/",
-            "https://www.cuinsight.com/press-release/dcuc-asks-congress-to-hear-first-from-the-bankers-who-chose-credit-unions/"
+            "https://gowestassociation.org/2026/12/10/wyoming-data-ownership-bill-advances/",
+            "https://www.americascreditunions.org/news-media/news/credit-union-loans-increased-071-october",
+            "https://www.becu.org/members-matter/news-discounts",
+            "https://dfi.wa.gov/credit-unions",
+            "https://www.mcul.org/Newsroom",
+            "https://forestarea.com/locals-shop-local/",
+            "https://www.cyfairfcu.org/news-events/bhfcu-merger",
+            "https://wyoleg.gov/Committees/2026/S19?id=15112",
+            "https://www.soundcu.com/blog/sound-and-solarity-announce-intent-to-merge/",
+            "https://www.cuinsight.com/press-release/bcu-appoints-bill-lang-as-executive-vice-president-and-chief-digital-information-officer/"
           ]
         },
         {
           "id": "function-problem",
+          "queryOrRead": "Federal Reserve joint capital rule, payment processor press wires, and US instant-payout operating releases. Refill checked additional originating sources and dated release records listed here.",
+          "observedAt": "2026-12-11T10:09:12+00:00",
           "status": "searched",
-          "observedAt": "2026-12-10T20:55:08.443Z",
-          "queryOrRead": "Dec 10 primary-source recheck: Vendor primary Q2 dispute, NIST and FedNow statements and FinCEN public status",
           "sourceUrls": [
-            "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
-            "https://www.q2.com/company/news/pr/q2-introduces-resolution-insights-intelligent-intake-and-investigation-for-dispute-management",
-            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+            "https://www.globenewswire.com/news-release/2026/12/10/3419059/0/en/paymodum-launches-closed-loop-ach-with-rtp-and-fednow-payouts-for-the-us-market.html",
+            "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+            "https://www.frbservices.org/news/press-releases/",
+            "https://www.nacha.org/rules/request-informationrequest-comment-first-party-fraud-topics",
+            "https://www.alkami.com/news/affidian-credit-union-selects-mantl-to-power-account-origination-unlocking-the-full-value-of-the-alkami-digital-sales-service-platform/",
+            "https://www.cuinsight.com/press-release/summit-credit-union-selects-mahalo-banking-to-drive-ongoing-digital-banking-innovation/",
+            "https://santamariatimes.marketminute.com/article/bizwire-2026-12-10-cross-river-and-skyfire-deliver-100-agent-checkout-success-through-know-your-agent",
+            "https://www.cuinsight.com/press-release/dort-financial-credit-union-expands-19-year-relationship-with-checkalt-to-modernize-receivables-processing/",
+            "https://www.velera.com/velera-pindrop-business-impact-award-2026"
           ]
         },
         {
           "id": "independent-data-research",
+          "queryOrRead": "BLS/real earnings releases, Fed FOMC materials, DOL Employment and Training Administration and FRED economic calendar. Refill checked additional originating sources and dated release records listed here.",
+          "observedAt": "2026-12-11T10:09:12+00:00",
           "status": "searched",
-          "observedAt": "2026-12-10T20:55:08.443Z",
-          "queryOrRead": "Dec 10 primary-source recheck: Federal Reserve G19, NFIB November, BLS revised productivity",
           "sourceUrls": [
-            "https://www.nfib.com/news/press-release/new-nfib-survey-small-business-optimism-declines-in-november/",
-            "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
             "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
-            "https://www.federalreserve.gov/RELEASES/z1/current/recent_developments.htm"
+            "https://www.fiserv.com/en/insights/small-business-index-resources.html",
+            "https://www.filene.org/",
+            "https://www.census.gov/economic-indicators/c30",
+            "https://www.federalreserve.gov/RELEASES/z1/current/recent_developments.htm",
+            "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261767.pdf",
+            "https://investors.fiserv.com/news-releases/news-release-details/small-business-sales-extend-growth-streak-november-higher",
+            "https://www.bls.gov/news.release/realer.nr0.htm"
           ]
         },
         {
           "id": "international-comparisons",
+          "queryOrRead": "Read the Bank of England wholesale cash report and council statement, and Bank of Canada's December policy decision. Refill checked additional originating sources and dated release records listed here.",
+          "observedAt": "2026-12-11T10:09:12+00:00",
           "status": "searched",
-          "observedAt": "2026-12-10T20:55:08.443Z",
-          "queryOrRead": "Dec 10 primary-source recheck: ECB actual December 7 remarks and December 9 RBI Q-SAFE official release and report",
           "sourceUrls": [
-            "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261207~701f447c30.pl.html"
+            "https://www.bankofengland.co.uk/banknotes/wholesale-cash-supervision/the-boes-wholesale-cash-distribution-market-oversight-regime-annual-report-2026",
+            "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+            "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+            "https://www.bis.org/",
+            "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation"
           ]
         },
         {
           "id": "practical-synthesis",
+          "queryOrRead": "Compared CFPB federal anti-scam coordination guidance and FTC gift-card advice against existing CUAI fraud and operations coverage. Refill checked additional originating sources and dated release records listed here.",
+          "observedAt": "2026-12-11T10:09:12+00:00",
           "status": "searched",
-          "observedAt": "2026-12-10T20:55:08.443Z",
-          "queryOrRead": "Dec 10 primary-source recheck: CFPB electronic error resolution and NCUA exam/fraud resources; compare with existing CUAI operations coverage",
-          "sourceUrls": []
+          "sourceUrls": [
+            "https://www.consumerfinance.gov/about-us/newsroom/cfpb-joins-department-of-justice-and-other-federal-partners-in-anti-scam-efforts/",
+            "https://consumer.ftc.gov/gift-card-scams",
+            "https://www.treas.gov/news/press-releases/sb0694/"
+          ]
         }
       ],
       "practicalSynthesis": {
-        "question": "How can credit-union commercial lenders distinguish survey sentiment from actual local borrowers?",
-        "noCandidateReason": null
+        "question": "What should a frontline employee hand off, rather than restart, when a member calls about agency impersonation?",
+        "candidateId": "cu-assisted-impersonation-response-handoff"
       },
-      "candidateTarget": 24,
-      "candidateShortfallReason": "Dec 10 recheck qualified 13 credible, distinct dated primary or issuer leads; others were stale, previously published, dated-only without original confirmation, routine personnel/charity releases or duplicates.",
-      "verifiedStructure": true,
-      "completeCoverage": true,
-      "accessBlocked": [],
-      "releaseReady": false
-    }
+      "beforeFreezeRefill": {
+        "provisionalScored": 12,
+        "newDistinctScored": 12,
+        "finalScored": 24,
+        "editoriallyQualified": 7,
+        "qualifiedBackups": 0,
+        "remainingUnscoredBudget": 6,
+        "scopeExhaustion": "No additional directly dated materials with a distinct actionable CU decision from registry and alternate feeds. The narrow 72h pool and held evidence are documented per candidate."
+      },
+      "evaluations": [
+        {
+          "candidateId": "fed-december-2026-rate-increase",
+          "title": "Fed Raises Its Target Range to 4%–4.25%",
+          "score": 74.3,
+          "disposition": "editorially-qualified",
+          "reason": "Treasury and ALCO: revisit variable-rate repricing schedules and deposit renewal rates separately."
+        },
+        {
+          "candidateId": "fed-z1-q3-2026-household-net-worth",
+          "title": "Fed Reports a $1.3 Trillion Drop in Household and Nonprofit Net Worth",
+          "score": 74.2,
+          "disposition": "editorially-qualified",
+          "reason": "Balance-sheet wealth is not checking liquidity. Use distribution-specific/member evidence before changing a deposit assumption."
+        },
+        {
+          "candidateId": "bls-november-2026-household-inflation",
+          "title": "Gasoline Pulled November Inflation Down as Grocery Costs Rose",
+          "score": 74,
+          "disposition": "editorially-qualified",
+          "reason": "Collections leaders: keep groceries and shelter visible when reviewing hardship budgets; do not use national CPI as a household proxy."
+        },
+        {
+          "candidateId": "dort-checkalt-lockbox",
+          "title": "Dort Financial Adds Lockbox Processing With CheckAlt",
+          "score": 73.5,
+          "disposition": "editorially-qualified",
+          "reason": "Business receivables teams: test remittance-match rate and exception routing before adding the service to an existing item-processing relationship."
+        },
+        {
+          "candidateId": "bank-england-systemic-resilience-council",
+          "title": "UK Resilience Council Sets Workstreams for Recovery Across Providers",
+          "score": 73,
+          "disposition": "held",
+          "reason": "No distinct implemented change or actionable CU decision beyond December 4 shared-vendor dependency coverage; publish cash-specific evidence separately."
+        },
+        {
+          "candidateId": "bank-england-wholesale-cash-dependencies",
+          "title": "Bank of England Flags Shared Dependencies in Cash Distribution",
+          "score": 72.6,
+          "disposition": "editorially-qualified",
+          "reason": "Branch cash operations: determine whether backup cash transport shares primary subcontractors or sites."
+        },
+        {
+          "candidateId": "affidian-mantl-origination",
+          "title": "Affidian Picks MANTL for Account and Loan Origination",
+          "score": 72.4,
+          "disposition": "editorially-qualified",
+          "reason": "Digital onboarding owners: define time-to-funded-account baseline by channel before treating CU’s 30-minute reduction goal as outcome."
+        },
+        {
+          "candidateId": "wyoming-data-ownership-draft",
+          "title": "Wyoming Panel Advances a Data Ownership Bill",
+          "score": 72,
+          "disposition": "held",
+          "reason": "Official draft and hearing are November; December 10 association recap supplies no verified fresh action date or final amended text."
+        },
+        {
+          "candidateId": "acu-october-lending-estimates",
+          "title": "Home Equity Lines Lead October Credit Union Loan Growth",
+          "score": 71.4,
+          "disposition": "held",
+          "reason": "confidence-below-0.7"
+        },
+        {
+          "candidateId": "cross-river-skyfire-agent-checkout",
+          "title": "Cross River and Skyfire Report Black Friday Agent Checkout Pilot",
+          "score": 69.5,
+          "disposition": "held",
+          "reason": "Partner pilot success denominator, independent evidence and real card-issuer operational impact unavailable."
+        },
+        {
+          "candidateId": "vystar-sharonview-merger-intent",
+          "title": "VyStar and Sharonview Announce Merger Intent",
+          "score": 67.3,
+          "disposition": "held",
+          "reason": "invalid-or-stale-source-date"
+        },
+        {
+          "candidateId": "sound-solarity-merger-intent",
+          "title": "Sound and Solarity Propose Credit Union Merger in Washington",
+          "score": 66.4,
+          "disposition": "editorially-qualified",
+          "reason": "CU merger operations and member communications: separate a potential mid-2027 legal date from systems work into 2028."
+        },
+        {
+          "candidateId": "dol-december-10-2026-claims",
+          "title": "Initial Jobless Claims Rise as Four-Week Average Falls",
+          "score": 63.8,
+          "disposition": "held",
+          "reason": "Distinct weekly data but no material incremental member-service decision beyond December 4 coverage."
+        },
+        {
+          "candidateId": "summit-mahalo-post-core-selection",
+          "title": "Summit Picks Mahalo After Changing Its Core",
+          "score": 63.2,
+          "disposition": "held",
+          "reason": "New contract announcement but limited material change, no implementation timing or measurable new commitment; not a qualified reserve."
+        },
+        {
+          "candidateId": "bls-november-2026-real-earnings",
+          "title": "BLS Finds Real Hourly Earnings Rose in November",
+          "score": 62.3,
+          "disposition": "held",
+          "reason": "Separate statistical release, but no independent CU decision beyond household affordability package."
+        },
+        {
+          "candidateId": "paymodum-closed-loop-ach",
+          "title": "PayModum Announces ACH and Instant Payouts for U.S. Merchants",
+          "score": 57.1,
+          "disposition": "held",
+          "reason": "score-below-minimum"
+        },
+        {
+          "candidateId": "velera-pindrop-award-2026",
+          "title": "Pindrop Names Velera a Contact-Center Authentication Award Winner",
+          "score": 57.1,
+          "disposition": "held",
+          "reason": "score-below-minimum"
+        },
+        {
+          "candidateId": "cu-assisted-impersonation-response-handoff",
+          "title": "A Frontline Handoff for Impersonation Scam Calls",
+          "score": 56.9,
+          "disposition": "held",
+          "reason": "score-below-minimum"
+        },
+        {
+          "candidateId": "us-bank-capital-framework-final-2026",
+          "title": "Agencies Finalize Bank Capital Rules",
+          "score": 56.8,
+          "disposition": "held",
+          "reason": "score-below-minimum"
+        },
+        {
+          "candidateId": "ncua-december-2026-open-board-agenda",
+          "title": "NCUA Announces December Board Meeting",
+          "score": 54.9,
+          "disposition": "held",
+          "reason": "score-below-minimum"
+        },
+        {
+          "candidateId": "bank-canada-dec-2026-rate",
+          "title": "Bank of Canada Raises the Overnight Rate to 2.75%",
+          "score": 53.3,
+          "disposition": "held",
+          "reason": "score-below-minimum"
+        },
+        {
+          "candidateId": "bcu-cdio-appointment",
+          "title": "BCU Announces Chief Digital Information Officer",
+          "score": 51.6,
+          "disposition": "held",
+          "reason": "score-below-minimum"
+        },
+        {
+          "candidateId": "uk-tokenised-settlement-roadmap",
+          "title": "UK Sets a 2028 Target for Tokenised Securities Settlement",
+          "score": 49.2,
+          "disposition": "held",
+          "reason": "invalid-or-stale-source-date, duplicate-or-near-duplicate, duplicate-or-near-duplicate, score-below-minimum"
+        },
+        {
+          "candidateId": "fiserv-november-merchant-traffic",
+          "title": "Fiserv Finds Small-Business Sales Rose as Transactions Fell",
+          "score": 48.5,
+          "disposition": "held",
+          "reason": "invalid-or-stale-source-date, duplicate-or-near-duplicate, duplicate-or-near-duplicate, score-below-minimum"
+        }
+      ]
+    },
+    "browserReadiness": {
+      "status": "blocked-local-hosted-fallback-available",
+      "checkpointCommit": "f4ec304fbe0097ee683e04a0a70e90d819c93ff9",
+      "observedAt": "2026-12-11T10:06:47.768Z",
+      "reason": "Pinned Playwright 1.62.1 Chromium headless-shell build 1234 executable missing; cache unchanged. Exact hosted design-checks mandatory."
+    },
+    "regularPublicationSlots": [
+      {
+        "slot": 1,
+        "status": "prepared",
+        "candidateTitle": "Fed Raises Its Target Range to 4%–4.25%",
+        "url": "https://creditunionainews.com/news/fed-december-2026-rate-increase.html",
+        "accountableOwner": "daily-publisher",
+        "nextReviewAt": "2026-12-11T10:32:46.479Z",
+        "nextAction": "Submit atomic article PR from canonical prepared checkpoint; capture exact hosted identity.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "fed-december-2026-rate-increase",
+            "eventKey": "fed-december-2026-rate-increase",
+            "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+            "sourcePublishedAt": "2026-12-09T14:00:00-05:00"
+          }
+        }
+      },
+      {
+        "slot": 8,
+        "status": "editorial-hold",
+        "accountableOwner": "daily-publisher",
+        "holdReason": "No qualified eighth distinct story; the Wyoming update could not establish a fresh primary event.",
+        "nextAction": "Reconsider only on material dated primary evidence in an authorized edition, not as backfill."
+      },
+      {
+        "slot": 9,
+        "status": "editorial-hold",
+        "accountableOwner": "daily-publisher",
+        "holdReason": "No qualified ninth distinct story; the agent checkout pilot has insufficient disclosed proof for broad issuer claims.",
+        "nextAction": "Reconsider only on material dated primary evidence in an authorized edition, not as backfill."
+      },
+      {
+        "slot": 10,
+        "status": "editorial-hold",
+        "accountableOwner": "daily-publisher",
+        "holdReason": "No qualified tenth story or reserve after all five source directions, refill and distinct Insights fallback assessment.",
+        "nextAction": "Reconsider only on material dated primary evidence in an authorized edition, not as backfill."
+      }
+    ]
   },
   "history": [
     {
@@ -34777,6 +34927,341 @@
         "fallback": "Exact hosted CUAI verified operations design checks with visual inspection."
       },
       "outcomeSlot": 6
+    },
+    {
+      "date": "2026-12-10",
+      "status": "in-progress",
+      "fullArticleCount": 2,
+      "alertCount": 0,
+      "publications": [
+        {
+          "type": "article",
+          "url": "https://creditunionainews.com/news/q2-dispute-intake-resolution-insights.html"
+        },
+        {
+          "type": "article",
+          "url": "https://creditunionainews.com/news/nfib-november-expansion-intentions.html"
+        }
+      ],
+      "regularPublicationSlots": [
+        {
+          "slot": 1,
+          "status": "live-verified",
+          "candidateTitle": "Fewer Small-Business Owners See a Good Time to Expand, NFIB Finds",
+          "url": "https://creditunionainews.com/news/nfib-november-expansion-intentions.html",
+          "accountableOwner": "daily-publisher",
+          "nextReviewAt": "2026-12-11T00:48:23.243Z",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "nfib-november-expansion-intentions",
+              "eventKey": "nfib-november-expansion-intentions",
+              "sourceUrl": "https://www.nfib.com/news/press-release/new-nfib-survey-small-business-optimism-declines-in-november/",
+              "sourcePublishedAt": "2026-12-08"
+            },
+            "pending": {
+              "prNumber": 602,
+              "head": "6090b4788ec4ce94e0facfe40cc14d4cd08c1ede",
+              "run": 48683337871,
+              "job": 149640341706,
+              "runAttempt": 2
+            },
+            "validationHistory": [
+              {
+                "prNumber": 602,
+                "head": "04b715bc9c7205059e6ca949df31de25ac28d102",
+                "run": 48646108221,
+                "job": 149508589514,
+                "runAttempt": 1,
+                "status": "superseded",
+                "observedAt": "2026-12-11T00:28:39.928Z"
+              },
+              {
+                "prNumber": 602,
+                "head": "47b84702903cdcff03dcd2f06167af6bacecb782",
+                "run": 48681849894,
+                "job": 149634496280,
+                "runAttempt": 1,
+                "status": "superseded",
+                "observedAt": "2026-12-11T00:38:39.946Z"
+              },
+              {
+                "prNumber": 602,
+                "head": "6090b4788ec4ce94e0facfe40cc14d4cd08c1ede",
+                "run": 48683337871,
+                "job": 149639630416,
+                "runAttempt": 1,
+                "status": "superseded",
+                "observedAt": "2026-12-11T00:44:17.272Z",
+                "terminalValidation": {
+                  "prNumber": 602,
+                  "head": "6090b4788ec4ce94e0facfe40cc14d4cd08c1ede",
+                  "run": 48683337871,
+                  "job": 149639630416,
+                  "runAttempt": 1,
+                  "conclusion": "failure",
+                  "runConclusion": "failure",
+                  "jobConclusion": "failure",
+                  "observedAt": "2026-12-11T00:44:17.272Z"
+                }
+              }
+            ],
+            "terminalValidation": {
+              "head": "6090b4788ec4ce94e0facfe40cc14d4cd08c1ede",
+              "run": 48683337871,
+              "job": 149640341706,
+              "runAttempt": 2,
+              "conclusion": "success",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "observedAt": "2026-12-11T00:48:12.129Z"
+            },
+            "terminalAcceptance": {
+              "head": "6090b4788ec4ce94e0facfe40cc14d4cd08c1ede",
+              "run": 48683337871,
+              "job": 149640341706,
+              "runAttempt": 2,
+              "artifactId": 16472603254,
+              "artifactSha256": "236c89f7458513cce6b89336c6bf3999d3ef30bbcbef1a48f5af93e3a4bfc35b",
+              "artifactSizeBytes": 151401782,
+              "renderedChecks": 50,
+              "failedChecks": 0,
+              "viewports": [
+                390,
+                1440
+              ],
+              "visualReviewedAt": "2026-12-11T00:48:23.243Z",
+              "observation": "Reviewed exact artifact NFIB full mobile and desktop article, authored hero, source/date links, News listing lead and preceding Q2 card. The hero remains fully legible at both widths; headline, source and linked cards render cleanly without overflow or substituted imagery. Expected 404 and recovered image cases have zero failed rendered checks. Original NFIB December 8 release checked independently; latest complete 50/50 rendered gates passed."
+            }
+          },
+          "productionCommit": "d2b8d4b9ecf77e4852908b656592c5a166abf1e6",
+          "verifiedAt": "2026-12-11T00:50:10.543Z"
+        },
+        {
+          "slot": 2,
+          "status": "live-verified",
+          "candidateTitle": "Q2 Adds AI-Guided Intake to Its Dispute Platform",
+          "url": "https://creditunionainews.com/news/q2-dispute-intake-resolution-insights.html",
+          "accountableOwner": "daily-publisher",
+          "nextReviewAt": "2026-12-11T00:20:48.502Z",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "q2-dispute-intake-resolution-insights",
+              "eventKey": "q2-dispute-intake-resolution-insights",
+              "sourceUrl": "https://www.q2.com/company/news/pr/q2-introduces-resolution-insights-intelligent-intake-and-investigation-for-dispute-management",
+              "sourcePublishedAt": "2026-12-08"
+            },
+            "pending": {
+              "prNumber": 605,
+              "head": "76c9c2ef8b0d252b8b578ed1e628661ed7769eb6",
+              "run": 48650534363,
+              "job": 149524411512,
+              "runAttempt": 1
+            },
+            "terminalValidation": {
+              "head": "76c9c2ef8b0d252b8b578ed1e628661ed7769eb6",
+              "run": 48650534363,
+              "job": 149524411512,
+              "runAttempt": 1,
+              "conclusion": "success",
+              "runConclusion": "success",
+              "jobConclusion": "success",
+              "observedAt": "2026-12-11T00:19:49.171Z"
+            },
+            "terminalAcceptance": {
+              "head": "76c9c2ef8b0d252b8b578ed1e628661ed7769eb6",
+              "run": 48650534363,
+              "job": 149524411512,
+              "runAttempt": 1,
+              "artifactId": 16458811481,
+              "artifactSha256": "0d162d41a96f2df852eb0fc3c45b89087ff3aa12e851ff29afe13574df86e271",
+              "artifactSizeBytes": 151857548,
+              "renderedChecks": 50,
+              "failedChecks": 0,
+              "viewports": [
+                390,
+                1440
+              ],
+              "visualReviewedAt": "2026-12-11T00:20:48.502Z",
+              "observation": "Reviewed exact run artifact including full Q2 article, hero, News listing at 390px and 1440px, first News card and existing previous item. Text, published date, source links and illustrated hero readable; no visible clipping, overflow, substituted art or broken-image region. Render-completion confirms 50 checks and zero failures. Normal, expected-404 text-only, and recovered card-art conditions passed."
+            }
+          },
+          "productionCommit": "a0420a28eb0db2585513c87c08f6f43e9c89711e",
+          "verifiedAt": "2026-12-11T00:23:13.091Z"
+        },
+        {
+          "slot": 3,
+          "status": "prepared",
+          "candidateTitle": "NIST Brings Its Privacy Framework Closer to Its Cybersecurity Framework",
+          "url": "https://creditunionainews.com/news/nist-privacy-framework-11.html",
+          "accountableOwner": "daily-publisher",
+          "nextReviewAt": "2026-12-10T21:08:08.627Z",
+          "evidence": {
+            "articleSelection": {
+              "candidateId": "nist-privacy-framework-11",
+              "eventKey": "nist-privacy-framework-11",
+              "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+              "sourcePublishedAt": "2026-12-08"
+            }
+          }
+        }
+      ],
+      "outcomeSlot": 3,
+      "discoveryCoverage": {
+        "date": "2026-12-10",
+        "candidateCount": 13,
+        "candidateInventory": [
+          {
+            "candidateId": "nfib-november-expansion-intentions",
+            "eventKey": "nfib-november-expansion-intentions",
+            "sourceUrl": "https://www.nfib.com/news/press-release/new-nfib-survey-small-business-optimism-declines-in-november/",
+            "sourcePublishedAt": "2026-12-08"
+          },
+          {
+            "candidateId": "nist-privacy-framework-11",
+            "eventKey": "nist-privacy-framework-11",
+            "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+            "sourcePublishedAt": "2026-12-08"
+          },
+          {
+            "candidateId": "q2-dispute-intake-resolution-insights",
+            "eventKey": "q2-dispute-intake-resolution-insights",
+            "sourceUrl": "https://www.q2.com/company/news/pr/q2-introduces-resolution-insights-intelligent-intake-and-investigation-for-dispute-management",
+            "sourcePublishedAt": "2026-12-08"
+          },
+          {
+            "candidateId": "vystar-sharonview-merger-intent",
+            "eventKey": "vystar-sharonview-merger-intent",
+            "sourceUrl": "https://vystarcu.org/personal/resources/news/vystar-credit-union-and-sharonview-federal-credit-union-announce-intent-to-merge",
+            "sourcePublishedAt": "2026-12-08"
+          },
+          {
+            "candidateId": "robins-member-rebate-eligibility",
+            "eventKey": "robins-member-rebate-eligibility",
+            "sourceUrl": "https://www.robinsfcu.org/member-rebate",
+            "sourcePublishedAt": "2026-12-08"
+          },
+          {
+            "candidateId": "sound-key-center-branch-construction",
+            "eventKey": "sound-key-center-branch-construction",
+            "sourceUrl": "https://www.soundcu.com/blog/sound-credit-union-to-begin-construction-on-new-key-center-branch/",
+            "sourcePublishedAt": "2026-12-08"
+          },
+          {
+            "candidateId": "ecb-bank-cyber-response-plans",
+            "eventKey": "ecb-bank-cyber-response-plans",
+            "sourceUrl": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261207~701f447c30.pl.html",
+            "sourcePublishedAt": "2026-12-07"
+          },
+          {
+            "candidateId": "dcuc-stablecoin-no-activity",
+            "eventKey": "dcuc-stablecoin-no-activity",
+            "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-asks-ncua-to-add-a-no-activity-option-to-stablecoin-reporting/",
+            "sourcePublishedAt": "2026-12-08"
+          },
+          {
+            "candidateId": "dcuc-bank-acquirer-testimony",
+            "eventKey": "dcuc-bank-acquirer-testimony",
+            "sourceUrl": "https://www.cuinsight.com/press-release/dcuc-asks-congress-to-hear-first-from-the-bankers-who-chose-credit-unions/",
+            "sourcePublishedAt": "2026-12-08"
+          },
+          {
+            "candidateId": "bls-quarter-three-labor-productivity",
+            "eventKey": "bls-quarter-three-labor-productivity",
+            "sourceUrl": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+            "sourcePublishedAt": "2026-12-08"
+          },
+          {
+            "candidateId": "bls-nov-2026-consumer-prices",
+            "eventKey": "bls-nov-2026-consumer-prices",
+            "sourceUrl": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+            "sourcePublishedAt": "2026-12-10"
+          },
+          {
+            "candidateId": "fed-dec-2026-fomc",
+            "eventKey": "fed-dec-2026-fomc",
+            "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+            "sourcePublishedAt": "2026-12-09"
+          },
+          {
+            "candidateId": "fed-z1-q3-2026",
+            "eventKey": "fed-z1-q3-2026",
+            "sourceUrl": "https://www.federalreserve.gov/RELEASES/z1/current/recent_developments.htm",
+            "sourcePublishedAt": "2026-12-10"
+          }
+        ],
+        "beatsSearched": [
+          "regulation-policy",
+          "security-fraud",
+          "credit-union-industry",
+          "financial-reporting",
+          "payments-core-fintech",
+          "ai-research-platforms"
+        ],
+        "directions": [
+          {
+            "id": "regional-cu-leagues-regulators",
+            "status": "searched",
+            "observedAt": "2026-12-10T20:55:08.443Z",
+            "queryOrRead": "Dec 10 primary-source recheck: NCUA latest news, house funding, regional releases and independent CU announcements",
+            "sourceUrls": [
+              "https://vystarcu.org/personal/resources/news/vystar-credit-union-and-sharonview-federal-credit-union-announce-intent-to-merge",
+              "https://www.robinsfcu.org/member-rebate",
+              "https://www.soundcu.com/blog/sound-credit-union-to-begin-construction-on-new-key-center-branch/",
+              "https://www.cuinsight.com/press-release/dcuc-asks-ncua-to-add-a-no-activity-option-to-stablecoin-reporting/",
+              "https://www.cuinsight.com/press-release/dcuc-asks-congress-to-hear-first-from-the-bankers-who-chose-credit-unions/"
+            ]
+          },
+          {
+            "id": "function-problem",
+            "status": "searched",
+            "observedAt": "2026-12-10T20:55:08.443Z",
+            "queryOrRead": "Dec 10 primary-source recheck: Vendor primary Q2 dispute, NIST and FedNow statements and FinCEN public status",
+            "sourceUrls": [
+              "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+              "https://www.q2.com/company/news/pr/q2-introduces-resolution-insights-intelligent-intake-and-investigation-for-dispute-management",
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+            ]
+          },
+          {
+            "id": "independent-data-research",
+            "status": "searched",
+            "observedAt": "2026-12-10T20:55:08.443Z",
+            "queryOrRead": "Dec 10 primary-source recheck: Federal Reserve G19, NFIB November, BLS revised productivity",
+            "sourceUrls": [
+              "https://www.nfib.com/news/press-release/new-nfib-survey-small-business-optimism-declines-in-november/",
+              "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+              "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+              "https://www.federalreserve.gov/RELEASES/z1/current/recent_developments.htm"
+            ]
+          },
+          {
+            "id": "international-comparisons",
+            "status": "searched",
+            "observedAt": "2026-12-10T20:55:08.443Z",
+            "queryOrRead": "Dec 10 primary-source recheck: ECB actual December 7 remarks and December 9 RBI Q-SAFE official release and report",
+            "sourceUrls": [
+              "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261207~701f447c30.pl.html"
+            ]
+          },
+          {
+            "id": "practical-synthesis",
+            "status": "searched",
+            "observedAt": "2026-12-10T20:55:08.443Z",
+            "queryOrRead": "Dec 10 primary-source recheck: CFPB electronic error resolution and NCUA exam/fraud resources; compare with existing CUAI operations coverage",
+            "sourceUrls": []
+          }
+        ],
+        "practicalSynthesis": {
+          "question": "How can credit-union commercial lenders distinguish survey sentiment from actual local borrowers?",
+          "noCandidateReason": null
+        },
+        "candidateTarget": 24,
+        "candidateShortfallReason": "Dec 10 recheck qualified 13 credible, distinct dated primary or issuer leads; others were stale, previously published, dated-only without original confirmation, routine personnel/charity releases or duplicates.",
+        "verifiedStructure": true,
+        "completeCoverage": true,
+        "accessBlocked": [],
+        "releaseReady": false
+      }
     }
   ]
 }
