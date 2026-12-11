@@ -4,9 +4,14 @@
   "current": {
     "date": "2026-12-10",
     "status": "in-progress",
-    "fullArticleCount": 0,
+    "fullArticleCount": 1,
     "alertCount": 0,
-    "publications": [],
+    "publications": [
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/q2-dispute-intake-resolution-insights.html"
+      }
+    ],
     "regularPublicationSlots": [
       {
         "slot": 1,
@@ -33,19 +38,55 @@
       },
       {
         "slot": 2,
-        "status": "prepared",
+        "status": "live-verified",
         "candidateTitle": "Q2 Adds AI-Guided Intake to Its Dispute Platform",
         "url": "https://creditunionainews.com/news/q2-dispute-intake-resolution-insights.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-10T21:00:59.987Z",
+        "nextReviewAt": "2026-12-11T00:20:48.502Z",
         "evidence": {
           "articleSelection": {
             "candidateId": "q2-dispute-intake-resolution-insights",
             "eventKey": "q2-dispute-intake-resolution-insights",
             "sourceUrl": "https://www.q2.com/company/news/pr/q2-introduces-resolution-insights-intelligent-intake-and-investigation-for-dispute-management",
             "sourcePublishedAt": "2026-12-08"
+          },
+          "pending": {
+            "prNumber": 605,
+            "head": "76c9c2ef8b0d252b8b578ed1e628661ed7769eb6",
+            "run": 48650534363,
+            "job": 149524411512,
+            "runAttempt": 1
+          },
+          "terminalValidation": {
+            "head": "76c9c2ef8b0d252b8b578ed1e628661ed7769eb6",
+            "run": 48650534363,
+            "job": 149524411512,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-11T00:19:49.171Z"
+          },
+          "terminalAcceptance": {
+            "head": "76c9c2ef8b0d252b8b578ed1e628661ed7769eb6",
+            "run": 48650534363,
+            "job": 149524411512,
+            "runAttempt": 1,
+            "artifactId": 16458811481,
+            "artifactSha256": "0d162d41a96f2df852eb0fc3c45b89087ff3aa12e851ff29afe13574df86e271",
+            "artifactSizeBytes": 151857548,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-11T00:20:48.502Z",
+            "observation": "Reviewed exact run artifact including full Q2 article, hero, News listing at 390px and 1440px, first News card and existing previous item. Text, published date, source links and illustrated hero readable; no visible clipping, overflow, substituted art or broken-image region. Render-completion confirms 50 checks and zero failures. Normal, expected-404 text-only, and recovered card-art conditions passed."
           }
-        }
+        },
+        "productionCommit": "a0420a28eb0db2585513c87c08f6f43e9c89711e",
+        "verifiedAt": "2026-12-11T00:23:13.091Z"
       },
       {
         "slot": 3,
