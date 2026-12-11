@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-11",
     "status": "in-progress",
-    "outcomeSlot": 4,
+    "outcomeSlot": 5,
     "fullArticleCount": 4,
     "alertCount": 0,
     "publications": [
@@ -804,7 +804,7 @@
         "candidateTitle": "Sound and Solarity Propose Credit Union Merger in Washington",
         "url": "https://creditunionainews.com/news/sound-solarity-merger-intent.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-11T10:53:51.966Z",
+        "nextReviewAt": "2026-12-11T11:31:07.511Z",
         "nextAction": "Reconcile exact hosted job, inspect actual artifact and readers after successful validation.",
         "evidence": {
           "articleSelection": {
@@ -815,13 +815,37 @@
           },
           "pending": {
             "prNumber": 610,
-            "head": "d0b9adc3b5f887f9223c6e908a8f87e92039d432",
-            "run": 48764742546,
-            "job": 149913450272,
+            "head": "94a20608b2483bf8f2e78b39d3f6e6cb5fa02fc3",
+            "run": 48770987168,
+            "job": 149934757416,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-11T10:53:51.966Z"
-          }
+            "nextReviewAt": "2026-12-11T11:31:07.511Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 610,
+              "head": "d0b9adc3b5f887f9223c6e908a8f87e92039d432",
+              "run": 48764742546,
+              "job": 149913450272,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-11T10:53:51.966Z",
+              "status": "superseded",
+              "observedAt": "2026-12-11T11:13:07.511Z",
+              "supersededCause": "Current production advanced through the Bank of England cash-distribution story; refreshed the same Sound–Solarity package against updated shared homepage and News listings.",
+              "terminalValidation": {
+                "head": "d0b9adc3b5f887f9223c6e908a8f87e92039d432",
+                "run": 48764742546,
+                "job": 149913450272,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-11T11:12:29.875Z"
+              }
+            }
+          ]
         }
       },
       {
