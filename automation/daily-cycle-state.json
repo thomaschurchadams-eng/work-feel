@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-11",
     "status": "in-progress",
-    "outcomeSlot": 2,
+    "outcomeSlot": 3,
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
@@ -499,18 +499,27 @@
       },
       {
         "slot": 3,
-        "status": "prepared",
+        "status": "pending-validation",
         "candidateTitle": "Dort Financial Adds Lockbox Processing With CheckAlt",
         "url": "https://creditunionainews.com/news/dort-checkalt-lockbox.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-11T10:44:58.571Z",
-        "nextAction": "Submit atomic article PR, then capture exact hosted validation identity.",
+        "nextReviewAt": "2026-12-11T10:41:17.239Z",
+        "nextAction": "Reconcile exact hosted job, inspect actual artifact and readers after successful validation.",
         "evidence": {
           "articleSelection": {
             "candidateId": "dort-checkalt-lockbox",
             "eventKey": "dort-checkalt-lockbox",
             "sourceUrl": "https://www.cuinsight.com/press-release/dort-financial-credit-union-expands-19-year-relationship-with-checkalt-to-modernize-receivables-processing/",
             "sourcePublishedAt": "2026-12-10T08:00:00-05:00"
+          },
+          "pending": {
+            "prNumber": 608,
+            "head": "28ce07a269dc14e21883f9f0b3d76c7b330e8526",
+            "run": 48762885842,
+            "job": 149907066757,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-11T10:41:17.239Z"
           }
         }
       },
