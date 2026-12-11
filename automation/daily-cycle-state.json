@@ -1049,9 +1049,9 @@
       },
       {
         "slot": 8,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-11T14:35:39.600Z",
+        "nextReviewAt": "2026-12-11T14:39:45.130Z",
         "candidateTitle": "First Tech Selects Temenos for Loan Origination After DCU Merger",
         "url": "https://creditunionainews.com/news/first-tech-temenos-loan-origination.html",
         "evidence": {
@@ -1073,9 +1073,36 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-11T14:35:39.600Z"
+          },
+          "terminalValidation": {
+            "head": "f9cacb9da86302857a2f21678edf99807fecaa54",
+            "run": 48801758489,
+            "job": 150041361275,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-11T14:32:45.130Z"
+          },
+          "terminalAcceptance": {
+            "head": "f9cacb9da86302857a2f21678edf99807fecaa54",
+            "run": 48801758489,
+            "job": 150041361275,
+            "runAttempt": 1,
+            "artifactId": 16529354782,
+            "artifactSha256": "6ac5f1da3885329cbfc777c2bf2e4b34384ec53262713564eea00dc1fea4ff5d",
+            "artifactSizeBytes": 155440560,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-11T14:32:45.130Z",
+            "observation": "Inspected both complete article layouts and first-card homepage and News views at 390 and 1440 pixels. The plum and cream file drawer remains recognizable in both crops. The headline, merger date and selection-versus-rollout qualification are legible. The forced missing-image cards retain the headline, summary and link at both widths, with the older text cards readable after scrolling."
           }
         },
-        "nextAction": "Inspect the exact hosted design result and artifact, then complete the website release checks."
+        "nextAction": "Verify the reviewed merge and inspect the public article, artwork, News listing and homepage."
       },
       {
         "slot": 9,
@@ -1093,7 +1120,7 @@
       }
     ],
     "outcomeScope": "cycle",
-    "updatedAt": "2026-12-11T14:23:39.600Z",
+    "updatedAt": "2026-12-11T14:32:45.130Z",
     "shortfall": {
       "target": 10,
       "live": 7,
