@@ -5,9 +5,14 @@
     "date": "2026-12-11",
     "status": "in-progress",
     "outcomeSlot": 1,
-    "fullArticleCount": 0,
+    "fullArticleCount": 1,
     "alertCount": 0,
-    "publications": [],
+    "publications": [
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/fed-december-2026-rate-increase.html"
+      }
+    ],
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "credit-union-industry",
@@ -447,7 +452,7 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "validated",
+        "status": "live-verified",
         "candidateTitle": "Fed Raises Its Target Range to 4%–4.25%",
         "url": "https://creditunionainews.com/news/fed-december-2026-rate-increase.html",
         "accountableOwner": "daily-publisher",
@@ -496,7 +501,9 @@
             "visualReviewedAt": "2026-12-11T10:27:02.157Z",
             "observation": "Complete article pixels reviewed at 390 and 1440 px, including headline wraps, date, hero framing, links, body, briefing and footer. News and homepage lead artwork/title render on both widths; NFIB and Q2 layouts/artwork remain intact. Intentional hero 404 leaves a readable text card without overflow; both normal and recovery reports show no broken images or violations. Article header static and source links receive pointer after scroll at each width. Exact 50/50 full render, unchanged cache, Vercel preview READY."
           }
-        }
+        },
+        "productionCommit": "477fd0efa243cb0796c77afc44160c91612b0cde",
+        "verifiedAt": "2026-12-11T10:29:21.288Z"
       },
       {
         "slot": 2,
