@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-11",
     "status": "in-progress",
-    "outcomeSlot": 3,
+    "outcomeSlot": 4,
     "fullArticleCount": 3,
     "alertCount": 0,
     "publications": [
@@ -721,7 +721,7 @@
         "candidateTitle": "Bank of England Flags Shared Dependencies in Cash Distribution",
         "url": "https://creditunionainews.com/news/bank-england-wholesale-cash-dependencies.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-11T10:48:48.375Z",
+        "nextReviewAt": "2026-12-11T11:19:38.955Z",
         "nextAction": "Reconcile exact hosted job, inspect actual artifact and readers after successful validation.",
         "evidence": {
           "articleSelection": {
@@ -732,13 +732,37 @@
           },
           "pending": {
             "prNumber": 609,
-            "head": "9ad2b5430e885f8738afd303381f3d7d05f52391",
-            "run": 48763494822,
-            "job": 149909163992,
+            "head": "c6e84d39d4f1bc5ea621e815a1b4b16c7dd64fc2",
+            "run": 48769127919,
+            "job": 149928409520,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-11T10:48:48.375Z"
-          }
+            "nextReviewAt": "2026-12-11T11:19:38.955Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 609,
+              "head": "9ad2b5430e885f8738afd303381f3d7d05f52391",
+              "run": 48763494822,
+              "job": 149909163992,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-11T10:48:48.375Z",
+              "status": "superseded",
+              "observedAt": "2026-12-11T11:01:38.955Z",
+              "supersededCause": "Current production added CPI and Dort reports; refreshed the same Bank of England package against the new shared homepage and News layouts.",
+              "terminalValidation": {
+                "head": "9ad2b5430e885f8738afd303381f3d7d05f52391",
+                "run": 48763494822,
+                "job": 149909163992,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-11T11:01:00.019Z"
+              }
+            }
+          ]
         }
       },
       {
