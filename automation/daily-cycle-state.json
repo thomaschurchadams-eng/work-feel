@@ -966,12 +966,12 @@
       },
       {
         "slot": 7,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "Fed Reports a $1.3 Trillion Drop in Household and Nonprofit Net Worth",
         "url": "https://creditunionainews.com/news/fed-z1-q3-2026-household-net-worth.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-11T11:56:13.458Z",
-        "nextAction": "Reconcile exact hosted job, inspect actual artifact and readers after successful validation.",
+        "nextAction": "Validated exact artwork/layout; recheck fresh main, then normal expected-head merge and independent production readback.",
         "evidence": {
           "articleSelection": {
             "candidateId": "fed-z1-q3-2026-household-net-worth",
@@ -1011,7 +1011,34 @@
                 "observedAt": "2026-12-11T11:37:35.486Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "69c41384fe0834b0e697376474923fe4d984b3b7",
+            "run": 48774895678,
+            "job": 149948139803,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-11T11:48:59.569Z"
+          },
+          "terminalAcceptance": {
+            "head": "69c41384fe0834b0e697376474923fe4d984b3b7",
+            "run": 48774895678,
+            "job": 149948139803,
+            "runAttempt": 1,
+            "artifactId": 16517974717,
+            "artifactSha256": "4bd009caa13b2f55dfcef4b32eb5f967f61cff6660467959ffed94f8f53693e3",
+            "artifactSizeBytes": 154383676,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-11T11:49:05.856Z",
+            "observation": "Personally inspected the complete 390/1440 article and latest placements: full headline, date, data-period and deposit-scope qualifications are legible; the house cross-section and separate coin tray hold hero and card crops. Affidian and Sound–Solarity retain distinct images and text below on both layouts. Both forced-art-404 views kept readable content and links; exact recovery and static scrolled-title checks passed."
+          }
         }
       },
       {
