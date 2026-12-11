@@ -800,12 +800,12 @@
       },
       {
         "slot": 5,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "Sound and Solarity Propose Credit Union Merger in Washington",
         "url": "https://creditunionainews.com/news/sound-solarity-merger-intent.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-11T11:31:07.511Z",
-        "nextAction": "Reconcile exact hosted job, inspect actual artifact and readers after successful validation.",
+        "nextAction": "Validated exact artwork/layout; recheck fresh main, then normal expected-head merge and independent production readback.",
         "evidence": {
           "articleSelection": {
             "candidateId": "sound-solarity-merger-intent",
@@ -845,7 +845,34 @@
                 "observedAt": "2026-12-11T11:12:29.875Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "94a20608b2483bf8f2e78b39d3f6e6cb5fa02fc3",
+            "run": 48770987168,
+            "job": 149934757416,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-11T11:23:06.556Z"
+          },
+          "terminalAcceptance": {
+            "head": "94a20608b2483bf8f2e78b39d3f6e6cb5fa02fc3",
+            "run": 48770987168,
+            "job": 149934757416,
+            "runAttempt": 1,
+            "artifactId": 16517547043,
+            "artifactSha256": "62cd7ee317bbed9a1ed41b1c662ff75269a24d044c5353da7ce8c34ffdbd7d3c",
+            "artifactSizeBytes": 154051258,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-11T11:23:12.871Z",
+            "observation": "Reviewed 390/1440 pixels: article headline/date and distinction between vote/legal effect and later systems integration are clear through the body and related links. The bridge and both shore communities read in hero and listing crops. Cash and Dort cards are intact immediately below. Both simulated art failures retain text and link, normal recovery is clean, and actual scrolled-title checks remain static."
+          }
         }
       },
       {
