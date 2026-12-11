@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-11",
     "status": "in-progress",
-    "outcomeSlot": 5,
+    "outcomeSlot": 6,
     "fullArticleCount": 5,
     "alertCount": 0,
     "publications": [
@@ -887,7 +887,7 @@
         "candidateTitle": "Affidian Picks MANTL for Account and Loan Origination",
         "url": "https://creditunionainews.com/news/affidian-mantl-origination.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-11T10:54:32.342Z",
+        "nextReviewAt": "2026-12-11T11:44:11.807Z",
         "nextAction": "Reconcile exact hosted job, inspect actual artifact and readers after successful validation.",
         "evidence": {
           "articleSelection": {
@@ -898,13 +898,37 @@
           },
           "pending": {
             "prNumber": 611,
-            "head": "81c9e25de94048a45c1c711a1fa50ff5583f63ca",
-            "run": 48764892961,
-            "job": 149913963483,
+            "head": "fe88bee0f1b4234a5912f819717f9d15a0529296",
+            "run": 48773019090,
+            "job": 149941722964,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-11T10:54:32.342Z"
-          }
+            "nextReviewAt": "2026-12-11T11:44:11.807Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 611,
+              "head": "81c9e25de94048a45c1c711a1fa50ff5583f63ca",
+              "run": 48764892961,
+              "job": 149913963483,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-11T10:54:32.342Z",
+              "status": "superseded",
+              "observedAt": "2026-12-11T11:26:11.807Z",
+              "supersededCause": "Current production added Sound–Solarity; refreshed the unchanged Affidian–MANTL story against the new shared homepage and News placements.",
+              "terminalValidation": {
+                "head": "81c9e25de94048a45c1c711a1fa50ff5583f63ca",
+                "run": 48764892961,
+                "job": 149913963483,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-11T11:25:31.929Z"
+              }
+            }
+          ]
         }
       },
       {
