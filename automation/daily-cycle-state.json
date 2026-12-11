@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-11",
     "status": "in-progress",
-    "outcomeSlot": 7,
+    "outcomeSlot": 2,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -507,12 +507,12 @@
       },
       {
         "slot": 2,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "Gasoline Pulled November Inflation Down as Grocery Costs Rose",
         "url": "https://creditunionainews.com/news/bls-november-2026-household-inflation.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-11T10:53:14.704Z",
-        "nextAction": "Reconcile exact hosted job, inspect actual artifact and readers after successful validation.",
+        "nextAction": "Validated exact artwork/layout; recheck fresh main, then normal expected-head merge and independent production readback.",
         "evidence": {
           "articleSelection": {
             "candidateId": "bls-november-2026-household-inflation",
@@ -574,7 +574,34 @@
                 "observedAt": "2026-12-11T10:32:21.061Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "60715f3e5794899218e6beca021e875a221d34e3",
+            "run": 48764341963,
+            "job": 149913231317,
+            "runAttempt": 2,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-11T10:45:04.251Z"
+          },
+          "terminalAcceptance": {
+            "head": "60715f3e5794899218e6beca021e875a221d34e3",
+            "run": 48764341963,
+            "job": 149913231317,
+            "runAttempt": 2,
+            "artifactId": 16512786404,
+            "artifactSha256": "3fb7aff5d988951b7f59906402ea2b2609315d235e128f3f560a08cc807aa517",
+            "artifactSizeBytes": 151552106,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-11T10:45:11.130Z",
+            "observation": "Personally inspected the 390- and 1440-pixel complete article, headline/date/body through related coverage and footer, and both homepage/News renditions. Gas pump and grocery bag both read clearly in hero and lead card; the Fed and NFIB cards remain intact under it. Both forced-art-404 captures retained a readable headline and cards; exact recovery and static scrolled-title checks passed."
+          }
         }
       },
       {
