@@ -717,12 +717,12 @@
       },
       {
         "slot": 4,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "Bank of England Flags Shared Dependencies in Cash Distribution",
         "url": "https://creditunionainews.com/news/bank-england-wholesale-cash-dependencies.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-11T11:19:38.955Z",
-        "nextAction": "Reconcile exact hosted job, inspect actual artifact and readers after successful validation.",
+        "nextAction": "Validated exact artwork/layout; recheck fresh main, then normal expected-head merge and independent production readback.",
         "evidence": {
           "articleSelection": {
             "candidateId": "bank-england-wholesale-cash-dependencies",
@@ -762,7 +762,34 @@
                 "observedAt": "2026-12-11T11:01:00.019Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "c6e84d39d4f1bc5ea621e815a1b4b16c7dd64fc2",
+            "run": 48769127919,
+            "job": 149928409520,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-11T11:10:13.268Z"
+          },
+          "terminalAcceptance": {
+            "head": "c6e84d39d4f1bc5ea621e815a1b4b16c7dd64fc2",
+            "run": 48769127919,
+            "job": 149928409520,
+            "runAttempt": 1,
+            "artifactId": 16516106037,
+            "artifactSha256": "d4c59a95bc6d35260d0158d585ffe60c7c14eace8a95e4e2414e684bf54578f7",
+            "artifactSizeBytes": 152483600,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-11T11:10:18.978Z",
+            "observation": "Reviewed full 390px and 1440px article pixels, topical typographic hierarchy and non-U.S.-requirement wording; centered cash case and loading bays hold the crop on homepage/News. Dort and CPI cards remain distinctive and intact immediately below. Both forced-missing-art views retain readable text/links, exact recovery succeeded, and the scrolled title remained static without overflow."
+          }
         }
       },
       {
