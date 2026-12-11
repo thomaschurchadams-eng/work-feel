@@ -883,12 +883,12 @@
       },
       {
         "slot": 6,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "Affidian Picks MANTL for Account and Loan Origination",
         "url": "https://creditunionainews.com/news/affidian-mantl-origination.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-11T11:44:11.807Z",
-        "nextAction": "Reconcile exact hosted job, inspect actual artifact and readers after successful validation.",
+        "nextAction": "Validated exact artwork/layout; recheck fresh main, then normal expected-head merge and independent production readback.",
         "evidence": {
           "articleSelection": {
             "candidateId": "affidian-mantl-origination",
@@ -928,7 +928,34 @@
                 "observedAt": "2026-12-11T11:25:31.929Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "fe88bee0f1b4234a5912f819717f9d15a0529296",
+            "run": 48773019090,
+            "job": 149941722964,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-11T11:35:12.001Z"
+          },
+          "terminalAcceptance": {
+            "head": "fe88bee0f1b4234a5912f819717f9d15a0529296",
+            "run": 48773019090,
+            "job": 149941722964,
+            "runAttempt": 1,
+            "artifactId": 16518056326,
+            "artifactSha256": "2ce332805be4c7c784d4827cb18167969763f48faf465104feb7810a37f94551",
+            "artifactSizeBytes": 155116726,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-11T11:35:18.161Z",
+            "observation": "Inspected 390/1440 full article pixels and homepage/News placements. Headline, date, rollout caveat, goal-not-measurement caveat and links read clearly. The laptop, application and folder read in hero and both lead crops; Sound–Solarity and cash cards remain intact immediately below. Both forced-404 fallback renders retain readable title/link; exact art recovery and static scrolled-title checks passed."
+          }
         }
       },
       {
