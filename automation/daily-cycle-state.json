@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-11",
     "status": "in-progress",
-    "outcomeSlot": 7,
+    "outcomeSlot": 2,
     "fullArticleCount": 1,
     "alertCount": 0,
     "publications": [
@@ -511,7 +511,7 @@
         "candidateTitle": "Gasoline Pulled November Inflation Down as Grocery Costs Rose",
         "url": "https://creditunionainews.com/news/bls-november-2026-household-inflation.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-11T10:49:27.572Z",
+        "nextReviewAt": "2026-12-11T10:53:14.704Z",
         "nextAction": "Reconcile exact hosted job, inspect actual artifact and readers after successful validation.",
         "evidence": {
           "articleSelection": {
@@ -524,10 +524,10 @@
             "prNumber": 607,
             "head": "60715f3e5794899218e6beca021e875a221d34e3",
             "run": 48764341963,
-            "job": 149912085838,
-            "runAttempt": 1,
+            "job": 149913231317,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-11T10:49:27.572Z"
+            "nextReviewAt": "2026-12-11T10:53:14.704Z"
           },
           "validationHistory": [
             {
@@ -550,6 +550,28 @@
                 "runConclusion": "success",
                 "jobConclusion": "success",
                 "observedAt": "2026-12-11T10:30:17.834Z"
+              }
+            },
+            {
+              "prNumber": 607,
+              "head": "60715f3e5794899218e6beca021e875a221d34e3",
+              "run": 48764341963,
+              "job": 149912085838,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-11T10:49:27.572Z",
+              "status": "superseded",
+              "observedAt": "2026-12-11T10:35:14.704Z",
+              "supersededCause": "Attempt 1 failed before the durable refreshed-head checkpoint was visible: canonical-checkpoint-does-not-match-review-head. Same-head rebuild authorized after fresh planner admission.",
+              "terminalValidation": {
+                "head": "60715f3e5794899218e6beca021e875a221d34e3",
+                "run": 48764341963,
+                "job": 149912085838,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-11T10:32:21.061Z"
               }
             }
           ]
