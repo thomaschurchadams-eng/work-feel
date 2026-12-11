@@ -3,8 +3,8 @@
   "timezone": "America/New_York",
   "current": {
     "date": "2026-12-11",
-    "status": "in-progress",
-    "outcomeSlot": 7,
+    "status": "held",
+    "outcomeSlot": 8,
     "fullArticleCount": 7,
     "alertCount": 0,
     "publications": [
@@ -1052,7 +1052,19 @@
         "status": "editorial-hold",
         "accountableOwner": "daily-publisher",
         "holdReason": "No qualified eighth distinct story; the Wyoming update could not establish a fresh primary event.",
-        "nextAction": "Reconsider only on material dated primary evidence in an authorized edition, not as backfill."
+        "nextAction": "Close this edition with the current shortfall. The next ordinary dated cycle does its own freshness and distinctness review; do not backfill December 11.",
+        "outcomeScope": "cycle",
+        "nextReviewAt": "2026-12-12T05:00:00-05:00",
+        "evidence": {
+          "qualifiedPool": {
+            "candidateCount": 24,
+            "qualified": 7,
+            "rejected": 17,
+            "backupCandidates": 0,
+            "candidateTarget": 24,
+            "sameMorningInventoryRetained": true
+          }
+        }
       },
       {
         "slot": 9,
@@ -1068,7 +1080,31 @@
         "holdReason": "No qualified tenth story or reserve after all five source directions, refill and distinct Insights fallback assessment.",
         "nextAction": "Reconsider only on material dated primary evidence in an authorized edition, not as backfill."
       }
-    ]
+    ],
+    "outcomeScope": "cycle",
+    "updatedAt": "2026-12-11T11:51:38.248Z",
+    "shortfall": {
+      "target": 10,
+      "live": 7,
+      "unfilled": 3,
+      "classification": "editorial-source-quality",
+      "stage": "find-and-qualify",
+      "reason": "24 distinct candidates across five directions and eight beats, including 12 provisional and 12 different-family refill candidates. Seven qualified; no reserves. Source and coverage gates excluded already-covered, stale or insufficiently established leads, including a Wyoming update with no new primary event and a narrow checkout pilot with inadequate public operating detail. No additional same-edition fill or recycled item is authorized.",
+      "recordedAt": "2026-12-11T11:51:38.248Z"
+    },
+    "socialDecision": {
+      "decision": "hold",
+      "reason": "Fed rate increase was ranked on actionable treasury use. The public LinkedIn company posts route returned HTTP 999, so direct-post duplication could not be ruled out. Complete authorized Buffer readback enumerated 83 sent entries requiring historical-destination review; no December 11 reservation, submission, acceptance or public verification was made.",
+      "rankedUrl": "https://creditunionainews.com/news/fed-december-2026-rate-increase.html",
+      "observations": {
+        "priorNaturalRun": 48763872867,
+        "inventoryComplete": true,
+        "inventoryRecords": 83,
+        "companyTimelineHTTP": 999
+      },
+      "attempts": 0,
+      "accepted": 0
+    }
   },
   "history": [
     {
