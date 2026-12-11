@@ -3,9 +3,9 @@
   "timezone": "America/New_York",
   "current": {
     "date": "2026-12-11",
-    "status": "held",
-    "outcomeSlot": 8,
-    "fullArticleCount": 7,
+    "status": "in-progress",
+    "outcomeSlot": 9,
+    "fullArticleCount": 8,
     "alertCount": 0,
     "publications": [
       {
@@ -35,6 +35,10 @@
       {
         "type": "article",
         "url": "https://creditunionainews.com/news/fed-z1-q3-2026-household-net-worth.html"
+      },
+      {
+        "type": "article",
+        "url": "https://creditunionainews.com/news/first-tech-temenos-loan-origination.html"
       }
     ],
     "evaluatedCandidateCount": 24,
@@ -1049,7 +1053,7 @@
       },
       {
         "slot": 8,
-        "status": "validated",
+        "status": "live-verified",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-11T14:39:45.130Z",
         "candidateTitle": "First Tech Selects Temenos for Loan Origination After DCU Merger",
@@ -1100,9 +1104,11 @@
             ],
             "visualReviewedAt": "2026-12-11T14:32:45.130Z",
             "observation": "Inspected both complete article layouts and first-card homepage and News views at 390 and 1440 pixels. The plum and cream file drawer remains recognizable in both crops. The headline, merger date and selection-versus-rollout qualification are legible. The forced missing-image cards retain the headline, summary and link at both widths, with the older text cards readable after scrolling."
-          }
+          },
+          "productionCommit": "83f9afaff7d4bee3de253580d37b6b9254b8530d",
+          "verifiedAt": "2026-12-11T17:05:31.000Z"
         },
-        "nextAction": "Verify the reviewed merge and inspect the public article, artwork, News listing and homepage."
+        "nextAction": "Live verification complete. The daily publisher owns qualification and any release of the two saved supplement candidates; Reliability Watch must not create a competing publication."
       },
       {
         "slot": 9,
@@ -1120,15 +1126,15 @@
       }
     ],
     "outcomeScope": "cycle",
-    "updatedAt": "2026-12-11T14:32:45.130Z",
+    "updatedAt": "2026-12-11T17:05:31.000Z",
     "shortfall": {
       "target": 10,
-      "live": 7,
-      "unfilled": 3,
-      "classification": "editorial-source-quality",
+      "live": 8,
+      "unfilled": 2,
+      "classification": "source-route-recovery-in-progress",
       "stage": "find-and-qualify",
-      "reason": "24 distinct candidates across five directions and eight beats, including 12 provisional and 12 different-family refill candidates. Seven qualified; no reserves. Source and coverage gates excluded already-covered, stale or insufficiently established leads, including a Wyoming update with no new primary event and a narrow checkout pilot with inadequate public operating detail. No additional same-edition fill or recycled item is authorized.",
-      "recordedAt": "2026-12-11T11:51:38.248Z"
+      "reason": "The owner-approved supplement consumed the corrected First Tech/Temenos source route and the eighth article is reader-verified. Fannie Mae SEL-2026-11 and Reseda/Opmodi remain saved supplement candidates with no terminal qualification, rejection, or release receipt. Preserve the 8/10 public tally and existing daily-publisher ownership.",
+      "recordedAt": "2026-12-11T17:05:31.000Z"
     },
     "socialDecision": {
       "decision": "hold",
