@@ -4,7 +4,7 @@
   "current": {
     "date": "2026-12-11",
     "status": "in-progress",
-    "outcomeSlot": 4,
+    "outcomeSlot": 1,
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
@@ -447,12 +447,12 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "pending-validation",
+        "status": "validated",
         "candidateTitle": "Fed Raises Its Target Range to 4%–4.25%",
         "url": "https://creditunionainews.com/news/fed-december-2026-rate-increase.html",
         "accountableOwner": "daily-publisher",
         "nextReviewAt": "2026-12-11T10:29:54.001Z",
-        "nextAction": "Reconcile exact design-checks attempt, visually inspect downloaded artifact once successful; no merge before terminal acceptance.",
+        "nextAction": "Validated exact artwork/layout; recheck fresh main, then normal expected-head merge and independent production readback.",
         "evidence": {
           "articleSelection": {
             "candidateId": "fed-december-2026-rate-increase",
@@ -468,6 +468,33 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-11T10:29:54.001Z"
+          },
+          "terminalValidation": {
+            "head": "31091b1bcb14bd3be1e8207378d843ddec76a0fb",
+            "run": 48762010547,
+            "job": 149904056673,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-11T10:26:55.186Z"
+          },
+          "terminalAcceptance": {
+            "head": "31091b1bcb14bd3be1e8207378d843ddec76a0fb",
+            "run": 48762010547,
+            "job": 149904056673,
+            "runAttempt": 1,
+            "artifactId": 16511203739,
+            "artifactSha256": "726ec8c1ad4f1fb82126ec0127f87a2cb3f68390ef83cbc6a61f22af700238fb",
+            "artifactSizeBytes": 151517087,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-11T10:27:02.157Z",
+            "observation": "Complete article pixels reviewed at 390 and 1440 px, including headline wraps, date, hero framing, links, body, briefing and footer. News and homepage lead artwork/title render on both widths; NFIB and Q2 layouts/artwork remain intact. Intentional hero 404 leaves a readable text card without overflow; both normal and recovery reports show no broken images or violations. Article header static and source links receive pointer after scroll at each width. Exact 50/50 full render, unchanged cache, Vercel preview READY."
           }
         }
       },
