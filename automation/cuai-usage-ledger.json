@@ -7168,6 +7168,38 @@
       ],
       "summary": "3/10 reader-verified, 7 editorial hold(s); 24 screened across five directions/nine beats, 3 qualified, no backups. Ranked https://creditunionainews.com/insight-core-processor-invoice-reconciliation.html; No new reservation, submission or public LinkedIn post. Company feed returned HTTP 999, preventing direct-post duplicate clearance; Buffer run 47809285009 enumerated 83 sent records and still requires historical destination review.",
       "usageAttribution": "operational-proxy"
+    },
+    {
+      "eventId": "cuai-20261211-daily-publisher-outcome",
+      "timestamp": "2026-12-11T11:52:14.359Z",
+      "actor": "daily-publisher",
+      "runType": "scheduled",
+      "trigger": "Ordinary December 11 Eastern News edition",
+      "status": "success",
+      "workUnits": {
+        "publisherCandidatesEvaluated": 24,
+        "publisherDiscoveryDirections": 5,
+        "publisherBeatsSearched": 8,
+        "articlesPublished": 7,
+        "liveArticleChecks": 7,
+        "productionDeploymentsVerified": 7,
+        "articleCheckpointsPrepared": 7,
+        "existingArticleReviewsOwned": 7,
+        "parallelPreparationPacketsObserved": 0,
+        "socialSchedulingAttempts": 0,
+        "socialSchedulingSuccesses": 0,
+        "specialistSubagentsSpawned": 0
+      },
+      "externalSystemsTouched": [
+        "GitHub",
+        "Vercel",
+        "CreditUnionAI News",
+        "LinkedIn",
+        "primary editorial sources",
+        "Buffer read-only"
+      ],
+      "summary": "7/10 reader-verified, 3 editorial holds; 24 unique screened across five directions and eight beats, 7 qualified, no backups. Local browser executable unavailable; seven exact hosted 390/1440 visual and production checks completed. Fed rate story ranked for LinkedIn, held due to company posts HTTP 999 and direct-post duplication not cleared. Buffer read-only enumerated 83 sent records; zero new reservations, submissions, accepted posts or public posts.",
+      "usageAttribution": "operational-proxy"
     }
   ]
 }
