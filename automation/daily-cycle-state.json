@@ -5,7 +5,6 @@
     "date": "2026-12-11",
     "status": "in-progress",
     "outcomeSlot": 1,
-    "outcomeScope": "cycle",
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
@@ -448,18 +447,27 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "prepared",
+        "status": "pending-validation",
         "candidateTitle": "Fed Raises Its Target Range to 4%–4.25%",
         "url": "https://creditunionainews.com/news/fed-december-2026-rate-increase.html",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-11T10:32:46.479Z",
-        "nextAction": "Submit atomic article PR from canonical prepared checkpoint; capture exact hosted identity.",
+        "nextReviewAt": "2026-12-11T10:29:54.001Z",
+        "nextAction": "Reconcile exact design-checks attempt, visually inspect downloaded artifact once successful; no merge before terminal acceptance.",
         "evidence": {
           "articleSelection": {
             "candidateId": "fed-december-2026-rate-increase",
             "eventKey": "fed-december-2026-rate-increase",
             "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
             "sourcePublishedAt": "2026-12-09T14:00:00-05:00"
+          },
+          "pending": {
+            "prNumber": 606,
+            "head": "31091b1bcb14bd3be1e8207378d843ddec76a0fb",
+            "run": 48762010547,
+            "job": 149904056673,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-11T10:29:54.001Z"
           }
         }
       },
