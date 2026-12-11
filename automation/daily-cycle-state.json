@@ -1049,9 +1049,9 @@
       },
       {
         "slot": 8,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
-        "nextReviewAt": "2026-12-11T14:36:49.338Z",
+        "nextReviewAt": "2026-12-11T14:35:39.600Z",
         "candidateTitle": "First Tech Selects Temenos for Loan Origination After DCU Merger",
         "url": "https://creditunionainews.com/news/first-tech-temenos-loan-origination.html",
         "evidence": {
@@ -1064,8 +1064,18 @@
           "afternoonSupplement": {
             "approval": "tom-2026-12-11-website-supplement",
             "preparedAt": "2026-12-11T14:21:49.338Z"
+          },
+          "pending": {
+            "prNumber": 616,
+            "head": "f9cacb9da86302857a2f21678edf99807fecaa54",
+            "run": 48801758489,
+            "job": 150041361275,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-11T14:35:39.600Z"
           }
-        }
+        },
+        "nextAction": "Inspect the exact hosted design result and artifact, then complete the website release checks."
       },
       {
         "slot": 9,
@@ -1083,7 +1093,7 @@
       }
     ],
     "outcomeScope": "cycle",
-    "updatedAt": "2026-12-11T14:21:49.338Z",
+    "updatedAt": "2026-12-11T14:23:39.600Z",
     "shortfall": {
       "target": 10,
       "live": 7,
