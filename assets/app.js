@@ -326,15 +326,16 @@
     },
     {
       label: 'BSA / Payments',
-      headline: 'FinCEN Orders Financial Institutions to Block MEXC Global Transfers',
+      headline: 'FinCEN Extends MEXC Global Transfer Prohibition to January 9',
       summary:
-        'FinCEN said on November 6 that it issued an order finding MEXC Global, including covered subsidiaries, branches, offices and successor entities outside the United States, to be a primary money-laundering concern in connection with Russian illicit finance. The public-inspection notice is scheduled for Federal Register publication on November 10, and the prohibition takes effect 30 days after publication.',
+        'Source update, December 4: FinCEN amended its November order prohibiting certain transmittals of funds involving MEXC Global. The amended order extends the effective date by 30 days, to January 9, 2027. FinCEN says all other provisions remain unchanged.',
       impact:
-        'Credit-union BSA/AML, sanctions, wire, payment, fraud and digital-asset teams should identify direct and indirect MEXC Global exposure; confirm that intermediaries, vendors and screening controls can block prohibited transfers by the effective date; preserve current suspicious-activity and OFAC procedures; and retain escalation and testing evidence. The order is not yet effective, so teams should verify the final Federal Register publication date before changing transaction controls.',
+        'Credit-union BSA/AML, sanctions, wire, payment, fraud and digital-asset teams should move implementation calendars to January 9; continue identifying direct and indirect MEXC Global exposure; confirm that intermediaries, vendors and screening controls can block prohibited transfers by the effective date; and preserve current suspicious-activity and OFAC procedures. The extension delays the prohibition; it does not withdraw or otherwise change the November order.',
       sourceName: 'Financial Crimes Enforcement Network',
       sourceUrl:
-        'https://www.fincen.gov/news/news-releases/operation-economic-outcast-severs-mexc-globals-access-us-financial-system',
+        'https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global',
       date: 'Nov 6, 2026', // Original source date, separate from CUAI publication.
+      sourceUpdatedAt: '2026-12-04',
       publishedAt: '2026-11-09T20:35:32.856Z',
       publicationDeployment: 'dpl_CY1jytSuXLQnC1FyVA3eGksRqjYm',
       publicationEvidence: 'https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-6750832840',
