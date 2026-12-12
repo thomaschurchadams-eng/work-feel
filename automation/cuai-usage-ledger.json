@@ -7200,6 +7200,39 @@
       ],
       "summary": "7/10 reader-verified, 3 editorial holds; 24 unique screened across five directions and eight beats, 7 qualified, no backups. Local browser executable unavailable; seven exact hosted 390/1440 visual and production checks completed. Fed rate story ranked for LinkedIn, held due to company posts HTTP 999 and direct-post duplication not cleared. Buffer read-only enumerated 83 sent records; zero new reservations, submissions, accepted posts or public posts.",
       "usageAttribution": "operational-proxy"
+    },
+    {
+      "eventId": "cuai-20261212-daily-publisher-outcome",
+      "timestamp": "2026-12-12T11:26:55.173Z",
+      "actor": "daily-publisher",
+      "runType": "scheduled",
+      "trigger": "Ordinary December 12 Eastern News edition",
+      "status": "success",
+      "workUnits": {
+        "publisherCandidatesEvaluated": 24,
+        "publisherDiscoveryDirections": 5,
+        "publisherBeatsSearched": 8,
+        "articlesPublished": 6,
+        "liveArticleChecks": 6,
+        "productionDeploymentsVerified": 6,
+        "articleCheckpointsPrepared": 6,
+        "existingArticleReviewsOwned": 6,
+        "parallelPreparationPacketsObserved": 0,
+        "socialSchedulingAttempts": 0,
+        "socialSchedulingSuccesses": 0,
+        "specialistSubagentsSpawned": 0,
+        "postCloseoutSourceReviewCredibleOmissions": 1
+      },
+      "externalSystemsTouched": [
+        "GitHub",
+        "Vercel",
+        "CreditUnionAI News",
+        "LinkedIn",
+        "primary editorial sources",
+        "Buffer read-only"
+      ],
+      "summary": "6/10 reader-verified, 4 editorial holds; 24 candidates across five directions and eight beats, 6 qualified, no backups. Local pinned Chromium unavailable; every article received 50/50 exact hosted checks, personal 390/1440 visual review and exact production readback. Same-edition private source replay confirmed one omitted credible PFCU/Digital Onboarding original, not approved or published; next ordinary refill checks named credit unions and lifecycle/member-engagement vendor originals before freeze. LinkedIn held because HTTP 999 blocked direct duplication clearance; Buffer read-only 83 sent, no submissions.",
+      "usageAttribution": "operational-proxy"
     }
   ]
 }
