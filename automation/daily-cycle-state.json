@@ -10,12 +10,12 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "prepared",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "NCUA Data Show Credit Union Loans Growing Faster Than Insured Deposits",
         "url": "https://creditunionainews.com/news/ncua-q3-2026-loans-outpace-shares.html",
-        "nextReviewAt": "2026-12-12T10:27:32.556Z",
-        "nextAction": "Run the exact article hosted review after complete package preparation.",
+        "nextReviewAt": "2026-12-12T10:24:49.118Z",
+        "nextAction": "Review the exact hosted job and visually inspect the matching artifact before release.",
         "evidence": {
           "articleSelection": {
             "candidateId": "ncua-q3-2026-loans-outpace-shares",
@@ -27,6 +27,15 @@
             "preparedAt": "2026-12-12T10:12:32.555Z",
             "classification": "Standard",
             "sourceReview": "Compare loan-to-share and marginal deposit cost on like-for-like periods; aggregate growth isn't an individual target."
+          },
+          "pending": {
+            "prNumber": 619,
+            "head": "970323493c3ce71fb3f07627a8d8d73f005b6718",
+            "run": 48962007041,
+            "job": 150593145557,
+            "runAttempt": 1,
+            "accountableOwner": "daily-publisher",
+            "nextReviewAt": "2026-12-12T10:24:49.118Z"
           }
         }
       },
