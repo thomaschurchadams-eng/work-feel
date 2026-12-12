@@ -232,12 +232,12 @@
       },
       {
         "slot": 4,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "COCC Brings Baker Hill Commercial Lending Into Its Technology Offering",
         "url": "https://creditunionainews.com/news/cocc-baker-hill-commercial-lending.html",
         "nextReviewAt": "2026-12-12T10:37:12.652Z",
-        "nextAction": "Review the exact hosted job and visually inspect the matching artifact before release.",
+        "nextAction": "Exact hosted screenshots accepted; verify live article, artwork and latest listings after normal merge.",
         "evidence": {
           "articleSelection": {
             "candidateId": "cocc-baker-hill-commercial-lending",
@@ -258,6 +258,33 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-12T10:37:12.652Z"
+          },
+          "terminalValidation": {
+            "head": "4bbcb1e4a66187026a6826d544381b10907d36ed",
+            "run": 48963203967,
+            "job": 150596956405,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-12T10:37:40.619Z"
+          },
+          "terminalAcceptance": {
+            "head": "4bbcb1e4a66187026a6826d544381b10907d36ed",
+            "run": 48963203967,
+            "job": 150596956405,
+            "runAttempt": 1,
+            "artifactId": 16612486103,
+            "artifactSha256": "472cdc62db665828684d9279ca4ec7b8d5d222ec2fc012a8af8fdbcad643afe0",
+            "artifactSizeBytes": 155839799,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-12T10:37:47.962Z",
+            "observation": "Inspected the full story and homepage and News placements at 390/1440: green briefcase and document trays remain legible in all three crops; title, date, body, source and links do not collide. Prior NCUA and First Tech cards remain intact and readable. In the 404 pixels the story text stays usable and adjacent art stays intact; exact checks show normal/recovered art and headed links; both scrolled sticky-title control images show prose unobstructed under navigation."
           }
         }
       },
@@ -359,7 +386,7 @@
       "checkedAt": "2026-12-12T10:02:48.569Z",
       "commit": "1b22e65a5536eb5086f0eaee0b38fb3a3854b10b"
     },
-    "outcomeSlot": 6,
+    "outcomeSlot": 4,
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "credit-union-industry",
