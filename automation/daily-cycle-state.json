@@ -10,12 +10,12 @@
     "regularPublicationSlots": [
       {
         "slot": 1,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "NCUA Data Show Credit Union Loans Growing Faster Than Insured Deposits",
         "url": "https://creditunionainews.com/news/ncua-q3-2026-loans-outpace-shares.html",
         "nextReviewAt": "2026-12-12T10:24:49.118Z",
-        "nextAction": "Review the exact hosted job and visually inspect the matching artifact before release.",
+        "nextAction": "Exact hosted screenshots accepted; verify live article, artwork and latest listings after normal merge.",
         "evidence": {
           "articleSelection": {
             "candidateId": "ncua-q3-2026-loans-outpace-shares",
@@ -36,6 +36,33 @@
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
             "nextReviewAt": "2026-12-12T10:24:49.118Z"
+          },
+          "terminalValidation": {
+            "head": "970323493c3ce71fb3f07627a8d8d73f005b6718",
+            "run": 48962007041,
+            "job": 150593145557,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-12T10:24:25.774Z"
+          },
+          "terminalAcceptance": {
+            "head": "970323493c3ce71fb3f07627a8d8d73f005b6718",
+            "run": 48962007041,
+            "job": 150593145557,
+            "runAttempt": 1,
+            "artifactId": 16611138687,
+            "artifactSha256": "0adc30ae98c1c2ea9e4336a5fba06a044afab26e835f824d901911855751fc80",
+            "artifactSizeBytes": 154722355,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-12T10:24:33.198Z",
+            "observation": "Personally viewed the complete article, homepage and News placement at 390 and 1440, with clear brass scale and ledger, readable unclipped title/body, the preceding First Tech and Fed wealth cards intact, and the missing-card-art condition retaining title/summary and adjacent cards. Recovered placement matches the normal render; the scrolled sticky-title regression control shows the body under the site nav without a duplicate headline at both widths."
           }
         }
       },
@@ -137,7 +164,7 @@
       "checkedAt": "2026-12-12T10:02:48.569Z",
       "commit": "1b22e65a5536eb5086f0eaee0b38fb3a3854b10b"
     },
-    "outcomeSlot": 3,
+    "outcomeSlot": 1,
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "credit-union-industry",
