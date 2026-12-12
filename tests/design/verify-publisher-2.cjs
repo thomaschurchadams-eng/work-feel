@@ -5,7 +5,7 @@ const path = require('node:path');
 const {execFileSync} = require('node:child_process');
 
 module.exports = async function verifyPublisher(browser, base, out) {
-  const {compile, digest, ledgerPath, batchPath} = await import('../../scripts/publisher-2.mjs');
+  const {compile, digest, ledgerPath, batchPath, imagePath} = await import('../../scripts/publisher-2.mjs');
   const origin = new URL(base).origin;
   assert.ok(['localhost','127.0.0.1'].includes(new URL(base).hostname));
   const read = file=>fs.readFileSync(file,'utf8');
@@ -28,6 +28,9 @@ module.exports = async function verifyPublisher(browser, base, out) {
       {path:'/news/first-tech-temenos-loan-origination.html',anchor:'Lending technology'}]
   });
   const news=Array.from({length:10},(_,n)=>make(n));
+  const example=fs.readFileSync('assets/briefings/news.webp');
+  news[0].image={sha256:digest(example),caption:'Training example',alt:'News briefing illustration',credit:'CUAI'};
+  const samplePath=imagePath(news[0]).slice(1);
   const urgent={...make(11),desk:'Alert',action:'Confirm the branch contact.',urgency:'Before the training session opens.',exception:{source:'https://example.invalid/notice/11',trigger:'Before the training session opens.',reason:'Private deadline exercise.'}};
   const build=items=>compile({at:stamp,base:baseSha,edition,items},source);
   const routes=execFileSync('git',['ls-files','*.html'],{encoding:'utf8'}).trim().split('\n').filter(file=>
@@ -43,6 +46,7 @@ module.exports = async function verifyPublisher(browser, base, out) {
         const url=new URL(route.request().url());
         if(url.origin!==origin) return route.abort();
         const file=url.pathname.slice(1) || 'index.html';
+        if(file===samplePath) return route.fulfill({status:200,contentType:'image/webp',body:example});
         if(Object.hasOwn(overlay,file))return route.fulfill({status:200,contentType:file.endsWith('.js')?'application/javascript':'text/html; charset=utf-8',body:overlay[file]});
         return route.continue();
       });
@@ -62,6 +66,7 @@ module.exports = async function verifyPublisher(browser, base, out) {
       assert.ok((await page.locator('#'+urgent.id).innerText()).includes(urgent.action));
     }
     response.urgentDuringNewsHold=true;
+    await require('./publisher-2-transaction.cjs')(compile,news,urgent,edition,stamp,samplePath,example);
     const changes=build(news);
     assert.ok(!Object.keys(changes).some(f=>/^(money|local)\//.test(f)));
     Object.assign(overlay,changes);
@@ -112,6 +117,10 @@ module.exports = async function verifyPublisher(browser, base, out) {
         assert.equal(await entry.innerText(),item.headline);
         await entry.click();
         assert.equal(await page.locator('h1').innerText(),item.headline);
+        if(item.image)assert.ok(await page.locator('.article-hero').evaluate(i=>{
+          const box=i.getBoundingClientRect();
+          return i.complete && i.naturalWidth>0 && box.left>=0 && box.right<=innerWidth+1;
+        }));
         assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),'https://creditunionainews.com'+item.path);
         assert.equal(await page.locator('.article-body p').first().innerText(),item.paragraphs[0]);
         assert.equal(await page.locator('script[src="/assets/measurement-bootstrap.js"]').count(),1);

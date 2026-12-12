@@ -33,6 +33,10 @@ if (v2Change) {
   const {checkEdition} = await import('./check-publisher-2.mjs');
   checkEdition({base,head,mergeBase,files});
 } else if (files.some(isArticle)) {
+    if (files.some(f=>isArticle(f) && f.path.startsWith('news/')) &&
+        git('ls-tree',base,'--','automation/publisher-2-ledger.json')) {
+      throw Error('New News releases require a reviewed Publisher 2.0 batch');
+    }
     const state = JSON.parse(readGitBlob(`${base}:${statePath}`).toString('utf8').trim());
     const stateBlob = ref => git('rev-parse', `${ref}:${statePath}`);
     const result = planner.validateArticleReview({
