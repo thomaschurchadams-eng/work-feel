@@ -7,13 +7,467 @@
     "fullArticleCount": 0,
     "alertCount": 0,
     "publications": [],
-    "regularPublicationSlots": [],
+    "regularPublicationSlots": [
+      {
+        "slot": 1,
+        "status": "prepared",
+        "accountableOwner": "daily-publisher",
+        "candidateTitle": "NCUA Data Show Credit Union Loans Growing Faster Than Insured Deposits",
+        "url": "https://creditunionainews.com/news/ncua-q3-2026-loans-outpace-shares.html",
+        "nextReviewAt": "2026-12-12T10:27:32.556Z",
+        "nextAction": "Run the exact article hosted review after complete package preparation.",
+        "evidence": {
+          "articleSelection": {
+            "candidateId": "ncua-q3-2026-loans-outpace-shares",
+            "eventKey": "ncua-q3-2026-loans-outpace-shares",
+            "sourceUrl": "https://ncua.gov/newsroom/press-release/2026/ncua-releases-third-quarter-2026-credit-union-system-performance-data",
+            "sourcePublishedAt": "2026-12-11"
+          },
+          "preparation": {
+            "preparedAt": "2026-12-12T10:12:32.555Z",
+            "classification": "Standard",
+            "sourceReview": "Compare loan-to-share and marginal deposit cost on like-for-like periods; aggregate growth isn't an individual target."
+          }
+        }
+      },
+      {
+        "slot": 7,
+        "status": "editorial-hold",
+        "accountableOwner": "daily-publisher",
+        "holdReason": "No additional distinct and timely evidence-backed story after the first pass, source-family refill and final route check.",
+        "nextAction": "Reconsider only on materially new evidence in a new authorized edition; no backfill."
+      },
+      {
+        "slot": 8,
+        "status": "editorial-hold",
+        "accountableOwner": "daily-publisher",
+        "holdReason": "No additional distinct and timely evidence-backed story after the first pass, source-family refill and final route check.",
+        "nextAction": "Reconsider only on materially new evidence in a new authorized edition; no backfill."
+      },
+      {
+        "slot": 9,
+        "status": "editorial-hold",
+        "accountableOwner": "daily-publisher",
+        "holdReason": "No additional distinct and timely evidence-backed story after the first pass, source-family refill and final route check.",
+        "nextAction": "Reconsider only on materially new evidence in a new authorized edition; no backfill."
+      },
+      {
+        "slot": 10,
+        "status": "editorial-hold",
+        "accountableOwner": "daily-publisher",
+        "holdReason": "No additional distinct and timely evidence-backed story after the first pass, source-family refill and final route check.",
+        "nextAction": "Reconsider only on materially new evidence in a new authorized edition; no backfill."
+      }
+    ],
     "browserReadiness": {
       "status": "blocked",
       "mode": "exact-hosted-fallback",
       "reason": "Pinned Playwright Chromium headless shell 1234 is absent; cache unchanged. Existing exact design-checks route is the only acceptance path.",
       "checkedAt": "2026-12-12T10:02:48.569Z",
       "commit": "1b22e65a5536eb5086f0eaee0b38fb3a3854b10b"
+    },
+    "outcomeSlot": 1,
+    "evaluatedCandidateCount": 24,
+    "beatsSearched": [
+      "credit-union-industry",
+      "regional-cu-primary",
+      "regulation-policy",
+      "payments-core-fintech",
+      "financial-reporting",
+      "workforce-household-data",
+      "international-comparisons",
+      "security-fraud"
+    ],
+    "discoveryCoverage": {
+      "date": "2026-12-12",
+      "candidateCount": 24,
+      "candidateShortfallReason": "Read 12 provisional and 12 refill leads in one pool; the remaining six places were not used because the checked untouched primary routes returned old/covered indexes, no current dated effective change, or no independently distinct actionable finding. Final remaining-family check included Alloya/other corporate CUs, fresh named-CU issuer releases, Nacha/Payments Canada, and housing-agency originals; no additional scoreable original met the distinct event/date and operating-decision standard.",
+      "beatsSearched": [
+        "credit-union-industry",
+        "regional-cu-primary",
+        "regulation-policy",
+        "payments-core-fintech",
+        "financial-reporting",
+        "workforce-household-data",
+        "international-comparisons",
+        "security-fraud"
+      ],
+      "directions": [
+        {
+          "id": "regional-cu-leagues-regulators",
+          "queryOrRead": "NCUA newsroom, CUInsight issuer archive, named CU and league releases; refill read BECU, Michigan league, GoWest, Washington DFI, Reseda, Vizo, Altura and NCUA board calendar (some index pages limited; followed exact publicly accessible origins when possible). Final bounded check: regional issuer release platforms and Alloya/Corporate America CUSO routes; no new eligible original emerged.",
+          "observedAt": "2026-12-12T10:07:30.536Z",
+          "status": "searched",
+          "sourceUrls": [
+            "https://ncua.gov/newsroom/press-release/2026/ncua-releases-third-quarter-2026-credit-union-system-performance-data",
+            "https://www.cuinsight.com/press-releases/",
+            "https://www.americascreditunions.org/news-media",
+            "https://www.becu.org/members-matter/news-discounts",
+            "https://www.mcul.org/",
+            "https://www.resedagroup.com/news/",
+            "https://www.cuinsight.com/press-release/vizo-financial-gives-back-over-4-7-million-to-capital-members/",
+            "https://gowestassociation.org/2026/12/10/wyoming-data-ownership-bill-advances/",
+            "https://www.alturacu.com/government-shutdown-loan/",
+            "https://www.alloyacorp.org/",
+            "https://creditunions.com/press/"
+          ]
+        },
+        {
+          "id": "function-problem",
+          "queryOrRead": "Named-CU origination issuer, housing investor issuance and core/processor integration releases; verified Fannie DU release notes/December change and seller guidance, Freddie Mac archive/FHA and Federal Reserve payment-service releases. Final bounded check: Nacha, Payments Canada and HUD/VA; Nacha’s December 11 date was a comment deadline, not a new action.",
+          "observedAt": "2026-12-12T10:07:30.536Z",
+          "status": "searched",
+          "sourceUrls": [
+            "https://www.temenos.com/press_release/first-technology-federal-credit-union-selects-temenos-to-modernize-lending-platform/",
+            "https://www.cuinsight.com/press-release/cocc-and-baker-hill-partner-to-advance-commercial-lending/",
+            "https://singlefamily.fanniemae.com/selling-policy-communications",
+            "https://singlefamily.fanniemae.com/media/48276/display",
+            "https://www.frbservices.org/news/press-releases/",
+            "https://singlefamily.fanniemae.com/news-events/lender-letter-ll-2026-11-updates-credit-reporting-requirements",
+            "https://www.freddiemac.com/pmms/pmms_archives",
+            "https://www.nacha.org/rules/request-informationrequest-comment-first-party-fraud-topics",
+            "https://www.hud.gov/program_offices/comm_planning/titlev/weekly"
+          ]
+        },
+        {
+          "id": "independent-data-research",
+          "queryOrRead": "Federal Reserve statistical calendar, NCUA Q3 data and Fiserv December issuer index",
+          "observedAt": "2026-12-12T10:07:30.536Z",
+          "status": "searched",
+          "sourceUrls": [
+            "https://www.federalreserve.gov/data/releaseschedule.htm",
+            "https://ncua.gov/newsroom/press-release/2026/ncua-releases-third-quarter-2026-credit-union-system-performance-data",
+            "https://investors.fiserv.com/news-releases/news-release-details/small-business-sales-extend-growth-streak-november-higher",
+            "https://www.fiserv.com/en/insights/small-business-index-resources.html",
+            "https://www.bls.gov/schedule/2026/12_sched.htm",
+            "https://www.filene.org/",
+            "https://www.cuinsight.com/press-release/directions-credit-union-awards-16400-to-bring-43-classroom-ideas-to-life/"
+          ]
+        },
+        {
+          "id": "international-comparisons",
+          "queryOrRead": "Checked latest Bank of England releases; screened UK insurer-only results and looked for BIS, FCA and OSFI payments/recovery",
+          "observedAt": "2026-12-12T10:07:30.536Z",
+          "status": "searched",
+          "sourceUrls": [
+            "https://www.bankofengland.co.uk/news/latest-and-upcoming",
+            "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+            "https://www.bis.org/",
+            "https://www.federalreserve.gov/releases/h8/current/",
+            "https://www.bis.org/speeches/20261211-innovation-payments-and-finance.pdf"
+          ]
+        },
+        {
+          "id": "practical-synthesis",
+          "queryOrRead": "Looked for evidence to help mortgage underwriters review occupancy contradictions without treating a flag as a decision",
+          "observedAt": "2026-12-12T10:07:30.536Z",
+          "status": "searched",
+          "sourceUrls": [
+            "https://singlefamily.fanniemae.com/originating-underwriting/loan-quality/quality-insider/december-2026",
+            "https://singlefamily.fanniemae.com/news-events/announcement-sel-2026-11-selling-guide-updates",
+            "https://www.americascreditunions.org/news-media/news/identifying-steps-conduct-fraud-risk-assessment",
+            "https://www.consumerfinance.gov/about-us/newsroom/",
+            "https://singlefamily.fanniemae.com/media/48276/display"
+          ]
+        }
+      ],
+      "practicalSynthesis": {
+        "question": "What evidence belongs in a mortgage occupancy exception review before a case goes to underwriting or delivery?",
+        "noCandidateReason": "Fannie Mae’s investor-specific material supports a narrow timing-dependent News brief; CFPB and industry-source review did not provide a separate current, distinct two-source operating guide beyond prior underwriting and fraud coverage."
+      },
+      "unusedScoringCapacity": 6,
+      "latestMissedRoutes": {
+        "namedCreditUnionLendingTechnology": "Rechecked Temenos / First Tech (already publicly released Friday) and the credit-union/vendor origination routes; differentiated COCC’s commercial-lending option from individual CU implementations.",
+        "cuOwnedServiceOrganizations": "Opened Reseda's dated original (Dec. 9; stale by Saturday); Vizo corporate/member incentive release is a distinct current financial lead.",
+        "mortgageInvestors": "Opened Fannie SEL-2026-11 original and PDF (Dec. 9; stale), adjacent servicing LL-2026-11 (same date), the Dec. 10 occupancy brief and DU release notes (distinct Dec. 11 schedule)."
+      },
+      "verifiedStructure": true,
+      "completeCoverage": true,
+      "accessBlocked": [],
+      "candidateInventory": [
+        {
+          "candidateId": "ncua-q3-2026-loans-outpace-shares",
+          "eventKey": "ncua-q3-2026-loans-outpace-shares",
+          "sourceUrl": "https://ncua.gov/newsroom/press-release/2026/ncua-releases-third-quarter-2026-credit-union-system-performance-data",
+          "sourcePublishedAt": "2026-12-11"
+        },
+        {
+          "candidateId": "tampa-bay-federal-alkami-digital",
+          "eventKey": "tampa-bay-federal-alkami-digital",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/tampa-bay-federal-credit-union-selects-alkami-to-transform-its-digital-banking-experience-302963757.html",
+          "sourcePublishedAt": "2026-12-11T10:00:00-05:00"
+        },
+        {
+          "candidateId": "cocc-baker-hill-commercial-lending",
+          "eventKey": "cocc-baker-hill-commercial-lending",
+          "sourceUrl": "https://www.cuinsight.com/press-release/cocc-and-baker-hill-partner-to-advance-commercial-lending/",
+          "sourcePublishedAt": "2026-12-11"
+        },
+        {
+          "candidateId": "summit-mahalo-digital-banking",
+          "eventKey": "summit-mahalo-digital-banking",
+          "sourceUrl": "https://www.cuinsight.com/press-release/summit-credit-union-selects-mahalo-banking-to-drive-ongoing-digital-banking-innovation/",
+          "sourcePublishedAt": "2026-12-10"
+        },
+        {
+          "candidateId": "indiana-members-elevate-business-grants",
+          "eventKey": "indiana-members-elevate-business-grants",
+          "sourceUrl": "https://www.cuinsight.com/press-release/indiana-members-credit-union-awards-20000-in-development-grants-to-local-businesses/",
+          "sourcePublishedAt": "2026-12-11"
+        },
+        {
+          "candidateId": "cude-2026-final-class",
+          "eventKey": "cude-2026-final-class",
+          "sourceUrl": "https://www.cuinsight.com/press-release/52-credit-union-leaders-earn-cude-designation-in-final-de-class-of-2026/",
+          "sourcePublishedAt": "2026-12-11"
+        },
+        {
+          "candidateId": "fannie-adu-refinance-eligibility-sel-2026-11",
+          "eventKey": "fannie-adu-refinance-eligibility-sel-2026-11",
+          "sourceUrl": "https://singlefamily.fanniemae.com/news-events/announcement-sel-2026-11-selling-guide-updates",
+          "sourcePublishedAt": "2026-12-09"
+        },
+        {
+          "candidateId": "fannie-du-occupancy-messages",
+          "eventKey": "fannie-du-occupancy-messages",
+          "sourceUrl": "https://singlefamily.fanniemae.com/originating-underwriting/loan-quality/quality-insider/december-2026",
+          "sourcePublishedAt": "2026-12-10"
+        },
+        {
+          "candidateId": "uk-pra-funded-reinsurance-rules",
+          "eventKey": "uk-pra-funded-reinsurance-rules",
+          "sourceUrl": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+          "sourcePublishedAt": "2026-12-11"
+        },
+        {
+          "candidateId": "fiserv-november-merchant-traffic",
+          "eventKey": "fiserv-november-merchant-traffic",
+          "sourceUrl": "https://investors.fiserv.com/news-releases/news-release-details/small-business-sales-extend-growth-streak-november-higher",
+          "sourcePublishedAt": "2026-12-04"
+        },
+        {
+          "candidateId": "senate-funding-dec11-hr1520",
+          "eventKey": "senate-funding-dec11-hr1520",
+          "sourceUrl": "https://gov.house/government-shutdown/",
+          "sourcePublishedAt": "2026-12-11"
+        },
+        {
+          "candidateId": "first-tech-temenos-loan-origination",
+          "eventKey": "first-tech-temenos-loan-origination",
+          "sourceUrl": "https://www.temenos.com/press_release/first-technology-federal-credit-union-selects-temenos-to-modernize-lending-platform/",
+          "sourcePublishedAt": "2026-12-10"
+        },
+        {
+          "candidateId": "vizo-2026-capital-member-credits",
+          "eventKey": "vizo-2026-capital-member-credits",
+          "sourceUrl": "https://www.cuinsight.com/press-release/vizo-financial-gives-back-over-4-7-million-to-capital-members/",
+          "sourcePublishedAt": "2026-12-10"
+        },
+        {
+          "candidateId": "reseda-opmodi-investment",
+          "eventKey": "reseda-opmodi-investment",
+          "sourceUrl": "https://www.resedagroup.com/reseda-group-backs-opmodi-to-bring-ai-expertiseto-credit-unions/",
+          "sourcePublishedAt": "2026-12-09"
+        },
+        {
+          "candidateId": "fanniemae-vantagescore-servicing-2026-11",
+          "eventKey": "fanniemae-vantagescore-servicing-2026-11",
+          "sourceUrl": "https://singlefamily.fanniemae.com/news-events/lender-letter-ll-2026-11-updates-credit-reporting-requirements",
+          "sourcePublishedAt": "2026-12-09"
+        },
+        {
+          "candidateId": "ncua-board-dec17-meeting-notice",
+          "eventKey": "ncua-board-dec17-meeting-notice",
+          "sourceUrl": "https://ncua.gov/newsroom/press-release/2026/ncua-board-hold-meeting-december-17",
+          "sourcePublishedAt": "2026-12-10"
+        },
+        {
+          "candidateId": "credit-union-league-dec11-lame-duck-advocacy",
+          "eventKey": "credit-union-league-dec11-lame-duck-advocacy",
+          "sourceUrl": "https://www.americascreditunions.org/news-media/news/icymi-acu-pursuing-advocacy-opportunities-year-end-new-congress",
+          "sourcePublishedAt": "2026-12-11"
+        },
+        {
+          "candidateId": "directions-classroom-grants-2026",
+          "eventKey": "directions-classroom-grants-2026",
+          "sourceUrl": "https://www.cuinsight.com/press-release/directions-credit-union-awards-16400-to-bring-43-classroom-ideas-to-life/",
+          "sourcePublishedAt": "2026-12-11"
+        },
+        {
+          "candidateId": "h8-dec11-2026-bank-balance-sheets",
+          "eventKey": "h8-dec11-2026-bank-balance-sheets",
+          "sourceUrl": "https://www.federalreserve.gov/releases/h8/current/",
+          "sourcePublishedAt": "2026-12-11"
+        },
+        {
+          "candidateId": "bis-bank-france-innovation-payments-dec11",
+          "eventKey": "bis-bank-france-innovation-payments-dec11",
+          "sourceUrl": "https://www.bis.org/speeches/20261211-innovation-payments-and-finance.pdf",
+          "sourcePublishedAt": "2026-12-11"
+        },
+        {
+          "candidateId": "canada-rpaa-effective-dates-2026",
+          "eventKey": "canada-rpaa-effective-dates-2026",
+          "sourceUrl": "https://www.bankofcanada.ca/core-functions/retail-payments-supervision/",
+          "sourcePublishedAt": "2026-12-02"
+        },
+        {
+          "candidateId": "wyoming-data-ownership-draft",
+          "eventKey": "wyoming-data-ownership-draft",
+          "sourceUrl": "https://gowestassociation.org/2026/12/10/wyoming-data-ownership-bill-advances/",
+          "sourcePublishedAt": "2026-12-10"
+        },
+        {
+          "candidateId": "alturacu-shutdown-loan-dec11",
+          "eventKey": "alturacu-shutdown-loan-dec11",
+          "sourceUrl": "https://www.alturacu.com/government-shutdown-loan/",
+          "sourcePublishedAt": "2026-12-11"
+        },
+        {
+          "candidateId": "freddie-mac-dec10-pmms",
+          "eventKey": "freddie-mac-dec10-pmms",
+          "sourceUrl": "https://www.freddiemac.com/pmms/pmms_archives",
+          "sourcePublishedAt": "2026-12-10"
+        }
+      ],
+      "candidateTarget": 24,
+      "releaseReady": false,
+      "qualifiedCount": 6,
+      "backupCount": 0,
+      "rejected": [
+        {
+          "candidateId": "fannie-adu-refinance-eligibility-sel-2026-11",
+          "reason": [
+            "invalid-or-stale-source-date"
+          ],
+          "decision": "Document eligible closed-end junior construction financing and completed-ADU appraisal; dated bulletin is outside bare-date 72-hour window."
+        },
+        {
+          "candidateId": "fanniemae-vantagescore-servicing-2026-11",
+          "reason": [
+            "invalid-or-stale-source-date"
+          ],
+          "decision": "Distinct servicing decision from origination criteria, but source date is outside the 72-hour window."
+        },
+        {
+          "candidateId": "senate-funding-dec11-hr1520",
+          "reason": [
+            "confidence-below-0.7"
+          ],
+          "decision": "Earlier CUAI military-pay coverage exists; check primary status and whether a specific additional member decision is verified."
+        },
+        {
+          "candidateId": "reseda-opmodi-investment",
+          "reason": [
+            "invalid-or-stale-source-date"
+          ],
+          "decision": "Issuer disclosure proves financing announcement not performance; Dec. 9 date does not pass Saturday’s source-age calculation."
+        },
+        {
+          "candidateId": "alturacu-shutdown-loan-dec11",
+          "reason": [
+            "confidence-below-0.7"
+          ],
+          "decision": "Dec. 11 association observation is not a launch date on the evergreen institution page; hold independent update without dated original."
+        },
+        {
+          "candidateId": "wyoming-data-ownership-draft",
+          "reason": [
+            "confidence-below-0.7",
+            "score-below-minimum"
+          ],
+          "decision": "Prior failed freshness control retained: association update does not establish a dated underlying vote, enacted text or fresh binding event."
+        },
+        {
+          "candidateId": "indiana-members-elevate-business-grants",
+          "reason": [
+            "score-below-minimum"
+          ],
+          "decision": "Check development funding eligibility; checks already presented December 1. Fresh statement alone does not establish a new award today."
+        },
+        {
+          "candidateId": "first-tech-temenos-loan-origination",
+          "reason": [
+            "duplicate-or-near-duplicate",
+            "duplicate-or-near-duplicate",
+            "score-below-minimum"
+          ],
+          "decision": "Public December 11 exact duplicate; do not redate despite canonical discrepancy."
+        },
+        {
+          "candidateId": "h8-dec11-2026-bank-balance-sheets",
+          "reason": [
+            "score-below-minimum"
+          ],
+          "decision": "Commercial-bank population and weekly series do not answer the already stronger CU funding story; no distinct operating signal."
+        },
+        {
+          "candidateId": "bis-bank-france-innovation-payments-dec11",
+          "reason": [
+            "score-below-minimum"
+          ],
+          "decision": "France/euro-area speech, primarily agenda and previously known policy initiatives; no decision-grade empirical comparison."
+        },
+        {
+          "candidateId": "cude-2026-final-class",
+          "reason": [
+            "score-below-minimum"
+          ],
+          "decision": "Routine cohort graduation; no new program operating results."
+        },
+        {
+          "candidateId": "freddie-mac-dec10-pmms",
+          "reason": [
+            "score-below-minimum"
+          ],
+          "decision": "Single noisy week and change too small absent additional credit-union evidence; no distinct operational signal."
+        },
+        {
+          "candidateId": "fiserv-november-merchant-traffic",
+          "reason": [
+            "invalid-or-stale-source-date",
+            "duplicate-or-near-duplicate",
+            "score-below-minimum"
+          ],
+          "decision": "Previously published; no December replacement established."
+        },
+        {
+          "candidateId": "credit-union-league-dec11-lame-duck-advocacy",
+          "reason": [
+            "score-below-minimum"
+          ],
+          "decision": "Advocacy priorities only; no new evidence changing a CU operating decision."
+        },
+        {
+          "candidateId": "ncua-board-dec17-meeting-notice",
+          "reason": [
+            "score-below-minimum"
+          ],
+          "decision": "Agenda and future notice do not establish completed regulatory action."
+        },
+        {
+          "candidateId": "canada-rpaa-effective-dates-2026",
+          "reason": [
+            "invalid-or-stale-source-date",
+            "score-below-minimum"
+          ],
+          "decision": "Canadian effective-date announcement; checked the calendar but no distinct in-window new announcement."
+        },
+        {
+          "candidateId": "uk-pra-funded-reinsurance-rules",
+          "reason": [
+            "score-below-minimum"
+          ],
+          "decision": "UK insurers only; no specific new CU operational obligation or well-supported transferable action."
+        },
+        {
+          "candidateId": "directions-classroom-grants-2026",
+          "reason": [
+            "score-below-minimum"
+          ],
+          "decision": "Local community impact is real but release describes routine program, with no new transfer mechanism or verified outcome."
+        }
+      ]
     }
   },
   "history": [
