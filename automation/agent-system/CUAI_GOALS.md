@@ -2,16 +2,16 @@
 
 ## Authority and status
 
-**Direction reconciled:** November 5, 2026  
+**Direction reconciled:** November 5, 2026; numerical operating outcomes approved December 10, 2026  
 **Owner:** Tom  
 **Operating coordinator:** Watney, through the existing scoped owners  
-**Numerical scorecard:** Proposals pending Tom's approval; no new target or operating-cycle deadline is adopted by this update.
+**Numerical scorecard:** Scoped Case 01–04 targets and verification cadences approved December 10, 2026; follower composition, commercial volume and other numerical proposals remain pending. See the authoritative role policies and `automation/loop-outcome-contract.json`.
 
 This file states why CUAI's work matters and how to judge progress. The current direction below supersedes the expired September cycle's mission wording, owner and current-cycle status. The complete earlier version remains unchanged in the historical section. Its former role assignments, priority order, dates and numerical targets are historical, not renewed instructions.
 
 The standalone scheduled `cuai-ceo` role remains retired under [the coordination protocol](CUAI_AGENT_PROTOCOL.md). Watney coordinates priorities, evidence and follow-through through the existing publishing, operating, media, reliability, commercial and product owners. Historical compatibility receipts do not reactivate the retired role or require a new management report.
 
-Goals never override role policies or expand publication, outreach, spending, credential, permission, schedule or release authority. Reuse valid existing approvals; raise only the specific new decision when approval is actually required. This update changes no executable policy, schedule, posting cap, production setting or owner assignment.
+Goals never override role policies or expand publication, outreach, spending, credential, permission, schedule or release authority. Reuse valid existing approvals; raise only the specific new decision when approval is actually required. The December 10 approval sets measurable outcomes, not new publishing, spending, posting, schedule, access or release authority. Current role policies remain controlling; operating adoption and actual delivery require independent evidence.
 
 ## Mission and audience
 
@@ -77,18 +77,39 @@ Use matched dates and actual evidence to distinguish CUAI outbound clicks, attri
 
 CUAI's audience and editorial value stand on their own; CAI promotion must not distort news selection, factual framing or criticism. Do not imply independent endorsement where ownership is shared.
 
-## Numerical proposals — pending approval
+## Approved operating scorecard — December 10, 2026
 
-The September targets below have expired and are not automatically carried forward. Fresh numerical targets and an exact review window remain proposals until Tom explicitly adopts them.
+These are **approved goals, not evidence of operational activation or actual performance**. The versioned coordination contract is `automation/loop-outcome-contract.json`; the daily publisher's, social sender's and analyst's own authoritative policies still govern all actions and data. Historical September targets below remain expired.
 
-Proposed target forms for review:
-- Beat the strongest verified, comparable complete-period website readership result, then agree a larger audience-scale ambition.
-- Sustain or improve the last verified absolute increase in LinkedIn followers over a comparable period, rather than promising to repeat a percentage spike.
-- Increase the observed number of industry-professional followers as well as total followers. Set a numerical segment target only after the available composition evidence has been recovered.
-- Use engagement and return behavior to explain audience results, rather than substituting a separate comprehension target.
-- Set revenue and CAI-conversion targets from the current authorized offer, accepted owners and actual pipeline/attribution evidence, not from expired September figures.
+### G3 / Case 01 — Verified News output and reliability
 
-Underlying private audience counts and unapproved numerical commitments are not reproduced in this public repository. Review the dated evidence privately with Tom. This section contains proposals, not an approved scorecard, forecast, spending authorization or new baseline-collection period.
+- Target: **10 distinct qualified News/Insights articles publicly verified each Eastern day, including Saturday and Sunday**; 70 is the Monday–Sunday outer ceiling, not permission to publish filler. Exclude Alerts, Money, Local, drafts, selected candidates and CI-only results. Keep editorial/source/duplicate/release gates.
+- **Check after every individual Eastern day**: independent public-URL count, qualification, source freshness, missing publisher invocation, interrupted handoffs, exact blocked stage, safe existing-owner recovery and founder intervention. Daily detection and recovery never wait for a seven-day review.
+- **Check again after seven consecutive days** with ten independent qualified public deliveries each day, covering a weekend, no material quality regression and no routine founder intervention. Seven days starts only after the repaired normal process is operational. Any unverified or missed day prevents an unqualified success streak, but does not stop daily remediation.
+- The existing publisher owns release; Reliability Watch owns safe failure detection/recovery and the independent editorial audit owns read-only verification. An incident comment never by itself wakes an unavailable owner.
+
+### G3 / Case 02 — Qualified company LinkedIn delivery
+
+- Operating target: **seven distinct, eligible, publicly verifiable company LinkedIn posts per Monday–Sunday week**, subject to the separate **hard maximum one per Eastern day and seven per week** and the exact source, safety and duplicate-history gates. Shortfall after exhausting qualified work is recorded honestly; do not manufacture posts to satisfy a count.
+- Check each eligible posting day for selection, durable reservation, Buffer acceptance, provider sent receipt, matching public permalink/UTM and unresolved competing attempts. A pre-submission hold is not a Buffer delivery error.
+- Review the complete Monday–Sunday week and retain two consecutive complete weeks as stronger unattended-cadence evidence. Existing publisher and separate authorized backup remain the owners; no duplicate send or social task.
+
+### Cases 03 / 04 — Skill adoption and audience outcomes
+
+- **Case 03:** the existing Friday Weekly improvement report delivers **three distinct evidence-qualified AI skill recommendations each week**. Track each proposal through security/readiness, owner acceptance, first ordinary use and **two comparable actual uses with an evidenced improvement and no regression** before calling it routine. No invented three-installs-per-week quota. Use existing Pineview/AI Evolution owners.
+- **Case 04 / G1:** public eligible-host network active users, **rolling complete 28-day GA4 window**: **3,000 by December 31, 2026; 4,000 by January 31, 2027; 5,000 by February 28, 2027**. Search Console 28-day Google organic clicks: **200 / 300 / 450** on those dates, respectively. These are targets, not forecasts. Compare the most recent complete window with traffic testing/preview exclusions, property identity, timezone and host eligibility explicitly checked. Do not add per-host active users to infer unique network readers.
+- Friday pacing checks use the *same 28-day numerators* as the month-end milestones (not seven-day user counts). The approved Friday checkpoints, including exact source windows, live metric-quality guards and unknown states, are in `automation/loop-outcome-contract.json`. The monthly checkpoints remain binding separately; Friday January 1 does not replace December 31.
+- Engagement: establish trustworthy baseline by December 31, target **at least 28% January-end and 30% February-end** under the same measurement definition. Returning-reader cohort: validate measurement, establish a January benchmark and improve against it by February.
+- Conversion instrumentation: verify provider-confirmed newsletter signup, qualified sponsor inquiry and CAI lead by **January 15, 2027**; require **14 complete trustworthy days** before specifying numerical conversion targets. Intent, opening a mailto, a click and an internal test are not customer conversions. No permission for outreach or spend is conveyed.
+- Historical reference: October public-site 969 sessions (versus September 406), Nov 1–20 active-user growth +44% against Oct 1–20, Dec 5 rolling-28-day reported 2,458 active users, 2,692 sessions, 690 engaged sessions (25.6%), December 4 Search Console 154 clicks/18,730 impressions. Mixed calendar/rolling windows, partial Dec 5, GA4 host/testing exclusions and new-user discrepancies prevent treating these as a clean three-month comparison.
+
+### Cross-loop model effectiveness and reporting
+
+Record the model/reasoning level *when authoritative and observable*, task difficulty, first-pass outcome, escalations, rework, time to exact verified result, and true cost/usage only if actually available. The default is the lowest-effective authorized model; no automatic model/settings change or extra spend. Test matched actual tasks and preserve failures. Distinguish recommendation, proof of source consumption, code merge, real first use, second useful ordinary use, user-facing result and autonomous recovery. Record missing evidence as **unverified**, not success or zero.
+
+### Remaining numerical proposals
+
+Follower composition, professional-segment thresholds, sponsorship/revenue and CAI conversion volume need reliable comparable baselines and separate explicit commitments; expired September goals are not automatically reinstated. Do not fabricate new numeric targets or infer added spending/authority.
 
 ## Evidence and use in existing work
 
