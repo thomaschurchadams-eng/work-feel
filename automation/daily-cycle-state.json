@@ -158,7 +158,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Tampa Bay Federal Selects Alkami for Online and Mobile Banking",
         "url": "https://creditunionainews.com/news/tampa-bay-federal-alkami-digital.html",
-        "nextReviewAt": "2026-12-12T10:32:20.447Z",
+        "nextReviewAt": "2026-12-12T10:43:09.137Z",
         "nextAction": "Review the exact hosted job and visually inspect the matching artifact before release.",
         "evidence": {
           "articleSelection": {
@@ -174,13 +174,36 @@
           },
           "pending": {
             "prNumber": 621,
-            "head": "a992fdaf7c6be8a94f1da23dc6cd24cb155270c4",
-            "run": 48962658572,
-            "job": 150595200629,
+            "head": "fffb0e0216fa33ee0474c3329a1c73829f826bc7",
+            "run": 48963693057,
+            "job": 150598521677,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-12T10:32:20.447Z"
-          }
+            "nextReviewAt": "2026-12-12T10:43:09.137Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 621,
+              "head": "a992fdaf7c6be8a94f1da23dc6cd24cb155270c4",
+              "run": 48962658572,
+              "job": 150595200629,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-12T10:32:20.447Z",
+              "status": "superseded",
+              "observedAt": "2026-12-12T10:33:11.171Z",
+              "terminalValidation": {
+                "head": "a992fdaf7c6be8a94f1da23dc6cd24cb155270c4",
+                "run": 48962658572,
+                "job": 150595200629,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-12T10:30:27.165Z"
+              }
+            }
+          ]
         }
       },
       {
@@ -281,7 +304,7 @@
       "checkedAt": "2026-12-12T10:02:48.569Z",
       "commit": "1b22e65a5536eb5086f0eaee0b38fb3a3854b10b"
     },
-    "outcomeSlot": 2,
+    "outcomeSlot": 3,
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "credit-union-industry",
