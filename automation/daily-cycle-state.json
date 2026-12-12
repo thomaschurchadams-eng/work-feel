@@ -79,12 +79,12 @@
       },
       {
         "slot": 2,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Fannie Mae Details New Desktop Underwriter Occupancy Flags",
         "url": "https://creditunionainews.com/news/fannie-du-occupancy-messages.html",
         "nextReviewAt": "2026-12-12T10:49:52.564Z",
-        "nextAction": "Review the exact hosted job and visually inspect the matching artifact before release.",
+        "nextAction": "Exact hosted screenshots accepted; verify live article, artwork and latest listings after normal merge.",
         "evidence": {
           "articleSelection": {
             "candidateId": "fannie-du-occupancy-messages",
@@ -174,6 +174,33 @@
           "failureDetail": {
             "reason": "canonical-checkpoint-does-not-match-review-head on the unchanged-head retry; job refreshed its checkout before the new pending checkpoint was stored",
             "observedAt": "2026-12-12T10:33:11.968Z"
+          },
+          "terminalValidation": {
+            "head": "2dd463a3c249ebafe71ffd51e294a82e54238e6c",
+            "run": 48964346661,
+            "job": 150600602267,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-12T10:47:55.773Z"
+          },
+          "terminalAcceptance": {
+            "head": "2dd463a3c249ebafe71ffd51e294a82e54238e6c",
+            "run": 48964346661,
+            "job": 150600602267,
+            "runAttempt": 1,
+            "artifactId": 16613350040,
+            "artifactSha256": "fd795f52cf04e9235a99f9cbbfb809df2484608374abcfa2e475b5a74f7e9fb1",
+            "artifactSizeBytes": 155270375,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-12T10:48:03.289Z",
+            "observation": "Personally inspected mobile and desktop full article, source/body, new News and homepage placements, previous COCC and NCUA cards, and the 404 and scrolled controls. The green lens remains centered over the house through the story and both crops, the headline and cards remain unclipped, and the missing-art screenshots preserve readable text and intact adjacent art. Exact 390/1440 recovery and non-sticky header/link checks pass."
           }
         }
       },
@@ -414,7 +441,7 @@
       "checkedAt": "2026-12-12T10:02:48.569Z",
       "commit": "1b22e65a5536eb5086f0eaee0b38fb3a3854b10b"
     },
-    "outcomeSlot": 3,
+    "outcomeSlot": 2,
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "credit-union-industry",
