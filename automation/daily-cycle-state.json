@@ -79,12 +79,12 @@
       },
       {
         "slot": 2,
-        "status": "technical-failure",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Fannie Mae Details New Desktop Underwriter Occupancy Flags",
         "url": "https://creditunionainews.com/news/fannie-du-occupancy-messages.html",
-        "nextReviewAt": "2026-12-12T10:43:49.333Z",
-        "nextAction": "Hold this revision; preserve both attempts; retry only after a material source/dependency change with a new exact owned review. No public release.",
+        "nextReviewAt": "2026-12-12T10:49:52.564Z",
+        "nextAction": "Review the exact hosted job and visually inspect the matching artifact before release.",
         "evidence": {
           "articleSelection": {
             "candidateId": "fannie-du-occupancy-messages",
@@ -99,12 +99,12 @@
           },
           "pending": {
             "prNumber": 620,
-            "head": "80d1f9496743c5dce8415653713920543066e7bc",
-            "run": 48963285917,
-            "job": 150598177110,
-            "runAttempt": 2,
+            "head": "2dd463a3c249ebafe71ffd51e294a82e54238e6c",
+            "run": 48964346661,
+            "job": 150600602267,
+            "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-12T10:41:35.143Z"
+            "nextReviewAt": "2026-12-12T10:49:52.564Z"
           },
           "validationHistory": [
             {
@@ -148,20 +148,31 @@
                 "jobConclusion": "failure",
                 "observedAt": "2026-12-12T10:29:57.091Z"
               }
+            },
+            {
+              "prNumber": 620,
+              "head": "80d1f9496743c5dce8415653713920543066e7bc",
+              "run": 48963285917,
+              "job": 150598177110,
+              "runAttempt": 2,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-12T10:41:35.143Z",
+              "status": "superseded",
+              "observedAt": "2026-12-12T10:39:54.360Z",
+              "terminalValidation": {
+                "head": "80d1f9496743c5dce8415653713920543066e7bc",
+                "run": 48963285917,
+                "job": 150598177110,
+                "runAttempt": 2,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-12T10:33:11.968Z"
+              }
             }
           ],
           "failureDetail": {
             "reason": "canonical-checkpoint-does-not-match-review-head on the unchanged-head retry; job refreshed its checkout before the new pending checkpoint was stored",
-            "observedAt": "2026-12-12T10:33:11.968Z"
-          },
-          "terminalValidation": {
-            "head": "80d1f9496743c5dce8415653713920543066e7bc",
-            "run": 48963285917,
-            "job": 150598177110,
-            "runAttempt": 2,
-            "conclusion": "failure",
-            "runConclusion": "failure",
-            "jobConclusion": "failure",
             "observedAt": "2026-12-12T10:33:11.968Z"
           }
         }
@@ -392,7 +403,7 @@
       "checkedAt": "2026-12-12T10:02:48.569Z",
       "commit": "1b22e65a5536eb5086f0eaee0b38fb3a3854b10b"
     },
-    "outcomeSlot": 4,
+    "outcomeSlot": 2,
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "credit-union-industry",
