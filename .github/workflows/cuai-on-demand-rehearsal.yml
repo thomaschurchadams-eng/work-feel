@@ -1,0 +1,78 @@
+name: CUAI on-demand repair rehearsal
+
+# Deliberately manual and read-only. This must never become a publisher,
+# sender, deployment or scheduled monitor.
+on:
+  workflow_dispatch:
+    inputs:
+      case:
+        description: "Which existing failure class to replay?"
+        required: true
+        type: choice
+        default: news
+        options:
+          - news
+          - linkedin
+          - goals
+      incident:
+        description: "Existing incident reference for run-log correlation only"
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cuai-read-only-rehearsal-${{ github.ref }}-${{ inputs.case }}
+  cancel-in-progress: false
+
+jobs:
+  replay:
+    name: Rehearse ${{ inputs.case }} at exact revision
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - name: Read exact requested revision without persistent credentials
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Use Node for isolated regressions
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - name: Assert immutable review identity and run read-only regression cases
+        env:
+          CUAI_REHEARSAL_CASE: ${{ inputs.case }}
+          CUAI_INCIDENT_REF: ${{ inputs.incident }}
+        run: |
+          set -euo pipefail
+          printf 'scope=private-rehearsal-only\n'
+          printf 'incident=%s\n' "$CUAI_INCIDENT_REF"
+          printf 'head_sha=%s\n' "$(git rev-parse HEAD)"
+          printf 'branch=%s\n' "$GITHUB_REF"
+          printf 'case=%s\n' "$CUAI_REHEARSAL_CASE"
+          case "$CUAI_REHEARSAL_CASE" in
+            news)
+              node --test tests/editorial-discovery.test.cjs tests/publisher-write-ordering.test.cjs tests/daily-cycle-guards.test.cjs
+              ;;
+            linkedin)
+              node --test tests/buffer-history-exclusion.test.cjs tests/buffer-recovery-endpoints.test.cjs tests/buffer-recovery-attempt.test.cjs tests/prepare-linkedin-event.test.cjs
+              ;;
+            goals)
+              test -f tests/loop-outcome-contract.test.cjs || { echo 'goal-contract-not-yet-released' >&2; exit 2; }
+              node --test tests/operational-policy.test.cjs tests/loop-outcome-contract.test.cjs
+              ;;
+            *)
+              echo 'unrecognized-rehearsal-case' >&2
+              exit 2
+              ;;
+          esac
+          printf 'result=private-regression-pass-only; public-delivery-and-owner-acceptance=unverified\n'
+
+# No secrets, id-token, write permissions, provider requests, deployment,
+# production state transitions, artifacts or recursive scheduling.
+# Run only on a trusted exact revision. A passing replay is NOT live proof.
