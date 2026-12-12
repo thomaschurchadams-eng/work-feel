@@ -1,0 +1,171 @@
+// Exercise new routes from memory only. No fixture is ever written into the site.
+const fs = require('node:fs');
+const assert = require('node:assert/strict');
+const path = require('node:path');
+const {execFileSync} = require('node:child_process');
+
+module.exports = async function verifyPublisher(browser, base, out) {
+  const {compile, digest, ledgerPath, batchPath, imagePath} = await import('../../scripts/publisher-2.mjs');
+  const origin = new URL(base).origin;
+  assert.ok(['localhost','127.0.0.1'].includes(new URL(base).hostname));
+  const read = file=>fs.readFileSync(file,'utf8');
+  const original = {};
+  const overlay = {};
+  const source = file=>overlay[file] ?? read(file);
+  const stamp = new Date().toISOString();
+  const edition = new Intl.DateTimeFormat('sv-SE',{timeZone:'America/New_York'}).format(new Date(stamp));
+  const baseSha = execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim();
+  const make = n=>({
+    id:'trial-story-'+n,event:'trial-event-'+n,desk:'News',path:'/news/trial-story-'+n+'.html',reviewed:digest(String(n)),
+    headline:'Trial '+n+' examines a change in member service hours',deck:'The private test covers a change to the service schedule.',
+    audience:'branch managers',beat:'Service operations',takeaway:'Verify the member notice against the branch calendar.',
+    paragraphs:['The training calendar lists a change to member service hours.','This controlled exercise checks the article and its source.'],
+    sources:[{url:'https://example.invalid/notice/'+n,date:edition,publisher:'Training calendar'}],
+    description:'A desktop and mobile rehearsal of a change to the member service schedule.',topics:['Member service'],
+    attributes:{'data-section':'news','data-editorial-function':'member-service','data-technology':'industry-development',
+      'data-content-format':'reported-news','data-audience':'functional-leader','data-maturity':'practical-now'},
+    related:[{path:'/news/ncua-q3-2026-loans-outpace-shares.html',anchor:'Quarterly data'},
+      {path:'/news/first-tech-temenos-loan-origination.html',anchor:'Lending technology'}]
+  });
+  const news=Array.from({length:10},(_,n)=>make(n));
+  const example=fs.readFileSync('assets/briefings/news.webp');
+  news[0].image={sha256:digest(example),caption:'Training example',alt:'News briefing illustration',credit:'CUAI'};
+  const samplePath=imagePath(news[0]).slice(1);
+  const urgent={...make(11),desk:'Alert',action:'Confirm the branch contact.',urgency:'Before the training session opens.',exception:{source:'https://example.invalid/notice/11',trigger:'Before the training session opens.',reason:'Private deadline exercise.'}};
+  const build=items=>compile({at:stamp,base:baseSha,edition,items},source);
+  const routes=execFileSync('git',['ls-files','*.html'],{encoding:'utf8'}).trim().split('\n').filter(file=>
+    !file.startsWith('tests/') && !file.startsWith('templates/') && !['subscribe.html','newsletter-log.html','news/article-template.html'].includes(file));
+  for (const file of routes) original[file]=digest(fs.readFileSync(file));
+  const response = {edition,baseSha,legacyRoutes:routes.length,checks:[]};
+  const contexts=[];
+  try{
+    for(const width of [390,1440]){
+      const context=await browser.newContext({viewport:{width,height:900},reducedMotion:'reduce'});
+      await context.addInitScript(()=>{window.CUAIInternalTraffic=true;});
+      await context.route('**/*',async route=>{
+        const url=new URL(route.request().url());
+        if(url.origin!==origin) return route.abort();
+        const file=url.pathname.slice(1) || 'index.html';
+        if(file===samplePath) return route.fulfill({status:200,contentType:'image/webp',body:example});
+        if(Object.hasOwn(overlay,file))return route.fulfill({status:200,contentType:file.endsWith('.js')?'application/javascript':'text/html; charset=utf-8',body:overlay[file]});
+        return route.continue();
+      });
+      contexts.push({width,context,page:await context.newPage()});
+    }
+    assert.throws(()=>build([{...news[0],sources:[]}]));
+    const alertOnly=build([urgent]);
+    assert.deepEqual(Object.keys(alertOnly).sort(),['assets/app.js',batchPath,ledgerPath].sort());
+    Object.assign(overlay,alertOnly);
+    for(const {page} of contexts){
+      await page.goto(base);
+      const anchor='/alerts/#'+urgent.id;
+      await page.locator('#latest-alert a[href="'+anchor+'"]').first().waitFor({timeout:5000});
+      assert.ok(await page.locator('#alerts-ticker a[href="'+anchor+'"]').count());
+      await page.locator('#latest-alert a[href="'+anchor+'"]').first().click();
+      await page.locator('#'+urgent.id).waitFor({timeout:5000});
+      assert.ok((await page.locator('#'+urgent.id).innerText()).includes(urgent.action));
+    }
+    response.urgentDuringNewsHold=true;
+    await require('./publisher-2-transaction.cjs')(compile,news,urgent,edition,stamp,samplePath,example);
+    const changes=build(news);
+    assert.ok(!Object.keys(changes).some(f=>/^(money|local)\//.test(f)));
+    Object.assign(overlay,changes);
+    assert.throws(()=>build(news),'A repeated release was accepted');
+    const hiddenRoutes=routes.filter(file=>!['news.html','index.html'].includes(file));
+    const checkPreserved = async () => {
+      for(const file of hiddenRoutes)assert.equal(digest(source(file)),original[file],file);
+      for (const file of ['index.html','news.html']){
+        for(const match of read(file).matchAll(/href="([^"]+)"/g))assert.ok(source(file).includes(match[0]),'Lost '+match[1]);
+      }
+    };
+    const walkArchive = async label => {
+      const inventory=[];
+      // Fetch the actual retained routes through loopback. Inspect injected entry pages
+      // through the same in-memory browser route used to exercise edition delivery.
+      const request=contexts[0].context.request;
+      for(let start=0; start<routes.length; start+=6){
+        const rows=await Promise.all(routes.slice(start,start+6).map(async file=>{
+          const url=new URL('/'+file.replace(/(^|\/)index\.html$/,'$1'),origin).href;
+          const result=await request.get(url,{maxRedirects:0});
+          assert.equal(result.status(),200,url);
+          assert.equal(result.url(),url);
+          const body=await result.body();
+          assert.equal(digest(body),original[file],url);
+          await result.dispose();
+          const html=source(file);
+          const extract=(content,re)=>content.match(re)?.[1] || null;
+          const canonical=/<link[^>]+rel=["']canonical["'][^>]*href=["']([^"']+)/i;
+          const heading=/<h1[^>]*>([^]*?)<\/h1>/i;
+          assert.equal(extract(html,canonical),extract(read(file),canonical),url);
+          assert.equal(extract(html,heading),extract(read(file),heading),url);
+          return {url,status:200,canonical:extract(html,canonical),heading:extract(html,heading),hash:digest(html)};
+        }));
+        inventory.push(...rows);
+      }
+      fs.writeFileSync(path.join(out,'publisher-2-'+label+'.json'),JSON.stringify(inventory,null,2));
+      return digest(JSON.stringify(inventory));
+    };
+    await checkPreserved();
+    const staged=await walkArchive('candidate');
+    for(const {width,page} of contexts) {
+      await page.goto(base);
+      assert.equal(await page.locator('[data-publisher-story^="trial-story-"]').count(),10);
+      await page.locator('[data-publisher-story="'+news[0].id+'"] a').click();
+      for(const item of news){
+        await page.goto(origin+'/news.html');
+        const entry=page.locator('#daily-edition a[href="'+item.path+'"]');
+        assert.equal(await entry.innerText(),item.headline);
+        await entry.click();
+        assert.equal(await page.locator('h1').innerText(),item.headline);
+        if(item.image)assert.ok(await page.locator('.article-hero').evaluate(i=>{
+          const box=i.getBoundingClientRect();
+          return i.complete && i.naturalWidth>0 && box.left>=0 && box.right<=innerWidth+1;
+        }));
+        assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),'https://creditunionainews.com'+item.path);
+        assert.equal(await page.locator('.article-body p').first().innerText(),item.paragraphs[0]);
+        assert.equal(await page.locator('script[src="/assets/measurement-bootstrap.js"]').count(),1);
+        assert.equal(await page.locator('script[src*="googletagmanager"]').count(),0);
+        for(const target of ['/money/','/local/','/sponsorships/','/about.html'])assert.ok(await page.locator('a[href="'+target+'"]').count(),target);
+        assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+        assert.ok(source('sitemap.xml').includes(item.path) && source('news-sitemap.xml').includes(item.path));
+      }
+      await page.screenshot({path:path.join(out,'publisher-2-article-'+width+'.png'),fullPage:true});
+      response.checks.push({width,fullJourneys:news.length});
+    }
+    const amend={...news[0],parent:1,notice:'The training calendar now has a new time.',reviewed:digest('corrected'),
+      paragraphs:['The corrected notice confirms the time.',news[0].paragraphs[1]]};
+    const edit=compile({edition,base:baseSha,at:new Date().toISOString(),items:[amend]},source);
+    Object.assign(overlay,edit);
+    const resumed=JSON.parse(source(ledgerPath)).stories.filter(s=>s.id===amend.id);
+    assert.equal(resumed.length,1);
+    assert.equal(resumed[0].original,stamp);
+    assert.equal(resumed[0].revision,2);
+    assert.throws(()=>build([amend]));
+    // Return to the original shell while retaining all accepted content and current desk versions.
+    const journal = [alertOnly,changes,edit].map(fileSet=>JSON.stringify(fileSet));
+    const heldDigest = digest(source(ledgerPath));
+    for(const name of Object.keys(overlay)) delete overlay[name];
+    assert.ok(!source(ledgerPath).includes(amend.id));
+    for(const change of journal) Object.assign(overlay,JSON.parse(change));
+    assert.equal(digest(source(ledgerPath)),heldDigest);
+    assert.throws(()=>build(news));
+    const restored = overlay;
+    for (const item of news) assert.ok(restored[item.path.slice(1)].includes(item.headline));
+    await checkPreserved();
+    for(const {page} of contexts) {
+      await page.goto(base);
+      await page.locator('#latest-alert a[href="/alerts/#'+urgent.id+'"]').first().waitFor({timeout:5000});
+      assert.equal(await page.locator('[data-publisher-story^="trial-story-"]').count(),10);
+      await page.goto(origin+amend.path);
+      assert.ok((await page.locator('.correction-notice').innerText()).includes(amend.notice));
+      assert.equal(await page.locator('.article-body p').first().innerText(),amend.paragraphs[0]);
+    }
+    assert.equal(await walkArchive('switchback'),staged);
+    response.verifiedCorrectionAndReplay=true;
+    response.unchangedSourcePages=hiddenRoutes.length;
+    fs.writeFileSync(path.join(out,'publisher-2-review.json'),JSON.stringify(response,null,2));
+    console.log('Publisher 2.0 exercised ten standalone News routes, an independent Alert and a correction; preserved '+hiddenRoutes.length+' existing source pages.');
+  }finally{
+    for(const {context} of contexts) await context.close();
+  }
+};

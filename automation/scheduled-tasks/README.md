@@ -1,5 +1,9 @@
 # CreditUnionAI News Cloud Task Policies
 
+## Publisher 2.0 transfer effective on production activation
+
+When `automation/publisher-2-ledger.json` assigns the writer to `publisher-2` on production main, `automation/scheduled-tasks/publisher-2.md` controls all News and Alert release, correction, recovery and counting decisions. This takes precedence over all conflicting instructions below, including dated exceptions. Historical 1.0 publishing and social dispatch instructions retire for these roles. The Operating System and Reliability Watch retain independent observation, analytics and learning duties. Money and Local retain their independent publishing authority.
+
 These files are the durable, source-controlled policies for the existing article/operating tasks and approved media preparation handoff.
 
 ## One-time Cloud task bootstrap

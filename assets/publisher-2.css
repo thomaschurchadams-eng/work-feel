@@ -1,0 +1,41 @@
+/* Scope the new edition to its reading list and newly published articles. */
+.cuai-edition, .article-shell[data-story-id] {
+  --cuai-ink: #112e3c;
+  --cuai-green: #006954;
+  --cuai-rule: #b8c6bf;
+  color: var(--cuai-ink);
+  overflow-wrap: anywhere;
+}
+.cuai-edition {
+  margin: 1.8rem 0 2.2rem;
+  border-block: 3px double var(--cuai-ink);
+  padding-block: 1.15rem .75rem;
+  scroll-margin-top: 8rem;
+}
+.cuai-edition .section-title {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .45rem;
+  margin: 0 0 .75rem;
+  font: 700 clamp(1.45rem, 3vw, 2.1rem)/1.2 Georgia, serif;
+  color: var(--cuai-ink);
+}
+.cuai-edition time {color: var(--cuai-green); font: 600 .98rem/1.45 system-ui,sans-serif}
+.cuai-edition ol {columns: 2; column-gap: 2.6rem; list-style: none; counter-reset: cuai-item; padding: 0; margin: 0}
+.cuai-edition li {break-inside: avoid; border-top: 1px solid var(--cuai-rule); counter-increment: cuai-item}
+.cuai-edition li a {display: flex; gap: 1rem; padding: 1rem 0; font: 600 1.18rem/1.35 Georgia,serif; color: var(--cuai-ink)}
+.cuai-edition li a::before {content:counter(cuai-item,decimal-leading-zero); flex: 0 0 2ch; white-space: nowrap; font: 600 .92rem/1.65 system-ui,sans-serif; color: var(--cuai-green)}
+.cuai-edition li a:is(:hover,:focus-visible) {color: var(--cuai-green); text-decoration: underline; text-underline-offset:.2em}
+.article-shell[data-story-id] {max-width: 48rem; margin-inline: auto}
+.article-shell[data-story-id] .page-title {font: 500 clamp(2.15rem,5vw,3.5rem)/1.08 Georgia,serif; letter-spacing: -.035em; margin: 1rem 0}
+.article-shell[data-story-id] .article-summary {font: 1.35rem/1.5 Georgia,serif; margin-block: 1rem}
+.article-shell[data-story-id] figure {margin:1.5rem 0}
+.article-shell[data-story-id] img.article-hero {width: 100%; margin:0; height:auto; max-height:none; object-fit:contain}
+.article-shell[data-story-id] figcaption {color:#3c5653; font-size:.96rem; margin-top:.45rem}
+.article-shell[data-story-id] aside {background:#e8f4ef; padding:1.2rem; border-left:4px solid var(--cuai-green); margin-block:1.4rem}
+.article-shell[data-story-id] aside p {margin: .45rem 0 0}
+.article-shell[data-story-id] .related-coverage {border-top:1px solid var(--cuai-rule); padding-top:1.25rem; margin-top:1.75rem}
+.article-shell[data-story-id] a {text-decoration:underline; text-underline-offset:.18em}
+@media(max-width:760px) {.cuai-edition ol {columns: 1}}

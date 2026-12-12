@@ -135,6 +135,13 @@ async function serve() {
     await require('./verify-date-header.cjs')(browser, base, out);
     await require('./verify-analytics-journeys.cjs')(browser, base, out, axePath);
     await require('./verify-table-lore.cjs')(browser, base, out, axePath);
+    if (local && process.env.CUAI_DESIGN_BASE_REF) {
+      const changedFiles = require('node:child_process').execFileSync('git',
+        ['diff','--name-only',process.env.CUAI_DESIGN_BASE_REF+'...HEAD'], {encoding:'utf8'}).split('\n');
+      if (changedFiles.some(file=>/publisher-2|^tests\/design\/verify-site\.cjs$/.test(file))) {
+        await require('./verify-publisher-2.cjs')(browser, base, out);
+      }
+    }
   } finally { await browser.close(); if (local) await new Promise(resolve => local.server.close(resolve)); }
   const failures = results.filter(r => r.failed.length);
   const cacheAfter = cacheSnapshot(cachePath());

@@ -125,6 +125,18 @@ async function reconcileSentQueue(bufferResponse){
  return changed;
 }
 (async()=>{
+ if (process.env.GITHUB_EVENT_NAME==='push' && process.env.GITHUB_EVENT_PATH) {
+   const event=JSON.parse(fs.readFileSync(process.env.GITHUB_EVENT_PATH,'utf8'));
+   if (/^[0-9a-f]{40}$/.test(event.before) && event.after===process.env.DEPLOYED_SHA) {
+     const changes=require('node:child_process').execFileSync('git',['diff','--name-only',event.before,event.after],{encoding:'utf8'}).trim().split('\n');
+     if (changes.includes('automation/publisher-2-ledger.json') && !changes.includes('automation/social-queue.json')) {
+       receipts.status='website-only';
+       save();
+       console.log('Publisher 2.0 website operation. Distribution retains its own schedule.');
+       return;
+     }
+   }
+ }
  if(!/^[a-f0-9]{40}$/.test(process.env.DEPLOYED_SHA||''))throw Error('invalid_deployment_sha');
  const current=await github('/commits/main');if(current.sha!==process.env.DEPLOYED_SHA){receipts.status='superseded';save();console.log('A newer main commit exists; its production deployment owns the next run.');return;}
  // Main pushes can precede Vercel promotion. A report-only commit may also be

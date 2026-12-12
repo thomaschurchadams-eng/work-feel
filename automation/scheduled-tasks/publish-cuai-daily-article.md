@@ -1,5 +1,9 @@
 # Publish CUAI Daily Article — Authoritative Cloud Task Policy
 
+## Publisher 2.0 transfer effective on production activation
+
+When `automation/publisher-2-ledger.json` assigns the writer to `publisher-2` on production main, `automation/scheduled-tasks/publisher-2.md` controls all News and Alert release, correction, recovery and counting decisions. This takes precedence over all conflicting instructions below, including dated exceptions. Historical 1.0 publishing and social dispatch instructions retire for these roles. The Operating System and Reliability Watch retain independent observation, analytics and learning duties. Money and Local retain their independent publishing authority.
+
 For November 30, 2026 only, the Daily Publisher may append newly sourced developments to the current edition. Preserve every prior inventory row in its original order. Run the ordinary discovery and scorer on the combined inventory, preserve the morning receipt, and check the primary source and editorial ledger for each addition before selecting an article. If live and in-flight distinct developments together fall below ten, immediately run another primary-source pass while existing packages validate. Persist each admission or rejection. Limit each pass to 30 new candidates and preserve the cumulative inventory across passes. Record the updated count and retain all per-story validation and public verification.
 
 

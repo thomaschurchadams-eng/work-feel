@@ -25,7 +25,7 @@ test.before(async () => {
   checkFixtureChain = createChainValidator();
 });
 test.after(() => { if (process.env.CUAI_ORDERING_EVIDENCE_PATH) fs.writeFileSync(process.env.CUAI_ORDERING_EVIDENCE_PATH, JSON.stringify({ simulationOnly: true, realGitIdentities: true, traces }, null, 2) + '\n'); });
-function fixture(t, { checkoutTransport = false } = {}) {
+function fixture(t, { checkoutTransport = false, historical = false } = {}) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'cuai-two-ref-'));
   t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
   const run = (exe, args, options = {}) => spawnSync(exe, args, { cwd: dir, encoding: 'utf8', ...options, env: { ...process.env, GIT_AUTHOR_DATE: stamp, GIT_COMMITTER_DATE: stamp, ...(options.env || {}) } });
@@ -35,7 +35,11 @@ function fixture(t, { checkoutTransport = false } = {}) {
   assert.equal(run('git', ['clone', '--quiet', '--shared', root, '.']).status, 0);
   git('config', 'user.name', 'Isolated publisher'); git('config', 'user.email', 'publisher@example.invalid');
   git('config', 'commit.gpgsign', 'false'); git('config', 'core.hooksPath', path.join(dir, 'no-hooks'));
-  git('checkout', '-B', 'main');
+  // Two positive 1.0 simulations explicitly require a pre-transfer source tree.
+  // Keep the exact historical commit and run the current CLI against it.
+  // The live gate and all other fixtures continue to use the current revision.
+  if (historical) git('checkout', '-B', 'main', '138557829a89a42e05e693a24894b2e9a4ed8ca1');
+  else git('checkout', '-B', 'main');
   const trace = { test: t.name, events: [] }; traces.push(trace);
   const head = ref => git('rev-parse', ref || 'main');
   const state = ref => JSON.parse(readGitBlob(`${ref || 'main'}:${STATE}`, { cwd: dir }).toString('utf8'));
@@ -196,7 +200,7 @@ function fixture(t, { checkoutTransport = false } = {}) {
   return { dir, git, head, state, blob, persist, prepare, article, snapshots, review, checkpoint, observe, acceptance, merge, close, ci, chain, trace, run, check, commit, readers };
 }
 test('three real two-ref article graphs retain exact heads, canonical checkpoints and unchanged full history anchor', async t => {
-  const f = fixture(t, { checkoutTransport: true }), start = f.head(); let firstRelease;
+  const f = fixture(t, { checkoutTransport: true, historical: true }), start = f.head(); let firstRelease;
   for (let number = 1; number <= 3; number++) {
     f.prepare(number); const h = f.article(number);
     assert.equal(f.state().current.fullArticleCount, number - 1, 'preparation is not a publication');
@@ -280,7 +284,7 @@ test('unchanged-state article bypass, two articles and weekend package admission
   const inputs = f.snapshots(h); inputs.main.state.current.date = '2026-11-14'; assert.throws(() => planner.validateArticleReview(inputs), /weekday-slots/);
 });
 test('native PR review admits a separately prepared later article while its predecessor validates', async t => {
-  const f = fixture(t);
+  const f = fixture(t, { historical: true });
   f.prepare(1);
   const predecessorHead = f.article(1);
   f.checkpoint(predecessorHead, 1);
@@ -419,4 +423,13 @@ test('stored-state ancestry permission and rate-limit denials retain exact categ
     await assert.rejects(planner.verifyStoredStateUsingGitHubTools({ ...io, tools, plan, commit }), error => error.code === category && error.target === `thomaschurchadams-eng/work-feel${suffix}`);
     assert.equal(f.head(), commit);
   }
+});
+
+test('active 2.0 ownership rejects even a prepared single legacy News write', t => {
+  const f = fixture(t);
+  f.prepare(1);
+  const head = f.article(1);
+  const result = f.ci(head);
+  assert.notEqual(result.status, 0);
+  assert.match(result.stderr, /New News releases require a reviewed Publisher 2.0 batch/);
 });
