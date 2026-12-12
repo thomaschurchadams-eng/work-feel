@@ -75,7 +75,20 @@ module.exports = async function verifyPublisher(browser, base, out) {
     const checkPreserved = async () => {
       for(const file of hiddenRoutes)assert.equal(digest(source(file)),original[file],file);
       for (const file of ['index.html','news.html']){
-        for(const match of read(file).matchAll(/href="([^"]+)"/g))assert.ok(source(file).includes(match[0]),'Lost '+match[1]);
+        const current = read(file);
+        const region = /<!-- edition:start -->([\s\S]*?)<!-- edition:end -->/;
+        const edition = current.match(region);
+        assert.ok(edition, 'Missing previous daily edition');
+        const updated = source(file);
+        const retained = updated.replace(region, '');
+        for (const match of current.replace(region, '').matchAll(/href="([^"]+)"/g)) {
+          assert.ok(retained.includes(match[0]), 'Lost '+match[1]);
+        }
+        // The next edition can replace a chart and its citation. Every
+        // former lead and supporting story must still be reachable below it.
+        for (const match of edition[1].matchAll(/href="(\/news\/[^"#?]+\.html)"/g)) {
+          assert.ok(retained.includes(match[0]), 'Former edition story lost from archive: '+match[1]);
+        }
       }
     };
     const walkArchive = async label => {

@@ -33,11 +33,9 @@ module.exports = async (browser, base, out, axePath) => {
       assert.equal(await card.locator('.tl-reveal').isVisible(),false);
       assert.ok(await card.evaluate((el,home)=>{
         const before=(a,b)=>!!(a&&b&&(a.compareDocumentPosition(b)&Node.DOCUMENT_POSITION_FOLLOWING));
-        const anchor=document.querySelector(home?'.latest-alert-section':'main .article-body');
-        const next=anchor?.nextElementSibling;
-        return (next===el || (next?.matches('.institute-banner[data-cai-banner-placement="contextual_followup"]')&&next.nextElementSibling===el))
-          && before(el,document.querySelector('.cuai-house-campaign'))&&before(el,document.querySelector('footer.footer'))
-          &&(!home||before(el,document.querySelector('.home-news-grid')));
+        const reading=document.querySelector(home?'.home-news-grid':'main .related-coverage') || document.querySelector('main .article-body');
+        return before(reading,el) && !el.nextElementSibling
+          && before(el,document.querySelector('.cuai-house-campaign')) && before(el,document.querySelector('footer.footer'));
       },name==='home'));
       await card.evaluate(el=>window.scrollTo(0,el.getBoundingClientRect().top+window.scrollY-64));
       if(width===390&&['home','article'].includes(name)) await page.screenshot({path:path.join(out,'table-lore-'+name+'-390-before.png'),animations:'disabled'});

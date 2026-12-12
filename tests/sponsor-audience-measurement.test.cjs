@@ -17,7 +17,8 @@ test('inquiry uses the selected audience and market at click time and counts it 
     addEventListener(type, fn) { this.onChange = fn; }
   };
   const fields = { 'sponsor-audience': audience, 'sponsor-market': market,
-    'sponsor-market-field': {}, 'sponsor-availability': {}, 'sponsor-inquiry-fields': {} };
+    'sponsor-market-field': {}, 'sponsorship-approach': {}, 'sponsor-news-example': {},
+    'sponsor-news-extras': {}, 'sponsor-pilot': {}, 'sponsor-pilot-title': {}, 'sponsor-pilot-description': {}, 'sponsor-availability': {}, 'sponsor-inquiry-fields': {} };
   const links = Array.from({ length: 2 }, () => ({
     dataset: {}, getAttribute: () => 'mailto:info@example.test',
     addEventListener(type, fn) { clicks.push(fn); }
@@ -32,6 +33,11 @@ test('inquiry uses the selected audience and market at click time and counts it 
   assert.equal(links[0].dataset.sponsorAudience, 'local');
   market.value = 'dfw';
   market.onChange();
+  assert.equal(fields['sponsor-pilot'].hidden, false);
+  assert.equal(fields['sponsor-pilot-title'].textContent, 'Ask about a pilot with Dallas–Fort Worth');
+  assert.equal(fields['sponsorship-approach'].hidden, true);
+  assert.equal(fields['sponsor-news-example'].hidden, true);
+  assert.equal(fields['sponsor-news-extras'].hidden, true);
   clicks.forEach(click => click());
   assert.equal(sent.length, 1);
   assert.equal(sent[0][0], 'cuai_sponsor_inquiry_intent');

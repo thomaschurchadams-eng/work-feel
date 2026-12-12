@@ -23,7 +23,7 @@ function harness(hash = '') {
     document: { querySelector: id => elements[id.slice(1)], getElementById: id => elements['alerts-list'].innerHTML.includes(`id="${id}"`) ? linked : null },
     window: { location: { hash }, addEventListener(type, fn) { listeners['window:' + type] = fn; }, requestAnimationFrame: fn => fn() }
   });
-  vm.runInContext(slice('  const alertsData = [', '  const parseAlertDate') + slice('  const parseAlertDate', '  const getFreshHomepageWatchItems') + slice('  const prepareAlerts', '  const renderAlertsTicker') + slice('  const alertsList', '  const addArticleNewsletterCta'), context);
+  vm.runInContext(slice('  const alertsData = [', '  const parseAlertDate') + slice('  const parseAlertDate', '  const getFreshHomepageWatchItems') + slice('  const prepareAlerts', '  const renderAlertsTicker') + slice('  const alertsList', '  // End of the Alerts archive'), context);
   const read = expression => vm.runInContext(expression, context);
   const search = value => { elements['alert-search'].value = value; listeners['alert-search:input'](); };
   const recent = value => { elements['alert-recent-only'].checked = value; listeners['alert-recent-only:change'](); };

@@ -19,6 +19,11 @@
     money: 'Register interest in reaching household money readers. We will confirm available formats and measured reach before proposing a placement.',
     local: 'Register interest in a local audience. We will confirm market availability and measured reach before proposing a placement.'
   };
+  const newsSections = ['sponsorship-approach', 'sponsor-news-example', 'sponsor-news-extras']
+    .map(id => document.getElementById(id));
+  const pilot = document.getElementById('sponsor-pilot');
+  const pilotTitle = document.getElementById('sponsor-pilot-title');
+  const pilotDescription = document.getElementById('sponsor-pilot-description');
   const mediaKit = links[0].getAttribute('href');
   // Private preview hosts receive a plain path. The browser reads the referral from the fragment.
   const query = new URLSearchParams(window.location.search);
@@ -34,7 +39,17 @@
     const local = selected === 'local';
     marketField.hidden = !local;
     market.disabled = !local;
+    const marketName = local && market.value ? markets.get(market.value) : '';
+    const desk = marketName || names.get(selected);
     note.textContent = availability[selected];
+    for (const section of newsSections) section.hidden = selected !== 'news';
+    pilot.hidden = selected === 'news';
+    if (!pilot.hidden) {
+      pilotTitle.textContent = 'Ask about a pilot with ' + desk;
+      pilotDescription.textContent = selected === 'money'
+        ? 'Tell us which household money decision your campaign supports. We’ll check available placements and share any verified CUAI Money audience figures.'
+        : 'Tell us which community you want to reach and your campaign dates. We’ll confirm local availability and share any verified audience figures for the requested market.';
+    }
     let destination = mediaKit;
     if (selected !== 'news') {
       const label = names.get(selected) + (local && market.value ? ' · ' + markets.get(market.value) : '');
@@ -44,7 +59,7 @@
     for (const link of links) {
       link.href = destination;
       link.dataset.sponsorAudience = local ? (market.value || 'local') : selected;
-      link.textContent = selected === 'news' ? 'Get the media kit and a campaign recommendation' : 'Open a sponsorship inquiry email';
+      link.textContent = selected === 'news' ? 'Request a media kit by email' : 'Ask about a pilot by email';
     }
   }
 
