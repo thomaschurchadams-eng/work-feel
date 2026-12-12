@@ -496,7 +496,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "North Carolina’s Summit Credit Union Picks Mahalo Banking",
         "url": "https://creditunionainews.com/news/summit-mahalo-digital-banking.html",
-        "nextReviewAt": "2026-12-12T10:45:29.531Z",
+        "nextReviewAt": "2026-12-12T11:22:22.535Z",
         "nextAction": "Review the exact hosted job and visually inspect the matching artifact before release.",
         "evidence": {
           "articleSelection": {
@@ -512,13 +512,36 @@
           },
           "pending": {
             "prNumber": 624,
-            "head": "6c58e1fd293b74f8d590140c753d1b08cbab775c",
-            "run": 48963957528,
-            "job": 150599360605,
+            "head": "8e152312949596d5bdc69a530b96091662bb298c",
+            "run": 48967292954,
+            "job": 150609869364,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-12T10:45:29.531Z"
-          }
+            "nextReviewAt": "2026-12-12T11:22:22.535Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 624,
+              "head": "6c58e1fd293b74f8d590140c753d1b08cbab775c",
+              "run": 48963957528,
+              "job": 150599360605,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-12T10:45:29.531Z",
+              "status": "superseded",
+              "observedAt": "2026-12-12T11:12:24.278Z",
+              "terminalValidation": {
+                "head": "6c58e1fd293b74f8d590140c753d1b08cbab775c",
+                "run": 48963957528,
+                "job": 150599360605,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-12T10:43:47.086Z"
+              }
+            }
+          ]
         }
       },
       {
@@ -557,7 +580,7 @@
       "checkedAt": "2026-12-12T10:02:48.569Z",
       "commit": "1b22e65a5536eb5086f0eaee0b38fb3a3854b10b"
     },
-    "outcomeSlot": 3,
+    "outcomeSlot": 6,
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "credit-union-industry",
