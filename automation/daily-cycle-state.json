@@ -3,7 +3,7 @@
   "timezone": "America/New_York",
   "current": {
     "date": "2026-12-12",
-    "status": "in-progress",
+    "status": "held",
     "fullArticleCount": 6,
     "alertCount": 0,
     "publications": [
@@ -582,7 +582,10 @@
         "status": "editorial-hold",
         "accountableOwner": "daily-publisher",
         "holdReason": "No additional distinct and timely evidence-backed story after the first pass, source-family refill and final route check.",
-        "nextAction": "Reconsider only on materially new evidence in a new authorized edition; no backfill."
+        "nextAction": "Reconsider only on materially new evidence in a new authorized edition; no backfill.",
+        "evidence": {
+          "actualEditorialCloseoutAt": "2026-12-12T11:25:16.144Z"
+        }
       },
       {
         "slot": 8,
@@ -613,7 +616,7 @@
       "checkedAt": "2026-12-12T10:02:48.569Z",
       "commit": "1b22e65a5536eb5086f0eaee0b38fb3a3854b10b"
     },
-    "outcomeSlot": 6,
+    "outcomeSlot": 7,
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "credit-union-industry",
@@ -1015,6 +1018,29 @@
           "decision": "Local community impact is real but release describes routine program, with no new transfer mechanism or verified outcome."
         }
       ]
+    },
+    "outcomeScope": "cycle",
+    "shortfall": {
+      "target": 10,
+      "live": 6,
+      "unfilled": 4,
+      "classification": "editorial-source-quality",
+      "stage": "find-and-qualify",
+      "reason": "24 distinct candidates across the five directions and eight beats; six qualified, no backups, six scoring places unused after the untried cited source routes yielded no distinct dated actionable event. No additional same-edition fill is authorized.",
+      "recordedAt": "2026-12-12T11:25:16.144Z"
+    },
+    "socialDecision": {
+      "decision": "hold",
+      "reason": "NCUA ranked for practical treasury and lending use. Company timeline returned HTTP 999, preventing direct-post duplicate clearance. Authorized Buffer inventory returned 83 historical sent entries; no reservation, submission or public post.",
+      "rankedUrl": "https://creditunionainews.com/news/ncua-q3-2026-loans-outpace-shares.html",
+      "observations": {
+        "inventoryRun": 48962476523,
+        "inventoryComplete": true,
+        "inventoryRecords": 83,
+        "companyTimelineHTTP": 999
+      },
+      "attempts": 0,
+      "accepted": 0
     }
   },
   "history": [
