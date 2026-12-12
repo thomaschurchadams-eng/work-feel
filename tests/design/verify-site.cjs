@@ -138,6 +138,9 @@ async function serve() {
     if (local && process.env.CUAI_DESIGN_BASE_REF) {
       const changedFiles = require('node:child_process').execFileSync('git',
         ['diff','--name-only',process.env.CUAI_DESIGN_BASE_REF+'...HEAD'], {encoding:'utf8'}).split('\n');
+      if (changedFiles.some(file => ['assets/styles.css','tests/design/verify-reader.cjs'].includes(file))) {
+        await require('./verify-reader.cjs')(browser, base, out);
+      }
       if (changedFiles.some(file=>/publisher-2|^tests\/design\/verify-site\.cjs$/.test(file))) {
         await require('./verify-publisher-2.cjs')(browser, base, out);
       }
