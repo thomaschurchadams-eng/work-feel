@@ -492,12 +492,12 @@
       },
       {
         "slot": 6,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "North Carolina’s Summit Credit Union Picks Mahalo Banking",
         "url": "https://creditunionainews.com/news/summit-mahalo-digital-banking.html",
         "nextReviewAt": "2026-12-12T11:22:22.535Z",
-        "nextAction": "Review the exact hosted job and visually inspect the matching artifact before release.",
+        "nextAction": "Exact hosted screenshots accepted; verify live article, artwork and latest listings after normal merge.",
         "evidence": {
           "articleSelection": {
             "candidateId": "summit-mahalo-digital-banking",
@@ -541,7 +541,34 @@
                 "observedAt": "2026-12-12T10:43:47.086Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "8e152312949596d5bdc69a530b96091662bb298c",
+            "run": 48967292954,
+            "job": 150609869364,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-12T11:23:18.036Z"
+          },
+          "terminalAcceptance": {
+            "head": "8e152312949596d5bdc69a530b96091662bb298c",
+            "run": 48967292954,
+            "job": 150609869364,
+            "runAttempt": 1,
+            "artifactId": 16614058084,
+            "artifactSha256": "ec737d4886a73305ebe7ac6cfefcc562269035afcc3cee1502114a11c78b8f2a",
+            "artifactSizeBytes": 156819673,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-12T11:23:25.737Z",
+            "observation": "Personally inspected complete desktop and mobile article, both homepage and News placements, the preceding Tampa Bay and Vizo cards, and missing-art and scrolled controls. Warm orange framed opening remains visually distinct in crops; full headline and readable body/related links are retained. On simulated 404 the story stays readable without disturbing preceding art; exact checks show successful recovery and a non-sticky headline with usable links at both widths."
+          }
         }
       },
       {
