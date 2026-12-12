@@ -351,12 +351,12 @@
       },
       {
         "slot": 5,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Vizo Financial Separates December Service Credits From Its October Capital Bonus",
         "url": "https://creditunionainews.com/news/vizo-2026-capital-member-credits.html",
         "nextReviewAt": "2026-12-12T11:00:14.956Z",
-        "nextAction": "Review the exact hosted job and visually inspect the matching artifact before release.",
+        "nextAction": "Exact hosted screenshots accepted; verify live article, artwork and latest listings after normal merge.",
         "evidence": {
           "articleSelection": {
             "candidateId": "vizo-2026-capital-member-credits",
@@ -400,7 +400,34 @@
                 "observedAt": "2026-12-12T10:38:26.334Z"
               }
             }
-          ]
+          ],
+          "terminalValidation": {
+            "head": "8b41050071faeabb95015f507cdc4069035f1c28",
+            "run": 48965277020,
+            "job": 150603525585,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-12T10:58:36.059Z"
+          },
+          "terminalAcceptance": {
+            "head": "8b41050071faeabb95015f507cdc4069035f1c28",
+            "run": 48965277020,
+            "job": 150603525585,
+            "runAttempt": 1,
+            "artifactId": 16612972826,
+            "artifactSha256": "7ff14f84323ef9eb238414ec6b7681667d9b6b566568959fb2278f8e530ff90c",
+            "artifactSizeBytes": 155992356,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-12T10:58:44.695Z",
+            "observation": "Personally inspected the complete mobile and desktop story, both News and homepage placements, the preceding Fannie Mae and COCC cards, and both missing-art and scrolled controls. The winter-window cash box remains recognizable in the card crop; the full headline, credit terms and links are readable without collision, and the 404 cards retain usable text and unaffected neighboring art. Exact checks confirm artwork recovery, non-sticky headline and usable links at both widths."
+          }
         }
       },
       {
