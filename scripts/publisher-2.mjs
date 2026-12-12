@@ -69,6 +69,23 @@ function checkItem(item, at) {
 function imagePath(item) {
   return item.image ? '/assets/'+item.id+'-'+item.image.sha256.slice(0,16)+'.webp' : '/assets/download.png';
 }
+// Both public entry points use one ordered edition. Corrections keep their place
+// and original date. A refill extends that date instead of replacing its lead.
+export function renderEdition(rows, date) {
+  assert.ok(rows.length && new Set(rows.map(s=>s.path)).size===rows.length);
+  const [lead,...rest]=rows;
+  const art=lead.visual ? '<figure><img fetchpriority="high" src="'+esc(lead.visual.src)+'" alt="'+esc(lead.visual.alt)+'">'+
+    (lead.visual.caption?'<figcaption>'+esc(lead.visual.caption)+'</figcaption>':'')+'</figure>' : '';
+  const entries=rest.map(s=>'<li><span>'+esc(s.beat)+'</span><a href="'+esc(s.path)+'">'+esc(s.headline)+'</a></li>');
+  return '<section id="daily-edition" class="cuai-edition" aria-labelledby="edition-heading">'+
+    '<div class="edition-date"><span>The daily edition</span><time datetime="'+date+'">'+dateLabel(date+'T12:00:00Z')+'</time></div>'+
+    '<div class="edition-lead"><div><p class="edition-beat">'+esc(lead.beat)+'</p>'+
+    '<h1 class="page-title" id="edition-heading"><a href="'+esc(lead.path)+'">'+esc(lead.headline)+'</a></h1>'+
+    '<p class="edition-deck">'+esc(lead.deck)+'</p></div>'+art+'</div>'+
+    (entries.length?'<div class="edition-list"><h2 class="section-title">In this edition</h2><ol>'+entries.join('')+'</ol></div>':'')+
+    '</section>';
+}
+
 function card(item) {
   const image = item.image ? '<div class="card-image"><img src="'+imagePath(item)+'" alt="'+esc(item.image.alt)+'"></div>' : '';
   return '<article class="card" data-publisher-story="'+item.id+'" data-tags="reporting '+esc(item.attributes['data-editorial-function'])+'">'+image+
@@ -184,6 +201,9 @@ function compile(batch, read) {
     const markup = page(item,record,read);
     record.pageHash=digest(markup);
     record.card=card(item);
+    record.deck=item.deck;
+    record.beat=item.beat;
+    if(item.image)record.visual={src:imagePath(item),alt:item.image.alt,caption:item.image.caption};
     files[route.slice(1)] = markup;
     news.push({item,record,old});
   }
@@ -196,11 +216,10 @@ function compile(batch, read) {
         text=text.replace(old.card,()=>record.card);
       }
       if(additions.length) text=inject(text,marker,'\n'+additions.map(x=>x.record.card).join('\n'));
-      if(name==='news.html'){
+      {
         const rows=ledger.stories.filter(s=>s.desk==='News');
         const latest=rows.map(s=>day(s.original)).sort().pop();
-        const links=rows.filter(s=>day(s.original)===latest).map(s=>'<li><a href="'+s.path+'">'+esc(s.headline)+'</a></li>');
-        const toc='<section id="daily-edition" class="cuai-edition" aria-labelledby="edition-heading"><h2 id="edition-heading" class="section-title">The daily edition <time datetime="'+latest+'">'+dateLabel(latest+'T12:00:00Z')+'</time></h2><ol>'+links.join('')+'</ol></section>';
+        const toc=renderEdition(rows.filter(s=>day(s.original)===latest),latest);
         const region=/<!-- edition:start -->[^]*?<!-- edition:end -->/g;
         assert.equal(text.match(region)?.length,1,'Missing daily edition list');
         text=text.replace(region,()=>'<!-- edition:start -->'+toc+'<!-- edition:end -->');

@@ -2746,3 +2746,44 @@ body.page-alerts-index #alerts-list > .alert-card:first-child .muted-label { col
   .money-invitation-panel { grid-template-columns: minmax(0, 1fr); }
   .money-invitation-art { aspect-ratio: 2.05; }
 }
+
+/* Shared 2.0 reading surface. Historical story markup and independent desks retain their structure. */
+:root {
+  --ink:#112e3c; --navy:#112e3c; --navy-deep:#112e3c;
+  --paper:#fbfbf6; --paper-deep:#edf4ee; --muted:#3c5653; --rule:#b8c6bf;
+  --teal:#006954; --link-teal:#006954; --copper:#006954; --copper-light:#d8ede1;
+}
+body {background:var(--paper)}
+.site-header {background:var(--paper);border-color:var(--rule)}
+.site-header::before {height:7px;background:var(--ink)}
+.site-header .navbar {min-height:74px;padding:10px 0;gap:1rem}
+.site-header .brand {height:auto;max-width:none;gap:0;text-decoration:none}
+.site-header .brand-logo {position:absolute;width:1px;height:1px;clip-path:inset(50%)}
+.site-header .brand:has(.brand-logo)::after {
+  font:700 clamp(1.55rem,2.65vw,2.6rem)/1 var(--font-display);
+  letter-spacing:-.055em;max-width:none;white-space:nowrap;color:var(--ink);
+}
+.site-header .nav-links a {text-transform:none;font-size:.92rem;letter-spacing:0;font-weight:600;padding:.6rem .54rem}
+.site-header .nav-links .nav-subscribe {background:var(--teal);border-color:var(--teal);color:white;padding-inline:.85rem}
+.site-header .nav-links .nav-subscribe:hover {background:var(--ink);border-color:var(--ink)}
+body main h1.page-title {font-weight:400;letter-spacing:-.04em;border-bottom:3px double var(--ink)}
+body main h2.section-title {letter-spacing:-.025em}
+main .card {box-shadow:none;border-radius:0}
+main .card .card-title {font-family:var(--font-display)}
+body main .card h3.card-title {font-weight:500;letter-spacing:-.018em}
+body.page-alerts-index .alerts-toolbar {background:var(--paper-deep);border-inline:0}
+body.page-alerts-index #alerts-list > .alert-card:first-child {background:var(--ink);border-left:5px solid var(--teal)}
+body.page-alerts-index #alerts-list > .alert-card:first-child h3 {font-weight:400}
+body .latest-alert-section {background:var(--paper);border:0;padding:0 0 1.7rem}
+body .latest-alert-shell {max-width:68rem;margin:auto;border-left:0;border-top:5px solid var(--teal)}
+body .footer {border-top:4px double var(--rule)}
+body .footer-brand {font:700 1.5rem var(--font-display);letter-spacing:-.04em}
+@media(max-width:1199px) {
+  .site-header .navbar {min-height:60px}
+  .site-header .brand:has(.brand-logo)::after {font-size:clamp(1.27rem,6.55vw,2.15rem)}
+  .site-header .nav-links a {padding:.67rem}
+}
+@media(min-width:1200px) {
+  .site-header .brand:has(.brand-logo)::after {font-size:clamp(1.95rem,2.6vw,2.25rem)}
+  .site-header .nav-links a {white-space:nowrap;font-size:.875rem;padding-inline:.36rem}
+}

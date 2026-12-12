@@ -97,7 +97,21 @@ module.exports = async function verifyPublisher(browser, base, out) {
           const canonical=/<link[^>]+rel=["']canonical["'][^>]*href=["']([^"']+)/i;
           const heading=/<h1[^>]*>([^]*?)<\/h1>/i;
           assert.equal(extract(html,canonical),extract(read(file),canonical),url);
-          assert.equal(extract(html,heading),extract(read(file),heading),url);
+          if(file==='index.html'||file==='news.html'){
+            // Only these two headings rotate. Match the first story for this
+            // Eastern edition, including an earlier group on a refill day.
+            const first=JSON.parse(source(ledgerPath)).stories.find(s=>s.desk==='News' &&
+              new Intl.DateTimeFormat('sv-SE',{timeZone:'America/New_York'}).format(new Date(s.original))===edition);
+            assert.ok(first,'Expected an edition lead');
+            const title=first.headline.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+              .replaceAll('"','&quot;').replaceAll("'",'&#39;');
+            assert.equal(extract(html,heading),'<a href="'+first.path+'">'+title+'</a>',url);
+            assert.equal((html.match(/<h1\b/g)||[]).length,1,url);
+            assert.ok(html.includes('<time datetime="'+edition+'">'),url);
+            assert.ok(html.includes('<title>'+extract(read(file),/<title>(.*?)<\/title>/)+'</title>'),url);
+          }else{
+            assert.equal(extract(html,heading),extract(read(file),heading),url);
+          }
           return {url,status:200,canonical:extract(html,canonical),heading:extract(html,heading),hash:digest(html)};
         }));
         inventory.push(...rows);
@@ -110,6 +124,13 @@ module.exports = async function verifyPublisher(browser, base, out) {
     for(const {width,page} of contexts) {
       await page.goto(base);
       assert.equal(await page.locator('[data-publisher-story^="trial-story-"]').count(),10);
+      for(const item of news) {
+        const link=page.locator('#daily-edition a[href="'+item.path+'"]');
+        assert.equal(await link.innerText(),item.headline);
+        assert.ok(await link.isVisible());
+      }
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+      await page.locator('.home-archive summary').click();
       await page.locator('[data-publisher-story="'+news[0].id+'"] a').click();
       for(const item of news){
         await page.goto(origin+'/news.html');
