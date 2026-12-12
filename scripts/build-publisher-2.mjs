@@ -56,10 +56,37 @@ export function prepare(input, read) {
   return {...files,...images};
 }
 
+// Diagnostics only. Preserve order, check against the deployed archive and
+// previously accepted stories, and never write a silently shortened release.
+export function preflight(input, read) {
+  const accepted=[], held=[];
+  assert.equal(input.journal.mode,'ordinary');
+  const ids=input.release.ids;
+  assert.ok(Array.isArray(ids) && ids.length>0);
+  const desks=new Set(input.journal.events.filter(x=>x.type==='seen' && ids.includes(x.story)).map(x=>x.desk));
+  assert.equal(desks.size,1,'Separate News and Alerts');
+  for(const id of ids){
+    try {
+      prepare({...input,release:{...input.release,ids:[...accepted,id]}},read);
+      accepted.push(id);
+    } catch(error) {
+      if(error.code && error.code!=='ERR_ASSERTION') throw error;
+      held.push({id,reason:error.message.slice(0,180)});
+    }
+  }
+  return {accepted,held};
+}
+
 if (typeof process!=='undefined' && process.argv[1]?.endsWith('/build-publisher-2.mjs')) {
   const [input,output] = process.argv.slice(2);
   assert.ok(input && output, 'Usage: node scripts/build-publisher-2.mjs private-input.json empty-output-directory');
-  const files=prepare(JSON.parse(fs.readFileSync(input,'utf8')),file=>fs.readFileSync(file,'utf8'));
+  const packet=JSON.parse(fs.readFileSync(input,'utf8'));
+  const read=file=>fs.readFileSync(file,'utf8');
+  if(output==='--check'){
+    console.log(JSON.stringify(preflight(packet,read)));
+    process.exit(0);
+  }
+  const files=prepare(packet,read);
   fs.mkdirSync(output,{recursive:true});
   assert.equal(fs.readdirSync(output).length,0,'Use an empty staging directory');
   for(const [file,value] of Object.entries(files)){

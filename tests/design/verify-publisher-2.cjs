@@ -110,6 +110,13 @@ module.exports = async function verifyPublisher(browser, base, out) {
     for(const {width,page} of contexts) {
       await page.goto(base);
       assert.equal(await page.locator('[data-publisher-story^="trial-story-"]').count(),10);
+      for(const item of news) {
+        const link=page.locator('#daily-edition a[href="'+item.path+'"]');
+        assert.equal(await link.innerText(),item.headline);
+        assert.ok(await link.isVisible());
+      }
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+      await page.locator('.home-archive summary').click();
       await page.locator('[data-publisher-story="'+news[0].id+'"] a').click();
       for(const item of news){
         await page.goto(origin+'/news.html');

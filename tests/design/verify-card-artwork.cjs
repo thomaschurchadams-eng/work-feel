@@ -50,10 +50,18 @@ module.exports = async function verifyCardArtwork(browser, base, out, axePath) {
       assert.equal(await card.locator('.card-image').isVisible(), false);
       assert.equal(await card.locator('h3').textContent(), authored[first].title);
       assert.deepEqual(await card.locator('a').evaluateAll(links => links.map(a => a.getAttribute('href'))), authored[first].links);
-      const negative = await inspect(); assert.equal(negative.overflow, false); assert.deepEqual(negative.broken, [authored[first].images[0]]); assert.deepEqual(negative.placeholders, []);
+      // The same authored image can also lead the edition. Every copy must
+      // report the failure, and all of them must recover without a route change.
+      const affected = page.locator('img[src="'+authored[first].images[0]+'"]');
+      const copies = await affected.count();
+      assert.ok(copies >= 1);
+      const negative = await inspect(); assert.equal(negative.overflow, false); assert.deepEqual(negative.broken, Array(copies).fill(authored[first].images[0])); assert.deepEqual(negative.placeholders, []);
       await card.scrollIntoViewIfNeeded(); await page.screenshot({ path: path.join(out, `card-artwork-404-${width}.png`) });
       await context.unroute(src);
-      await card.locator('img').evaluate(image => { image.src = image.getAttribute('src'); });
+      await affected.evaluateAll(images => Promise.all(images.map(image => {
+        image.src=image.getAttribute('src');
+        return image.decode();
+      })));
       await page.waitForFunction(index => {
         const card = document.querySelectorAll('.grid.cards-3 .card')[index];
         return card.dataset.artworkState === 'authored' && card.querySelector('img').naturalWidth > 0 && !card.querySelector('img').hidden;

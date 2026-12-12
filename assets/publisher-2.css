@@ -1,33 +1,52 @@
-/* Scope the new edition to its reading list and newly published articles. */
-.cuai-edition, .article-shell[data-story-id] {
-  --cuai-ink: #112e3c;
-  --cuai-green: #006954;
-  --cuai-rule: #b8c6bf;
-  color: var(--cuai-ink);
-  overflow-wrap: anywhere;
+/* CUAI reader, shared by the public front page and the News desk. */
+.edition-news.section { padding-top:0 }
+.cuai-edition,.article-shell[data-story-id] {
+  --cuai-ink:#112e3c; --cuai-green:#006954; --cuai-rule:#b8c6bf;
+  color:var(--cuai-ink); overflow-wrap:anywhere;
 }
-.cuai-edition {
-  margin: 1.8rem 0 2.2rem;
-  border-block: 3px double var(--cuai-ink);
-  padding-block: 1.15rem .75rem;
-  scroll-margin-top: 8rem;
+#daily-edition {scroll-margin-top:6rem}
+.edition-front,.edition-news>.container {max-width:68rem}
+.edition-date,.edition-actions,.local-invitation {
+  display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.6rem 1rem;
 }
-.cuai-edition .section-title {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: .45rem;
-  margin: 0 0 .75rem;
-  font: 700 clamp(1.45rem, 3vw, 2.1rem)/1.2 Georgia, serif;
-  color: var(--cuai-ink);
+.edition-date {
+  border-bottom:3px double var(--cuai-ink); padding:1.05rem 0 .75rem;
+  color:var(--cuai-green); font:650 .95rem/1.35 var(--font-sans);
 }
-.cuai-edition time {color: var(--cuai-green); font: 600 .98rem/1.45 system-ui,sans-serif}
-.cuai-edition ol {columns: 2; column-gap: 2.6rem; list-style: none; counter-reset: cuai-item; padding: 0; margin: 0}
-.cuai-edition li {break-inside: avoid; border-top: 1px solid var(--cuai-rule); counter-increment: cuai-item}
-.cuai-edition li a {display: flex; gap: 1rem; padding: 1rem 0; font: 600 1.18rem/1.35 Georgia,serif; color: var(--cuai-ink)}
-.cuai-edition li a::before {content:counter(cuai-item,decimal-leading-zero); flex: 0 0 2ch; white-space: nowrap; font: 600 .92rem/1.65 system-ui,sans-serif; color: var(--cuai-green)}
-.cuai-edition li a:is(:hover,:focus-visible) {color: var(--cuai-green); text-decoration: underline; text-underline-offset:.2em}
+.edition-date time {color:#3c5653;font-weight:450}
+.edition-lead {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:center;
+  padding:clamp(1.7rem,3.6vw,3.4rem) 0; gap:clamp(1.3rem,3vw,2.6rem);
+}
+.edition-lead>div:only-child {grid-column:1/-1;max-width:54rem}
+.edition-beat,.edition-list li span {font:600 .93rem/1.4 var(--font-sans);color:var(--cuai-green);margin:0}
+body main #daily-edition h1.page-title {
+  font:400 clamp(2.3rem,4.3vw,3.95rem)/1.035 var(--font-display);
+  margin:.55rem 0 1rem; padding:0; border:0; letter-spacing:-.046em; max-width:none;
+  text-wrap:balance;
+}
+.edition-lead figure {margin:0}
+.edition-lead img {display:block;width:100%;height:auto;border-radius:2px}
+.edition-lead figcaption {margin-top:.55rem;color:#3c5653;font-size:.88rem;line-height:1.4}
+.edition-deck {font:400 clamp(1.15rem,1.8vw,1.32rem)/1.43 var(--font-display);margin:0;max-width:52ch;color:var(--cuai-ink)}
+.cuai-edition a {color:inherit;text-decoration:none}
+.cuai-edition a:is(:hover,:focus-visible) {color:var(--cuai-green);text-decoration:underline;text-decoration-thickness:1px}
+.edition-list {display:grid;grid-template-columns:minmax(9rem,.36fr) minmax(0,1.64fr);gap:.65rem 1.3rem;border-top:1px solid var(--cuai-rule);padding:1.3rem 0}
+body main .edition-list .section-title {font:600 1.42rem/1.2 var(--font-display);margin:0}
+.edition-list ol {margin:0;padding:0;list-style:none}
+.edition-list li+li {margin-top:1rem}
+.edition-list li a {display:block;font:400 clamp(1.25rem,2vw,1.56rem)/1.22 var(--font-display);margin-top:.18rem}
+.edition-actions,.local-invitation {padding:1rem 0;border-top:3px double var(--ink);margin:0 auto 1.75rem}
+.edition-actions p,.local-invitation p,body main .local-invitation .section-title {margin:0}
+.edition-actions a,.local-invitation>a,.home-archive summary {color:#006954;font:650 .97rem/1.55 var(--font-sans);text-decoration:underline;text-underline-offset:.24em}
+.home-archive summary {cursor:pointer;padding:1rem 0}
+@media(max-width:720px) {
+  .edition-list,.edition-lead {grid-template-columns:minmax(0,1fr)}
+  .edition-date {font-size:.875rem;gap:.5rem}
+  .edition-list {gap:1rem}
+  .edition-lead {padding-block:1.6rem}
+  .edition-lead img {max-height:18rem;object-fit:contain}
+}
 .article-shell[data-story-id] {max-width: 48rem; margin-inline: auto}
 .article-shell[data-story-id] .page-title {font: 500 clamp(2.15rem,5vw,3.5rem)/1.08 Georgia,serif; letter-spacing: -.035em; margin: 1rem 0}
 .article-shell[data-story-id] .article-summary {font: 1.35rem/1.5 Georgia,serif; margin-block: 1rem}
@@ -38,4 +57,6 @@
 .article-shell[data-story-id] aside p {margin: .45rem 0 0}
 .article-shell[data-story-id] .related-coverage {border-top:1px solid var(--cuai-rule); padding-top:1.25rem; margin-top:1.75rem}
 .article-shell[data-story-id] a {text-decoration:underline; text-underline-offset:.18em}
-@media(max-width:760px) {.cuai-edition ol {columns: 1}}
+
+body main .article-shell[data-story-id] .page-title {font-weight:400;letter-spacing:-.045em;border-bottom:3px double var(--ink)}
+.article-shell[data-story-id] .article-body>p {font:1.16rem/1.68 var(--font-display);margin-bottom:1rem}
