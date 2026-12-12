@@ -75,12 +75,12 @@
       },
       {
         "slot": 2,
-        "status": "technical-failure",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Fannie Mae Details New Desktop Underwriter Occupancy Flags",
         "url": "https://creditunionainews.com/news/fannie-du-occupancy-messages.html",
-        "nextReviewAt": "2026-12-12T10:40:47.338Z",
-        "nextAction": "Retry this exact GitHub job once now that the released state admits its unchanged head; retain this first attempt and use only a new exact job receipt.",
+        "nextReviewAt": "2026-12-12T10:41:35.143Z",
+        "nextAction": "Review the exact hosted job and visually inspect the matching artifact before release.",
         "evidence": {
           "articleSelection": {
             "candidateId": "fannie-du-occupancy-messages",
@@ -97,10 +97,10 @@
             "prNumber": 620,
             "head": "80d1f9496743c5dce8415653713920543066e7bc",
             "run": 48963285917,
-            "job": 150597235479,
-            "runAttempt": 1,
+            "job": 150598177110,
+            "runAttempt": 2,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-12T10:38:29.720Z"
+            "nextReviewAt": "2026-12-12T10:41:35.143Z"
           },
           "validationHistory": [
             {
@@ -123,18 +123,29 @@
                 "jobConclusion": "success",
                 "observedAt": "2026-12-12T10:26:51.713Z"
               }
+            },
+            {
+              "prNumber": 620,
+              "head": "80d1f9496743c5dce8415653713920543066e7bc",
+              "run": 48963285917,
+              "job": 150597235479,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-12T10:38:29.720Z",
+              "status": "superseded",
+              "observedAt": "2026-12-12T10:31:37.264Z",
+              "terminalValidation": {
+                "head": "80d1f9496743c5dce8415653713920543066e7bc",
+                "run": 48963285917,
+                "job": 150597235479,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-12T10:29:57.091Z"
+              }
             }
           ],
-          "terminalValidation": {
-            "head": "80d1f9496743c5dce8415653713920543066e7bc",
-            "run": 48963285917,
-            "job": 150597235479,
-            "runAttempt": 1,
-            "conclusion": "failure",
-            "runConclusion": "failure",
-            "jobConclusion": "failure",
-            "observedAt": "2026-12-12T10:29:57.091Z"
-          },
           "failureDetail": {
             "reason": "canonical-checkpoint-does-not-match-review-head: exact job read main before this branch’s canonical checkpoint became visible",
             "observedAt": "2026-12-12T10:29:57.091Z"
