@@ -101,7 +101,7 @@ function page(item, record, read) {
     '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
     '<title>'+esc(item.headline)+'</title><meta name="description" content="'+esc(item.description)+'"><link rel="canonical" href="'+url+'">',
     meta,'<script type="application/ld+json">'+JSON.stringify(schema).replaceAll('<','\\u003c')+'</script>',
-    '<link rel="stylesheet" href="/assets/styles.css"><script src="/assets/measurement-bootstrap.js"></script></head>',
+    '<link rel="stylesheet" href="/assets/styles.css"><link rel="stylesheet" href="/assets/publisher-2.css"><script src="/assets/measurement-bootstrap.js"></script></head>',
     '<body '+attrs+'><a class="skip-link" href="#main-content">Skip to content</a>',read('templates/site/header.html').trim(),
     '<main id="main-content" tabindex="-1"><section class="section"><div class="container"><article class="article-shell" data-story-id="'+item.id+'" data-revision="'+record.revision+'">',
     '<header class="article-header"><a class="link" href="/news.html">← Back to News</a><p class="tag">'+esc(item.beat)+'</p>',
@@ -196,6 +196,15 @@ function compile(batch, read) {
         text=text.replace(old.card,()=>record.card);
       }
       if(additions.length) text=inject(text,marker,'\n'+additions.map(x=>x.record.card).join('\n'));
+      if(name==='news.html'){
+        const rows=ledger.stories.filter(s=>s.desk==='News');
+        const latest=rows.map(s=>day(s.original)).sort().pop();
+        const links=rows.filter(s=>day(s.original)===latest).map(s=>'<li><a href="'+s.path+'">'+esc(s.headline)+'</a></li>');
+        const toc='<section id="daily-edition" class="cuai-edition" aria-labelledby="edition-heading"><h2 id="edition-heading" class="section-title">The daily edition <time datetime="'+latest+'">'+dateLabel(latest+'T12:00:00Z')+'</time></h2><ol>'+links.join('')+'</ol></section>';
+        const region=/<!-- edition:start -->[^]*?<!-- edition:end -->/g;
+        assert.equal(text.match(region)?.length,1,'Missing daily edition list');
+        text=text.replace(region,()=>'<!-- edition:start -->'+toc+'<!-- edition:end -->');
+      }
       if(text!==read(name)) files[name]=text;
     }
     const rows=additions.map(({item,record})=>({id:item.id,eventKey:item.event,section:'news',title:item.headline,url:item.path,

@@ -73,14 +73,44 @@ module.exports = async function verifyPublisher(browser, base, out) {
         for(const match of read(file).matchAll(/href="([^"]+)"/g))assert.ok(source(file).includes(match[0]),'Lost '+match[1]);
       }
     };
+    const walkArchive = async label => {
+      const inventory=[];
+      // Fetch the actual retained routes through loopback. Inspect injected entry pages
+      // through the same in-memory browser route used to exercise edition delivery.
+      const request=contexts[0].context.request;
+      for(let start=0; start<routes.length; start+=6){
+        const rows=await Promise.all(routes.slice(start,start+6).map(async file=>{
+          const url=new URL('/'+file.replace(/(^|\/)index\.html$/,'$1'),origin).href;
+          const result=await request.get(url,{maxRedirects:0});
+          assert.equal(result.status(),200,url);
+          assert.equal(result.url(),url);
+          const body=await result.body();
+          assert.equal(digest(body),original[file],url);
+          await result.dispose();
+          const html=source(file);
+          const extract=(content,re)=>content.match(re)?.[1] || null;
+          const canonical=/<link[^>]+rel=["']canonical["'][^>]*href=["']([^"']+)/i;
+          const heading=/<h1[^>]*>([^]*?)<\/h1>/i;
+          assert.equal(extract(html,canonical),extract(read(file),canonical),url);
+          assert.equal(extract(html,heading),extract(read(file),heading),url);
+          return {url,status:200,canonical:extract(html,canonical),heading:extract(html,heading),hash:digest(html)};
+        }));
+        inventory.push(...rows);
+      }
+      fs.writeFileSync(path.join(out,'publisher-2-'+label+'.json'),JSON.stringify(inventory,null,2));
+      return digest(JSON.stringify(inventory));
+    };
     await checkPreserved();
+    const staged=await walkArchive('candidate');
     for(const {width,page} of contexts) {
       await page.goto(base);
       assert.equal(await page.locator('[data-publisher-story^="trial-story-"]').count(),10);
       await page.locator('[data-publisher-story="'+news[0].id+'"] a').click();
       for(const item of news){
         await page.goto(origin+'/news.html');
-        await page.locator('[data-publisher-story="'+item.id+'"] a').click();
+        const entry=page.locator('#daily-edition a[href="'+item.path+'"]');
+        assert.equal(await entry.innerText(),item.headline);
+        await entry.click();
         assert.equal(await page.locator('h1').innerText(),item.headline);
         assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),'https://creditunionainews.com'+item.path);
         assert.equal(await page.locator('.article-body p').first().innerText(),item.paragraphs[0]);
@@ -121,6 +151,7 @@ module.exports = async function verifyPublisher(browser, base, out) {
       assert.ok((await page.locator('.correction-notice').innerText()).includes(amend.notice));
       assert.equal(await page.locator('.article-body p').first().innerText(),amend.paragraphs[0]);
     }
+    assert.equal(await walkArchive('switchback'),staged);
     response.verifiedCorrectionAndReplay=true;
     response.unchangedSourcePages=hiddenRoutes.length;
     fs.writeFileSync(path.join(out,'publisher-2-review.json'),JSON.stringify(response,null,2));
