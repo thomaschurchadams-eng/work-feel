@@ -179,12 +179,12 @@
       },
       {
         "slot": 3,
-        "status": "technical-failure",
+        "status": "pending-validation",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Tampa Bay Federal Selects Alkami for Online and Mobile Banking",
         "url": "https://creditunionainews.com/news/tampa-bay-federal-alkami-digital.html",
-        "nextReviewAt": "2026-12-12T10:44:12.005Z",
-        "nextAction": "Preserve the earlier successful-but-stale review and this failure; revalidate the new exact head after the next material source revision if reachable.",
+        "nextReviewAt": "2026-12-12T10:50:55.920Z",
+        "nextAction": "Review the exact hosted job and visually inspect the matching artifact before release.",
         "evidence": {
           "articleSelection": {
             "candidateId": "tampa-bay-federal-alkami-digital",
@@ -199,12 +199,12 @@
           },
           "pending": {
             "prNumber": 621,
-            "head": "fffb0e0216fa33ee0474c3329a1c73829f826bc7",
-            "run": 48963693057,
-            "job": 150598521677,
+            "head": "41e4dc865d8a192fa3aae7c530ccac8910fa89c0",
+            "run": 48964445037,
+            "job": 150600903742,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-12T10:43:09.137Z"
+            "nextReviewAt": "2026-12-12T10:50:55.920Z"
           },
           "validationHistory": [
             {
@@ -227,18 +227,29 @@
                 "jobConclusion": "success",
                 "observedAt": "2026-12-12T10:30:27.165Z"
               }
+            },
+            {
+              "prNumber": 621,
+              "head": "fffb0e0216fa33ee0474c3329a1c73829f826bc7",
+              "run": 48963693057,
+              "job": 150598521677,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-12T10:43:09.137Z",
+              "status": "superseded",
+              "observedAt": "2026-12-12T10:40:57.897Z",
+              "terminalValidation": {
+                "head": "fffb0e0216fa33ee0474c3329a1c73829f826bc7",
+                "run": 48963693057,
+                "job": 150598521677,
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "runConclusion": "failure",
+                "jobConclusion": "failure",
+                "observedAt": "2026-12-12T10:34:03.195Z"
+              }
             }
           ],
-          "terminalValidation": {
-            "head": "fffb0e0216fa33ee0474c3329a1c73829f826bc7",
-            "run": 48963693057,
-            "job": 150598521677,
-            "runAttempt": 1,
-            "conclusion": "failure",
-            "runConclusion": "failure",
-            "jobConclusion": "failure",
-            "observedAt": "2026-12-12T10:34:03.195Z"
-          },
           "failureDetail": {
             "reason": "canonical-checkpoint-does-not-match-review-head before visual rendering; native current-main Git initially returned HTTP 503 and delayed committing the refreshed checkpoint",
             "observedAt": "2026-12-12T10:34:03.195Z"
@@ -403,7 +414,7 @@
       "checkedAt": "2026-12-12T10:02:48.569Z",
       "commit": "1b22e65a5536eb5086f0eaee0b38fb3a3854b10b"
     },
-    "outcomeSlot": 2,
+    "outcomeSlot": 3,
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "credit-union-industry",
