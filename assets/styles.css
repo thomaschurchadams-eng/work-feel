@@ -2821,6 +2821,7 @@ body .btn-primary:hover {background:var(--ink);border-color:var(--ink)}
 body main .section :is(.label-tag,.tag):empty {display:none}
 body main .section .card {border-color:var(--rule)}
 body main .section .card:hover {box-shadow:none;transform:none}
+body main .card[hidden],body main .card .card-image[hidden] {display:none !important}
 body main .section :is(.card h2.card-title,.card h3.card-title) {font-weight:500;letter-spacing:-.02em}
 body main .section .article-summary+.card-grid {margin-top:1.4rem}
 
@@ -2852,7 +2853,17 @@ body main .section .article-body h2.section-title {font:600 clamp(1.42rem,2.7vw,
 body main .section .article-body aside {background:var(--paper-deep);padding:1rem 1.2rem;border-left:3px solid var(--teal);margin-block:1.3rem}
 body main .section .related-coverage {border-top:var(--reader-rule);margin:2rem 0;padding:1rem 0}
 body main .section .related-coverage .section-title {margin-top:0}
-body main .section .article-body a,body main .section .related-coverage a:not(.btn) {text-decoration:underline;text-decoration-thickness:1px;color:var(--teal)}
+body main :is(.newsletter-cta,.latest-alert-shell) :is(.eyebrow,.label-tag,.meta .tag) {color:var(--mint)}
+body main .section .article-body a:not(.btn),body main .section .related-coverage a:not(.btn) {text-decoration:underline;text-decoration-thickness:1px;color:var(--teal)}
+/* Older articles put this block inside the prose, others after it. */
+body main aside.article-newsletter-cta {
+  background:var(--paper-deep);color:var(--ink);border-left:3px solid var(--teal);
+  margin:1.8rem 0;padding:clamp(1.1rem,3vw,1.8rem);font-family:var(--font-sans);
+}
+body main aside.article-newsletter-cta :is(h2.section-title,p) {color:var(--ink);border:0;padding:0;margin:.45rem 0 .85rem}
+body main aside.article-newsletter-cta :is(.eyebrow,.link) {color:var(--teal)}
+body main aside.article-newsletter-cta .btn.btn-primary {color:var(--paper);text-decoration:none}
+body main aside.article-newsletter-cta .btn-primary:focus-visible {outline:2px solid var(--teal);outline-offset:3px}
 body main .section .episode-body :is(p,li):not(.eyebrow) {font:400 1.14rem/1.67 var(--font-display)}
 
 /* Desk directories use the edition's label-and-story rows, with space for
@@ -3013,7 +3024,7 @@ body.decision-product main .intro :is(em,.eyebrow,.folio-label) {color:var(--tea
 body.decision-product main .intro .lede {font:var(--reader-deck);color:var(--ink)}
 body.decision-product main .intro .attribution {color:var(--muted)}
 body.decision-product main .intro-note {padding:1.4rem;border:0;border-top:4px solid var(--teal);background:var(--paper-deep)}
-body.decision-product main .intro-note>p:not(.folio-label) {color:var(--ink)}
+body.decision-product.standalone-roi main .intro-note>p:not(.folio-label) {color:var(--ink)}
 body.decision-product main .notice {border-top:var(--reader-line)}
 body .cuai-house-campaign {background:var(--paper-deep);border-top:var(--reader-rule)}
 body .cuai-house-campaign :is(.eyebrow,a) {color:var(--teal);text-transform:none;letter-spacing:0}

@@ -28,7 +28,27 @@ module.exports = async function verifyReader(browser, base, out) {
         const facts = await page.evaluate(() => {
           const nav = document.querySelector('.site-header .navbar');
           const box = nav?.getBoundingClientRect();
+          // Both the archived callout and calculator once inherited white
+          // copy on a paper background. Check their rendered color pairs.
+          const luminance = color => {
+            const [r,g,b] = color.match(/[0-9.]+/g).slice(0,3).map(component => {
+              const c = Number(component) / 255;
+              return c <= 0.04045 ? c/12.92 : ((c+0.055)/1.055)**2.4;
+            });
+            return r*0.2126 + g*0.7152 + b*0.0722 + 0.05;
+          };
+          const text = document.querySelectorAll('.intro-note p, .article-newsletter-cta :is(p,h2,a)');
+          const readable = [...text].every(node => {
+            if (!node.getClientRects().length) return true;
+            let surface = node;
+            while (surface && getComputedStyle(surface).backgroundColor === 'rgba(0, 0, 0, 0)') surface = surface.parentElement;
+            if (!surface) return false;
+            const fg = luminance(getComputedStyle(node).color);
+            const bg = luminance(getComputedStyle(surface).backgroundColor);
+            return Math.max(fg/bg,bg/fg) >= 4.5;
+          });
           return {
+            readable,
             themed: !!getComputedStyle(document.documentElement).getPropertyValue('--reader-width').trim(),
             masthead: !!box?.height && box.left >= -1 && box.right <= innerWidth+1 &&
               getComputedStyle(nav).borderBottomStyle === 'double',
@@ -40,9 +60,9 @@ module.exports = async function verifyReader(browser, base, out) {
     }
   } finally { await context.close(); }
   fs.writeFileSync(path.join(out,'reader-coverage.json'), JSON.stringify(results));
-  const failures = results.filter(row => row.status !== 200 || !row.themed || !row.masthead);
+  const failures = results.filter(row => row.status !== 200 || !row.themed || !row.masthead || !row.readable);
   const overflow = results.filter(row => row.overflow > 1);
   console.log('CUAI reader coverage', files.length, 'pages,',results.length,'views,',failures.length,
-    'theme or masthead failures,',overflow.length,'possible overflows',JSON.stringify(overflow.slice(0,6)));
+    'theme, masthead or callout contrast failures,',overflow.length,'possible overflows',JSON.stringify(overflow.slice(0,6)));
   assert.equal(failures.length, 0, JSON.stringify(failures.slice(0,8)));
 };
