@@ -48,6 +48,7 @@ module.exports = async function verifyReader(browser, base, out) {
             return Math.max(fg/bg,bg/fg) >= 4.5;
           });
           return {
+            editionWidth: document.querySelector('#daily-edition')?.getBoundingClientRect().width,
             readable,
             themed: !!getComputedStyle(document.documentElement).getPropertyValue('--reader-width').trim(),
             masthead: !!box?.height && box.left >= -1 && box.right <= innerWidth+1 &&
@@ -65,4 +66,12 @@ module.exports = async function verifyReader(browser, base, out) {
   console.log('CUAI reader coverage', files.length, 'pages,',results.length,'views,',failures.length,
     'theme, masthead or callout contrast failures,',overflow.length,'possible overflows',JSON.stringify(overflow.slice(0,6)));
   assert.equal(failures.length, 0, JSON.stringify(failures.slice(0,8)));
+  // An old News card can contain hidden article prose. It must never
+  // cause the whole edition to inherit the narrower article width.
+  for (const width of [390, 1440]) {
+    const measure = file => results.find(row => row.file === file && row.width === width)?.editionWidth;
+    const home = measure('index.html'), news = measure('news.html');
+    console.log('CUAI edition widths', {width, home, news});
+    assert.ok(home > 0 && Math.abs(home - news) <= 1, 'News and home edition widths differ at ' + width);
+  }
 };

@@ -2827,7 +2827,7 @@ body main .section .article-summary+.card-grid {margin-top:1.4rem}
 
 /* The same reading measure for pre-transfer and new stories. */
 body:is(.page-article,[data-section="news"],[data-section="insights"]) main>.section>.container,
-body main>.section>.container:has(.article-body),body .container.episode-body,body .container.media-draft {
+body main>.section>.container:has(>.article-body,>.article-shell),body .container.episode-body,body .container.media-draft {
   max-width:var(--story-width) !important;
 }
 body main .section :is(.article-header,.article-shell) {width:100%;max-width:var(--story-width);margin-inline:auto;padding:0;border:0;background:none;box-shadow:none}
@@ -2836,11 +2836,11 @@ body main .section .article-kicker-row,.article-tags {display:flex;gap:.8rem;ali
 body main .section .article-kicker-row {justify-content:space-between}
 body main .section :is(.article-date,.article-byline) {font:400 .92rem/1.5 var(--font-sans);color:var(--muted);text-transform:none;letter-spacing:0;margin:.2rem 0}
 body main .section .article-tags {margin:.35rem 0 0}
-body main .section:has(.article-body) h1.page-title {
+body main .section:not(.edition-news):has(.article-body) h1.page-title {
   font:400 clamp(2.15rem,4.2vw,3.45rem)/1.065 var(--font-display);letter-spacing:-.04em;
   margin:.55rem 0 .85rem;padding:0;border:0;
 }
-body main .section:has(.article-body) .article-summary {max-width:52ch;margin:1rem 0 1.25rem}
+body main .section:not(.edition-news):has(.article-body) .article-summary {max-width:52ch;margin:1rem 0 1.25rem}
 body main .section .article-hero {
   display:block;width:100%;height:auto;max-height:none;max-width:100%;
   margin:1.3rem auto 1.7rem;object-fit:contain;border:0;border-radius:2px;box-shadow:none;
@@ -3011,6 +3011,7 @@ body.page-sponsorships main .offer-editorial {background:var(--paper-deep);borde
   body.page-sponsorships main .sponsorships-hero .sponsor-inquiry-fields {grid-area:2/2/4/3;width:100%;align-self:stretch}
   body.page-sponsorships main .sponsorships-hero .button-row {grid-area:4/2;width:100%}
 }
+body main .subscribe-hero .subscribe-hero-grid {align-items:start;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr))}
 body main .subscribe-hero .subscribe-copy h1 {color:var(--ink)}
 body main .subscribe-hero .subscribe-card {padding:1.2rem;background:var(--paper-deep);border-top:4px solid var(--teal)}
 body.page-briefings main .briefings-publications .card {border:0;background:none;padding:0;gap:.8rem}
