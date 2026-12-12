@@ -216,12 +216,12 @@
       },
       {
         "slot": 3,
-        "status": "pending-validation",
+        "status": "validated",
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Tampa Bay Federal Selects Alkami for Online and Mobile Banking",
         "url": "https://creditunionainews.com/news/tampa-bay-federal-alkami-digital.html",
         "nextReviewAt": "2026-12-12T11:10:48.485Z",
-        "nextAction": "Review the exact hosted job and visually inspect the matching artifact before release.",
+        "nextAction": "Exact hosted screenshots accepted; verify live article, artwork and latest listings after normal merge.",
         "evidence": {
           "articleSelection": {
             "candidateId": "tampa-bay-federal-alkami-digital",
@@ -311,6 +311,33 @@
           "failureDetail": {
             "reason": "canonical-checkpoint-does-not-match-review-head before visual rendering; native current-main Git initially returned HTTP 503 and delayed committing the refreshed checkpoint",
             "observedAt": "2026-12-12T10:34:03.195Z"
+          },
+          "terminalValidation": {
+            "head": "bda677eee3b74868c29c61c9ceca2e3309a352f1",
+            "run": 48966221284,
+            "job": 150606501229,
+            "runAttempt": 1,
+            "conclusion": "success",
+            "runConclusion": "success",
+            "jobConclusion": "success",
+            "observedAt": "2026-12-12T11:10:07.127Z"
+          },
+          "terminalAcceptance": {
+            "head": "bda677eee3b74868c29c61c9ceca2e3309a352f1",
+            "run": 48966221284,
+            "job": 150606501229,
+            "runAttempt": 1,
+            "artifactId": 16612799452,
+            "artifactSha256": "48bd873614f25d3ec120caa7764ab261bda11af31bc7b1406a4622a49aef8aa3",
+            "artifactSizeBytes": 156344862,
+            "renderedChecks": 50,
+            "failedChecks": 0,
+            "viewports": [
+              390,
+              1440
+            ],
+            "visualReviewedAt": "2026-12-12T11:10:15.663Z",
+            "observation": "Personally inspected the complete mobile and desktop article, both News and homepage placements, the preceding Vizo and Fannie Mae cards, and both missing-art and scrolled controls. The phone and reflected doorway survive the crops; headline, prose and related links are readable without clipping. The 404 cards retain their text and do not remove neighboring art. Exact checks confirm artwork recovery and nonsticky title and usable links at both widths."
           }
         }
       },
