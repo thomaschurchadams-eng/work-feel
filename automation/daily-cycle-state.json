@@ -355,7 +355,7 @@
         "accountableOwner": "daily-publisher",
         "candidateTitle": "Vizo Financial Separates December Service Credits From Its October Capital Bonus",
         "url": "https://creditunionainews.com/news/vizo-2026-capital-member-credits.html",
-        "nextReviewAt": "2026-12-12T10:40:09.804Z",
+        "nextReviewAt": "2026-12-12T11:00:14.956Z",
         "nextAction": "Review the exact hosted job and visually inspect the matching artifact before release.",
         "evidence": {
           "articleSelection": {
@@ -371,13 +371,36 @@
           },
           "pending": {
             "prNumber": 623,
-            "head": "f2a5dc3d77b2cd3566e26844fb55cf4273837c4c",
-            "run": 48963439002,
-            "job": 150597737779,
+            "head": "8b41050071faeabb95015f507cdc4069035f1c28",
+            "run": 48965277020,
+            "job": 150603525585,
             "runAttempt": 1,
             "accountableOwner": "daily-publisher",
-            "nextReviewAt": "2026-12-12T10:40:09.804Z"
-          }
+            "nextReviewAt": "2026-12-12T11:00:14.956Z"
+          },
+          "validationHistory": [
+            {
+              "prNumber": 623,
+              "head": "f2a5dc3d77b2cd3566e26844fb55cf4273837c4c",
+              "run": 48963439002,
+              "job": 150597737779,
+              "runAttempt": 1,
+              "accountableOwner": "daily-publisher",
+              "nextReviewAt": "2026-12-12T10:40:09.804Z",
+              "status": "superseded",
+              "observedAt": "2026-12-12T10:50:17.011Z",
+              "terminalValidation": {
+                "head": "f2a5dc3d77b2cd3566e26844fb55cf4273837c4c",
+                "run": 48963439002,
+                "job": 150597737779,
+                "runAttempt": 1,
+                "conclusion": "success",
+                "runConclusion": "success",
+                "jobConclusion": "success",
+                "observedAt": "2026-12-12T10:38:26.334Z"
+              }
+            }
+          ]
         }
       },
       {
@@ -447,7 +470,7 @@
       "checkedAt": "2026-12-12T10:02:48.569Z",
       "commit": "1b22e65a5536eb5086f0eaee0b38fb3a3854b10b"
     },
-    "outcomeSlot": 2,
+    "outcomeSlot": 5,
     "evaluatedCandidateCount": 24,
     "beatsSearched": [
       "credit-union-industry",
