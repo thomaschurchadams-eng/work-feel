@@ -28,7 +28,11 @@ const files = git('diff', '--name-status', '--no-renames', mergeBase, head).spli
   const [status, path] = line.split('\t'); return { path, status: status === 'A' ? 'added' : status === 'D' ? 'removed' : 'modified' };
 });
 const isArticle = file => file.status === 'added' && (/^news\/[^/]+\.html$/.test(file.path) || /^insight-[^/]+\.html$/.test(file.path));
-if (files.some(isArticle)) {
+const v2Change = files.some(file=>file.path==='automation/publisher-2-batch.json');
+if (v2Change) {
+  const {checkEdition} = await import('./check-publisher-2.mjs');
+  checkEdition({base,head,mergeBase,files});
+} else if (files.some(isArticle)) {
     const state = JSON.parse(readGitBlob(`${base}:${statePath}`).toString('utf8').trim());
     const stateBlob = ref => git('rev-parse', `${ref}:${statePath}`);
     const result = planner.validateArticleReview({
