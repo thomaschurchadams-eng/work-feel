@@ -2783,3 +2783,7 @@ body .footer-brand {font:700 1.5rem var(--font-display);letter-spacing:-.04em}
   .site-header .brand:has(.brand-logo)::after {font-size:clamp(1.27rem,6.55vw,2.15rem)}
   .site-header .nav-links a {padding:.67rem}
 }
+@media(min-width:1200px) {
+  .site-header .brand:has(.brand-logo)::after {font-size:clamp(1.95rem,2.6vw,2.25rem)}
+  .site-header .nav-links a {white-space:nowrap;font-size:.875rem;padding-inline:.36rem}
+}
