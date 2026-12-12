@@ -1,0 +1,23 @@
+#archive, #archive-filters, #archive-results {scroll-margin-top:5.5rem}
+#archive-filters {margin:1.1rem 0; padding:1rem; background:#f5f7f3; border:1px solid #b9c7bf; border-radius:.5rem; color:#142f37}
+#archive-filters:not([hidden]) {display:flex; flex-wrap:wrap; align-items:end; gap:.7rem 1rem}
+#archive-filters label {display:grid; flex:1 1 9.5rem; gap:.25rem; min-width:0; font:600 .87rem/1.3 system-ui,sans-serif}
+#archive-filters label:first-child {flex-basis:15rem}
+#archive-filters input,#archive-filters select,#archive-filters button {min-width:0; width:100%; min-height:2.8rem; padding:.45rem .6rem; border:1px solid #75877f; border-radius:.25rem; background:#fff; color:#142f37; font:400 1rem/1.35 system-ui,sans-serif}
+#archive-filters button {width:auto; background:#185844; border-color:#185844; padding-inline:1.1rem; color:white; font-weight:650; cursor:pointer}
+#archive-filters a,#archive-pagination a {color:#155741; text-decoration:underline; text-underline-offset:.15em}
+#archive-clear {padding:.6rem .15rem}
+#archive-results {margin:1rem 0; color:#344f49; font-weight:600}
+#archive-pagination:not([hidden]) {display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; border-top:1px solid #bac7bf; margin-top:1.25rem; padding-top:1rem}
+#archive-pagination a[rel="next"] {margin-inline-start:auto}
+#archive-pagination a {padding:.6rem; font-weight:650}
+#archive-results ~ .grid .card[hidden],#archive-filters[hidden],#archive-pagination[hidden] {display:none!important}
+#archive-results ~ .grid .card .story-date {display:block; font:600 .85rem/1.4 system-ui,sans-serif; color:#485b53; margin:.4rem 0}
+#archive-results ~ .grid h3 a {color:inherit; text-decoration:underline; text-decoration-color:#a2b8ab; text-underline-offset:.15em}
+#archive-results ~ .grid h3 a:hover {color:#155741; text-decoration-color:currentColor}
+#archive-filters :focus-visible,#archive-pagination :focus-visible,#archive-results ~ .grid a:focus-visible {outline:3px solid #126444; outline-offset:3px}
+@media(max-width:42rem){
+ #archive-filters label:first-child {flex:1 1 100%}
+ #archive-results ~ .grid .card-image {max-height:7rem; overflow:hidden}
+ #archive-results ~ .grid .card-image img {height:7rem; width:100%; object-fit:cover}
+}

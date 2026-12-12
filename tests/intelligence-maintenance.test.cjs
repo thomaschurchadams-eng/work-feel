@@ -67,7 +67,15 @@ test('public records retain dates, attribution and sources without process narra
     assert.equal(cards.length,records.length);
     assert.doesNotMatch(html, /public vendor records|regulatory watch records|Review dates apply|Partial catch-up reviewed|complete market scan|Review scope and history|Evidence labels|Tracker inclusion is not a recommendation|Earlier developments remain|Tracker-only update|This editorial tracker is not legal advice/);
     assert.doesNotMatch(html, /tracker initialized|existing (?:newsroom )?(?:coverage|reporting|analysis) (?:tracks|of|on)/i);
-    assert.doesNotMatch(html, /type="search"|(?:vendor|reg)-(?:search|reset|empty|status)|data-search=|filterRecords/);
+    if (file === 'vendors.html') {
+      assert.equal([...html.matchAll(/type="search"/g)].length, 1);
+      assert.match(html, /<label for="vendor-query">[^<]+<\/label>/);
+      assert.match(html, /<input id="vendor-query" type="search" aria-controls="vendor-grid">/);
+      assert.match(html, /<script src="\/assets\/vendor-search\.js" defer><\/script>/);
+    } else {
+      assert.doesNotMatch(html, /type="search"|(?:vendor|reg)-(?:search|reset|empty|status)/);
+    }
+    assert.doesNotMatch(html, /data-search=|filterRecords/);
     for (const card of cards) assert.doesNotMatch(card, /\bhidden\b|display:\s*none/);
     const escape=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     for(const record of records){
@@ -106,7 +114,8 @@ test('page regeneration never advances review timestamps, run success or ledger 
     const count=data.vendors.filter(v=>!v.promotionStatus?.startsWith('withheld')).length;
     assert.equal([...page.matchAll(/<article class="card intelligence-record"/g)].length,count);
     assert.doesNotMatch(page,/public vendor records|Partial catch-up reviewed|Evidence labels/);
-    assert.doesNotMatch(page, /type="search"|filterRecords/);
+    assert.equal([...page.matchAll(/type="search"/g)].length, 1);
+    assert.doesNotMatch(page, /filterRecords/);
   } finally {fs.rmSync(dir,{recursive:true,force:true});}
   const changes=fs.readFileSync(path.join(root,'intelligence/changes.html'),'utf8');
   assert.ok(!changes.includes('within the existing Alerts workflow'));

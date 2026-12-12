@@ -51,3 +51,10 @@ body[data-section="intelligence"] .intelligence-record .actions .link {
     font-size: 1.4rem;
   }
 }
+
+.vendor-search { max-width: 34rem; margin-block: 1.5rem; }
+.vendor-search label { display: block; font-weight: 700; }
+.vendor-search input { width: 100%; margin-top: .35rem; padding: .7rem; font: inherit; border: 1px solid #536975; border-radius: .25rem; }
+.vendor-search input:focus-visible { outline: 3px solid #19796c; outline-offset: 2px; }
+#vendor-result-count { margin-block: .35rem 0; }
+.vendor-search[hidden], #vendor-grid [hidden] { display: none; }

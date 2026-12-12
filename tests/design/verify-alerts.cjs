@@ -85,6 +85,9 @@ module.exports = async function verifyAlerts(browser, base, out, axePath) {
       await search.fill('');
       await search.focus();
       await page.keyboard.press('Tab');
+      const statusFilter = page.getByRole('combobox', {name:'Show'});
+      assert.equal(await statusFilter.evaluate(el => el === document.activeElement), true);
+      await page.keyboard.press('Tab');
       assert.equal(await recent.evaluate(el => el === document.activeElement), true);
       await page.keyboard.press('Space'); assert.equal(await recent.isChecked(), true);
       await recent.uncheck();

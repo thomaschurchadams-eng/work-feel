@@ -44,6 +44,24 @@ function checkItem(item, at) {
   if (item.desk === 'Alert') {
     checkText(item.action);
     checkText(item.urgency);
+    if (item.timing) {
+      const n = item.timing;
+      assert.ok(Object.keys(n).every(key=>['kind','date','checkedOn','endsAt','timeLabel','change','sourceIndex'].includes(key)),'Unknown notice field');
+      assert.ok(['deadline','service'].includes(n.kind),'Invalid notice type');
+      for (const key of ['timeLabel','change']) if (n[key] !== undefined) checkText(n[key]);
+      for (const date of [n.date,n.checkedOn]) {
+        assert.match(date,/^\d{4}-\d{2}-\d{2}$/);
+        assert.equal(new Date(date).toISOString().slice(0,10),date);
+      }
+      const sourceIndex = n.sourceIndex ?? 0;
+      assert.ok(Number.isInteger(sourceIndex) && sourceIndex >= 0 && sourceIndex < item.sources.length,'Unknown timing source');
+      assert.ok(n.checkedOn <= day(at) && n.checkedOn >= item.sources[sourceIndex].date,'Invalid notice review date');
+      if (n.endsAt) {
+        assert.match(n.endsAt,/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|[+-]\d{2}:\d{2})$/);
+        assert.ok(Number.isFinite(Date.parse(n.endsAt)) && n.endsAt.startsWith(n.date+'T'),'Invalid cutoff');
+        checkText(n.timeLabel);
+      }
+    }
     return;
   }
   assert.equal(item.path,'/news/'+item.id+'.html');
@@ -86,11 +104,41 @@ export function renderEdition(rows, date) {
     '</section>';
 }
 
-function card(item) {
-  const image = item.image ? '<div class="card-image"><img src="'+imagePath(item)+'" alt="'+esc(item.image.alt)+'"></div>' : '';
-  return '<article class="card" data-publisher-story="'+item.id+'" data-tags="reporting '+esc(item.attributes['data-editorial-function'])+'">'+image+
+// Keep the homepage AI beat current using the same published News records and dates as the archive.
+const reportsOnAI = title => /\b(?:AI|artificial intelligence|machine learning)\b/i.test(title || '');
+function refreshAIBeat(home, stories, records) {
+  const region = /<!-- ai-beat:start -->[^]*?<!-- ai-beat:end -->/;
+  if (!region.test(home)) return home;
+  const byPath = new Map(records.map(record => [record.path, record]));
+  const rows = stories.filter(story => story.section === 'news' && /^\/news\/[a-z0-9-]+\.html$/.test(story.url)
+    && /^\d{4}-\d{2}-\d{2}$/.test(story.publishedAt) && reportsOnAI(story.title));
+  rows.sort((left, right) => right.publishedAt.localeCompare(left.publishedAt));
+  if (!rows.length) return home;
+  const seen = new Set();
+  const unique = [];
+  for (const row of rows) {
+    if (seen.has(row.url)) continue;
+    seen.add(row.url);
+    unique.push(row);
+    if (unique.length === 2) break;
+  }
+  const cards = unique.map(story => {
+    const current = byPath.get(story.url);
+    const date = '<time datetime="'+story.publishedAt+'">'+dateLabel(story.publishedAt+'T12:00:00Z')+'</time>';
+    return '<article><p>'+date+'</p><h3><a href="'+esc(story.url)+'">'+esc(story.title)+'</a></h3>'+
+      (current?.deck ? '<p>'+esc(current.deck)+'</p>' : '')+'</article>';
+  });
+  return home.replace(region, () => '<!-- ai-beat:start --><div class="tracking-grid">'+cards.join('')+'</div><!-- ai-beat:end -->');
+}
+
+function card(item, original) {
+  const image = item.image ? '<div class="card-image"><img loading="lazy" decoding="async" src="'+imagePath(item)+'" alt="'+esc(item.image.alt)+'"></div>' : '';
+  const topics = [item.attributes['data-editorial-function']];
+  if (item.topics.some(topic => /\b(?:AI|artificial intelligence|machine learning)\b/i.test(topic))) topics.push('artificial-intelligence');
+  return '<article class="card" data-publisher-story="'+item.id+'" data-archive-topics="'+esc(topics.join(' '))+'" data-tags="reporting '+esc(item.attributes['data-editorial-function'])+'">'+image+
     '<span class="label-tag label-reporting">Reporting</span><div class="meta"><span class="tag">'+esc(item.beat)+'</span></div>'+
-    '<h3 class="card-title">'+esc(item.headline)+'</h3><p>'+esc(item.deck)+'</p><a class="card-read-more" href="'+item.path+'">Read more →</a></article>';
+    '<time class="story-date" datetime="'+day(original)+'">'+dateLabel(original)+'</time>'+
+    '<h3 class="card-title"><a href="'+esc(item.path)+'">'+esc(item.headline)+'</a></h3><p>'+esc(item.deck)+'</p></article>';
 }
 function page(item, record, read) {
   const url = origin+item.path;
@@ -123,11 +171,13 @@ function page(item, record, read) {
     '<main id="main-content" tabindex="-1"><section class="section"><div class="container"><article class="article-shell" data-story-id="'+item.id+'" data-revision="'+record.revision+'">',
     '<header class="article-header"><a class="link" href="/news.html">← Back to News</a><p class="tag">'+esc(item.beat)+'</p>',
     '<h1 class="page-title">'+esc(item.headline)+'</h1><time class="article-date" datetime="'+day(published)+'">'+dateLabel(published)+'</time>',
-    '<p class="article-byline">By CreditUnionAI News Staff</p></header>',notices,'<p class="article-summary">'+esc(item.deck)+'</p>',picture,
-    '<div class="article-body">',...item.paragraphs.map(p=>'<p>'+esc(p)+'</p>'),
+    '<p class="article-byline">By CreditUnionAI News Staff</p></header>',notices,'<p class="article-summary">'+esc(item.deck)+'</p>',
+    '<div class="article-body">','<p>'+esc(item.paragraphs[0])+'</p>',picture,...item.paragraphs.slice(1).map(p=>'<p>'+esc(p)+'</p>'),
     '<aside><strong>For '+esc(item.audience)+'</strong><p>'+esc(item.takeaway)+'</p></aside>',
     '<h2 class="section-title">Sources</h2><ul>'+sources+'</ul></div>',
+    '<section class="story-evidence" data-story-evidence><a href="/corrections.html#report-a-correction">Report a correction</a></section>',
     '<section class="related-coverage" aria-labelledby="related-heading"><h2 id="related-heading" class="section-title">Related coverage</h2><ul>'+related+'</ul></section>',
+    '<p class="article-newsletter-cta story-return" data-reading-reminder><a href="/newsletter.html#reminder-title">Set a reading reminder</a></p>',
     '</article></div></section></main>',read('templates/site/footer.html').trim(),'<script src="/assets/app.js"></script></body></html>',''
   ].join('\n');
 }
@@ -139,6 +189,14 @@ function alertLine(item,record) {
     impact:esc([item.audience,item.action,item.urgency].join(' · ')),
     sourceName:esc(source.publisher),sourceUrl:esc(source.url),date:source.date,
     publishedAt:record.original,publicationEvidence:origin+record.path};
+  if (item.timing) {
+    const {kind,date,checkedOn,endsAt,timeLabel,change,sourceIndex} = item.timing;
+    row.notice = {kind,date,checkedOn,audience:esc(item.audience),action:esc(item.action)};
+    if (endsAt) row.notice.endsAt=endsAt;
+    if (timeLabel) row.notice.timeLabel=esc(timeLabel);
+    if (change) row.notice.change=esc(change);
+    if (sourceIndex > 0) row.notice.evidenceUrl=esc(item.sources[sourceIndex].url);
+  }
   return '    '+JSON.stringify(row)+',';
 }
 function compile(batch, read) {
@@ -200,7 +258,7 @@ function compile(batch, read) {
     if(old) assert.equal(digest(read(route.slice(1))),old.pageHash,'Existing article changed under correction');
     const markup = page(item,record,read);
     record.pageHash=digest(markup);
-    record.card=card(item);
+    record.card=card(item,record.original);
     record.deck=item.deck;
     record.beat=item.beat;
     if(item.image)record.visual={src:imagePath(item),alt:item.image.alt,caption:item.image.caption};
@@ -237,6 +295,9 @@ function compile(batch, read) {
       row.title=record.headline;
     }
     coverage.articles.unshift(...rows);
+    if (files['index.html'] && news.some(({record,old})=>reportsOnAI(record.headline)||reportsOnAI(old?.headline))) {
+      files['index.html']=refreshAIBeat(files['index.html'],coverage.articles,ledger.stories);
+    }
     files[coveragePath]=json(coverage);
     let general=read('sitemap.xml');
     let map=read('news-sitemap.xml');

@@ -3033,3 +3033,29 @@ body .cuai-house-campaign .cuai-campaign-email {color:var(--ink)}
 body .footer {background:var(--ink);color:var(--paper);padding:2rem 0;border:0}
 body .footer :is(a,.footer-brand) {color:var(--paper)}
 body .footer a:hover {color:var(--mint);text-decoration:underline}
+
+/* Reading order and evidence in the CUAI edition. */
+.cuai-purpose {margin:1.1rem 0 .1rem;font:600 clamp(1.05rem,2vw,1.35rem)/1.45 var(--font-display);color:var(--ink)}
+.cuai-purpose + .cuai-audience {margin:0 0 .45rem;font-size:.95rem;color:var(--muted)}
+.balance-chart {padding:1.25rem 1.4rem;border:1px solid var(--rule,#b8c6bf);background:var(--paper-deep,#eeeae0)}
+.edition-lead .balance-chart figcaption {font:600 1.2rem/1.2 var(--font-display);color:var(--ink);margin:0}
+.balance-chart p,.balance-chart small {font-size:.91rem}
+.balance-chart > div:not(.bar-scale) {display:flex;justify-content:space-between;gap:.7rem;margin-top:.7rem}
+.balance-chart .bar-scale {height:.6rem;margin:.35rem 0 1rem;background:#c6d1c9}
+.bar-scale span {display:block;height:100%;background:#006954}
+.balance-chart a,.tracking-desk a,.story-evidence a,body main .story-return a {text-decoration:underline;text-underline-offset:.2em;color:var(--teal,#006954)}
+.tracking-desk {margin:1.75rem auto 2rem;border-top:3px double var(--ink);padding-block:1rem}
+.tracking-desk .section-title {margin:0 0 .6rem}
+.tracking-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1.5rem}
+.tracking-grid h3 {font:600 1.35rem/1.2 var(--font-display);margin:.4rem 0}
+.tracking-grid p {margin:.5rem 0}
+.tracking-desk .beat-links {display:flex;flex-wrap:wrap;gap:.5rem 1.4rem}
+body main .story-evidence {border-top:var(--reader-line);margin:1.2rem 0;padding-top:.8rem}
+.story-evidence ul {padding-left:1.2rem}
+body main .article-newsletter-cta.story-return {margin:1rem 0;padding:.8rem 0;background:none;border:0;border-top:var(--reader-line);box-shadow:none}
+body main .story-return a,.story-evidence > a {display:inline-flex;align-items:center;min-height:44px}
+body main .article-body .article-hero {max-height:22rem}
+@media(max-width:700px) {
+  body main .article-body .article-hero {max-height:13rem;object-fit:contain}
+  .tracking-grid {gap:.8rem}
+}

@@ -5,15 +5,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Credit Union AI Vendor Tracker | CreditUnionAI News</title>
-<meta name="description" content="Browse evidence-backed AI and technology vendor signals relevant to credit unions. Inclusion is not endorsement.">
+<meta name="description" content="Search companies and capabilities in these dated snapshots. Each record links to the underlying evidence and shows when CUAI last reviewed it.">
 <link rel="canonical" href="https://creditunionainews.com/intelligence/vendors.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Credit Union AI Vendor Tracker | CreditUnionAI News">
-<meta property="og:description" content="Browse evidence-backed AI and technology vendor signals relevant to credit unions. Inclusion is not endorsement.">
+<meta property="og:description" content="Search companies and capabilities in these dated snapshots. Each record links to the underlying evidence and shows when CUAI last reviewed it.">
 <meta property="og:url" content="https://creditunionainews.com/intelligence/vendors.html">
 <meta property="og:image" content="https://creditunionainews.com/assets/download.png">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Credit Union AI Vendor Tracker","description":"Browse evidence-backed AI and technology vendor signals relevant to credit unions. Inclusion is not endorsement.","url":"https://creditunionainews.com/intelligence/vendors.html","creator":{"@type":"Organization","name":"CreditUnionAI News"},"dateModified":"2026-11-13","license":"https://creditunionainews.com/privacy.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Credit Union AI Vendor Tracker","description":"Search companies and capabilities in these dated snapshots. Each record links to the underlying evidence and shows when CUAI last reviewed it.","url":"https://creditunionainews.com/intelligence/vendors.html","creator":{"@type":"Organization","name":"CreditUnionAI News"},"dateModified":"2026-11-13","license":"https://creditunionainews.com/privacy.html"}</script>
 <link rel="stylesheet" href="../assets/styles.css">
 <link rel="stylesheet" href="../assets/intelligence.css">
 </head>
@@ -46,8 +46,8 @@
 <a class="link" href="/intelligence/">← Intelligence</a>
 <div style="max-width:850px;margin:28px 0">
 <span class="label-tag">Market Intelligence</span>
-<h1 class="page-title">AI Vendor Tracker</h1>
-<p class="article-summary">Browse evidence-backed AI and technology vendor signals relevant to credit unions. Inclusion is not endorsement.</p>
+<h1 class="page-title">Browse AI vendors</h1>
+<p class="article-summary">Search companies and capabilities in these dated snapshots. Each record links to the underlying evidence and shows when CUAI last reviewed it.</p>
 <!-- intelligence:count:start -->
 
 <!-- intelligence:count:end -->
@@ -55,7 +55,11 @@
 <!-- intelligence:review-note:start -->
 
 <!-- intelligence:review-note:end --><!-- intelligence:controls:start -->
-
+<div class="vendor-search" id="vendor-search-controls" hidden>
+<label for="vendor-query">Search by company, product or capability</label>
+<input id="vendor-query" type="search" aria-controls="vendor-grid">
+<p id="vendor-result-count" role="status"></p>
+</div>
 <!-- intelligence:controls:end -->
 <!-- intelligence:records:start -->
 <div class="card-grid" id="vendor-grid">
@@ -184,7 +188,7 @@
 <script src="../assets/app.js">
 </script>
 <!-- intelligence:filter-script:start -->
-
+<script src="/assets/vendor-search.js" defer></script>
 <!-- intelligence:filter-script:end -->
 </body>
 </html>

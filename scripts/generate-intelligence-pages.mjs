@@ -44,6 +44,14 @@ for (const vendor of [true, false]) {
   // Provenance stays in the registries; each card retains its own dates, evidence
   // label, source and substantive qualifications.
   for (const block of ['count', 'review-note', 'evidence-notes', 'controls', 'empty', 'filter-script']) result = replaceBlock(result, block, '');
+  if (vendor) {
+    result = replaceBlock(result, 'controls', `<div class="vendor-search" id="vendor-search-controls" hidden>
+<label for="vendor-query">Search by company, product or capability</label>
+<input id="vendor-query" type="search" aria-controls="vendor-grid">
+<p id="vendor-result-count" role="status"></p>
+</div>`);
+    result = replaceBlock(result, 'filter-script', '<script src="/assets/vendor-search.js" defer></script>');
+  }
   result = replaceBlock(result, 'records', `<div class="card-grid" id="${kind}-grid">\n`+ordered.map(r => card(r, vendor ? r.signals[0] : r.developments.at(-1), vendor)).join('\n')+'\n</div>');
   if (result !== original) {
     changed++;

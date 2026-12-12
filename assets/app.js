@@ -140,6 +140,7 @@
       "publicationCommit": "3781132a066a66df2f1d904067f9b96c67f348c4",
       "publicationDeployment": "dpl_9H7w3KirQcwzFHgpWEhUaKAU72Gq",
       "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7392656448",
+      notice: {"kind": "deadline", "date": "2026-12-11", "checkedOn": "2026-12-12", "audience": "ACH Network participants", "action": "Submit comments on the proposed first-party fraud changes."},
       "slug": "nacha-first-party-fraud-consultation-december-11"
     },
     {
@@ -153,6 +154,7 @@
       "publishedAt": "2026-12-03T15:46:27.331Z",
       "publicationDeployment": "dpl_21em6y9ZNqRYxKYVRjSuYx24wz5f",
       "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7383768748",
+      notice: {"kind": "service", "date": "2026-12-11", "audience": "FedGlobal ACH participants with Mexico or Panama returns", "action": "Final processing date for return items."},
       "slug": "fedglobal-ach-return-processing-december-11"
     },
     {
@@ -166,6 +168,7 @@
       "publishedAt": "2026-12-02T00:26:25.399Z",
       "publicationDeployment": "dpl_3xKrYnkgprmSRiz5FL2so3tZ1tgr",
       "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7330575976",
+      notice: {"kind": "service", "date": "2026-12-04", "checkedOn": "2026-12-12", "audience": "Foreign and Canadian Check Services users", "action": "Final acceptance date for forward items. The separate processing date for returns is April 2, 2027."},
       "slug": "fed-foreign-canadian-check-forward-items-december-4"
     },
     {
@@ -179,6 +182,7 @@
       "publishedAt": "2026-12-02T00:26:25.399Z",
       "publicationDeployment": "dpl_3xKrYnkgprmSRiz5FL2so3tZ1tgr",
       "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7330575976",
+      notice: {"kind": "deadline", "date": "2026-12-31", "checkedOn": "2026-12-12", "audience": "Institutions and service providers using FedLine Solutions", "action": "Complete the annual self-assessment and submit the attestation."},
       "slug": "fedline-assurance-program-attestation-december-31"
     },
     {
@@ -192,6 +196,7 @@
       "publishedAt": "2026-12-01T03:26:01.404Z",
       "publicationDeployment": "dpl_Dcei855kNoXaYnVJTM2JjsFgzrFq",
       "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7299050539",
+      notice: {"kind": "service", "date": "2026-12-02", "endsAt": "2026-12-02T08:30:00-05:00", "timeLabel": "7:30–8:30 a.m. Eastern", "audience": "Affected CU*Answers lending, card and deposit teams", "action": "Scheduled integrations test."},
       "slug": "cuanswers-december-2-lending-deposit-service-window"
     },
     {
@@ -205,6 +210,7 @@
       "publishedAt": "2026-12-01T03:26:01.404Z",
       "publicationDeployment": "dpl_Dcei855kNoXaYnVJTM2JjsFgzrFq",
       "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7299050539",
+      notice: {"kind": "deadline", "date": "2026-12-04", "audience": "Self-processing credit unions using Sage Direct for the December audit mailing", "action": "Contact the statement printer to begin setup."},
       "slug": "sage-direct-december-4-audit-mailing-setup"
     },
     {
@@ -218,6 +224,7 @@
       "publishedAt": "2026-12-01T03:26:01.404Z",
       "publicationDeployment": "dpl_Dcei855kNoXaYnVJTM2JjsFgzrFq",
       "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7299050539",
+      notice: {"kind": "service", "date": "2026-12-09", "endsAt": "2026-12-09T08:00:00-05:00", "timeLabel": "7–8 a.m. Eastern", "audience": "CU*Answers clients using the affected RTP or FedNow connections", "action": "Scheduled instant-payments connectivity test."},
       "slug": "cuanswers-december-9-rtp-fednow-connectivity-test"
     },
     {
@@ -234,6 +241,7 @@
       publishedAt: '2026-11-25T20:53:34.953Z',
       publicationDeployment: 'dpl_F9VbC9EyPnHLWMWPpALqi8Rn5TfZ',
       publicationEvidence: 'https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7174367834',
+      notice: {"kind": "deadline", "date": "2026-12-30", "checkedOn": "2026-12-12", "audience": "Institutions using SDTM for BSA filings on Nov. 18", "action": "Submit covered reports that would have been due Nov. 18 through Dec. 29.", "change": "FinCEN moved the covered filing dates to Dec. 30 under order FIN-2026-R002."},
       slug: 'fincen-sdtm-filing-relief-service-disruption-november-2026'
     },
     {
@@ -282,6 +290,7 @@
       publishedAt: '2026-11-17T20:59:02.388Z',
       publicationDeployment: 'dpl_HomdToh9N3NdDBpZLJsk4YZSzRqx',
       publicationEvidence: 'https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-6960856432',
+      notice: {"kind": "deadline", "date": "2027-01-19", "checkedOn": "2026-12-12", "audience": "Institutions covered by the Customer Due Diligence Rule", "action": "Submit comments on the proposed beneficial-owner checks under docket FINCEN-2026-0298.", "change": "The November 19 Federal Register notice gives the calendar date for comments.", "evidenceUrl": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23614.htm"},
       slug: 'fincen-beneficial-owner-customer-due-diligence-proposal'
     },
     {
@@ -394,6 +403,7 @@
       sourceUrl:
         'https://ncua.gov/newsroom/press-release/2026/ncua-announces-thirteenth-round-deregulation-proposals',
       date: 'Oct 20, 2026',
+      notice: {"kind": "deadline", "date": "2026-12-21", "endsAt": "2026-12-21T23:59:00-05:00", "timeLabel": "11:59 p.m. Eastern", "checkedOn": "2026-12-12", "audience": "Credit union finance, compliance and member communications teams", "action": "Submit comments on the proposed reserve, charter-conversion or share-notice rule using the relevant docket.", "evidenceUrl": "https://ncua.gov/news/events/2026/comments-deregulation-project-proposals-due-december-21"},
       slug: 'ncua-thirteenth-deregulation-reserve-conversion-share-notice'
     },
     {
@@ -1504,10 +1514,48 @@
   };
 
   // The archive is searchable in full; ticker and homepage retain their freshness windows.
-  const archiveAlerts = prepareAlerts(alertsData);
+  const easternDay = new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/New_York' });
+  const hourMs = 60 * 60 * 1000;
+  // Without an issuer time zone, the printed date can span UTC+14 through UTC-12.
+  // During that interval ask the reader to check the cutoff instead of inventing an hour.
+  const cutoffBounds = (n) => {
+    if (n.endsAt) return [Date.parse(n.endsAt)];
+    const midnight = Date.parse(n.date+'T00:00:00Z');
+    return [midnight - 14 * hourMs, midnight + 36 * hourMs];
+  };
+  const noticeStatus = (item, now = Date.now()) => {
+    const n = item.notice;
+    if (!n) return 'archive';
+    const bounds = cutoffBounds(n);
+    if (now >= bounds[bounds.length - 1]) return 'passed';
+    if (n.kind === 'service') return 'service';
+    if (!n.checkedOn || n.checkedOn > easternDay.format(new Date(now))) return 'listed';
+    return !n.endsAt && now >= bounds[0] ? 'confirm' : 'upcoming';
+  };
+  const noticeLabels = {archive: 'Archived notice', upcoming: 'Upcoming deadline', confirm: 'Confirm cutoff with issuer',
+    listed: 'Date in notice', service: 'Service window', passed: 'Date passed'};
+  const orderByDeadline = (items, now = Date.now()) => {
+    const rank = { upcoming: 0, confirm: 0, listed: 1, service: 2, passed: 3, archive: 3 };
+    return items.slice().sort((a, b) => {
+      const first = rank[noticeStatus(a, now)], second = rank[noticeStatus(b, now)];
+      return first - second || (first < 3 ? a.notice.date.localeCompare(b.notice.date) : 0);
+    });
+  };
+  const noticeDetails = (item) => {
+    const n = item.notice;
+    if (!n) return '';
+    const date = formatAlertDate(new Date(n.date+'T12:00:00Z'), 'UTC');
+    const review = n.checkedOn ? ' · Notice checked '+formatAlertDate(new Date(n.checkedOn+'T12:00:00Z'), 'UTC') : '';
+    return `<p><strong>${n.audience}</strong> · ${n.action}</p>
+      <p class="alert-meta"><strong>${n.kind === 'service' ? 'Service date' : 'Deadline'}</strong> <time datetime="${n.date}">${date}</time> · ${n.timeLabel || 'Time not specified'}${review}</p>
+      ${n.change ? '<p>'+n.change+'</p>' : ''}
+      ${n.evidenceUrl ? '<p><a href="'+n.evidenceUrl+'">Official deadline notice</a></p>' : ''}`;
+  };
+  const archiveAlerts = orderByDeadline(prepareAlerts(alertsData));
   const preparedAlerts = getRecentAlerts(alertsData);
-  const homepageAlerts = getRecentAlerts(alertsData, 3);
-  const tickerAlerts = homepageAlerts; // Homepage and ticker both feature only the last 72 hours.
+  let recentHomepageAlerts = getRecentAlerts(alertsData, 3);
+  let homepageAlerts = orderByDeadline(recentHomepageAlerts.filter(item => noticeStatus(item) !== 'passed'));
+  let tickerAlerts = homepageAlerts; // Homepage and ticker both feature only the last 72 hours.
 
   const renderAlertsTicker = () => {
     const header = document.querySelector('.site-header');
@@ -1516,7 +1564,7 @@
     const ticker = document.createElement('section');
     ticker.id = 'alerts-ticker';
     ticker.className = 'ticker-bar';
-    ticker.setAttribute('aria-label', 'Recent AI Newsroom Alerts');
+    ticker.setAttribute('aria-label', 'Recently published credit union alerts');
     ticker.innerHTML = `
       <div class="container ticker-track">
         <a class="ticker-label" href="/alerts/">Alerts</a>
@@ -1544,6 +1592,7 @@
 
     const item = homepageAlerts[0];
     if (!item) {
+      const recency = recentHomepageAlerts.length ? 'Recent notices are in the archive.' : 'No new Alerts in the past 72 hours.';
       const watchItems = getFreshHomepageWatchItems();
       if (watchItems.length) {
         container.innerHTML = `
@@ -1552,7 +1601,7 @@
             <a class="btn btn-outline" href="/alerts/">View all Alerts</a>
           </div>
           <h2 id="latest-alert-heading">Current decisions for credit-union teams</h2>
-          <p class="latest-alert-summary">No current source-gated Alert is active. These recent, independently selected reporting threads are worth tracking.</p>
+          <p class="latest-alert-summary">${recency} <a href="/alerts/?view=upcoming">Check upcoming deadlines</a>.</p>
           <div class="latest-alert-actions">${watchItems.map((watch) => `<a class="link" href="${watch.href}">${watch.label} →</a>`).join('')}</div>
         `;
       } else {
@@ -1562,7 +1611,7 @@
             <a class="btn btn-outline" href="/alerts/">View all Alerts</a>
           </div>
           <h2 id="latest-alert-heading">A practical tool for the next AI vendor decision</h2>
-          <p class="latest-alert-summary">No current source-gated Alert is active. Use this maintained guide to prepare a rigorous vendor review.</p>
+          <p class="latest-alert-summary">${recency} <a href="/alerts/?view=upcoming">Check upcoming deadlines</a>.</p>
           <div class="latest-alert-actions"><a class="link" href="/news/ai-vendor-due-diligence-checklist-credit-unions.html">Use the AI vendor due-diligence checklist →</a></div>
         `;
       }
@@ -1572,12 +1621,13 @@
     container.innerHTML = `
       <div class="latest-alert-header">
         <div>
-          <p class="eyebrow">Latest AI Newsroom Alert</p>
+          <p class="eyebrow">Latest credit union alert</p>
           <div class="meta"><span class="tag">${item.label}</span><span class="tag tag-secondary">Alert</span><span class="latest-alert-date">${renderAlertDates(item)}</span></div>
         </div>
         <a class="btn btn-outline" href="/alerts/">View all Alerts</a>
       </div>
       <h2 id="latest-alert-heading">${item.headline}</h2>
+      ${noticeDetails(item)}
       <p class="latest-alert-summary">${item.summary}</p>
       <p class="latest-alert-impact"><strong>What this means for credit unions:</strong> ${item.impact}</p>
       <div class="latest-alert-actions">
@@ -1827,6 +1877,11 @@
   const alertsList = document.querySelector('#alerts-list');
   const alertSearch = document.querySelector('#alert-search');
   const alertRecentOnly = document.querySelector('#alert-recent-only');
+  const alertView = document.querySelector('#alert-view');
+  if (alertView) {
+    const view = new URLSearchParams(window.location.search).get('view');
+    if (['upcoming', 'service', 'passed'].includes(view)) alertView.value = view;
+  }
   const alertCount = document.querySelector('#alert-count');
   const alertsMore = document.querySelector('#alerts-more');
   const showMoreAlerts = document.querySelector('#show-more-alerts');
@@ -1836,38 +1891,59 @@
     if (!alertsList) return;
     const query = (alertSearch?.value || '').trim().toLowerCase();
     const recentOnly = alertRecentOnly?.checked || false;
-    const scope = recentOnly ? getRecentAlerts(archiveAlerts) : archiveAlerts;
-    const filtered = scope.filter((item) => !query || [item.label, item.headline, item.summary, item.impact, item.sourceName].join(' ').toLowerCase().includes(query));
+    const ordered = orderByDeadline(recentOnly ? getRecentAlerts(archiveAlerts) : archiveAlerts);
+    const view = alertView?.value || 'all';
+    const scope = ordered.filter(item => {
+      const status = noticeStatus(item);
+      if (view === 'upcoming') return status === 'upcoming' || status === 'confirm';
+      return view === 'all' || view === status;
+    });
+    const filtered = scope.filter((item) => !query || [item.label, item.headline, item.summary, item.impact, item.sourceName, item.notice?.audience, item.notice?.action].join(' ').toLowerCase().includes(query));
     const visible = filtered.slice(0, alertLimit);
     if (alertCount) {
       const noun = filtered.length === 1 ? 'alert' : 'alerts';
       const matches = query ? `${filtered.length} matching ${noun}` : `${filtered.length} ${noun}`;
-      const total = !query && !recentOnly ? `${matches} in archive` : `${matches}${recentOnly ? ' published in last 14 days' : ''} · ${archiveAlerts.length} in archive`;
+      const total = !query && !recentOnly && view === 'all' ? `${matches} in archive` : `${matches}${recentOnly ? ' published in last 14 days' : ''} · ${archiveAlerts.length} in archive`;
       alertCount.textContent = `${total} · Showing ${visible.length}`;
     }
     if (!filtered.length) {
-      alertsList.innerHTML = `<article class="card alert-card" aria-live="polite"><div class="alert-content"><h3 class="card-title">No matching alerts.</h3><p>${recentOnly ? 'Try turning off Published in last 14 days to search the full archive, or use a broader topic or vendor name.' : 'Try a broader topic or vendor name.'}</p></div></article>`;
+      const emptyTitle = !query && !recentOnly && view === 'upcoming' ? 'No verified upcoming deadlines.'
+        : !query && !recentOnly && view === 'service' ? 'No upcoming service windows.' : 'No matching alerts.';
+      alertsList.innerHTML = `<article class="card alert-card" aria-live="polite"><div class="alert-content"><h3 class="card-title">${emptyTitle}</h3><p>${recentOnly ? 'Try turning off Published in last 14 days to search the full archive, or use a broader topic or vendor name.' : 'Try another topic or choose All notices.'}</p></div></article>`;
     } else {
-      alertsList.innerHTML = visible.map((item) => `
-        <article class="card alert-card" id="${item.slug}">
-          <div class="meta"><span class="tag">${item.label}</span><span class="tag tag-secondary">Alert</span></div>
-          <div class="alert-content"><h3 class="card-title">${item.headline}</h3><p class="alert-summary">${item.summary}</p><p class="alert-impact"><span class="muted-label">What this means for credit unions:</span> ${item.impact || ''}</p><p class="alert-meta">${renderAlertDates(item)} <span class="alert-source"><span class="muted-label">Source:</span> <a href="${item.sourceUrl}" target="_blank" rel="noopener noreferrer">${item.sourceName}</a>${renderAlertSourceDate(item)}</span></p></div>
-        </article>`).join('');
+      alertsList.innerHTML = visible.map((item) => {
+        const status = noticeStatus(item);
+        const original = `<p class="alert-summary">${item.summary}</p><p class="alert-impact"><span class="muted-label">What this means for credit unions:</span> ${item.impact || ''}</p>`;
+        const reporting = status === 'passed' ? `<details><summary>Original reporting</summary>${original}</details>` : original;
+        const badge = status === 'archive' && getRecentAlerts([item]).length ? 'Notice' : noticeLabels[status];
+        return `<article class="card alert-card" id="${item.slug}">
+          <div class="meta"><span class="tag">${item.label}</span><span class="tag tag-secondary">${badge}</span></div>
+          <div class="alert-content"><h3 class="card-title">${item.headline}</h3>${noticeDetails(item)}${reporting}<p class="alert-meta">${renderAlertDates(item)} <span class="alert-source"><span class="muted-label">Source:</span> <a href="${item.sourceUrl}" target="_blank" rel="noopener noreferrer">${item.sourceName}</a>${renderAlertSourceDate(item)}</span></p></div>
+        </article>`;
+      }).join('');
     }
     if (alertsMore) alertsMore.hidden = visible.length >= filtered.length;
   };
 
   alertSearch?.addEventListener('input', () => { alertLimit = 12; renderAlerts(); });
   alertRecentOnly?.addEventListener('change', () => { alertLimit = 12; renderAlerts(); });
+  const saveAlertView = () => {
+    const url = new URL(window.location.href);
+    if (alertView.value === 'all') url.searchParams.delete('view');
+    else url.searchParams.set('view', alertView.value);
+    window.history.replaceState(null, '', url);
+  };
+  alertView?.addEventListener('change', () => { alertLimit = 12; saveAlertView(); renderAlerts(); });
   showMoreAlerts?.addEventListener('click', () => { alertLimit += 12; renderAlerts(); });
 
   const revealLinkedAlert = () => {
     if (!alertsList) return false;
     let slug;
     try { slug = decodeURIComponent(window.location.hash.slice(1)); } catch { return false; }
-    const index = archiveAlerts.findIndex((item) => item.slug === slug);
+    const index = orderByDeadline(archiveAlerts).findIndex((item) => item.slug === slug);
     if (index < 0) return false;
     // A direct alert link takes precedence over a previous search or date filter.
+    if (alertView && alertView.value !== 'all') { alertView.value = 'all'; saveAlertView(); }
     if (alertSearch) alertSearch.value = '';
     if (alertRecentOnly) alertRecentOnly.checked = false;
     alertLimit = Math.max(12, Math.ceil((index + 1) / 12) * 12);
@@ -1885,24 +1961,117 @@
   if (!revealLinkedAlert()) renderAlerts();
 
 
+  // Refresh only when a displayed date or publication window changes. One timer
+  // handles suspended tabs too, with pageshow/focus covering a restored page.
+  if (typeof window.setTimeout === 'function' && (alertsList || document.querySelector('#latest-alert') || tickerAlerts.length)) {
+    let nextRefresh = 0;
+    let refreshTimer;
+    const scheduleAlertRefresh = () => {
+      const now = Date.now();
+      if (nextRefresh !== 0 && now >= nextRefresh) {
+        recentHomepageAlerts = getRecentAlerts(alertsData, 3);
+        homepageAlerts = orderByDeadline(recentHomepageAlerts.filter(item => noticeStatus(item) !== 'passed'));
+        tickerAlerts = homepageAlerts;
+        document.querySelector('#alerts-ticker')?.remove();
+        renderAlertsTicker();
+        renderLatestHomepageAlert();
+        renderAlerts();
+      }
+      const boundaries = archiveAlerts.flatMap(item => {
+        const publication = getAlertPublication(item, now);
+        const dates = item.notice ? cutoffBounds(item.notice) : [];
+        if (publication?.precision === 'instant') {
+          for (const days of [3, 14]) dates.push(publication.date.getTime() + days * 24 * hourMs + 1);
+        }
+        return dates;
+      }).filter(at => at > now);
+      nextRefresh = Math.min(...boundaries);
+      window.clearTimeout(refreshTimer);
+      if (Number.isFinite(nextRefresh)) refreshTimer = window.setTimeout(scheduleAlertRefresh, Math.min(nextRefresh-now, 2147483647));
+    };
+    scheduleAlertRefresh();
+    window.addEventListener('pageshow', scheduleAlertRefresh);
+    window.addEventListener('focus', scheduleAlertRefresh);
+  }
+  // End of the Alerts archive.
+
   const addArticleNewsletterCta = () => {
     if (!document.body.classList.contains('page-article')) return;
-    const articleBody = document.querySelector('main .article-body');
-    if (!articleBody || document.querySelector('.article-newsletter-cta')) return;
-    const existingBriefingLink = [...articleBody.querySelectorAll('.article-cta a[href]')].find(link =>
-      new URL(link.href, document.baseURI).pathname === '/newsletter.html');
-    const callout = document.createElement('aside');
-    callout.className = 'article-newsletter-cta';
-    callout.setAttribute('aria-label', 'Follow CUAI on LinkedIn');
-    callout.innerHTML = `
-      <p class="eyebrow">Keep following the story</p>
-      <h2 class="section-title">Credit-union news in your LinkedIn feed.</h2>
-      <p>Follow CUAI for reporting and practical analysis on the developments affecting credit unions.</p>
-      <div class="button-row"><a class="btn btn-primary" data-linkedin-placement="article_end" href="https://www.linkedin.com/company/creditunionai-news/" target="_blank" rel="noopener noreferrer">Follow CUAI on LinkedIn</a>
-      <a class="link" href="/newsletter.html?source=article-bottom">Browse web briefings →</a></div>
-    `;
-    if (existingBriefingLink) existingBriefingLink.closest('.article-cta').replaceWith(callout);
-    else articleBody.insertAdjacentElement('afterend', callout);
+    const main = document.querySelector('main');
+    const body = main?.querySelector('.article-body');
+    if (!body) return;
+
+    // Place the first reported fact ahead of artwork in both visual and reading order.
+    const lead = body.querySelector(':scope > p');
+    const hero = main.querySelector('.article-hero');
+    if (lead && hero && (hero.compareDocumentPosition(lead) & Node.DOCUMENT_POSITION_FOLLOWING)) {
+      lead.after(hero.closest('figure') || hero);
+    }
+
+    const related = main.querySelector('.related-coverage');
+
+    // Promote the article's own citations, keeping the original inline links.
+    if (!main.querySelector('[data-story-evidence]')) {
+      const evidence = document.createElement('section');
+      evidence.className = 'story-evidence';
+      evidence.dataset.storyEvidence = '';
+      const hasSourceList = [...body.querySelectorAll('h2,h3,h4,strong')].some(node =>
+        /^(?:sources?|sources? and (?:links|notes)|source documents)\s*[:.]?$/i.test(node.textContent.trim()));
+      const sources = new Map();
+      if (!hasSourceList) {
+        for (const link of body.querySelectorAll('a[href]')) {
+          const url = new URL(link.href, document.baseURI);
+          const label = link.textContent.trim();
+          if (url.protocol !== 'https:' || !label || /^(?:www\.)?creditunionainews\.com$/i.test(url.hostname)) continue;
+          if (link.closest('aside,.article-cta,.related-coverage,[data-house-surface]')) continue;
+          if (!sources.has(url.href)) sources.set(url.href, label);
+        }
+      }
+      if (sources.size) {
+        const title = document.createElement('h2');
+        title.className = 'section-title';
+        title.textContent = sources.size === 1 ? 'Source' : 'Sources';
+        const list = document.createElement('ul');
+        for (const [url, label] of sources) {
+          const item = document.createElement('li');
+          const link = document.createElement('a');
+          link.href = url;
+          link.textContent = label;
+          item.append(link);
+          list.append(item);
+        }
+        evidence.append(title, list);
+      }
+      const correction = document.createElement('a');
+      correction.href = '/corrections.html#report-a-correction';
+      correction.textContent = 'Report a correction';
+      evidence.append(correction);
+      if (related && body.contains(related)) related.before(evidence);
+      else body.after(evidence);
+    }
+
+    // Older editions used several different briefing promos in and after the body.
+    for (const promo of main.querySelectorAll('.article-newsletter-cta,.article-cta,.newsletter-cta')) {
+      if (promo.hasAttribute('data-reading-reminder')) continue;
+      const links = [...promo.querySelectorAll('a[href]')];
+      if (links.length && links.every(link => /^\/(?:newsletter|subscribe)(?:-log)?\.html$/.test(new URL(link.href).pathname))) promo.remove();
+    }
+    // Three archived reports have a standalone briefing link outside a promo.
+    for (const link of body.querySelectorAll('p > a[href]:only-child')) {
+      if (new URL(link.href).pathname !== '/newsletter.html') continue;
+      const paragraph = link.parentElement;
+      if (paragraph.textContent.trim() === link.textContent.trim()) paragraph.remove();
+    }
+    if (!main.querySelector('[data-reading-reminder]')) {
+      const reminder = document.createElement('p');
+      reminder.className = 'article-newsletter-cta story-return';
+      reminder.dataset.readingReminder = '';
+      const link = document.createElement('a');
+      link.href = '/newsletter.html#reminder-title';
+      link.textContent = 'Set a reading reminder';
+      reminder.append(link);
+      (related || main.querySelector('[data-story-evidence]')).after(reminder);
+    }
   };
 
   addArticleNewsletterCta();
@@ -1918,8 +2087,8 @@
       <div class="container cuai-house-campaign-grid">
         <div data-house-surface="reader" data-house-placement="site-footer">
           <p class="eyebrow">From CreditUnionAI News</p>
-          <h2>Less AI noise. More credit-union relevance.</h2>
-          <p>CUAI explains what’s changing, what the evidence says and what it means for your credit union.</p>
+          <h2>Follow CUAI on LinkedIn</h2>
+          <p>Find our latest reporting on AI, lending and payments in your feed.</p>
           <a class="link" data-linkedin-placement="footer_reader" href="https://www.linkedin.com/company/creditunionai-news/" target="_blank" rel="noopener noreferrer">Follow CUAI on LinkedIn →</a>
         </div>
         <div class="cuai-house-commercial" data-house-surface="sponsor" data-house-placement="site-footer">
@@ -1938,7 +2107,7 @@
     const home = document.body.classList.contains('page-home');
     const article = document.body.classList.contains('page-article') && !pagePath.endsWith('/article-template.html');
     if ((!home && !article) || document.querySelector('[data-table-lore]')) return;
-    const anchor = document.querySelector(home ? 'main .latest-alert-section' : 'main .article-body');
+    const anchor = document.querySelector('main > :last-child');
     if (!anchor) return;
     const placement = home ? 'homepage_card' : 'article_end_card';
     const surface = home ? 'home' : 'article';
@@ -1949,7 +2118,7 @@
     card.setAttribute('aria-labelledby', 'table-lore-question');
     card.innerHTML = `
       <div class="tl-card">
-        <div class="tl-brand"><span class="tl-mark" aria-hidden="true">✳</span>Table Lore · A game from Pineview AI</div>
+        <div class="tl-brand"><span class="tl-mark" aria-hidden="true">✳</span>Entertainment · Table Lore, a game from Pineview AI</div>
         <h2 id="table-lore-question">Who packed a toaster for a camping trip?</h2>
         <p class="tl-clue">Maya packed the tent. Grandad insisted on travelling light. Pat takes breakfast very seriously.</p>
         <div class="tl-answers" role="group" aria-labelledby="table-lore-question">
@@ -1963,10 +2132,7 @@
           <input class="tl-manual" type="url" aria-label="Public Table Lore link to copy" readonly hidden>
         </div>
       </div>`;
-    // Keep a resumed contextual sponsor in its pre-existing slot.
-    const after = anchor.nextElementSibling?.matches('.institute-banner[data-cai-banner-placement="contextual_followup"]')
-      ? anchor.nextElementSibling : anchor;
-    after.after(card);
+    anchor.after(card);
     const host = card.querySelector('.tl-host');
     host.href = href;
     const evergreenAt = Date.parse('2026-11-30T00:00:00-05:00'); // midnight in New York
