@@ -31,7 +31,9 @@ module.exports = async function verifyPublisher(browser, base, out) {
   const example=fs.readFileSync('assets/briefings/news.webp');
   news[0].image={sha256:digest(example),caption:'Training example',alt:'News briefing illustration',credit:'CUAI'};
   const samplePath=imagePath(news[0]).slice(1);
-  const urgent={...make(11),desk:'Alert',action:'Confirm the branch contact.',urgency:'Before the training session opens.',exception:{source:'https://example.invalid/notice/11',trigger:'Before the training session opens.',reason:'Private deadline exercise.'}};
+  // Exercise deadline priority even when the source tree already has an upcoming notice.
+  const urgent={...make(11),desk:'Alert',action:'Confirm the branch contact.',urgency:'Before the training session opens.',
+    timing:{kind:'deadline',date:edition,checkedOn:edition},exception:{source:'https://example.invalid/notice/11',trigger:'Before the training session opens.',reason:'Private deadline exercise.'}};
   const build=items=>compile({at:stamp,base:baseSha,edition,items},source);
   const routes=execFileSync('git',['ls-files','*.html'],{encoding:'utf8'}).trim().split('\n').filter(file=>
     !file.startsWith('tests/') && !file.startsWith('templates/') && !['subscribe.html','newsletter-log.html','news/article-template.html'].includes(file));
