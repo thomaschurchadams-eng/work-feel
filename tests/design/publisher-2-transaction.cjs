@@ -25,7 +25,10 @@ module.exports = async function transaction(compile,news,urgent,edition,at,image
         'templates/site/header.html','templates/site/footer.html','automation/publisher-2-ledger.json',
         'automation/coverage-ledger.json','automation/seo-policy.json','automation/analytics-measurement.json',
         'scripts/validate-news-package.mjs','scripts/validate-seo-package.mjs','scripts/validate-analytics.mjs',
-        ...news[0].related.map(link=>link.path.slice(1))];
+        ...news[0].related.map(link=>link.path.slice(1)),
+        ...JSON.parse(fs.readFileSync(path.join(root,'automation/publisher-2-ledger.json'),'utf8')).stories
+          .filter(story=>story.desk==='News' && new Intl.DateTimeFormat('sv-SE',{timeZone:'America/New_York'}).format(new Date(story.original))===edition)
+          .map(story=>story.path.slice(1))];
     for(const file of inputs)write(file,fs.readFileSync(path.join(root,file)));
     let base=commit();
     for(const items of [[urgent],news]){

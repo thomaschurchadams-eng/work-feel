@@ -54,7 +54,47 @@ module.exports = async function verifyPublisher(browser, base, out) {
       });
       contexts.push({width,context,page:await context.newPage()});
     }
+    // Exercise the real published edition before any synthetic overlay or example artwork is applied.
+    const ledger = JSON.parse(read(ledgerPath)).stories.filter(s=>s.desk==='News');
+    const easternDate = at=>new Intl.DateTimeFormat('sv-SE',{timeZone:'America/New_York'}).format(new Date(at));
+    const latest = ledger.map(s=>easternDate(s.original)).sort().pop();
+    const current = ledger.filter(s=>easternDate(s.original)===latest);
+    for (const {page,width} of contexts) {
+      for (const route of ['/','/news.html']) {
+        await page.goto(origin+route);
+        const front = page.locator('#daily-edition');
+        assert.equal(await front.locator('.edition-lead').count(),1);
+        assert.equal(await front.locator('.edition-support').count(),Math.min(2,current.length-1));
+        assert.equal(await front.locator('.edition-card').count(),Math.max(0,current.length-3));
+        const columns = await front.locator('.edition-upper').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length);
+        assert.equal(columns,width===390 || current.length===1 ? 1 : 2);
+        assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+        for (const img of await front.locator('img').all()) {
+          await img.scrollIntoViewIfNeeded();
+          await img.evaluate(el=>el.decode());
+          assert.ok(await img.evaluate(el=>el.naturalWidth>0 && el.alt && getComputedStyle(el).objectFit==='contain'));
+        }
+        assert.equal(await front.locator('img').count(),current.filter(s=>s.visual).length);
+        await front.locator('.edition-upper').screenshot({path:path.join(out,'edition-'+(route==='/'?'home':'news')+'-'+width+'.png')});
+        for (const row of current) {
+          await front.locator('a[href="'+row.path+'"]').click();
+          const full=page.locator('#read-'+row.id);
+          assert.ok(await full.isVisible());
+          assert.equal(new URL(page.url()).hash,'#read-'+row.id);
+          assert.equal(await full.locator('header h2').innerText(),row.headline);
+          assert.equal(await full.getAttribute('data-revision'),String(row.revision));
+          assert.ok(await full.locator('.article-body > p').count()>=2);
+          if (row.visual) assert.ok((await full.locator('figcaption').innerText()).includes(' · '));
+          await full.locator('.edition-canonical').click();
+          assert.equal(new URL(page.url()).pathname,row.path);
+          assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),'https://creditunionainews.com'+row.path);
+          await page.goto(origin+route);
+        }
+        response.checks.push({width,route,liveEdition:latest,articles:current.length});
+      }
+    }
     assert.throws(()=>build([{...news[0],sources:[]}]));
+
     const alertOnly=build([urgent]);
     assert.deepEqual(Object.keys(alertOnly).sort(),['assets/app.js',batchPath,ledgerPath].sort());
     Object.assign(overlay,alertOnly);
@@ -88,7 +128,7 @@ module.exports = async function verifyPublisher(browser, base, out) {
         }
         // The next edition can replace a chart and its citation. Every
         // former lead and supporting story must still be reachable below it.
-        for (const match of edition[1].matchAll(/href="(\/news\/[^"#?]+\.html)"/g)) {
+        for (const match of edition[1].split('</section>')[0].matchAll(/href="(\/news\/[^"#?]+\.html)"/g)) {
           assert.ok(retained.includes(match[0]), 'Former edition story lost from archive: '+match[1]);
         }
       }
@@ -135,7 +175,7 @@ module.exports = async function verifyPublisher(browser, base, out) {
       return digest(JSON.stringify(inventory));
     };
     await checkPreserved();
-    const staged=await walkArchive('candidate');
+    await walkArchive('candidate');
     for(const {width,page} of contexts) {
       await page.goto(base);
       assert.equal(await page.locator('[data-publisher-story^="trial-story-"]').count(),10);
@@ -152,6 +192,9 @@ module.exports = async function verifyPublisher(browser, base, out) {
         const entry=page.locator('#daily-edition a[href="'+item.path+'"]');
         assert.equal(await entry.innerText(),item.headline);
         await entry.click();
+        const full=page.locator('#read-'+item.id);
+        assert.equal(await full.locator('header h2').innerText(),item.headline);
+        await full.locator('.edition-canonical').click();
         assert.equal(await page.locator('h1').innerText(),item.headline);
         if(item.image)assert.ok(await page.locator('.article-hero').evaluate(i=>{
           const box=i.getBoundingClientRect();
@@ -180,6 +223,15 @@ module.exports = async function verifyPublisher(browser, base, out) {
     const amend={...news[0],parent:1,notice:'The training calendar now has a new time.',reviewed:digest('corrected'),
       paragraphs:['The corrected notice confirms the time.',news[0].paragraphs[1]]};
     const edit=compile({edition,base:baseSha,at:new Date().toISOString(),items:[amend]},source);
+    // A correction now changes the complete copy inside both entry pages.
+    // The uncorrected edition cannot be the reference for a successful switchback.
+    const amendedArticle=new RegExp('<article class="edition-full" id="read-'+amend.id+'"[^]*?</article>');
+    for (const file of ['index.html','news.html']) {
+      const previous=source(file);
+      assert.equal(previous.match(amendedArticle)?.length,1);
+      assert.ok(edit[file].match(amendedArticle)?.[0].includes(amend.notice));
+      assert.equal(previous.replace(amendedArticle,''),edit[file].replace(amendedArticle,''));
+    }
     Object.assign(overlay,edit);
     const resumed=JSON.parse(source(ledgerPath)).stories.filter(s=>s.id===amend.id);
     assert.equal(resumed.length,1);
@@ -189,6 +241,7 @@ module.exports = async function verifyPublisher(browser, base, out) {
     // Return to the original shell while retaining all accepted content and current desk versions.
     const journal = [alertOnly,changes,edit].map(fileSet=>JSON.stringify(fileSet));
     const heldDigest = digest(source(ledgerPath));
+    const correctedInventory=await walkArchive('accepted-correction');
     for(const name of Object.keys(overlay)) delete overlay[name];
     assert.ok(!source(ledgerPath).includes(amend.id));
     for(const change of journal) Object.assign(overlay,JSON.parse(change));
@@ -201,11 +254,15 @@ module.exports = async function verifyPublisher(browser, base, out) {
       await page.goto(base);
       await page.locator('#latest-alert a[href="/alerts/#'+urgent.id+'"]').first().waitFor({timeout:5000});
       assert.equal(await page.locator('[data-publisher-story^="trial-story-"]').count(),10);
-      await page.goto(origin+amend.path);
+      await page.locator('#daily-edition a[href="'+amend.path+'"]').click();
+      const corrected=page.locator('#read-'+amend.id);
+      assert.ok((await corrected.locator('.correction-notice').innerText()).includes(amend.notice));
+      assert.equal(await corrected.locator('.article-body > p').first().innerText(),amend.paragraphs[0]);
+      await corrected.locator('.edition-canonical').click();
       assert.ok((await page.locator('.correction-notice').innerText()).includes(amend.notice));
       assert.equal(await page.locator('.article-body p').first().innerText(),amend.paragraphs[0]);
     }
-    assert.equal(await walkArchive('switchback'),staged);
+    assert.equal(await walkArchive('switchback'),correctedInventory);
     response.verifiedCorrectionAndReplay=true;
     response.unchangedSourcePages=hiddenRoutes.length;
     fs.writeFileSync(path.join(out,'publisher-2-review.json'),JSON.stringify(response,null,2));

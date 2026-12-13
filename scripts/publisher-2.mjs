@@ -89,22 +89,54 @@ function imagePath(item) {
 }
 // Both public entry points use one ordered edition. Corrections keep their place
 // and original date. A refill extends that date instead of replacing its lead.
-export function renderEdition(rows, date) {
+function frontStory(story, kind) {
+  const lead = kind === 'lead';
+  const heading = lead ? 'h1' : 'h2';
+  const title = lead ? ' class="page-title" id="edition-heading"' :
+    ' class="'+(kind==='card' ? 'section-title card-title' : 'section-title')+'"';
+  const image = story.visual ? '<img class="edition-art" width="1200" height="630" '+
+    (lead ? 'fetchpriority="high"' : 'loading="lazy"')+' decoding="async" src="'+
+    esc(story.visual.src)+'" alt="'+esc(story.visual.alt)+'">' : '';
+  return '<article class="edition-'+kind+'" data-edition-target="read-'+esc(story.id)+'">'+image+
+    '<div class="edition-copy"><p class="edition-beat">'+esc(story.beat)+'</p><'+heading+title+'>'+
+    '<a href="'+esc(story.path)+'">'+esc(story.headline)+'</a></'+heading+'>'+
+    '<p class="edition-deck">'+esc(story.deck)+'</p></div></article>';
+}
+
+function fullStory(story, read) {
+  // Reuse exactly the published copy, including notices, source dates, artwork credits and related links.
+  const html = read(story.path.slice(1));
+  assert.equal(digest(html),story.pageHash,'Edition reader differs from canonical '+story.path);
+  const article = html.match(/<article class="article-shell"[^>]*>([^]*?)<\/article>/)?.[1];
+  assert.ok(article,'Missing canonical article '+story.path);
+  const start = article.indexOf('</header>');
+  const end = article.indexOf('<p class="article-newsletter-cta');
+  assert.ok(start >= 0 && end > start,'Missing canonical reading region '+story.path);
+  const body = article.slice(start + '</header>'.length,end)
+    .replaceAll('related-heading','related-'+story.id)
+    .replaceAll('<h2','<h3').replaceAll('</h2>','</h3>')
+    .replaceAll('<img class="article-hero"','<img loading="lazy" decoding="async" class="article-hero"');
+  return '<article class="edition-full" id="read-'+esc(story.id)+'" tabindex="-1" data-revision="'+story.revision+'">'+
+    '<a class="edition-back" href="#daily-edition">Back to the edition</a><header><p class="edition-beat">'+
+    esc(story.beat)+'</p><h2 class="section-title">'+esc(story.headline)+'</h2><p>By CreditUnionAI News Staff · <time datetime="'+
+    esc(story.original)+'">'+dateLabel(story.original)+'</time></p></header>'+body+
+    '<p><a class="edition-canonical" href="'+esc(story.path)+'">Open published article</a></p></article>';
+}
+
+export function renderEdition(rows, date, read) {
   assert.ok(rows.length && new Set(rows.map(s=>s.path)).size===rows.length);
-  const [lead,...rest]=rows;
-  const art=lead.visual ? '<figure><img fetchpriority="high" src="'+esc(lead.visual.src)+'" alt="'+esc(lead.visual.alt)+'">'+
-    (lead.visual.caption?'<figcaption>'+esc(lead.visual.caption)+'</figcaption>':'')+'</figure>' : '';
-  const entries=rest.map(s=>{
-    const thumbnail=s.visual ? '<img class="edition-thumbnail" loading="lazy" decoding="async" width="160" height="84" alt="" src="'+esc(s.visual.src)+'">' : '';
-    return '<li>'+thumbnail+'<div><span>'+esc(s.beat)+'</span><a href="'+esc(s.path)+'">'+esc(s.headline)+'</a></div></li>';
-  });
+  const support = rows.slice(1,3);
+  const cards = rows.slice(3);
   return '<section id="daily-edition" class="cuai-edition" aria-labelledby="edition-heading">'+
-    '<div class="edition-date"><span>The daily edition</span><time datetime="'+date+'">'+dateLabel(date+'T12:00:00Z')+'</time></div>'+
-    '<div class="edition-lead"><div><p class="edition-beat">'+esc(lead.beat)+'</p>'+
-    '<h1 class="page-title" id="edition-heading"><a href="'+esc(lead.path)+'">'+esc(lead.headline)+'</a></h1>'+
-    '<p class="edition-deck">'+esc(lead.deck)+'</p></div>'+art+'</div>'+
-    (entries.length?'<div class="edition-list"><h2 class="section-title">In this edition</h2><ol>'+entries.join('')+'</ol></div>':'')+
-    '</section>';
+    '<div class="edition-date"><time datetime="'+date+'">'+
+    new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',dateStyle:'full'}).format(new Date(date+'T12:00:00Z'))+
+    '</time><span>'+rows.length+' News '+(rows.length===1?'story':'stories')+'</span></div>'+
+    '<div class="edition-upper">'+frontStory(rows[0],'lead')+
+    (support.length?'<div class="edition-side">'+support.map(s=>frontStory(s,'support')).join('')+'</div>':'')+'</div>'+
+    (cards.length?'<h2 class="edition-section-heading section-title">More in this edition</h2><div class="edition-grid">'+
+      cards.map(s=>frontStory(s,'card')).join('')+'</div>':'')+'</section>'+
+    '<details class="edition-reader" id="complete-edition"><summary>Read the complete edition</summary>'+
+    rows.map(s=>fullStory(s,read)).join('')+'</details><script defer src="/assets/publisher-2-reader.js"></script>';
 }
 
 // Keep the homepage AI beat current using the same published News records and dates as the archive.
@@ -298,7 +330,7 @@ function compile(batch, read) {
       {
         const rows=ledger.stories.filter(s=>s.desk==='News');
         const latest=rows.map(s=>day(s.original)).sort().pop();
-        const toc=renderEdition(rows.filter(s=>day(s.original)===latest),latest);
+        const toc=renderEdition(rows.filter(s=>day(s.original)===latest),latest,file=>files[file] ?? read(file));
         const region=/<!-- edition:start -->[^]*?<!-- edition:end -->/g;
         assert.equal(text.match(region)?.length,1,'Missing daily edition list');
         text=text.replace(region,()=>'<!-- edition:start -->'+toc+'<!-- edition:end -->');
