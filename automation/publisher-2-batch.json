@@ -1,0 +1,42 @@
+{
+  "base": "ee79a48e45cb947ccff18adcb14da318051d95e5",
+  "at": "2026-12-13T10:05:01Z",
+  "edition": "2026-12-13",
+  "items": [
+    {
+      "id": "cisa-vite-dec11-known-exploited",
+      "event": "cisa-vite-dec11-known-exploited",
+      "desk": "Alert",
+      "reviewed": "75da5ef0cdff80e6245b9692b9ee5fa2519319a857cbfbd146109feaf292596a",
+      "headline": "Check network-exposed Vite development servers before Monday’s federal deadline",
+      "deck": "CISA added a Vite vulnerability to its exploited catalogue on December 11. Its December 14 remediation deadline applies to covered federal agencies.",
+      "paragraphs": [
+        "CISA lists December 14 as the federal remediation date for CVE-2026-140097. The Vite maintainers identify affected versions and publish the fixed releases for each supported branch. Development environments exposed to the network warrant a prompt version check.",
+        "Ask the owner of each affected development environment, including vendors operating one on your behalf, to identify its installed release and confirm the applicable vendor fix. A production website built with Vite does not, by itself, establish that an affected development server is exposed."
+      ],
+      "beat": "Security",
+      "audience": "credit union technology teams and hosted development providers",
+      "takeaway": "Verify the development environment and the patch level with its owner.",
+      "sources": [
+        {
+          "publisher": "CISA · Known Exploited Vulnerabilities Catalog",
+          "date": "2026-12-11",
+          "url": "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+        },
+        {
+          "publisher": "Vite maintainers",
+          "date": "2026-11-10",
+          "url": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7"
+        }
+      ],
+      "action": "Check affected development servers against the vendor advisory, apply its fix and confirm completion with the service owner.",
+      "urgency": "Check now for affected network-exposed development servers. CISA lists December 14, 2026 for covered federal agencies, without a clock time.",
+      "timing": {
+        "kind": "deadline",
+        "date": "2026-12-14",
+        "checkedOn": "2026-12-13",
+        "sourceIndex": 0
+      }
+    }
+  ]
+}

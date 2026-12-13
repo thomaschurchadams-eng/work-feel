@@ -1,5 +1,20 @@
 {
   "writer": "publisher-2",
-  "stories": [],
+  "stories": [
+    {
+      "id": "cisa-vite-dec11-known-exploited",
+      "desk": "Alert",
+      "event": "cisa-vite-dec11-known-exploited",
+      "path": "/alerts/#cisa-vite-dec11-known-exploited",
+      "source": "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json",
+      "headline": "Check network-exposed Vite development servers before Monday’s federal deadline",
+      "original": "2026-12-13T10:05:01Z",
+      "modified": "2026-12-13T10:05:01Z",
+      "revision": 1,
+      "reviewed": "75da5ef0cdff80e6245b9692b9ee5fa2519319a857cbfbd146109feaf292596a",
+      "corrections": [],
+      "alertLine": "    {\"slug\":\"cisa-vite-dec11-known-exploited\",\"label\":\"Security\",\"headline\":\"Check network-exposed Vite development servers before Monday’s federal deadline\",\"summary\":\"CISA added a Vite vulnerability to its exploited catalogue on December 11. Its December 14 remediation deadline applies to covered federal agencies. CISA lists December 14 as the federal remediation date for CVE-2026-140097. The Vite maintainers identify affected versions and publish the fixed releases for each supported branch. Development environments exposed to the network warrant a prompt version check. Ask the owner of each affected development environment, including vendors operating one on your behalf, to identify its installed release and confirm the applicable vendor fix. A production website built with Vite does not, by itself, establish that an affected development server is exposed.\",\"impact\":\"credit union technology teams and hosted development providers · Check affected development servers against the vendor advisory, apply its fix and confirm completion with the service owner. · Check now for affected network-exposed development servers. CISA lists December 14, 2026 for covered federal agencies, without a clock time.\",\"sourceName\":\"CISA · Known Exploited Vulnerabilities Catalog\",\"sourceUrl\":\"https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json\",\"date\":\"2026-12-11\",\"publishedAt\":\"2026-12-13T10:05:01Z\",\"publicationEvidence\":\"https://creditunionainews.com/alerts/#cisa-vite-dec11-known-exploited\",\"notice\":{\"kind\":\"deadline\",\"date\":\"2026-12-14\",\"checkedOn\":\"2026-12-13\",\"audience\":\"credit union technology teams and hosted development providers\",\"action\":\"Check affected development servers against the vendor advisory, apply its fix and confirm completion with the service owner.\"}},"
+    }
+  ],
   "presentation": "site-reader-v2.1"
 }
