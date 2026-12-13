@@ -175,7 +175,7 @@ module.exports = async function verifyPublisher(browser, base, out) {
       return digest(JSON.stringify(inventory));
     };
     await checkPreserved();
-    const staged=await walkArchive('candidate');
+    await walkArchive('candidate');
     for(const {width,page} of contexts) {
       await page.goto(base);
       assert.equal(await page.locator('[data-publisher-story^="trial-story-"]').count(),10);
@@ -223,6 +223,15 @@ module.exports = async function verifyPublisher(browser, base, out) {
     const amend={...news[0],parent:1,notice:'The training calendar now has a new time.',reviewed:digest('corrected'),
       paragraphs:['The corrected notice confirms the time.',news[0].paragraphs[1]]};
     const edit=compile({edition,base:baseSha,at:new Date().toISOString(),items:[amend]},source);
+    // A correction now changes the complete copy inside both entry pages.
+    // The uncorrected edition cannot be the reference for a successful switchback.
+    const amendedArticle=new RegExp('<article class="edition-full" id="read-'+amend.id+'"[^]*?</article>');
+    for (const file of ['index.html','news.html']) {
+      const previous=source(file);
+      assert.equal(previous.match(amendedArticle)?.length,1);
+      assert.ok(edit[file].match(amendedArticle)?.[0].includes(amend.notice));
+      assert.equal(previous.replace(amendedArticle,''),edit[file].replace(amendedArticle,''));
+    }
     Object.assign(overlay,edit);
     const resumed=JSON.parse(source(ledgerPath)).stories.filter(s=>s.id===amend.id);
     assert.equal(resumed.length,1);
@@ -232,6 +241,7 @@ module.exports = async function verifyPublisher(browser, base, out) {
     // Return to the original shell while retaining all accepted content and current desk versions.
     const journal = [alertOnly,changes,edit].map(fileSet=>JSON.stringify(fileSet));
     const heldDigest = digest(source(ledgerPath));
+    const correctedInventory=await walkArchive('accepted-correction');
     for(const name of Object.keys(overlay)) delete overlay[name];
     assert.ok(!source(ledgerPath).includes(amend.id));
     for(const change of journal) Object.assign(overlay,JSON.parse(change));
@@ -244,11 +254,15 @@ module.exports = async function verifyPublisher(browser, base, out) {
       await page.goto(base);
       await page.locator('#latest-alert a[href="/alerts/#'+urgent.id+'"]').first().waitFor({timeout:5000});
       assert.equal(await page.locator('[data-publisher-story^="trial-story-"]').count(),10);
-      await page.goto(origin+amend.path);
+      await page.locator('#daily-edition a[href="'+amend.path+'"]').click();
+      const corrected=page.locator('#read-'+amend.id);
+      assert.ok((await corrected.locator('.correction-notice').innerText()).includes(amend.notice));
+      assert.equal(await corrected.locator('.article-body > p').first().innerText(),amend.paragraphs[0]);
+      await corrected.locator('.edition-canonical').click();
       assert.ok((await page.locator('.correction-notice').innerText()).includes(amend.notice));
       assert.equal(await page.locator('.article-body p').first().innerText(),amend.paragraphs[0]);
     }
-    assert.equal(await walkArchive('switchback'),staged);
+    assert.equal(await walkArchive('switchback'),correctedInventory);
     response.verifiedCorrectionAndReplay=true;
     response.unchangedSourcePages=hiddenRoutes.length;
     fs.writeFileSync(path.join(out,'publisher-2-review.json'),JSON.stringify(response,null,2));
