@@ -1,41 +1,546 @@
 {
-  "base": "29a69258e677d7cc090f00dd716bc91f847fe489",
-  "at": "2026-12-13T10:24:51Z",
+  "base": "3906c21b243e4e81f013d9c0b69ff92414be2f8b",
+  "at": "2026-12-13T10:32:34Z",
   "edition": "2026-12-13",
   "items": [
     {
-      "id": "cisa-vite-dec11-known-exploited",
-      "event": "cisa-vite-dec11-known-exploited",
-      "desk": "Alert",
-      "reviewed": "75da5ef0cdff80e6245b9692b9ee5fa2519319a857cbfbd146109feaf292596a",
-      "headline": "Check network-exposed Vite development servers before Monday’s federal deadline",
-      "deck": "CISA added a Vite vulnerability to its exploited catalogue on December 11. Its December 14 remediation deadline applies to covered federal agencies.",
+      "id": "pfcu-michigan-digital-onboarding-selection",
+      "event": "pfcu-michigan-digital-onboarding-selection",
+      "desk": "News",
+      "reviewed": "cec4ddabe8ea6bfecdd480474d6e2362821ba2c8f5a22743a001c9e8d08f481c",
+      "headline": "Michigan’s PFCU selects Digital Onboarding for outreach after account opening",
+      "deck": "Michigan’s PFCU has chosen a platform for reaching existing members. The first test is whether a message helps someone complete a specific task.",
       "paragraphs": [
-        "CISA lists December 14 as the federal remediation date for CVE-2026-140097. The Vite maintainers identify affected versions and publish the fixed releases for each supported branch. Development environments exposed to the network warrant a prompt version check.",
-        "Ask the owner of each affected development environment, including vendors operating one on your behalf, to identify its installed release and confirm the applicable vendor fix. A production website built with Vite does not, by itself, establish that an affected development server is exposed."
+        "PFCU plans to use existing account data to tailor messages beyond a member’s first days with the credit union. Digital Onboarding announced the selection December 10. PFCU serves more than 55,000 Michigan members, according to the issuer.",
+        "Consider a member who opens a checking account but has yet to use a service they requested. A reminder that takes them directly to the unfinished step serves a different purpose from a general product offer. Counting both as campaign clicks would conceal that difference.",
+        "PFCU has named the platform and its intended use. Neither a member rollout date nor a measured increase in use appears in the announcement. Comparing completed tasks among similar members who did and did not receive a reminder would give the credit union a way to assess that result."
       ],
-      "beat": "Security",
-      "audience": "credit union technology teams and hosted development providers",
-      "takeaway": "Verify the development environment and the patch level with its owner.",
+      "beat": "Digital member service",
+      "audience": "member experience teams",
+      "takeaway": "Measure completed member tasks alongside delivery and clicks.",
       "sources": [
         {
-          "publisher": "CISA · Known Exploited Vulnerabilities Catalog",
-          "date": "2026-12-11",
-          "url": "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
-        },
-        {
-          "publisher": "Vite maintainers",
-          "date": "2026-11-10",
-          "url": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7"
+          "publisher": "Digital Onboarding",
+          "date": "2026-12-10",
+          "url": "https://www.digitalonboarding.com/press-release/pfcu-partners-with-digital-onboarding"
         }
       ],
-      "action": "Check affected development servers against the vendor advisory, apply its fix and confirm completion with the service owner.",
-      "urgency": "Check now for affected network-exposed development servers. CISA lists December 14, 2026 for covered federal agencies, without a clock time.",
-      "timing": {
-        "kind": "deadline",
-        "date": "2026-12-14",
-        "checkedOn": "2026-12-13",
-        "sourceIndex": 0
+      "path": "/news/pfcu-michigan-digital-onboarding-selection.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "marketing-growth",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Michigan’s PFCU has chosen a platform for reaching existing members. The first test is whether a message helps someone complete a specific task.",
+      "topics": [
+        "Digital member service",
+        "Digital Onboarding"
+      ],
+      "related": [
+        {
+          "path": "/insight-credit-union-ai-member-communications-holdout-test.html",
+          "anchor": "Member communications holdout test"
+        },
+        {
+          "path": "/news/raiz-digital-account-opening-case-study.html",
+          "anchor": "Alkami Reports Raiz Online Account Applications Take Three–Five Minutes"
+        }
+      ],
+      "image": {
+        "sha256": "f26f97aaf25e46a066d0425d1bec237dd23fa59ad17cbe91febee4365067b1eb",
+        "caption": "Targeted reminder. Completed member task.",
+        "alt": "Onboarding beyond day one. Account data. Targeted reminder. Completed member task",
+        "credit": "CUAI graphic, based on Digital Onboarding"
+      }
+    },
+    {
+      "id": "jack-henry-sar-narrative-assistance",
+      "event": "jack-henry-sar-narrative-assistance",
+      "desk": "News",
+      "reviewed": "47b0cdc8b41726685ccccc7262b377740e150b133afd28ece915d9d5799737f0",
+      "headline": "Jack Henry adds a first-draft tool for suspicious activity reports",
+      "deck": "A bank using the feature describes time saved on cases. The investigator still decides what evidence belongs in the filing.",
+      "paragraphs": [
+        "Jack Henry introduced AI-assisted narrative drafting inside Financial Crimes Defender on December 9. The company says the software produces an initial suspicious activity report narrative in roughly 30 seconds. Review, revision and the decision to file remain with financial crimes staff.",
+        "Four States Bank, the customer cited in the announcement, reports saving one to two hours on typical cases and two to three on larger ones. Those are observations from one bank. The vendor’s separate percentage claim concerns drafting time, a narrower measure than the elapsed time from investigation to filing.",
+        "For a credit union evaluating the feature, a closed case offers a practical comparison. Have an investigator trace each sentence of a generated narrative back to the transaction or case note supporting it. Time spent correcting a chronology or removing an inference belongs in the evaluation alongside time saved on writing."
+      ],
+      "beat": "Financial crime operations",
+      "audience": "BSA officers",
+      "takeaway": "Compare the time to a defensible final narrative, including the investigator’s review.",
+      "sources": [
+        {
+          "publisher": "Jack Henry",
+          "date": "2026-12-09",
+          "url": "https://www.cuinsight.com/press-release/jack-henry-introduces-ai-assisted-sar-narratives-in-financial-crimes-defender/"
+        }
+      ],
+      "path": "/news/jack-henry-sar-narrative-assistance.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "risk-compliance",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "A bank using the feature describes time saved on cases. The investigator still decides what evidence belongs in the filing.",
+      "topics": [
+        "Financial crime operations",
+        "Jack Henry"
+      ],
+      "related": [
+        {
+          "path": "/news/velera-risk-alert-manager-fraud-response.html",
+          "anchor": "Velera Gives Credit Unions Near-Real-Time Card Fraud Controls"
+        },
+        {
+          "path": "/news/cornerstone-rippleshot-credit-union-fraud-network.html",
+          "anchor": "Cornerstone Opens Shared Fraud Intelligence to 600 Credit Unions"
+        }
+      ],
+      "image": {
+        "sha256": "49ea2b01260eecc480a4906ccdfc2a4488d1dbe3a19bd9429596e04b94f26426",
+        "caption": "Produces an initial draft. Investigator reviews and files.",
+        "alt": "Who owns the SAR narrative?. Software. Produces an initial draft. Investigator reviews and files",
+        "credit": "CUAI graphic, based on Jack Henry"
+      }
+    },
+    {
+      "id": "edge-thin-file-consumer-credit-data",
+      "event": "edge-thin-file-consumer-credit-data",
+      "desk": "News",
+      "reviewed": "a3117c39dfd7ade3b182e2f706d81617baa8a87357cfa4a355dad7088347007c",
+      "headline": "EDGE plans to put Equifax data alongside its cash-flow reports",
+      "deck": "Lenders assessing thin credit files would see obligations and repayment history beside account activity in one interface.",
+      "paragraphs": [
+        "EDGE said December 10 that it will provide Equifax credit and alternative data alongside its own cash-flow information. The announcement describes a single interface for lenders evaluating applicants with little or no conventional credit history.",
+        "The inputs answer different questions. A bureau record can establish a reported obligation and how it has been repaid. Permissioned account activity can show when income arrives and how much liquidity remains after spending. A borrower can look strong on one measure and stretched on the other.",
+        "A credit union testing the combined view could isolate cases where the signals disagree, then ask its underwriters which piece of evidence changed their decision. The announcement provides no credit union approval-rate or loss-rate results and gives no basis for assuming that combining the data improves either one."
+      ],
+      "beat": "Consumer underwriting",
+      "audience": "consumer lending managers",
+      "takeaway": "Use disagreements between the two sources to test what the added data contributes.",
+      "sources": [
+        {
+          "publisher": "EDGE",
+          "date": "2026-12-10",
+          "url": "https://www.cuinsight.com/press-release/edge-enables-lenders-with-greater-insights-to-serve-consumers-with-limited-or-no-credit-histories/"
+        }
+      ],
+      "path": "/news/edge-thin-file-consumer-credit-data.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Lenders assessing thin credit files would see obligations and repayment history beside account activity in one interface.",
+      "topics": [
+        "Consumer underwriting",
+        "EDGE"
+      ],
+      "related": [
+        {
+          "path": "/news/fannie-freddie-vantagescore-credit-union-mortgages.html",
+          "anchor": "Fannie and Freddie Open VantageScore 4.0 to All Approved Lenders"
+        },
+        {
+          "path": "/insight-credit-union-ai-small-business-lending-controls.html",
+          "anchor": "Small business lending controls"
+        }
+      ],
+      "image": {
+        "sha256": "63a0157a75f6831b900a6f6c1f213c9b717ba6f825cb9e28c494b5c3afa39bac",
+        "caption": "Obligations and repayment. Cash flow: income and spending.",
+        "alt": "Two views of the borrower. Credit history. Obligations and repayment. Cash flow: income and spending",
+        "credit": "CUAI graphic, based on EDGE"
+      }
+    },
+    {
+      "id": "indiana-members-business-development-grants",
+      "event": "indiana-members-business-development-grants",
+      "desk": "News",
+      "reviewed": "f9bc0653d147a7fa3884706b55d2e002f42ad37e7137553b7e38a5f5de33a381",
+      "headline": "Indiana Members routes two business grants through its wholesale bank",
+      "deck": "Makia Counseling and Executive Cuts Barbershop each received $10,000. The pair illustrates how the Elevate program caps a participating institution’s awards.",
+      "paragraphs": [
+        "Indiana Members Credit Union announced December 11 that it had presented $10,000 each to Makia Counseling and Executive Cuts Barbershop. The December 1 presentations were funded through the Federal Home Loan Bank of Indianapolis’s Elevate program. The stated purposes include repairs, improvements and better client access.",
+        "The wholesale bank’s rules explain the identical amounts. A participating financial institution could request up to $20,000 for one small business or up to $10,000 each for two businesses. Indiana Members used the full two-business allocation. An owner seeking funding goes through a participating institution.",
+        "These December presentations recognize awards from a closed round. FHLBank Indianapolis set October 1 as the last day for 2026 applications. For business officers planning a future round, the choice between one larger request and two smaller ones is an institution-level decision, subject to the terms of that round."
+      ],
+      "beat": "Small business finance",
+      "audience": "business member officers",
+      "takeaway": "Check the next round’s terms before inviting applications. Both 2026 recipients received the maximum under the two-business option.",
+      "sources": [
+        {
+          "publisher": "Indiana Members Credit Union",
+          "date": "2026-12-11",
+          "url": "https://www.cuinsight.com/press-release/indiana-members-credit-union-awards-20000-in-development-grants-to-local-businesses/"
+        },
+        {
+          "publisher": "Federal Home Loan Bank of Indianapolis · 2026 Elevate program",
+          "date": "2026-10-01",
+          "url": "https://www.fhlbi.com/services/community-programs/small-business-grants/"
+        }
+      ],
+      "path": "/news/indiana-members-business-development-grants.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Makia Counseling and Executive Cuts Barbershop each received $10,000. The pair illustrates how the Elevate program caps a participating institution’s awards.",
+      "topics": [
+        "Small business finance",
+        "Indiana Members Credit Union"
+      ],
+      "related": [
+        {
+          "path": "/news/isu-federal-credit-union-six-indiana-disaster-grants.html",
+          "anchor": "ISU Federal Credit Union Awards $20,000 in Disaster Relief to Six Families"
+        },
+        {
+          "path": "/news/credit-union-impact-foundation-2027-grant-limits.html",
+          "anchor": "Credit Union Impact Foundation Expands 2027 Grant Opportunities"
+        }
+      ],
+      "image": {
+        "sha256": "7398ecdcc27310b0c3671a0b37c3aa46629d99696448bcb1914a7472fdb217c9",
+        "caption": "Makia Counseling. $10,000 · Executive Cuts Barbershop.",
+        "alt": "Two awards through Elevate. $10,000. Makia Counseling. $10,000 · Executive Cuts Barbershop",
+        "credit": "CUAI graphic, based on Indiana Members Credit Union"
+      }
+    },
+    {
+      "id": "cornerstone-southwest-management-school-format",
+      "event": "cornerstone-southwest-management-school-format",
+      "desk": "News",
+      "reviewed": "f29a3888b1d2d7bd74134d1da1d2a1c871514684bbe351f31f1ca0edf9730906",
+      "headline": "Southwest management school graduates gain a route to college credit",
+      "deck": "The American Council on Education evaluated the curriculum. Graduates can take the recommendation to a participating institution.",
+      "paragraphs": [
+        "Cornerstone League announced December 11 that the Southwest Credit Union Management School’s curriculum has received college credit recommendations from the American Council on Education. Beginning with the class of 2026, students are eligible for nine hours of course credit at an ACE partner institution.",
+        "For an employee planning a degree, the distinction is practical. Completing the school gives the graduate a recommendation to take to a receiving institution. The announcement cannot establish that a particular degree program will accept all nine hours toward the student’s remaining requirements.",
+        "A credit union paying for leadership education can help an employee test the value before budgeting for a semester. Identify the intended college and degree, ask where the recommended hours would apply and document the answer alongside the tuition plan."
+      ],
+      "beat": "Workforce development",
+      "audience": "credit union training managers",
+      "takeaway": "Verify how the receiving institution will apply the credit to the employee’s degree.",
+      "sources": [
+        {
+          "publisher": "Cornerstone League",
+          "date": "2026-12-11",
+          "url": "https://www.cuinsight.com/press-release/cornerstone-league-announces-changes-to-southwest-credit-union-management-school/"
+        }
+      ],
+      "path": "/news/cornerstone-southwest-management-school-format.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "hr-training",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The American Council on Education evaluated the curriculum. Graduates can take the recommendation to a participating institution.",
+      "topics": [
+        "Workforce development",
+        "Cornerstone League"
+      ],
+      "related": [
+        {
+          "path": "/news/michigan-credit-union-league-zealyst-leadership-program.html",
+          "anchor": "Michigan Credit Union League Announces Leadership Partnership With Zealyst"
+        },
+        {
+          "path": "/insight-credit-union-ai-workforce-plan.html",
+          "anchor": "Workforce plan"
+        }
+      ],
+      "image": {
+        "sha256": "14ee696878609b9db5718cff6df9874caf3d52ad30b705a23a8c762f35c7a9e7",
+        "caption": "Nine hours recommended. College decides what counts.",
+        "alt": "From coursework to college credit. Class of 2026. Nine hours recommended. College decides what counts",
+        "credit": "CUAI graphic, based on Cornerstone League"
+      }
+    },
+    {
+      "id": "sound-credit-union-key-center-construction",
+      "event": "sound-credit-union-key-center-construction",
+      "desk": "News",
+      "reviewed": "27c5e0985f7f961dbf1c05089c1ccd24dce6c431a45796bd7d978bb5d9663e0c",
+      "headline": "Sound will keep Key Center open while building its replacement next door",
+      "deck": "Construction in Lakebay is scheduled to begin December 14. Members can continue using the existing branch during the project.",
+      "paragraphs": [
+        "Sound Credit Union plans to build a replacement branch on property immediately south of its current Key Center location in Lakebay, Washington. The credit union announced a December 14 construction start and said the existing branch would remain available throughout the work.",
+        "The new facility is planned to include private meeting spaces, drive-through service and ATM and interactive teller technology. Sound anticipates completion in the fourth quarter of 2027. That is a construction estimate and gives members no immediate reason to move an appointment to the new site.",
+        "An adjacent build lets a credit union retain its existing member-service location while preparing another. For members, the important operational detail this week is which door remains open. Changes to parking, access or appointment locations would need a separate local notice."
+      ],
+      "beat": "Branch operations",
+      "audience": "Key Peninsula members and branch operations teams",
+      "takeaway": "Use the existing Key Center branch during construction and look for a separate opening notice.",
+      "sources": [
+        {
+          "publisher": "Sound Credit Union",
+          "date": "2026-12-09",
+          "url": "https://www.cuinsight.com/press-release/sound-credit-union-to-begin-construction-on-new-key-center-branch/"
+        }
+      ],
+      "path": "/news/sound-credit-union-key-center-construction.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "operations",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Construction in Lakebay is scheduled to begin December 14. Members can continue using the existing branch during the project.",
+      "topics": [
+        "Branch operations",
+        "Sound Credit Union"
+      ],
+      "related": [
+        {
+          "path": "/news/pnc-branch-hospitality-human-service.html",
+          "anchor": "PNC Puts Hospitality Alongside Its Branch Expansion"
+        },
+        {
+          "path": "/news/uccu-suu-campus-branch-partnership.html",
+          "anchor": "UCCU’s $7 Million SUU Partnership Includes a Campus Branch"
+        }
+      ],
+      "image": {
+        "sha256": "5b18224ad88e48afa7769b9f36f0cd23d322fe7e8d1f78de68d2b875c3650244",
+        "caption": "Construction scheduled to begin. Existing Key Center branch stays open.",
+        "alt": "One branch stays open. December 14. Construction scheduled to begin. Existing Key Center branch stays open",
+        "credit": "CUAI graphic, based on Sound Credit Union"
+      }
+    },
+    {
+      "id": "metro-credit-union-quincy-branch",
+      "event": "metro-credit-union-quincy-branch",
+      "desk": "News",
+      "reviewed": "b55828b61aba6b6eb5dfef2bbd5ab2d15e0f0acba0404e862843cfcc7f2c6e90",
+      "headline": "Metro opens a full-service Quincy branch on the South Shore",
+      "deck": "The Massachusetts credit union named Karen Berrio to lead the new location, which offers financial coaching alongside deposits and lending.",
+      "paragraphs": [
+        "Metro Credit Union announced the opening of its full-service Quincy branch on December 9. The site at One Chestnut Place offers checking and savings accounts, loans, mortgages and financial coaching. Members can now use a staffed location on the South Shore.",
+        "Karen Berrio, previously manager of Metro’s Lawrence branch, will lead the Quincy team. At the opening, Metro’s foundation also presented a $10,000 grant to Father Bill’s & MainSpring for its Individual Job Readiness Program. The grant supports a community program separate from the branch’s own financial coaching.",
+        "Metro’s announcement establishes that the branch is open and identifies services a member can seek there. The longer-term test of expanded access is who uses those services. Tracking first coaching appointments and repeat visits would tell management something that opening-day attendance cannot."
+      ],
+      "beat": "Member access",
+      "audience": "South Shore members and branch managers",
+      "takeaway": "One Chestnut Place is the new service location. Coaching visits offer an early measure of how members use it.",
+      "sources": [
+        {
+          "publisher": "Metro Credit Union",
+          "date": "2026-12-09",
+          "url": "https://www.cuinsight.com/press-release/metro-credit-union-opens-new-quincy-branch-expanding-access-across-the-south-shore/"
+        }
+      ],
+      "path": "/news/metro-credit-union-quincy-branch.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "member-service",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The Massachusetts credit union named Karen Berrio to lead the new location, which offers financial coaching alongside deposits and lending.",
+      "topics": [
+        "Member access",
+        "Metro Credit Union"
+      ],
+      "related": [
+        {
+          "path": "/news/uccu-suu-campus-branch-partnership.html",
+          "anchor": "UCCU’s $7 Million SUU Partnership Includes a Campus Branch"
+        },
+        {
+          "path": "/insight-credit-union-ai-branch-demand-staffing-controls.html",
+          "anchor": "Branch demand staffing controls"
+        }
+      ],
+      "image": {
+        "sha256": "fed886125f72e7259b7c28eb3654ea30f1852368098014e1354fdb5a42ad511f",
+        "caption": "Quincy, Massachusetts. Deposits · Lending · Financial coaching.",
+        "alt": "A new staffed location. One Chestnut Place. Quincy, Massachusetts. Deposits · Lending · Financial coaching",
+        "credit": "CUAI graphic, based on Metro Credit Union"
+      }
+    },
+    {
+      "id": "bcu-names-bill-lang-digital-information-chief",
+      "event": "bcu-names-bill-lang-digital-information-chief",
+      "desk": "News",
+      "reviewed": "7b8dbc161ca8230b4a7b3b8e246b8a0022495c334228499aa836c383e071fefa",
+      "headline": "BCU gives one executive responsibility for digital, data and technology",
+      "deck": "Bill Lang joins BCU’s executive leadership team. His role also calls for working with cybersecurity and enterprise risk.",
+      "paragraphs": [
+        "BCU announced December 10 that Bill Lang has joined as executive vice president and chief digital information officer. Lang previously served as chief technology officer at Wintrust Financial Corporation. At BCU he will oversee the digital, data and technology teams.",
+        "The division of responsibility in the announcement is consequential. Lang directly oversees those three functions. BCU describes cybersecurity and enterprise risk management as partners, a distinction for boards mapping who delivers a change and who challenges its risk assumptions.",
+        "Consider a proposed change to mobile account access. Digital staff can define the member journey, data staff can measure completion and technology staff can own delivery. A risk partner still needs a clear point to challenge the plan. The appointment names an executive owner for the first set of work. It announces no new product or implementation date."
+      ],
+      "beat": "Technology governance",
+      "audience": "credit union boards",
+      "takeaway": "Map decision ownership and independent risk review separately when comparing the structure with your own.",
+      "sources": [
+        {
+          "publisher": "BCU",
+          "date": "2026-12-10",
+          "url": "https://www.cuinsight.com/press-release/bcu-appoints-bill-lang-as-executive-vice-president-and-chief-digital-information-officer/"
+        }
+      ],
+      "path": "/news/bcu-names-bill-lang-digital-information-chief.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "board-strategy",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Bill Lang joins BCU’s executive leadership team. His role also calls for working with cybersecurity and enterprise risk.",
+      "topics": [
+        "Technology governance",
+        "BCU"
+      ],
+      "related": [
+        {
+          "path": "/news/ornl-fcu-kobalt-ai-vendor-risk.html",
+          "anchor": "ORNL FCU Selects AI Platform for Vendor Risk Reviews"
+        },
+        {
+          "path": "/news/credit-union-board-ai-risk-oversight.html",
+          "anchor": "How Credit Union Boards Should Oversee AI Risk"
+        }
+      ],
+      "image": {
+        "sha256": "9867374a7b1266b63efcd1db490d67cf8c2b7e22a4059f331bbb21eb6a1015f0",
+        "caption": "Digital · Data · Technology. Partners: cybersecurity and enterprise risk.",
+        "alt": "Inside the new executive role. Direct oversight. Digital · Data · Technology. Partners: cybersecurity and enterprise risk",
+        "credit": "CUAI graphic, based on BCU"
+      }
+    },
+    {
+      "id": "ascentra-2027-member-scholarships",
+      "event": "ascentra-2027-member-scholarships",
+      "desk": "News",
+      "reviewed": "1e431bea27489ce8e16ba52afd935d79d20550d719ce4fd8bc8496af6f3727ad",
+      "headline": "Ascentra opens three scholarship tracks for its student members",
+      "deck": "Fifteen awards are split among high school, adult and trade students. The application materials differ by track.",
+      "paragraphs": [
+        "Ascentra Credit Union says it will award fifteen $1,000 scholarships for the 2027 school year. Its December 10 announcement allocates five awards each to high school members entering college, nontraditional students aged 19 or older and members entering vocational school or a college trade program. The official application page also includes students entering an internship with a union or business in the vocational or trades category.",
+        "Applicants need to choose a track before writing. Traditional and nontraditional applicants are asked for a 400–500-word essay about how AI could affect their future careers. Trade applicants need a teacher or adviser recommendation and a response of fewer than 75 words describing how they would use the award.",
+        "Previous recipients can apply again while enrolled in an accredited higher education institution or trade program, according to Ascentra. For an officer helping a returning student, the highest-value first step is determining the appropriate track and its documents. The credit union directs applicants to its scholarship page for the official rules. Ascentra’s official application page sets the online deadline for Wednesday, March 31, 2027."
+      ],
+      "beat": "Member education",
+      "audience": "Ascentra members and education program managers",
+      "takeaway": "Match the student to the award track before preparing the essay or requesting a recommendation.",
+      "sources": [
+        {
+          "publisher": "Ascentra Credit Union",
+          "date": "2026-12-10",
+          "url": "https://www.cuinsight.com/press-release/ascentra-scholarship-program-offers-15000-in-scholarships-for-2027-school-year/"
+        },
+        {
+          "publisher": "Ascentra Credit Union · official scholarship application and rules",
+          "date": "2026-12-13",
+          "url": "https://www.ascentra.org/about-us/ascentra-cares/scholarships"
+        }
+      ],
+      "path": "/news/ascentra-2027-member-scholarships.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "member-service",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Fifteen awards are split among high school, adult and trade students. The application materials differ by track.",
+      "topics": [
+        "Member education",
+        "Ascentra Credit Union"
+      ],
+      "related": [
+        {
+          "path": "/news/uccu-suu-campus-branch-partnership.html",
+          "anchor": "UCCU’s $7 Million SUU Partnership Includes a Campus Branch"
+        },
+        {
+          "path": "/news/credit-union-impact-foundation-2027-grant-limits.html",
+          "anchor": "Credit Union Impact Foundation Expands 2027 Grant Opportunities"
+        }
+      ],
+      "image": {
+        "sha256": "646b24046c746a74068179bde67a7ad0245d40c15011e2eeb4afb9c87266d50f",
+        "caption": "High school · Adult · Trades. $1,000 per award.",
+        "alt": "How the 15 awards are divided. 5 + 5 + 5. High school · Adult · Trades. $1,000 per award",
+        "credit": "CUAI graphic, based on Ascentra Credit Union"
+      }
+    },
+    {
+      "id": "dcuc-military-financial-education-offer",
+      "event": "dcuc-military-financial-education-offer",
+      "desk": "News",
+      "reviewed": "8a4630817e65885422f1844d6e6a0dabc5e6c639ad5985df4dca4ff8875ceb08",
+      "headline": "Defense credit unions offer to help deliver financial education on base",
+      "deck": "DCUC asked congressional negotiators to preserve a financial literacy provision and offered to coordinate no-cost support from credit unions.",
+      "paragraphs": [
+        "The Defense Credit Union Council asked House and Senate Armed Services Committee leaders to retain section 593 of the fiscal 2027 defense bill, H.R. 11244. Its December 9 announcement describes a December 8 letter offering to lead credit unions’ contribution to no-cost financial education for military families.",
+        "The council illustrated the proposed service with two familiar situations: comparing the full cost of a long car loan and bridging a second rent deposit during a move. Both turn a broad financial literacy goal into a decision a family must make before the next paycheck or reimbursement.",
+        "The letter is an offer and a legislative request. It establishes neither enactment nor a Defense Department assignment to any particular credit union. A defense credit union can inventory existing counseling capacity and identify gaps with installation partners without announcing a new federally approved service."
+      ],
+      "beat": "Military member services",
+      "audience": "defense credit union member education teams",
+      "takeaway": "Look for the final legislative text and an implementation agreement before describing a new program to members.",
+      "sources": [
+        {
+          "publisher": "Defense Credit Union Council",
+          "date": "2026-12-09",
+          "url": "https://www.cuinsight.com/press-release/defense-credit-unions-offer-to-lead-financial-education-for-military-families/"
+        }
+      ],
+      "path": "/news/dcuc-military-financial-education-offer.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "member-service",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "DCUC asked congressional negotiators to preserve a financial literacy provision and offered to coordinate no-cost support from credit unions.",
+      "topics": [
+        "Military member services",
+        "Defense Credit Union Council"
+      ],
+      "related": [
+        {
+          "path": "/news/dcuc-farm-bill-rural-facilities-priority.html",
+          "anchor": "Credit Union Group Seeks Equal Priority in Rural Facility Financing"
+        },
+        {
+          "path": "/insight-credit-union-ai-member-communications-review.html",
+          "anchor": "Member communications review"
+        }
+      ],
+      "image": {
+        "sha256": "093e320f2be4e086a801d73435eea39c5ce281fdb24ca670562e979b50155672",
+        "caption": "Keep section 593 in the bill. Credit unions offer no-cost education.",
+        "alt": "A proposal for military families. December 8 letter. Keep section 593 in the bill. Credit unions offer no-cost education",
+        "credit": "CUAI graphic, based on Defense Credit Union Council"
       }
     }
   ]
