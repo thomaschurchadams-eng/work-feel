@@ -54,7 +54,47 @@ module.exports = async function verifyPublisher(browser, base, out) {
       });
       contexts.push({width,context,page:await context.newPage()});
     }
+    // Exercise the real published edition before any synthetic overlay or example artwork is applied.
+    const ledger = JSON.parse(read(ledgerPath)).stories.filter(s=>s.desk==='News');
+    const easternDate = at=>new Intl.DateTimeFormat('sv-SE',{timeZone:'America/New_York'}).format(new Date(at));
+    const latest = ledger.map(s=>easternDate(s.original)).sort().pop();
+    const current = ledger.filter(s=>easternDate(s.original)===latest);
+    for (const {page,width} of contexts) {
+      for (const route of ['/','/news.html']) {
+        await page.goto(origin+route);
+        const front = page.locator('#daily-edition');
+        assert.equal(await front.locator('.edition-lead').count(),1);
+        assert.equal(await front.locator('.edition-support').count(),Math.min(2,current.length-1));
+        assert.equal(await front.locator('.edition-card').count(),Math.max(0,current.length-3));
+        const columns = await front.locator('.edition-upper').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length);
+        assert.equal(columns,width===390 || current.length===1 ? 1 : 2);
+        assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+        for (const img of await front.locator('img').all()) {
+          await img.scrollIntoViewIfNeeded();
+          await img.evaluate(el=>el.decode());
+          assert.ok(await img.evaluate(el=>el.naturalWidth>0 && el.alt && getComputedStyle(el).objectFit==='contain'));
+        }
+        assert.equal(await front.locator('img').count(),current.filter(s=>s.visual).length);
+        await front.locator('.edition-upper').screenshot({path:path.join(out,'edition-'+(route==='/'?'home':'news')+'-'+width+'.png')});
+        for (const row of current) {
+          await front.locator('a[href="'+row.path+'"]').click();
+          const full=page.locator('#read-'+row.id);
+          assert.ok(await full.isVisible());
+          assert.equal(new URL(page.url()).hash,'#read-'+row.id);
+          assert.equal(await full.locator('header h2').innerText(),row.headline);
+          assert.equal(await full.getAttribute('data-revision'),String(row.revision));
+          assert.ok(await full.locator('.article-body > p').count()>=2);
+          if (row.visual) assert.ok((await full.locator('figcaption').innerText()).includes(' · '));
+          await full.locator('.edition-canonical').click();
+          assert.equal(new URL(page.url()).pathname,row.path);
+          assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),'https://creditunionainews.com'+row.path);
+          await page.goto(origin+route);
+        }
+        response.checks.push({width,route,liveEdition:latest,articles:current.length});
+      }
+    }
     assert.throws(()=>build([{...news[0],sources:[]}]));
+
     const alertOnly=build([urgent]);
     assert.deepEqual(Object.keys(alertOnly).sort(),['assets/app.js',batchPath,ledgerPath].sort());
     Object.assign(overlay,alertOnly);
@@ -88,7 +128,7 @@ module.exports = async function verifyPublisher(browser, base, out) {
         }
         // The next edition can replace a chart and its citation. Every
         // former lead and supporting story must still be reachable below it.
-        for (const match of edition[1].matchAll(/href="(\/news\/[^"#?]+\.html)"/g)) {
+        for (const match of edition[1].split('</section>')[0].matchAll(/href="(\/news\/[^"#?]+\.html)"/g)) {
           assert.ok(retained.includes(match[0]), 'Former edition story lost from archive: '+match[1]);
         }
       }
@@ -152,6 +192,9 @@ module.exports = async function verifyPublisher(browser, base, out) {
         const entry=page.locator('#daily-edition a[href="'+item.path+'"]');
         assert.equal(await entry.innerText(),item.headline);
         await entry.click();
+        const full=page.locator('#read-'+item.id);
+        assert.equal(await full.locator('header h2').innerText(),item.headline);
+        await full.locator('.edition-canonical').click();
         assert.equal(await page.locator('h1').innerText(),item.headline);
         if(item.image)assert.ok(await page.locator('.article-hero').evaluate(i=>{
           const box=i.getBoundingClientRect();
