@@ -92,7 +92,8 @@ function imagePath(item) {
 function frontStory(story, kind) {
   const lead = kind === 'lead';
   const heading = lead ? 'h1' : 'h2';
-  const title = lead ? ' class="page-title" id="edition-heading"' : '';
+  const title = lead ? ' class="page-title" id="edition-heading"' :
+    ' class="'+(kind==='card' ? 'section-title card-title' : 'section-title')+'"';
   const image = story.visual ? '<img class="edition-art" width="1200" height="630" '+
     (lead ? 'fetchpriority="high"' : 'loading="lazy"')+' decoding="async" src="'+
     esc(story.visual.src)+'" alt="'+esc(story.visual.alt)+'">' : '';
@@ -117,7 +118,7 @@ function fullStory(story, read) {
     .replaceAll('<img class="article-hero"','<img loading="lazy" decoding="async" class="article-hero"');
   return '<article class="edition-full" id="read-'+esc(story.id)+'" tabindex="-1" data-revision="'+story.revision+'">'+
     '<a class="edition-back" href="#daily-edition">Back to the edition</a><header><p class="edition-beat">'+
-    esc(story.beat)+'</p><h2>'+esc(story.headline)+'</h2><p>By CreditUnionAI News Staff · <time datetime="'+
+    esc(story.beat)+'</p><h2 class="section-title">'+esc(story.headline)+'</h2><p>By CreditUnionAI News Staff · <time datetime="'+
     esc(story.original)+'">'+dateLabel(story.original)+'</time></p></header>'+body+
     '<p><a class="edition-canonical" href="'+esc(story.path)+'">Open published article</a></p></article>';
 }
@@ -132,7 +133,7 @@ export function renderEdition(rows, date, read) {
     '</time><span>'+rows.length+' News '+(rows.length===1?'story':'stories')+'</span></div>'+
     '<div class="edition-upper">'+frontStory(rows[0],'lead')+
     (support.length?'<div class="edition-side">'+support.map(s=>frontStory(s,'support')).join('')+'</div>':'')+'</div>'+
-    (cards.length?'<h2 class="edition-section-heading">More in this edition</h2><div class="edition-grid">'+
+    (cards.length?'<h2 class="edition-section-heading section-title">More in this edition</h2><div class="edition-grid">'+
       cards.map(s=>frontStory(s,'card')).join('')+'</div>':'')+'</section>'+
     '<details class="edition-reader" id="complete-edition"><summary>Read the complete edition</summary>'+
     rows.map(s=>fullStory(s,read)).join('')+'</details><script defer src="/assets/publisher-2-reader.js"></script>';
