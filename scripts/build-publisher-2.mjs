@@ -27,7 +27,11 @@ export function prepare(input, read) {
       headline:packet.headline, deck:packet.deck, paragraphs:packet.paragraphs, beat:packet.beat,
       audience:packet.audience, takeaway:packet.takeaway,
       sources:packet.sources.map(({publisher,date,url})=>({publisher,date,url})) };
-    if(approval.type==='correction_reviewed' && release.parents?.[id]){
+    if(release.artwork_only){
+      assert.ok(item.desk==='News' && projection.visuals[id] && release.parents?.[id],'Missing artwork or published parent');
+      item.artworkOnly=true;
+      item.parent=release.parents[id];
+    }else if(approval.type==='correction_reviewed' && release.parents?.[id]){
       item.parent=release.parents[id];
       item.notice=approval.notice;
     }

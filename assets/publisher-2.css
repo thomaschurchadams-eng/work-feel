@@ -35,6 +35,8 @@ body main #daily-edition h1.page-title {
 body main .edition-list .section-title {font:600 1.42rem/1.2 var(--font-display);margin:0}
 .edition-list ol {margin:0;padding:0;list-style:none}
 .edition-list li+li {margin-top:1rem}
+.edition-list li:has(.edition-thumbnail) {display:grid;grid-template-columns:clamp(5.75rem,15vw,10rem) minmax(0,1fr);align-items:center;gap:clamp(.8rem,2vw,1.4rem)}
+.edition-thumbnail {display:block;width:100%;height:auto;aspect-ratio:40/21;object-fit:cover;border-radius:2px}
 .edition-list li a {display:block;font:400 clamp(1.25rem,2vw,1.56rem)/1.22 var(--font-display);margin-top:.18rem}
 .edition-actions,.local-invitation {padding:1rem 0;border-top:3px double var(--ink);margin:0 auto 1.75rem}
 .edition-actions p,.local-invitation p,body main .local-invitation .section-title {margin:0}
