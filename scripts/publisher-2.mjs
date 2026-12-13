@@ -94,7 +94,10 @@ export function renderEdition(rows, date) {
   const [lead,...rest]=rows;
   const art=lead.visual ? '<figure><img fetchpriority="high" src="'+esc(lead.visual.src)+'" alt="'+esc(lead.visual.alt)+'">'+
     (lead.visual.caption?'<figcaption>'+esc(lead.visual.caption)+'</figcaption>':'')+'</figure>' : '';
-  const entries=rest.map(s=>'<li><span>'+esc(s.beat)+'</span><a href="'+esc(s.path)+'">'+esc(s.headline)+'</a></li>');
+  const entries=rest.map(s=>{
+    const thumbnail=s.visual ? '<img class="edition-thumbnail" loading="lazy" decoding="async" width="160" height="84" alt="" src="'+esc(s.visual.src)+'">' : '';
+    return '<li>'+thumbnail+'<div><span>'+esc(s.beat)+'</span><a href="'+esc(s.path)+'">'+esc(s.headline)+'</a></div></li>';
+  });
   return '<section id="daily-edition" class="cuai-edition" aria-labelledby="edition-heading">'+
     '<div class="edition-date"><span>The daily edition</span><time datetime="'+date+'">'+dateLabel(date+'T12:00:00Z')+'</time></div>'+
     '<div class="edition-lead"><div><p class="edition-beat">'+esc(lead.beat)+'</p>'+
@@ -226,10 +229,17 @@ function compile(batch, read) {
       assert.equal(route,old.path);
       assert.equal(old.event,item.event);
       assert.equal(old.source,primary);
-      assert.ok(Date.parse(batch.at)>Date.parse(old.modified) && old.reviewed!==item.reviewed);
-      checkText(item.notice);
+      assert.ok(Date.parse(batch.at)>Date.parse(old.modified));
+      if(item.artworkOnly===true){
+        assert.ok(item.desk==='News' && item.image && !item.notice,'Artwork requires a News image');
+        assert.equal(item.reviewed,old.reviewed,'Artwork cannot change reviewed copy');
+        assert.notEqual(imagePath(item),old.visual?.src,'Artwork already applied');
+      }else{
+        assert.notEqual(old.reviewed,item.reviewed);
+        checkText(item.notice);
+      }
     } else {
-      assert.ok(!item.parent && !item.notice && !events.has(item.event) && !events.has(item.id),'Existing development');
+      assert.ok(!item.artworkOnly && !item.parent && !item.notice && !events.has(item.event) && !events.has(item.id),'Existing development');
       assert.ok(!known.has(primary) && !ledger.stories.some(x=>x.source===primary || x.event===item.event || x.path===route),'Source or identity already recorded');
       if(item.desk==='Alert' && ledger.stories.filter(s=>s.desk==='Alert' && day(s.original)===batch.edition).length>=6){
         assert.equal(item.exception?.trigger,item.urgency);
@@ -239,7 +249,7 @@ function compile(batch, read) {
     }
     const record = {id:item.id,desk:item.desk,event:item.event,path:route,source:primary,headline:item.headline,
       original:old?.original || batch.at,modified:batch.at,revision:(old?.revision || 0)+1,reviewed:item.reviewed,
-      corrections:old?[...old.corrections,{at:batch.at,notice:item.notice}]:[]};
+      corrections:old && !item.artworkOnly ? [...old.corrections,{at:batch.at,notice:item.notice}] : (old?.corrections ?? [])};
     if(old) ledger.stories[ledger.stories.indexOf(old)] = record;
     else ledger.stories.push(record);
     if(item.desk==='Alert'){
@@ -257,6 +267,17 @@ function compile(batch, read) {
     }
     if(old) assert.equal(digest(read(route.slice(1))),old.pageHash,'Existing article changed under correction');
     const markup = page(item,record,read);
+    if(item.artworkOnly){
+      // Compare with the deployed article at its original timestamps and revision.
+      // Only the figure and the three specific image metadata fields may differ.
+      function withoutArtwork(html){
+        return html.replace(/^<figure><img class="article-hero" [^\n]*?<\/figure>$/m,'')
+          .replace(/(<meta (?:property="og:image"|name="twitter:image") content=")[^"]*(">)/g,'$1$2')
+          .replace(/("image":")[^"]*(","datePublished":)/,'$1$2');
+      }
+      assert.equal(digest(withoutArtwork(page(item,old,read))),digest(withoutArtwork(read(route.slice(1)))),
+        'Artwork would change the published article');
+    }
     record.pageHash=digest(markup);
     record.card=card(item,record.original);
     record.deck=item.deck;

@@ -168,6 +168,15 @@ module.exports = async function verifyPublisher(browser, base, out) {
       await page.screenshot({path:path.join(out,'publisher-2-article-'+width+'.png'),fullPage:true});
       response.checks.push({width,fullJourneys:news.length});
     }
+    const replacement={...news[0],artworkOnly:true,parent:1,image:{...news[0].image,sha256:digest('replacement artwork')}};
+    const repair=items=>compile({edition,base:baseSha,at:new Date(Date.parse(stamp)+1000).toISOString(),items},source);
+    const artwork=JSON.parse(repair([replacement])[ledgerPath]).stories.find(row=>row.id===replacement.id);
+    assert.equal(artwork.original,stamp);
+    assert.equal(artwork.revision,2);
+    assert.deepEqual(artwork.corrections,[]);
+    assert.throws(()=>repair([{...replacement,paragraphs:['Different facts.',...replacement.paragraphs.slice(1)]}]));
+    assert.throws(()=>repair([{...replacement,parent:0}]));
+    assert.throws(()=>repair([{...replacement,image:news[0].image}]));
     const amend={...news[0],parent:1,notice:'The training calendar now has a new time.',reviewed:digest('corrected'),
       paragraphs:['The corrected notice confirms the time.',news[0].paragraphs[1]]};
     const edit=compile({edition,base:baseSha,at:new Date().toISOString(),items:[amend]},source);
