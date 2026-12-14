@@ -135,6 +135,30 @@ async function serve() {
         await page.evaluate(() => { document.activeElement?.blur(); scrollTo(0,0); });
         const name = (route === '/' ? 'home' : route.replace(/[^a-z0-9]/gi,'-')) + '-' + width;
         await page.screenshot({ path:path.join(out,name+'.png'), fullPage:true, animations:'disabled' });
+        // A shifted image can stay inside the viewport and pass every overflow check.
+        // Expand the actual reader after capturing the default, closed page.
+        const inline = route === '/' || route === '/news.html';
+        if (inline) {
+          const reader = page.locator('#complete-edition');
+          if (await reader.getAttribute('open') === null) await reader.locator('summary').click();
+        }
+        const storyImages = page.locator('.edition-full .article-body img.article-hero, .article-shell[data-story-id] .article-body img.article-hero');
+        facts.storyImages = await storyImages.evaluateAll(images => images.map(image => {
+          const body = image.closest('.article-body');
+          const figure = image.closest('figure');
+          const column = body.querySelector(':scope > p').getBoundingClientRect();
+          const box = image.getBoundingClientRect();
+          const aligned = [image, figure, figure?.querySelector('figcaption')].every(element => {
+            const rect = element?.getBoundingClientRect();
+            return rect && rect.width > 0 && rect.height > 0 &&
+              Math.abs(rect.left - column.left) <= 2 && Math.abs(rect.right - column.right) <= 2;
+          });
+          return {src:image.getAttribute('src'), left:box.left, right:box.right,
+            textLeft:column.left, textRight:column.right,
+            passed:aligned && image.naturalWidth > 0 && box.left >= -1 && box.right <= innerWidth + 1};
+        }));
+        if (inline && facts.storyImages.length !== await page.locator('#daily-edition img').count()) failed.push('edition-image-count');
+        if (facts.storyImages.some(image => !image.passed)) failed.push('story-image-alignment');
         results.push({route,width,httpStatus:response.status(),facts,menuPassed,trackerPassed,transcriptPassed,accessibility,errors,failed,screenshot:name+'.png'});
         fs.writeFileSync(path.join(out,'results.json'), JSON.stringify({base,...reviewedRevision,routes,contractVersion:contract.version,results},null,2));
         console.log(`${route} ${width}: ${failed.length ? 'FAIL '+failed.join(', ') : 'PASS'}`);
