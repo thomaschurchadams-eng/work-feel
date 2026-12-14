@@ -48,7 +48,11 @@ body main .edition-full header h2 {font:500 clamp(2.05rem,4.5vw,3.7rem)/1.08 var
 .edition-full .article-summary {font:1.28rem/1.5 var(--font-display)}
 .edition-full .article-body p {font:1.13rem/1.67 var(--font-display);margin:.9rem 0}
 .edition-full figure {margin:1.4rem 0}
-.edition-full img.article-hero {display:block;width:100%;height:auto;max-height:none;object-fit:contain}
+/* Inline and standalone readers use the text column, even outside a .section.
+   The figure supplies spacing. Never inherit the old viewport-wide image offset. */
+body main :is(.edition-full,.article-shell[data-story-id]) img.article-hero {
+  display:block;margin:0;width:100%;max-width:100%;height:auto;max-height:none;object-fit:contain
+}
 .edition-full figcaption,.edition-full header>p:last-child {font:.9rem/1.5 var(--font-sans);color:#536963}
 .edition-full aside {border-left:3px solid #477968;padding:.55rem 1rem;background:#f0f3ed}
 .edition-full h3 {margin-top:1.25rem}
@@ -76,7 +80,6 @@ body main .edition-full header h2 {font:500 clamp(2.05rem,4.5vw,3.7rem)/1.08 var
 .article-shell[data-story-id] .page-title {font: 500 clamp(2.15rem,5vw,3.5rem)/1.08 Georgia,serif; letter-spacing: -.035em; margin: 1rem 0}
 .article-shell[data-story-id] .article-summary {font: 1.35rem/1.5 Georgia,serif; margin-block: 1rem}
 .article-shell[data-story-id] figure {margin:1.5rem 0}
-.article-shell[data-story-id] img.article-hero {width: 100%; margin:0; height:auto; max-height:none; object-fit:contain}
 .article-shell[data-story-id] figcaption {color:#3c5653; font-size:.96rem; margin-top:.45rem}
 .article-shell[data-story-id] aside {background:#e8f4ef; padding:1.2rem; border-left:4px solid var(--cuai-green); margin-block:1.4rem}
 .article-shell[data-story-id] aside p {margin: .45rem 0 0}
