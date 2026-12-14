@@ -216,16 +216,17 @@
     },
     {
       "label": "Payments / Service availability",
-      "headline": "December 9 test may briefly interrupt RTP and FedNow connections for CU*Answers clients",
-      "summary": "CU*Answers plans to switch its instant-payments connections to secondary systems from 7 to 8 a.m. Eastern on Wednesday, December 9. Credit unions using the affected connections may experience brief interruptions during the switch. The notice concerns the processor’s connections to RTP and FedNow.",
+      "headline": "December 16 test may briefly interrupt RTP and FedNow connections for CU*Answers clients",
+      "summary": "CU*Answers plans to switch its instant-payments connections to secondary systems between 7 and 8 a.m. Eastern on Wednesday, December 16. Its credit union clients may experience brief interruptions during the switch.",
       "impact": "Put this window on the payments team’s support calendar and assign someone to monitor both connections that morning. Before retrying a transfer with an uncertain status, follow the credit union’s payment-status procedure.",
       "sourceName": "CU*Answers",
-      "sourceUrl": "https://www.cuanswers.com/2026/11/mark-your-calendar-ha-rollover-for-rtp-and-fednow-instant-payments-occurring-12-9-26/",
+      "sourceUpdatedAt": "2026-12-08",
+      "sourceUrl": "https://www.cuanswers.com/2026/12/rescheduled-ha-rollover-for-rtp-and-fednow-instant-payments/",
       "date": "Nov 30, 2026",
       "publishedAt": "2026-12-01T03:26:01.404Z",
       "publicationDeployment": "dpl_Dcei855kNoXaYnVJTM2JjsFgzrFq",
       "publicationEvidence": "https://github.com/thomaschurchadams-eng/work-feel/issues/160#issuecomment-7299050539",
-      notice: {"kind": "service", "date": "2026-12-09", "endsAt": "2026-12-09T08:00:00-05:00", "timeLabel": "7–8 a.m. Eastern", "audience": "CU*Answers clients using the affected RTP or FedNow connections", "action": "Scheduled instant-payments connectivity test."},
+      notice: {"kind": "service", "date": "2026-12-16", "endsAt": "2026-12-16T08:00:00-05:00", "checkedOn": "2026-12-14", "change": "Update, December 14, 2026. CU*Answers announced on December 8 that it had moved the exercise from December 9 to December 16.", "timeLabel": "7–8 a.m. Eastern", "audience": "CU*Answers clients using the affected RTP or FedNow connections", "action": "Scheduled instant-payments connectivity test."},
       "slug": "cuanswers-december-9-rtp-fednow-connectivity-test"
     },
     {
@@ -399,12 +400,12 @@
       summary:
         'The NCUA said on October 20 that its thirteenth deregulation round includes three proposals: remove the special-reserve requirement for certain nonconforming investments at federally insured state-chartered credit unions; remove an outdated federal rule on maintaining federal share insurance after a federal-to-state charter conversion because the process is already addressed in the Chartering and Field of Membership Manual; and allow more flexibility in how federally insured credit unions deliver share-insurance notices that currently require hard-copy materials.',
       impact:
-        'Finance, compliance, legal and member-communications teams should map current controls to 12 CFR 741.3(a), 741.7 and 745.13; identify potential reserve-accounting, charter-conversion and notice-delivery changes; preserve current requirements while the proposals are pending; and decide whether operational cost, member access or implementation concerns warrant comment by December 14.',
+        'Finance, compliance, legal and member-communications teams should map current controls to 12 CFR 741.3(a), 741.7 and 745.13; identify potential reserve-accounting, charter-conversion and notice-delivery changes; preserve current requirements while the proposals are pending; and decide whether operational cost, member access or implementation concerns warrant comment by 11:59 p.m. Eastern on December 21.',
       sourceName: 'National Credit Union Administration',
       sourceUrl:
         'https://ncua.gov/newsroom/press-release/2026/ncua-announces-thirteenth-round-deregulation-proposals',
       date: 'Oct 20, 2026',
-      notice: {"kind": "deadline", "date": "2026-12-21", "endsAt": "2026-12-21T23:59:00-05:00", "timeLabel": "11:59 p.m. Eastern", "checkedOn": "2026-12-12", "audience": "Credit union finance, compliance and member communications teams", "action": "Submit comments on the proposed reserve, charter-conversion or share-notice rule using the relevant docket.", "evidenceUrl": "https://ncua.gov/news/events/2026/comments-deregulation-project-proposals-due-december-21"},
+      notice: {"kind": "deadline", "date": "2026-12-21", "endsAt": "2026-12-21T23:59:00-05:00", "timeLabel": "11:59 p.m. Eastern", "checkedOn": "2026-12-14", "change": "Correction, December 14, 2026. The deadline for the 13th round is December 21. The earlier text gave December 14, the deadline for the 12th round.", "audience": "Credit union finance, compliance and member communications teams", "action": "Submit comments on the proposed reserve, charter-conversion or share-notice rule using the relevant docket.", "evidenceUrl": "https://ncua.gov/news/events/2026/comments-deregulation-project-proposals-due-december-21"},
       slug: 'ncua-thirteenth-deregulation-reserve-conversion-share-notice'
     },
     {
