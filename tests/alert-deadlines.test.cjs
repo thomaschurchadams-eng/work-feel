@@ -12,7 +12,7 @@ vm.runInContext(sample + functions, context);
 const evaluate = expression => vm.runInContext(expression, context);
 
 test('verified deadlines lead in chronological order and extensions explain the change', () => {
-  const ids = evaluate(`orderByDeadline(alertsData, Date.parse('2026-12-12T19:00:00Z')).slice(0,4).map(n=>n.slug)`);
+  const ids = evaluate(`orderByDeadline(alertsData, Date.parse('2026-12-16T12:59:00Z')).slice(0,4).map(n=>n.slug)`);
   assert.deepEqual(Array.from(ids), ['ncua-thirteenth-deregulation-reserve-conversion-share-notice', 'fincen-sdtm-filing-relief-service-disruption-november-2026', 'fedline-assurance-program-attestation-december-31', 'fincen-beneficial-owner-customer-due-diligence-proposal']);
   assert.match(evaluate("alertsData.find(n=>n.slug.startsWith('fincen-sdtm')).notice.change"), /Nov|FIN-2026-R002/);
 });
@@ -27,8 +27,8 @@ test('a day-only deadline stays qualified on its stated date, and unknown dates 
 });
 test('a service window passes at the Eastern cutoff, without waiting for midnight', () => {
   const row="alertsData.find(n=>n.slug.startsWith('cuanswers-december-9'))";
-  assert.equal(evaluate('noticeStatus('+row+",Date.parse('2026-12-09T12:59:59Z'))"),'service');
-  assert.equal(evaluate('noticeStatus('+row+",Date.parse('2026-12-09T13:00:00Z'))"),'passed');
+  assert.equal(evaluate('noticeStatus('+row+",Date.parse('2026-12-16T12:59:59Z'))"),'service');
+  assert.equal(evaluate('noticeStatus('+row+",Date.parse('2026-12-16T13:00:00Z'))"),'passed');
 });
 
 test('Publisher 2.0 preserves original publication on a sourced extension and rejects an impossible date', async () => {
@@ -60,7 +60,7 @@ test('Publisher 2.0 preserves original publication on a sourced extension and re
 });
 
 test('shareable upcoming filter and passed-date controls work on the archive', () => {
-  let clock=Date.parse('2026-12-12T22:00:00Z');
+  let clock=Date.parse('2026-12-16T12:59:00Z');
   class ReviewDate extends Date {
     constructor(...args) { super(...(args.length ? args : [clock])); }
     static now() {return clock;}
@@ -85,8 +85,10 @@ test('shareable upcoming filter and passed-date controls work on the archive', (
   assert.equal(location.searchParams.get('view'),'passed');
   assert.match(cards.innerHTML,/Nacha first-party/);
   assert.match(cards.innerHTML,/<details><summary>Original reporting/);
-  assert.match(cards.innerHTML,/7–8 a.m. Eastern/);
   select('#alert-view').value='service'; events['#alert-viewchange']();
+  assert.match(cards.innerHTML,/December 16 test/);
+  assert.match(cards.innerHTML,/7–8 a.m. Eastern/);
+  clock=Date.parse('2026-12-16T13:00:00Z'); events['#alert-viewchange']();
   assert.match(cards.innerHTML,/No upcoming service windows/);
   clock=Date.parse('2027-01-22T18:00:00Z');
   select('#alert-view').value='upcoming'; events['#alert-viewchange']();
