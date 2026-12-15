@@ -14,7 +14,7 @@ const evaluate = expression => vm.runInContext(expression, context);
 test('verified deadlines lead in chronological order and extensions explain the change', () => {
   const ids = evaluate(`orderByDeadline(alertsData, Date.parse('2026-12-16T12:59:00Z')).slice(0,4).map(n=>n.slug)`);
   assert.deepEqual(Array.from(ids), ['ncua-thirteenth-deregulation-reserve-conversion-share-notice', 'fincen-sdtm-filing-relief-service-disruption-november-2026', 'fedline-assurance-program-attestation-december-31', 'fincen-beneficial-owner-customer-due-diligence-proposal']);
-  assert.match(evaluate("alertsData.find(n=>n.slug.startsWith('fincen-sdtm')).notice.change"), /Nov|FIN-2026-R002/);
+  assert.match(evaluate("alertsData.find(n=>n.slug === 'fincen-sdtm-filing-relief-service-disruption-november-2026').notice.change"), /Nov|FIN-2026-R002/);
 });
 test('the date in a past consultation is marked passed even when closure is unknown', () => {
   assert.equal(evaluate("noticeStatus(alertsData.find(n=>n.slug.startsWith('nacha-first')),Date.parse('2026-12-12T14:00:00Z'))"), 'passed');
