@@ -1,0 +1,25 @@
+name: Test Buffer article-link duplicate discovery
+on:
+  push:
+    branches: ['cuai/cloud-buffer-discovery-20261215']
+    paths: ['.github/workflows/buffer-discovery-control.yml']
+permissions:
+  contents: read
+jobs:
+  read-only-control:
+    if: >-
+      github.repository == 'thomaschurchadams-eng/work-feel' &&
+      github.ref == 'refs/heads/cuai/cloud-buffer-discovery-20261215' &&
+      github.event.before == '818b0ff693d536a08b6869ee04f1601fd4a43cf3' &&
+      github.run_attempt == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Find an existing public article using the restricted reader
+        env:
+          BUFFER_POSTS_READ_KEY: ${{ secrets.BUFFER_POSTS_READ_KEY }}
+        run: node .github/controls/buffer-discovery.cjs
