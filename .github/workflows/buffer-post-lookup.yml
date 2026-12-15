@@ -1,0 +1,61 @@
+name: Verify one Buffer post
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/buffer-post-lookup.yml'
+  workflow_dispatch:
+    inputs:
+      post_id:
+        description: Buffer post ID from the receipt
+        required: true
+        type: string
+      sent_minute:
+        description: 'Published minute with offset, e.g. 2026-12-14T12:30-05:00'
+        required: false
+        type: string
+      public_link:
+        description: LinkedIn feed/update permalink from the receipt
+        required: false
+        type: string
+      destination:
+        description: Exact public CUAI article URL including its tracking parameters
+        required: false
+        type: string
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: >-
+      github.repository == 'thomaschurchadams-eng/work-feel' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event_name == 'push' && startsWith(github.event.head_commit.message, '[cuai-receipt-652-only] ')))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      # Secret metadata is unavailable to this connection. On the initial release,
+      # check presence without using a key whose Buffer grants are unconfirmed.
+      - name: Check the dedicated credential before the initial live test
+        if: github.event_name == 'push'
+        env:
+          KEY_PRESENT: ${{ secrets.BUFFER_POSTS_READ_KEY != '' }}
+        run: |
+          if [ "$KEY_PRESENT" != "true" ]; then
+            echo 'missing_buffer_posts_read_key'
+            exit 1
+          fi
+          echo 'dedicated_key_present_provider_scope_unverified'
+          echo 'Key presence confirmed. Verify its Buffer grants before running the live comparison.'
+      - name: Compare the owner receipt with Buffer
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          BUFFER_POSTS_READ_KEY: ${{ secrets.BUFFER_POSTS_READ_KEY }}
+          RECEIPT_POST_ID: ${{ inputs.post_id }}
+          RECEIPT_SENT_MINUTE: ${{ inputs.sent_minute }}
+          RECEIPT_PUBLIC_LINK: ${{ inputs.public_link }}
+          RECEIPT_DESTINATION: ${{ inputs.destination }}
+        run: node scripts/lookup-buffer-post.cjs
