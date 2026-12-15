@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { checkPost } = require('../scripts/lookup-buffer-post.cjs');
+const { lookupPost, checkPost } = require('../scripts/lookup-buffer-post.cjs');
 const { distribution } = require('../automation/media-policy.json');
 
 const receipt = {
@@ -64,4 +64,13 @@ test('absent credential and invalid inputs fail before network access', async ()
   const never = () => assert.fail('unexpected provider request');
   await assert.rejects(checkPost(receipt, '', never), /missing_buffer_posts_read_key/);
   await assert.rejects(checkPost({ ...receipt, postId: 'all' }, 'test-key', never), /invalid_receipt_identity/);
+});
+
+test('ID-only lookup returns sent evidence without requiring a known permalink', async () => {
+  const actual = await lookupPost(post.id, 'test-key', reply({ data: { post } }));
+  assert.equal(actual.publicLink, post.externalLink);
+  assert.equal(actual.destination, receipt.distributionUrl);
+  const pending = await lookupPost(post.id, 'test-key', reply({ data: { post: { ...post, status: 'scheduled' } } }));
+  assert.equal(pending.publicLink, null);
+  assert.equal(pending.destination, null);
 });

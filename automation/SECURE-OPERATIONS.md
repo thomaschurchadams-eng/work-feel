@@ -101,6 +101,6 @@ Ambiguous outcomes for all formats now persist a blocked reconciliation state wh
 
 ## Verify one Buffer post
 
-Run **Verify one Buffer post** on main with the post ID, published minute (with UTC offset), LinkedIn feed permalink and exact tagged CUAI destination from a verified receipt. Supply only public post details as workflow inputs. The job compares one Buffer record with the receipt, checks the configured LinkedIn channel and reports a boolean for each comparison. Missing attachment data, an unavailable provider or a mismatch leaves verification incomplete.
+Run **Verify one Buffer post** on main with a Buffer post ID to retrieve its provider status, Sent time and LinkedIn feed permalink. To test a verified receipt, also supply all three comparison inputs: published minute (with UTC offset), LinkedIn feed permalink and exact tagged CUAI destination. Supply only public post details as workflow inputs. The job compares one Buffer record with the receipt, checks the configured LinkedIn channel and reports a boolean for each comparison. Missing attachment data, an unavailable provider or a mismatch leaves verification incomplete.
 
 The job requires a separate GitHub Actions secret named `BUFFER_POSTS_READ_KEY`. Configure it with only Buffer's `postsRead` permission. It never falls back to the sender key. The job runs only on explicit dispatch and does not use deployment OIDC, general operations, analytics or a posting route.

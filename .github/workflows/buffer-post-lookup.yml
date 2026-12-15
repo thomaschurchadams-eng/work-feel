@@ -8,15 +8,15 @@ on:
         type: string
       sent_minute:
         description: 'Published minute with offset, e.g. 2026-12-14T12:30-05:00'
-        required: true
+        required: false
         type: string
       public_link:
         description: LinkedIn feed/update permalink from the receipt
-        required: true
+        required: false
         type: string
       destination:
         description: Exact public CUAI article URL including its tracking parameters
-        required: true
+        required: false
         type: string
 permissions:
   contents: read
