@@ -1,31 +1,36 @@
 {
-  "base": "b3bc4554f0c0b1d82b58cfbb42772314b0ea2408",
-  "at": "2026-12-14T20:16:33Z",
-  "edition": "2026-12-14",
+  "base": "dca94faf8516dadfc1bad1aa281731c51e2bff7a",
+  "at": "2026-12-15T10:19:23Z",
+  "edition": "2026-12-15",
   "items": [
     {
-      "id": "cuanswers-2027-maco-license-election",
-      "event": "cuanswers-2027-maco-license-election",
+      "id": "fincen-sdtm-filings-resume",
+      "event": "fincen-sdtm-filings-resume",
       "desk": "Alert",
-      "reviewed": "566f1bd6cfcbfea54c0c7845c079778e762b2977c67018c65e21d835fa00dbb0",
-      "headline": "CU*Answers asks MACO clients to choose 2027 licensing before December 18",
-      "deck": "Participating credit unions can prepay for a set number of users or settle their license count at year-end.",
+      "reviewed": "1f00e53c443b002ec152d9f8a87a55037884afd288d7b19f3813592eff755674",
+      "headline": "FinCEN reopens SDTM filing after updates for participating institutions",
+      "deck": "Institutions using Secure Direct Transfer Mode can resume BSA submissions after applying the updates FinCEN sent through its official channels.",
       "paragraphs": [
-        "CU*Answers asks participating credit unions to place their 2027 MACO order before Friday, December 18. Its December 14 client notice lists a prepayment price of $2 per user. The notice gives no cutoff hour.",
-        "Under prepayment, CU*Answers bills overages in the month the user count exceeds the prepaid amount. Under year-end settlement, it uses the December 31 user count. The notice does not quote the year-end unit price."
+        "FinCEN’s BSA E-Filing portal now says Secure Direct Transfer Mode is available. Participating filers may resume sending BSA reports after applying the updates described in FinCEN’s December 8 email and December 14 BSA E-Filing Secure Messaging communication.",
+        "The restoration concerns the transfer service. FinCEN’s November 24 order separately sets December 30 as the deadline for covered reports otherwise due November 18 through December 29 for institutions that used SDTM as of November 18."
       ],
-      "beat": "Technology operations",
-      "audience": "Credit unions participating in CU*Answers MACO",
-      "takeaway": "Choose a licensing option and submit the order before Friday, December 18.",
+      "beat": "BSA filing operations",
+      "audience": "Credit unions and filing providers that submit Bank Secrecy Act reports through Secure Direct Transfer Mode",
+      "takeaway": "Filing teams can resume through SDTM once they have applied FinCEN’s updates.",
       "sources": [
         {
-          "publisher": "CU*Answers",
+          "publisher": "FinCEN BSA E-Filing System",
           "date": "2026-12-14",
-          "url": "https://www.cuanswers.com/2026/12/its-time-to-make-your-2027-maco-decisions-2/"
+          "url": "https://bsaefiling.fincen.gov/"
+        },
+        {
+          "publisher": "Financial Crimes Enforcement Network",
+          "date": "2026-11-24",
+          "url": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf"
         }
       ],
-      "action": "Choose a licensing option and submit the order before Friday, December 18.",
-      "urgency": "The issuer requests orders before December 18 and gives no cutoff hour."
+      "action": "Check the December 14 message in the official BSA E-Filing mailbox and apply FinCEN’s updates before resuming SDTM submissions.",
+      "urgency": "The service is available now. Apply the updates before the next SDTM submission."
     }
   ]
 }
