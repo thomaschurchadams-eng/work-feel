@@ -121,6 +121,7 @@ jobs:
     if: >-
       github.repository == 'thomaschurchadams-eng/work-feel' &&
       github.ref == 'refs/heads/main' &&
+      !(github.event_name == 'push' && startsWith(github.event.head_commit.message, '[cuai-receipt-652-only] ')) &&
       (github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
     runs-on: ubuntu-latest
     timeout-minutes: 8
