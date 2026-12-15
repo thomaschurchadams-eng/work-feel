@@ -1,7 +1,7 @@
 // Keep curated coverage usable offline. Supplement it with newer published News.
 (() => {
   const rules = {
-    payments: /\b(ach|fednow|nacha|payments?|stablecoins?|settlement|digital wallets?|card networks?|wire transfers?)\b/i,
+    payments: /\b(ach|fednow|nacha|(?:digital|instant|consumer|retail|cross.border|real.time|card|mobile|faster|business) payments?|payment (?:networks?|rails?|systems?|processing|fraud|disputes?|providers?|services?|operations)|stablecoins?|interbank settlement|digital wallets?|card networks?|wire transfers?)\b/i,
     'core-digital-banking': /\b(core (banking|conversion|platform|processor)|digital (banking|onboarding)|mobile banking|online banking|account opening)\b/i,
     'vendors-partners': /\b(vendors?|third.party risk|fintech partnerships?|selects? .{1,50} (for|to)|technology providers?)\b/i,
     'lending-ai': /\b(underwrit\w+|origination|loan decision\w*|credit scoring|automated .{0,30}loans?|hardship repayments?|collections automation)\b/i,
