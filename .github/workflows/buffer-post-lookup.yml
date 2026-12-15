@@ -1,0 +1,39 @@
+name: Verify one Buffer post
+on:
+  workflow_dispatch:
+    inputs:
+      post_id:
+        description: Buffer post ID from the receipt
+        required: true
+        type: string
+      sent_minute:
+        description: 'Published minute with offset, e.g. 2026-12-14T12:30-05:00'
+        required: true
+        type: string
+      public_link:
+        description: LinkedIn feed/update permalink from the receipt
+        required: true
+        type: string
+      destination:
+        description: Exact public CUAI article URL including its tracking parameters
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.repository == 'thomaschurchadams-eng/work-feel' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Compare the owner receipt with Buffer
+        env:
+          BUFFER_POSTS_READ_KEY: ${{ secrets.BUFFER_POSTS_READ_KEY }}
+          RECEIPT_POST_ID: ${{ inputs.post_id }}
+          RECEIPT_SENT_MINUTE: ${{ inputs.sent_minute }}
+          RECEIPT_PUBLIC_LINK: ${{ inputs.public_link }}
+          RECEIPT_DESTINATION: ${{ inputs.destination }}
+        run: node scripts/lookup-buffer-post.cjs
