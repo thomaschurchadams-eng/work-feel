@@ -98,7 +98,11 @@ module.exports = async function verifyPublisher(browser, base, out) {
     const alertOnly=build([urgent]);
     assert.deepEqual(Object.keys(alertOnly).sort(),['assets/app.js',batchPath,ledgerPath].sort());
     Object.assign(overlay,alertOnly);
+    // Yesterday's date-only deadlines can still be current before noon UTC.
+    // Exercise the synthetic same-day deadline after that window on both readers.
+    const exerciseTime = new Date(Math.max(Date.parse(stamp), Date.parse(edition+'T18:00:00Z')));
     for(const {page} of contexts){
+      await page.clock.setFixedTime(exerciseTime);
       await page.goto(base);
       const anchor='/alerts/#'+urgent.id;
       await page.locator('#latest-alert a[href="'+anchor+'"]').first().waitFor({timeout:5000});
