@@ -1,537 +1,85 @@
 {
-  "base": "e67cbe6a8bb20da1f2beb3a8813ec6d21529fd5b",
-  "at": "2026-12-16T10:18:28Z",
+  "base": "cbabcb8f9ae313eece97c37598bfcabcbad00663",
+  "at": "2026-12-16T20:03:37Z",
   "edition": "2026-12-16",
   "items": [
     {
-      "id": "altaone-anytimepay-earned-wages",
-      "event": "altaone-anytimepay-earned-wages",
-      "desk": "News",
-      "reviewed": "2d386ad33e9c352d294b08878ac8f8e66c78da503914ae384cb0829f7fdd5aaa",
-      "headline": "AltaOne puts a $3.99 price on early access to earned pay",
-      "deck": "Eligible AltaOne members can transfer part of a paycheck before payday. The same fee has a different impact on a $40 draw and a $200 draw.",
+      "id": "ofac-dec16-sanctions-screening",
+      "event": "ofac-dec16-sanctions-screening",
+      "desk": "Alert",
+      "reviewed": "0ea9e880b811df1ac965fdd8f0ded84400a3d6da97374293826ecfe37eed335e",
+      "headline": "OFAC adds and removes sanctions entries in its December 16 update",
+      "deck": "The Treasury update changes which names appear on the U.S. sanctions list. Credit unions can check that their screening systems picked up both sides of the change.",
       "paragraphs": [
-        "AltaOne Federal Credit Union said December 15 that eligible members can now use AnyTimePay. Members who qualify through direct deposit or regular payroll deposits can open online or mobile banking, see the amount of earned pay available and transfer some of it to their AltaOne account. The service displays a $3.99 charge before confirmation.",
-        "That disclosure matters most on small transfers. At $40 the fee amounts to almost 10 cents per dollar drawn. At $200 it is about two cents per dollar. Those examples illustrate the fee structure. AltaOne did not give a minimum or maximum draw in its announcement.",
-        "For a member facing a bill before payday, the relevant comparison is the dollar cost of closing that particular gap. The announcement gives the transfer fee but provides no usage data showing how often members draw pay early or what alternatives they use."
+        "The Office of Foreign Assets Control added individuals and entities in a counter-narcotics action. The same December 16 notice lists removals under counter-narcotics and North Korea sanctions.",
+        "For a payment or account under review, compare the identifiers in the current list with the record that triggered the match. A name removed under one entry alone does not establish whether a transaction is permissible."
       ],
-      "beat": "Earned wage access",
-      "audience": "Credit union deposit product teams",
-      "takeaway": "Compare the flat fee with the amount transferred when explaining the cost to members.",
+      "beat": "Sanctions screening",
+      "audience": "Credit union sanctions and payment operations teams",
+      "takeaway": "Review new and removed entries against the current list.",
       "sources": [
         {
-          "publisher": "AltaOne Federal Credit Union",
-          "date": "2026-12-15",
-          "url": "https://www.cuinsight.com/press-release/new-feature-gives-members-early-access-to-part-of-a-paycheck-theyve-already-earned/"
+          "publisher": "Office of Foreign Assets Control",
+          "date": "2026-12-16",
+          "url": "https://ofac.treasury.gov/recent-actions/20261216"
         }
       ],
-      "path": "/news/altaone-anytimepay-earned-wages.html",
-      "attributes": {
-        "data-section": "news",
-        "data-editorial-function": "operations",
-        "data-technology": "industry-development",
-        "data-content-format": "reported-news",
-        "data-audience": "functional-leader",
-        "data-maturity": "practical-now"
-      },
-      "description": "Eligible AltaOne members can transfer part of a paycheck before payday. The same fee has a different impact on a $40 draw and a $200 draw.",
-      "topics": [
-        "Earned wage access",
-        "AltaOne Federal Credit Union"
+      "action": "Confirm the screening feed includes today’s additions and removals before resolving a potential match.",
+      "urgency": "The December 16 list update is the trigger for review."
+    },
+    {
+      "id": "cuanswers-1098-vli-collateral-cutoff",
+      "event": "cuanswers-1098-vli-collateral-cutoff",
+      "desk": "Alert",
+      "reviewed": "f058dfc289065ee19c2491743f407be5fe4c9425e8677361fc36d363605d39b3",
+      "headline": "CU*Answers sets December 31 cutoff for vehicle-loan collateral records",
+      "deck": "Credit unions using CBX have until December 31 to flag eligible vehicles and clean up records for the 2026 interest forms. A separate window opens in January for tax-file adjustments.",
+      "paragraphs": [
+        "CU*Answers says its year-end process uses the December collateral snapshot. Teams should correct vehicle identification numbers and remove duplicate collateral records before that snapshot. Later collateral edits will miss this year’s form.",
+        "A missed flag can still be addressed in the tax file. From January 1 through January 6, staff can add missing records and adjust amounts before forms are printed."
       ],
-      "related": [
+      "beat": "Lending operations",
+      "audience": "Credit unions preparing Form 1098-VLI in CBX",
+      "takeaway": "Separate collateral cleanup from the January tax-file review.",
+      "sources": [
         {
-          "path": "/news/navigator-credit-union-ai-earned-wage-access.html",
-          "anchor": "Navigator Adds AI-Assessed Earned Wage Access for Members"
-        },
-        {
-          "path": "/news/qcash-two-million-small-dollar-loans.html",
-          "anchor": "Dade County funds QCash’s two-millionth small-dollar loan"
+          "publisher": "CU*Answers",
+          "date": "2026-12-16",
+          "url": "https://www.cuanswers.com/2026/12/2026-year-end-bulletin-1098-faq/"
         }
       ],
-      "image": {
-        "sha256": "e7a2c1b8277d68bcbef0c56cf9cb7253984e77b0f1d4b4cfb9c6d8b550c9578d",
-        "caption": "A flat transfer fee takes a larger share of a small early draw.",
-        "alt": "A worker in a reflective vest checks a phone while holding an envelope.",
-        "credit": "Original CUAI editorial illustration, created with AI assistance."
+      "action": "Check eligible collateral by December 31 and assign someone to review the resulting tax records January 1–6.",
+      "urgency": "December 31 is the collateral cutoff. January 6 is the last day for pre-print tax-file adjustments.",
+      "timing": {
+        "kind": "deadline",
+        "date": "2026-12-31",
+        "checkedOn": "2026-12-16",
+        "timeLabel": "Collateral cutoff"
       }
     },
     {
-      "id": "cornerstone-alliance-niagara-merger-vote",
-      "event": "cornerstone-alliance-niagara-merger-vote",
-      "desk": "News",
-      "reviewed": "4d96241ef129730b2c6568d5f75cacc15e52b9bbdff6148cd39d0323183dedb5",
-      "headline": "Alliance Niagara members get a January vote on joining Cornerstone",
-      "deck": "The two New York credit unions say the Sanborn campus branch would stay open. Members still have a vote before the proposed June closing.",
+      "id": "fannie-january-foreclosure-sale-timeframes",
+      "event": "fannie-january-foreclosure-sale-timeframes",
+      "desk": "Alert",
+      "reviewed": "f2fd5ce6cfd26b3e9e386f2f8c9dbd861e01bdc9fb180dac6dfb9fda3d918064",
+      "headline": "Fannie Mae changes foreclosure time frames for January 1 and later sales",
+      "deck": "Fannie Mae is changing the time it allows to complete routine foreclosures in 11 jurisdictions. Servicers need the sale date to select the correct schedule.",
       "paragraphs": [
-        "Alliance Niagara Federal Credit Union members are scheduled to vote January 28 on a proposed merger with Cornerstone Community Federal Credit Union. In their December 15 announcement, the two institutions said the SUNY Niagara campus branch in Sanborn would stay open and its employees would join Cornerstone if the merger proceeds.",
-        "Keeping that branch would preserve a point of access while giving Alliance Niagara members access to additional Cornerstone locations. For now the institutions continue to operate independently, and the announcement makes no immediate change to accounts or services.",
-        "June 2027 is the expected closing month, contingent on the member vote and other remaining requirements. For branch staff answering questions, the first date to put on a member’s calendar is the vote. The release sets no date for combining account systems."
+        "Fannie Mae increased the time allowed in New Jersey and Wisconsin and shortened it in nine other jurisdictions, including Texas and Pennsylvania. Its December 16 announcement leaves the remaining jurisdictions unchanged.",
+        "Apply the revised exhibit when the foreclosure sale occurs on or after January 1, 2027. A sale before January 1 stays on the previous schedule, even if the file is reviewed later."
       ],
-      "beat": "Credit union mergers",
-      "audience": "Credit union board members and branch leaders",
-      "takeaway": "Separate what the merger proposal promises for the campus branch from what members can access today.",
-      "sources": [
-        {
-          "publisher": "Cornerstone Community Federal Credit Union",
-          "date": "2026-12-15",
-          "url": "https://www.ccfcu.org/cornerstone-community-federal-credit-union-and-alliance-niagara-federal-credit-union-announce-intent-to-merge/"
-        }
-      ],
-      "path": "/news/cornerstone-alliance-niagara-merger-vote.html",
-      "attributes": {
-        "data-section": "news",
-        "data-editorial-function": "operations",
-        "data-technology": "industry-development",
-        "data-content-format": "reported-news",
-        "data-audience": "functional-leader",
-        "data-maturity": "practical-now"
-      },
-      "description": "The two New York credit unions say the Sanborn campus branch would stay open. Members still have a vote before the proposed June closing.",
-      "topics": [
-        "Credit union mergers",
-        "Cornerstone Community Federal Credit Union"
-      ],
-      "related": [
-        {
-          "path": "/news/sound-solarity-merger-intent.html",
-          "anchor": "Sound and Solarity Propose Credit Union Merger in Washington"
-        },
-        {
-          "path": "/news/sky-on-tap-merger-member-vote.html",
-          "anchor": "Sky and On Tap Advance to a Member Merger Vote"
-        }
-      ],
-      "image": {
-        "sha256": "33c951defe8cb8827711b913f195cc6409f163755525f58eceb9ef27b8776e88",
-        "caption": "The proposed merger would keep the SUNY Niagara campus branch open.",
-        "alt": "A teller points out a document to a visitor wearing a backpack.",
-        "credit": "Original CUAI editorial illustration, created with AI assistance."
-      }
-    },
-    {
-      "id": "ncua-q3-state-median-membership",
-      "event": "ncua-q3-state-median-membership",
-      "desk": "News",
-      "reviewed": "4c1541d0f6ea04f6199efd5acb9430285e96b8a231e7d80fe81a7656ae63270d",
-      "headline": "The typical credit union lost members as system membership grew",
-      "deck": "NCUA’s state-level review puts the median membership change at minus 0.5%. Its loan and delinquency figures give boards two further peer comparisons.",
-      "paragraphs": [
-        "Membership at the median federally insured credit union fell 0.5% in the year through the third quarter, even as membership across the system rose. NCUA published the comparison December 15 in its state-level review. The aggregate counts memberships across institutions, while the median gives an institution in the middle of the distribution the same weight as a much larger one.",
-        "The same review puts median year-over-year loan growth at 1.4%, up from 0.3% a year earlier. The median total delinquency rate reached 72 basis points, compared with 67 a year before. These medians describe separate measures. They do not establish that the credit unions growing loans fastest experienced the largest deterioration.",
-        "A board reviewing its own membership trend can use the state map alongside the national median. A decline merits investigation even when it follows the median, but aggregate system growth alone cannot tell directors how unusual that decline is among their peers."
-      ],
-      "beat": "Credit union performance",
-      "audience": "Credit union executives and board members",
-      "takeaway": "Benchmark membership against both the typical institution and total system membership.",
-      "sources": [
-        {
-          "publisher": "National Credit Union Administration",
-          "date": "2026-12-15",
-          "url": "https://ncua.gov/newsroom/press-release/2026/ncua-releases-2026-q3-state-level-credit-union-data"
-        }
-      ],
-      "path": "/news/ncua-q3-state-median-membership.html",
-      "attributes": {
-        "data-section": "news",
-        "data-editorial-function": "operations",
-        "data-technology": "industry-development",
-        "data-content-format": "reported-news",
-        "data-audience": "functional-leader",
-        "data-maturity": "practical-now"
-      },
-      "description": "NCUA’s state-level review puts the median membership change at minus 0.5%. Its loan and delinquency figures give boards two further peer comparisons.",
-      "topics": [
-        "Credit union performance",
-        "National Credit Union Administration"
-      ],
-      "related": [
-        {
-          "path": "/news/ncua-q3-2026-loans-outpace-shares.html",
-          "anchor": "Credit union loan growth outpaced insured deposit growth by 1.6 percentage points"
-        },
-        {
-          "path": "/news/acu-october-loan-growth-auto-mix.html",
-          "anchor": "Home equity lines led October growth in credit union loan balances"
-        }
-      ],
-      "image": {
-        "sha256": "1ca8ea89dc50941add6e120f062b5030741df8593d77aa97862002cbb8c3c765",
-        "caption": "System membership totals and the median institution measure different things.",
-        "alt": "An analyst studies models of grouped teller stations beside a separate counter.",
-        "credit": "Original CUAI editorial illustration, created with AI assistance."
-      }
-    },
-    {
-      "id": "decatur-earthmover-mahalo-selection",
-      "event": "decatur-earthmover-mahalo-selection",
-      "desk": "News",
-      "reviewed": "8f10a5490811174e24604124914e417b224e40b9c4cc9550a0fa990ad534a09a",
-      "headline": "Decatur Earthmover picks Mahalo for digital self-service",
-      "deck": "The Illinois credit union cited integration with Corelation KeyStone in selecting its new digital provider. Members have no announced conversion date.",
-      "paragraphs": [
-        "Decatur Earthmover Credit Union has selected Mahalo Banking as its digital banking provider. The December 15 announcement identifies integration with Corelation KeyStone as a factor in the decision. Decatur Earthmover serves about 20,450 members in central Illinois.",
-        "The credit union wants more everyday tasks available through self-service. For a team planning a conversion, the core connection matters when a member starts an instruction in the app and expects the same result in the branch. Testing a representative task end to end would tell the team more about readiness than a list of features.",
-        "The partners describe a selection. Their announcement gives neither a member migration date nor measured adoption or service outcomes. Those are separate milestones for evaluating how the change works in practice."
-      ],
-      "beat": "Digital banking",
-      "audience": "Credit union digital and core operations teams",
-      "takeaway": "Use the announcement to distinguish the provider selected from the workflows actually available to members.",
-      "sources": [
-        {
-          "publisher": "Mahalo Banking and Decatur Earthmover Credit Union",
-          "date": "2026-12-15",
-          "url": "https://www.cuinsight.com/press-release/decatur-earthmover-credit-union-selects-mahalo-banking-to-expand-digital-self-service/"
-        }
-      ],
-      "path": "/news/decatur-earthmover-mahalo-selection.html",
-      "attributes": {
-        "data-section": "news",
-        "data-editorial-function": "operations",
-        "data-technology": "industry-development",
-        "data-content-format": "reported-news",
-        "data-audience": "functional-leader",
-        "data-maturity": "practical-now"
-      },
-      "description": "The Illinois credit union cited integration with Corelation KeyStone in selecting its new digital provider. Members have no announced conversion date.",
-      "topics": [
-        "Digital banking",
-        "Mahalo Banking and Decatur Earthmover Credit Union"
-      ],
-      "related": [
-        {
-          "path": "/news/summit-mahalo-digital-banking.html",
-          "anchor": "Summit picks Mahalo after changing its core system"
-        },
-        {
-          "path": "/news/5point-mahalo-digital-self-service-selection.html",
-          "anchor": "5Point Selects Digital Self-Service; Launch and Service Results Remain Unreported"
-        }
-      ],
-      "image": {
-        "sha256": "358af9588bc82aad32ed6faad2624512ce34423a790b99b4f0fa2ce7349020a7",
-        "caption": "A core integration can be tested by following one member instruction across channels.",
-        "alt": "A member and employee look at a phone beside an open laptop.",
-        "credit": "Original CUAI editorial illustration, created with AI assistance."
-      }
-    },
-    {
-      "id": "aces-loan-quality-language-reporting",
-      "event": "aces-loan-quality-language-reporting",
-      "desk": "News",
-      "reviewed": "bb0d3faead303a10544e4076bf7acd77de12e3e086867f8874a062d3882cd76d",
-      "headline": "ACES lets loan reviewers build reports with plain-English requests",
-      "deck": "The new reporting feature can change filters, switch chart types and return a loan list. Teams can check which files actually entered a comparison.",
-      "paragraphs": [
-        "ACES Quality Management said December 15 that users of its ACES Intelligence software can now describe a report in a chat panel, then change the filters or the chart in a follow-up request. The tool can return a list of loans as well as a chart and can save the result for reuse.",
-        "For a credit union comparing exceptions across origination channels, the loan list offers a practical cross-check. A reviewer can inspect whether the report included the intended period and loan types before sharing a chart with management. Changing one filter while retaining the original question also makes it easier to see why two reports disagree.",
-        "ACES says reporting operates under its existing platform security and administrative controls. The release gives no independent accuracy result for the natural-language queries. A saved query can speed up a recurring review, but the analyst still has to verify the population and interpretation."
-      ],
-      "beat": "Loan quality control",
-      "audience": "Credit union loan quality managers",
-      "takeaway": "Check the loan population before sharing or saving a report generated from a question.",
-      "sources": [
-        {
-          "publisher": "ACES Quality Management",
-          "date": "2026-12-15",
-          "url": "https://www.cuinsight.com/press-release/aces-quality-management-adds-natural-language-reporting-to-aces-intelligence/"
-        }
-      ],
-      "path": "/news/aces-loan-quality-language-reporting.html",
-      "attributes": {
-        "data-section": "news",
-        "data-editorial-function": "operations",
-        "data-technology": "industry-development",
-        "data-content-format": "reported-news",
-        "data-audience": "functional-leader",
-        "data-maturity": "practical-now"
-      },
-      "description": "The new reporting feature can change filters, switch chart types and return a loan list. Teams can check which files actually entered a comparison.",
-      "topics": [
-        "Loan quality control",
-        "ACES Quality Management"
-      ],
-      "related": [
-        {
-          "path": "/insight-credit-union-mortgage-ai-go-live-tests.html",
-          "anchor": "Seven Go-Live Tests for AI in Credit Union Mortgage Lending"
-        },
-        {
-          "path": "/news/dark-matter-agentic-ai-mortgage-platform.html",
-          "anchor": "Dark Matter Buys Agentic AI Platform for Mortgage Workflows"
-        }
-      ],
-      "image": {
-        "sha256": "b94728ea6397e421f08b148eadde18e5ef936245ab7d28bf60882b2e035f44f7",
-        "caption": "A reviewer can trace a generated report back to the loans included in it.",
-        "alt": "A reviewer points toward a monitor while holding a folder marked with a car.",
-        "credit": "Original CUAI editorial illustration, created with AI assistance."
-      }
-    },
-    {
-      "id": "crif-select-gestalt-indirect-reporting",
-      "event": "crif-select-gestalt-indirect-reporting",
-      "desk": "News",
-      "reviewed": "f53d91195ce3d816f3bdfc3acf14fdffb8b19121a40f27bb165dcddcfddd23b5",
-      "headline": "CRIF Select sets January start for indirect lending report migrations",
-      "deck": "Gestalt will provide reporting inside CRIF Select. Existing lender clients will retain their reports as migrations begin in January 2027.",
-      "paragraphs": [
-        "CRIF Select said December 15 that Gestalt will power reporting inside its indirect lending platform. New clients will get the reporting capability from the start, using a single sign-on. CRIF Select plans to begin moving existing clients in January 2027 and says each will keep the reports it already uses.",
-        "For a credit union running dealer-channel reports, the first migration test can be quite narrow. Run a familiar period in the existing report, retain the underlying loan count, and compare it with the same period after the move. That gives the lender a way to test continuity before adding data sources.",
-        "Connecting other systems or adding predictive models is an optional expansion described by the companies. January marks the start of existing-client moves. CRIF Select says it will give individual clients their timing and next steps directly."
-      ],
-      "beat": "Indirect lending",
-      "audience": "Credit union indirect lending managers",
-      "takeaway": "Distinguish the embedded reports from optional work to connect data across other systems.",
-      "sources": [
-        {
-          "publisher": "CRIF Select",
-          "date": "2026-12-15",
-          "url": "https://www.cuinsight.com/press-release/crif-select-strengthens-its-indirect-lending-platform-through-strategic-partnership-with-gestalt/"
-        }
-      ],
-      "path": "/news/crif-select-gestalt-indirect-reporting.html",
-      "attributes": {
-        "data-section": "news",
-        "data-editorial-function": "operations",
-        "data-technology": "industry-development",
-        "data-content-format": "reported-news",
-        "data-audience": "functional-leader",
-        "data-maturity": "practical-now"
-      },
-      "description": "Gestalt will provide reporting inside CRIF Select. Existing lender clients will retain their reports as migrations begin in January 2027.",
-      "topics": [
-        "Indirect lending",
-        "CRIF Select"
-      ],
-      "related": [
-        {
-          "path": "/news/first-tech-temenos-loan-origination.html",
-          "anchor": "First Tech Selects Temenos for Loan Origination After DCU Merger"
-        },
-        {
-          "path": "/news/acu-october-loan-growth-auto-mix.html",
-          "anchor": "Home equity lines led October growth in credit union loan balances"
-        }
-      ],
-      "image": {
-        "sha256": "bc2b82009c409eda28546b7bc8a04e408b2cfc15e49166140165b0fdbc32f120",
-        "caption": "An existing dealer-channel report can serve as a comparison during migration.",
-        "alt": "A woman compares a vehicle file with a printed report beside a car lot.",
-        "credit": "Original CUAI editorial illustration, created with AI assistance."
-      }
-    },
-    {
-      "id": "ny-fed-december-factory-prices",
-      "event": "ny-fed-december-factory-prices",
-      "desk": "News",
-      "reviewed": "24d3ca26ee2a6c0402676d8ec57d647b5b8d14c36dceae602149dc7fb56c3076",
-      "headline": "New York factories report rising new orders and tighter supplies",
-      "deck": "The New York Fed’s December survey found rising orders and inventories alongside longer deliveries. That combination matters for working-capital reviews.",
-      "paragraphs": [
-        "New York manufacturers reported stronger activity in the Federal Reserve Bank of New York’s December survey. Responses collected December 2–9 took the general business conditions index to 15.9, up eight points. New orders and shipments both expanded, and firms also reported rising inventories.",
-        "The supply picture moved the other way. The supply availability index fell to minus 13.7, and the delivery times index reached 7.4, pointing to longer waits. An inventory increase at a borrowing manufacturer could reflect preparations for additional sales, an effort to protect against delays, or both. The difference matters when sizing a revolving line.",
-        "These are survey balances describing the direction of change among respondents. The new orders reading of 9.0 is not a 9% increase in order dollars. A lender can use the regional signal to frame a conversation, then check the borrower’s purchase orders, delivery dates and cash collections."
-      ],
-      "beat": "Commercial lending",
-      "audience": "Credit union commercial lenders in New York",
-      "takeaway": "Ask whether inventory is tied to confirmed sales or to longer supplier lead times.",
-      "sources": [
-        {
-          "publisher": "Federal Reserve Bank of New York",
-          "date": "2026-12-15",
-          "url": "https://www.newyorkfed.org/medialibrary/media/survey/empire/empire2026/2026_12_empire-state-manufacturing-survey.pdf#page=1"
-        }
-      ],
-      "path": "/news/ny-fed-december-factory-prices.html",
-      "attributes": {
-        "data-section": "news",
-        "data-editorial-function": "operations",
-        "data-technology": "industry-development",
-        "data-content-format": "reported-news",
-        "data-audience": "functional-leader",
-        "data-maturity": "practical-now"
-      },
-      "description": "The New York Fed’s December survey found rising orders and inventories alongside longer deliveries. That combination matters for working-capital reviews.",
-      "topics": [
-        "Commercial lending",
-        "Federal Reserve Bank of New York"
-      ],
-      "related": [
-        {
-          "path": "/news/dallas-fed-texas-factory-orders-commercial-renewals.html",
-          "anchor": "Texas Factory Orders Flatten, Dallas Fed Survey Finds"
-        },
-        {
-          "path": "/news/bls-november-2026-payroll-revisions-portfolio.html",
-          "anchor": "November Payrolls Barely Moved, but Prior Months Were Revised Down"
-        }
-      ],
-      "image": {
-        "sha256": "141c56a59f3917599598eb00181785112f80be602530ad120670d7961c679262",
-        "caption": "Inventory can rise as manufacturers fill orders or prepare for longer deliveries.",
-        "alt": "A worker with a clipboard examines sheets of metal beside bundled tubes.",
-        "credit": "Original CUAI editorial illustration, created with AI assistance."
-      }
-    },
-    {
-      "id": "cmhc-november-starts-pipeline",
-      "event": "cmhc-november-starts-pipeline",
-      "desk": "News",
-      "reviewed": "cde67b0260fe376b160abbbf623edb05c6125655a6420be72d0a8d55c74cdc94",
-      "headline": "Canadian housing starts rose in November while the trend held flat",
-      "deck": "A 6% rise in the monthly annualized pace masked a flat six-month trend. Construction lenders can also see how many permitted units have yet to start.",
-      "paragraphs": [
-        "Canada’s housing starts rose to a seasonally adjusted annual rate of 258,438 units in November from 243,442 in October, Canada Mortgage and Housing Corporation reported December 15. The six-month moving average was flat at 246,550. A stronger month has not yet changed the direction of that smoother measure.",
-        "The figures also distinguish approvals from activity on site. In centres with at least 50,000 residents, CMHC counted 138,985 units with approved permits where work had yet to start. In the same size group, 368,332 units were under construction. These counts describe different stages of the pipeline.",
-        "For a credit union with construction exposure, a permit can establish that a project has cleared a hurdle. Evidence of work on site answers a different question when a developer requests a draw. Local conditions also matter. The six-month trend edged up in Toronto, slipped in Vancouver and was unchanged in Montréal."
-      ],
-      "beat": "Construction lending",
-      "audience": "Canadian credit union construction lenders",
-      "takeaway": "Compare monthly starts, the six-month trend and permitted projects separately when reviewing a construction pipeline.",
-      "sources": [
-        {
-          "publisher": "Canada Mortgage and Housing Corporation",
-          "date": "2026-12-15",
-          "url": "https://www.cmhc-schl.gc.ca/media-newsroom/news-releases/2026/housing-starts-construction-data-november-2026"
-        }
-      ],
-      "path": "/news/cmhc-november-starts-pipeline.html",
-      "attributes": {
-        "data-section": "news",
-        "data-editorial-function": "operations",
-        "data-technology": "industry-development",
-        "data-content-format": "reported-news",
-        "data-audience": "functional-leader",
-        "data-maturity": "practical-now"
-      },
-      "description": "A 6% rise in the monthly annualized pace masked a flat six-month trend. Construction lenders can also see how many permitted units have yet to start.",
-      "topics": [
-        "Construction lending",
-        "Canada Mortgage and Housing Corporation"
-      ],
-      "related": [
-        {
-          "path": "/news/desjardins-december-canadian-us-prime-rates.html",
-          "anchor": "Desjardins raises its Canadian and U.S. prime rates by a quarter point"
-        },
-        {
-          "path": "/news/canada-november-cpi-grocery-prices.html",
-          "anchor": "Canadian inflation eased to 2.4% while grocery prices kept rising"
-        }
-      ],
-      "image": {
-        "sha256": "5f831a81cf94e60a3fc9215bed485c68ff82029b002a16fdfbdc39251bb5d651",
-        "caption": "A construction start records a later project stage than a permit.",
-        "alt": "A partially built house stands beside a staked plot and finished homes.",
-        "credit": "Original CUAI editorial illustration, created with AI assistance."
-      }
-    },
-    {
-      "id": "go-ai-azure-isolated-deployment",
-      "event": "go-ai-azure-isolated-deployment",
-      "desk": "News",
-      "reviewed": "7fdc8b1162b97e68bbc60c8e5a7e5e9ad1ef5a4edd1a49b11dc150b171b42d8b",
-      "headline": "Go.AI outlines an Azure deployment option for financial institutions",
-      "deck": "The provider says its software can run in an isolated Azure environment with Microsoft Entra ID. A buyer still has to define who can authorize each action.",
-      "paragraphs": [
-        "Go.AI announced a collaboration with Microsoft on December 15 to offer its financial services software, including Go.OS, to Microsoft financial services customers. The company says the software uses Microsoft Foundry models, can run in isolated Azure environments and can integrate with Entra ID for access management.",
-        "For a credit union evaluating the option, the distinction between identity and authority matters. Recognizing an employee through an existing account answers who is making a request. Whether software may act on that request, and which employee must approve it, depends on the institution’s configuration and controls.",
-        "A practical demonstration would follow a single task from sign-in through approval to an audit record and show what happens when the user lacks permission. The announcement describes a deployment option. It provides no named credit union implementation or independent assessment of the controls."
-      ],
-      "beat": "AI governance",
-      "audience": "Credit union technology and risk leaders",
-      "takeaway": "Use an actual permission-sensitive workflow to test the boundaries of a proposed AI deployment.",
-      "sources": [
-        {
-          "publisher": "Go.AI",
-          "date": "2026-12-15",
-          "url": "https://www.cuinsight.com/press-release/go-ai-collaborates-with-microsoft-to-bring-private-ai-infrastructure-to-financial-institutions-worldwide/"
-        }
-      ],
-      "path": "/news/go-ai-azure-isolated-deployment.html",
-      "attributes": {
-        "data-section": "news",
-        "data-editorial-function": "operations",
-        "data-technology": "industry-development",
-        "data-content-format": "reported-news",
-        "data-audience": "functional-leader",
-        "data-maturity": "practical-now"
-      },
-      "description": "The provider says its software can run in an isolated Azure environment with Microsoft Entra ID. A buyer still has to define who can authorize each action.",
-      "topics": [
-        "AI governance",
-        "Go.AI"
-      ],
-      "related": [
-        {
-          "path": "/insight-credit-union-proposed-vendor-risk-guidance.html",
-          "anchor": "What the Proposed Vendor-Risk Guidance Would Change for Credit Unions"
-        },
-        {
-          "path": "/news/fed-barr-ai-agent-deposit-outflow-risk.html",
-          "anchor": "Fed’s Barr Warns AI Agents Could Speed Deposit Outflows"
-        }
-      ],
-      "image": {
-        "sha256": "d2aeda951b15cb5bda47287278865adbaf6879eb51f957551683f66dc5a1ee0f",
-        "caption": "Recognizing an identity is one step in deciding which actions a system permits.",
-        "alt": "An employee holds an access card near the reader on a server enclosure.",
-        "credit": "Original CUAI editorial illustration, created with AI assistance."
-      }
-    },
-    {
-      "id": "fannie-december-11-mortgage-applications",
-      "event": "fannie-december-11-mortgage-applications",
-      "desk": "News",
-      "reviewed": "5837699a53ba63d88ca2a7bea1fd76cd3286e9ac79911aad60573ff05b0616ab",
-      "headline": "Purchase and refinance applications moved apart in Fannie Mae’s data",
-      "deck": "Purchase application dollars fell 6.2% for the week ending December 11, while refinance dollars rose 1.3% in Fannie Mae’s automated underwriting data.",
-      "paragraphs": [
-        "Purchase application dollars in Fannie Mae’s weekly index fell 6.2% from the prior week, while its refinance index rose 1.3%. The figures for the week ending December 11 come from loans submitted through Desktop Underwriter. They describe a different mix of activity in the two pipelines.",
-        "Within refinancing, cash-out application dollars rose 1.6% over the week and rate-and-term dollars rose 0.6%. Taking a longer view changes the picture. Total refinance application dollars were 52.7% below the corresponding week a year earlier, despite the latest weekly gain.",
-        "Mortgage operations teams allocating processing capacity also need their own file counts. A dollar-based application index can move because of loan size, volume or both, and an underwriting submission does not establish that a loan closed. The published series gives lenders a comparison for their own purchase and refinance pipelines."
-      ],
-      "beat": "Mortgage origination",
-      "audience": "Credit union mortgage operations teams",
-      "takeaway": "Separate purchase and refinance dollars before drawing conclusions about application workload.",
+      "beat": "Mortgage servicing",
+      "audience": "Credit unions servicing Fannie Mae mortgages",
+      "takeaway": "Identify affected loans by sale date and jurisdiction.",
       "sources": [
         {
           "publisher": "Fannie Mae",
-          "date": "2026-12-15",
-          "url": "https://www.fanniemae.com/data-and-insights/surveys-indices/weekly-mortgage-applications-data"
+          "date": "2026-12-16",
+          "url": "https://singlefamily.fanniemae.com/media/48586/display"
         }
       ],
-      "path": "/news/fannie-december-11-mortgage-applications.html",
-      "attributes": {
-        "data-section": "news",
-        "data-editorial-function": "operations",
-        "data-technology": "industry-development",
-        "data-content-format": "reported-news",
-        "data-audience": "functional-leader",
-        "data-maturity": "practical-now"
-      },
-      "description": "Purchase application dollars fell 6.2% for the week ending December 11, while refinance dollars rose 1.3% in Fannie Mae’s automated underwriting data.",
-      "topics": [
-        "Mortgage origination",
-        "Fannie Mae"
-      ],
-      "related": [
-        {
-          "path": "/news/freddie-mac-december-3-2026-mortgage-rate-locks.html",
-          "anchor": "Freddie Mac’s 30-Year Mortgage Rate Holds at 7.21%"
-        },
-        {
-          "path": "/news/fha-2027-forward-mortgage-case-assignment.html",
-          "anchor": "FHA’s 2027 Mortgage Limits Turn on Case Assignment"
-        }
-      ],
-      "image": {
-        "sha256": "ebe806f6a76f28407219316c4382671f532c0ca9c82e641fb0fa0dd9861e9e93",
-        "caption": "Fannie Mae tracks purchase and refinance application dollars separately in its weekly data.",
-        "alt": "A brass house key rests on a sheet beside two clipped folders, one embossed with a house.",
-        "credit": "Original CUAI editorial illustration, created with AI assistance."
-      }
+      "action": "Check the jurisdiction and sale date against the applicable Fannie Mae exhibit.",
+      "urgency": "The new time frames apply to foreclosure sales dated January 1, 2027, or later."
     }
   ]
 }
