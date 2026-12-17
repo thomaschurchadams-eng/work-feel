@@ -1,55 +1,547 @@
 {
-  "base": "cbabcb8f9ae313eece97c37598bfcabcbad00663",
-  "at": "2026-12-16T20:09:28Z",
-  "edition": "2026-12-16",
+  "base": "0e05cc79fb9913d30f2b98a9855559bf999b99fe",
+  "at": "2026-12-17T10:28:57Z",
+  "edition": "2026-12-17",
   "items": [
     {
-      "id": "ofac-dec16-sanctions-screening",
-      "event": "ofac-dec16-sanctions-screening",
-      "desk": "Alert",
-      "reviewed": "0ea9e880b811df1ac965fdd8f0ded84400a3d6da97374293826ecfe37eed335e",
-      "headline": "OFAC adds and removes sanctions entries in its December 16 update",
-      "deck": "The Treasury update changes which names appear on the U.S. sanctions list. Credit unions can check that their screening systems picked up both sides of the change.",
+      "id": "navy-federal-verizon-campus-wireless",
+      "event": "navy-fed-verizon-campus-neutral-host-2026-12-16",
+      "desk": "News",
+      "reviewed": "12ea6606bcae20ce5ff22bea8951ce44d79356b5ec0b8f9b2b1c53daf9738761",
+      "headline": "Verizon to upgrade indoor wireless across 24 Navy Federal buildings",
+      "deck": "The neutral-host project will replace indoor antenna infrastructure at campuses in Virginia and Florida, with timing and carrier participation still undisclosed.",
       "paragraphs": [
-        "The Office of Foreign Assets Control added individuals and entities in a counter-narcotics action. The same December 16 notice lists removals under counter-narcotics and North Korea sanctions.",
-        "For a payment or account under review, compare the identifiers in the current list with the record that triggered the match. A name removed under one entry alone does not establish whether a transaction is permissible."
+        "Verizon Business says it will replace indoor antenna infrastructure with neutral-host wireless networks in 24 buildings across Navy Federal Credit Union campuses in Virginia and Florida. The stated goal is to improve mobile signal for employees and visitors inside those facilities.",
+        "A neutral-host design can support more than one wireless carrier over shared in-building equipment, but the announcement does not identify the participating carriers. It also does not name the individual buildings or give an installation schedule.",
+        "For credit union technology and facilities teams, the practical questions are operational: how the new network will connect to building systems, what redundancy is included, and whether member service areas will remain open while work proceeds."
       ],
-      "beat": "Sanctions screening",
-      "audience": "Credit union sanctions and payment operations teams",
-      "takeaway": "Review new and removed entries against the current list.",
+      "beat": "Technology",
+      "audience": "technology and facilities leaders",
+      "takeaway": "Treat the announcement as an infrastructure commitment, then ask for the installation sequence, supported carriers, resilience design and member-facing effects before planning around it.",
       "sources": [
         {
-          "publisher": "Office of Foreign Assets Control",
+          "publisher": "Verizon Business via GlobeNewswire",
           "date": "2026-12-16",
-          "url": "https://ofac.treasury.gov/recent-actions/20261216"
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422614/0/en/verizon-business-secures-multisite-wireless-infrastructure-contract-to-modernize-navy-federal-credit-union-campuses.html"
         }
       ],
-      "action": "Confirm the screening feed includes today’s additions and removals before resolving a potential match.",
-      "urgency": "The December 16 list update is the trigger for review."
+      "path": "/news/navy-federal-verizon-campus-wireless.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "it-data-cybersecurity",
+        "data-technology": "core-api-cloud",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Verizon plans neutral-host wireless upgrades in 24 Navy Federal buildings in Virginia and Florida, but timing and participating carriers remain undisclosed.",
+      "topics": [
+        "Navy Federal Credit Union",
+        "wireless infrastructure",
+        "neutral-host networks"
+      ],
+      "related": [
+        {
+          "path": "/news/uccu-suu-campus-branch-partnership.html",
+          "anchor": "UCCU’s campus partnership includes a new branch"
+        },
+        {
+          "path": "/news/tampa-bay-federal-alkami-digital.html",
+          "anchor": "Tampa Bay Federal plans new digital controls"
+        }
+      ],
+      "image": {
+        "sha256": "4263a5c4e994fb1656feb6aa04db750dc63133b16c946287959c1fbf434780fd",
+        "caption": "Navy Federal’s project covers indoor wireless infrastructure in 24 buildings.",
+        "alt": "Technicians install ceiling-mounted wireless equipment above an active credit union office.",
+        "credit": "Original CUAI editorial illustration, created with AI assistance."
+      }
     },
     {
-      "id": "fannie-january-foreclosure-sale-timeframes",
-      "event": "fannie-january-foreclosure-sale-timeframes",
-      "desk": "Alert",
-      "reviewed": "f2fd5ce6cfd26b3e9e386f2f8c9dbd861e01bdc9fb180dac6dfb9fda3d918064",
-      "headline": "Fannie Mae changes foreclosure time frames for January 1 and later sales",
-      "deck": "Fannie Mae is changing the time it allows to complete routine foreclosures in 11 jurisdictions. Servicers need the sale date to select the correct schedule.",
+      "id": "starlight-seed-financial-assistance",
+      "event": "starlight-5m-seed-assistance-2026-12-16",
+      "desk": "News",
+      "reviewed": "5b7c43ebb288d1445177737548b416556689aee6e815318348ffed2431f82cc5",
+      "headline": "Starlight raises $5.3 million to expand benefits access through credit unions",
+      "deck": "The fintech says more than 20 founding financial institutions have connected customers and members with over $30 million in assistance.",
       "paragraphs": [
-        "Fannie Mae increased the time allowed in New Jersey and Wisconsin and shortened it in nine other jurisdictions, including Texas and Pennsylvania. Its December 16 announcement leaves the remaining jurisdictions unchanged.",
-        "Apply the revised exhibit when the foreclosure sale occurs on or after January 1, 2027. A sale before January 1 stays on the previous schedule, even if the file is reviewed later."
+        "Starlight has raised $5.3 million in seed funding to expand a platform that helps bank customers and credit union members find government benefits and other financial assistance. Castle Creek Launchpad led the round, with participation from Capital One Ventures, TruStage Ventures and other investors.",
+        "The company says it works with more than 20 founding financial institutions and has helped connect customers and members with more than $30 million in assistance. It also cited Metro Credit Union, where members who used Starlight had 50% higher new-deposit product activity than members who did not.",
+        "The funding is intended to accelerate product development, add financial-institution partnerships and strengthen state-specific capabilities. The release does not identify the full credit union roster, provide an expansion timetable or explain how the assistance total was independently verified."
       ],
-      "beat": "Mortgage servicing",
-      "audience": "Credit unions servicing Fannie Mae mortgages",
-      "takeaway": "Identify affected loans by sale date and jurisdiction.",
+      "beat": "Member service",
+      "audience": "member experience and strategy leaders",
+      "takeaway": "Evaluate Starlight as a benefits-navigation and engagement tool, but require participating-credit-union references, measured member outcomes, integration details and assistance verification.",
       "sources": [
         {
-          "publisher": "Fannie Mae",
+          "publisher": "Starlight via The Green Sheet",
           "date": "2026-12-16",
-          "url": "https://singlefamily.fanniemae.com/media/48586/display"
+          "url": "https://greensheet.com/newswire&article_id=61913"
         }
       ],
-      "action": "Check the jurisdiction and sale date against the applicable Fannie Mae exhibit.",
-      "urgency": "The new time frames apply to foreclosure sales dated January 1, 2027, or later."
+      "path": "/news/starlight-seed-financial-assistance.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "member-service",
+        "data-technology": "personalization",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "scaling"
+      },
+      "description": "Starlight raised $5.3 million to expand benefits access through banks and credit unions after reporting more than $30 million in connected assistance.",
+      "topics": [
+        "financial assistance",
+        "member engagement",
+        "Starlight"
+      ],
+      "related": [
+        {
+          "path": "/news/rize-aws-grant-early-hardship-detection.html",
+          "anchor": "Rize receives an AWS grant for early hardship detection"
+        },
+        {
+          "path": "/news/dcuc-military-financial-education-offer.html",
+          "anchor": "Defense credit unions offer financial education support"
+        }
+      ],
+      "image": {
+        "sha256": "17b5a15cf42e31c02427bf2caab1a7764329e9db64d911a2bc1413add711ff43",
+        "caption": "Starlight says its partners have connected people with more than $30 million in assistance.",
+        "alt": "A credit union employee helps a member review assistance information on a laptop.",
+        "credit": "Original CUAI editorial illustration, created with AI assistance."
+      }
+    },
+    {
+      "id": "metro-community-access-softek",
+      "event": "metro-community-access-softek-2026-12-16",
+      "desk": "News",
+      "reviewed": "a48a5cd59a15607b98b60d54a2688ac8abdf1db1e45990c9f4611bad81ea3025",
+      "headline": "Metro Community signs five-year Access Softek digital banking agreement",
+      "deck": "The West Virginia credit union expects a third-quarter 2027 implementation spanning consumer banking, biometrics, fraud controls and account switching.",
+      "paragraphs": [
+        "Metro Community Federal Credit Union has signed a five-year agreement to implement Access Softek’s Access Digital platform. The announcement says the West Virginia credit union expects implementation in the third quarter of 2027.",
+        "The planned suite includes consumer digital banking, biometric authentication, real-time fraud controls, account switching and loan-payment tools. The release also names financial-wellness and money-management capabilities.",
+        "The announcement does not describe Metro Community’s current platform, give a member launch date or say whether the tools will arrive together. Those details matter because the operational risk sits in conversion, authentication and integration—not in the contract announcement itself."
+      ],
+      "beat": "Digital banking",
+      "audience": "digital banking and technology leaders",
+      "takeaway": "Use the Q3 2027 target to demand a phased implementation plan, conversion safeguards, fraud-control testing, member communications and clear ownership for each integration.",
+      "sources": [
+        {
+          "publisher": "Access Softek via TMCnet",
+          "date": "2026-12-16",
+          "url": "https://www.tmcnet.com/usubmit/-metro-community-federal-credit-union-selects-access-softek-/2026/12/16/10496918.htm"
+        }
+      ],
+      "path": "/news/metro-community-access-softek.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "it-data-cybersecurity",
+        "data-technology": "core-api-cloud",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "scaling"
+      },
+      "description": "Metro Community Federal Credit Union signed a five-year Access Softek agreement and targets Q3 2027 for a broad digital banking implementation.",
+      "topics": [
+        "Metro Community Federal Credit Union",
+        "Access Softek",
+        "digital banking"
+      ],
+      "related": [
+        {
+          "path": "/news/nuuvia-access-softek-youth-banking-integration.html",
+          "anchor": "Nuuvia and Access Softek announce a youth banking integration"
+        },
+        {
+          "path": "/news/decatur-earthmover-mahalo-selection.html",
+          "anchor": "Decatur Earthmover picks Mahalo for digital self-service"
+        }
+      ],
+      "image": {
+        "sha256": "2c7ada1ffaec8f51b97e16e29a5bddfd1300f90996b4856b7a1733a7d0e3e7c2",
+        "caption": "Metro Community’s planned platform includes biometrics, fraud controls and account switching.",
+        "alt": "A member uses biometric sign-in on a phone while a credit union employee assists.",
+        "credit": "Original CUAI editorial illustration, created with AI assistance."
+      }
+    },
+    {
+      "id": "velera-2026-patronage",
+      "event": "velera-fy2026-patronage-2026-12-16",
+      "desk": "News",
+      "reviewed": "9b1dbf55d763daaaf515a9cd733864aa53a52ddf991e8f8ebd32780eab572389",
+      "headline": "Velera announces nearly $145 million in fiscal 2026 patronage",
+      "deck": "The cooperative says the allocation includes $30.4 million in cash and $114.5 million in qualified capital credits, with other cash payments reported separately.",
+      "paragraphs": [
+        "Velera has announced nearly $145 million in patronage for fiscal year 2026. The cooperative says that amount consists of $30.4 million in cash and $114.5 million in qualified capital credits.",
+        "Velera also reports $39 million in total cash payments when additional capital-credit redemptions and revolving-fund payments are included. That means the $30.4 million cash patronage figure should not be confused with the broader cash distributed during the year.",
+        "The announcement does not disclose allocations for individual credit unions or a payment calendar. Finance teams should distinguish immediately usable cash from retained capital credits before treating the headline amount as current-year liquidity."
+      ],
+      "beat": "Cooperative finance",
+      "audience": "finance and executive leaders",
+      "takeaway": "Separate current cash from capital credits and other redemptions when forecasting the value; confirm your institution’s eligibility, allocation and payment timing directly.",
+      "sources": [
+        {
+          "publisher": "Velera",
+          "date": "2026-12-16",
+          "url": "https://www.velera.com/velera-annual-patronage-payments-fiscal-year-2026"
+        }
+      ],
+      "path": "/news/velera-2026-patronage.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "finance-treasury",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "executive",
+        "data-maturity": "practical-now"
+      },
+      "description": "Velera announced nearly $145 million in fiscal 2026 patronage, split between $30.4 million in cash and $114.5 million in qualified capital credits.",
+      "topics": [
+        "Velera",
+        "patronage",
+        "cooperative capital"
+      ],
+      "related": [
+        {
+          "path": "/news/velera-money-services-debit-purchase-share.html",
+          "anchor": "Velera reports a larger money-services share of debit purchases"
+        },
+        {
+          "path": "/news/velera-ai-payment-trust-gap.html",
+          "anchor": "Velera finds a trust gap in AI-driven transactions"
+        }
+      ],
+      "image": {
+        "sha256": "05d13d41820e191bf1594e1bdaba51be78ddabadf0a74665569b1cd054926dfd",
+        "caption": "Velera separated cash patronage from qualified capital credits in its fiscal 2026 total.",
+        "alt": "Credit union finance leaders review patronage documents beside cash and account folders.",
+        "credit": "Original CUAI editorial illustration, created with AI assistance."
+      }
+    },
+    {
+      "id": "cuanswers-forms-native-receipts",
+      "event": "cuanswers-forms-receipts-2026-12-16",
+      "desk": "News",
+      "reviewed": "5201e0803b782ec4f9e181216650e05c68926b503a21990b1c025775acd480a4",
+      "headline": "CU*Answers adds mortgage form defaults and fixes two receipt issues",
+      "deck": "The automatic December 16 release added CU*Forms calculations and corrected masked archive copies and missing shared-branch account suffixes.",
+      "paragraphs": [
+        "CU*Answers deployed automatic updates to CU*Forms and Native Receipts on December 16. For credit unions using CU*Forms, the release added default values and calculations to mortgage forms.",
+        "The Native Receipts changes corrected two identified issues: masked archive copies and shared-branch receipts that omitted account suffixes. CU*Answers says the updates arrived automatically rather than through an institution-by-institution installation.",
+        "The notice does not identify every field or calculation that changed, and it does not say whether older receipts were repaired retroactively. Operations teams should test a current form, an archive copy and a shared-branch receipt before closing the change."
+      ],
+      "beat": "Operations",
+      "audience": "operations and mortgage leaders",
+      "takeaway": "Confirm the automatic release is active, sample the affected mortgage forms and receipts, and determine whether any previously generated archive copies require manual follow-up.",
+      "sources": [
+        {
+          "publisher": "CU*Answers",
+          "date": "2026-12-14",
+          "url": "https://www.cuanswers.com/2026/12/update-to-cuforms-and-native-receipts-arriving-12-16-26/"
+        }
+      ],
+      "path": "/news/cuanswers-forms-native-receipts.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "operations",
+        "data-technology": "core-api-cloud",
+        "data-content-format": "reported-news",
+        "data-audience": "practitioner",
+        "data-maturity": "practical-now"
+      },
+      "description": "CU*Answers deployed automatic mortgage-form enhancements and fixes for masked archive receipts and missing shared-branch account suffixes on December 16.",
+      "topics": [
+        "CU*Answers",
+        "mortgage forms",
+        "Native Receipts"
+      ],
+      "related": [
+        {
+          "path": "/news/glia-reusable-authentication-workflows.html",
+          "anchor": "Glia adds reusable authentication rules for workflows"
+        },
+        {
+          "path": "/insight-credit-union-bsa-filing-outage-receipt-reconciliation.html",
+          "anchor": "How to reconcile filing receipts after an outage"
+        }
+      ],
+      "image": {
+        "sha256": "2f6e38c9a5a5709f26efb9b928f8384323e92417e3f85f3d00cf20cf2f03cfa3",
+        "caption": "The CU*Answers release combined mortgage-form changes with two receipt corrections.",
+        "alt": "A credit union employee compares mortgage forms with digital and printed receipt records.",
+        "credit": "Original CUAI editorial illustration, created with AI assistance."
+      }
+    },
+    {
+      "id": "acu-agentic-ai-payments-letter",
+      "event": "acu-cfpb-agentic-ai-payments-letter-2026-12-16",
+      "desk": "News",
+      "reviewed": "c7e2bcf19cc19a3a775faeefe64052a29d734566d15ba33d9942ae4727c60589",
+      "headline": "Credit union trade group files CFPB letter on agentic AI payments",
+      "deck": "America’s Credit Unions logged the December 16 comment under both payments and fraud, signaling a regulatory fight over autonomous transactions without yet changing obligations.",
+      "paragraphs": [
+        "America’s Credit Unions posted a December 16 comment letter to the Consumer Financial Protection Bureau on electronic fund transfers and credit-card transactions involving agentic AI. The association lists the filing under both its payments and fraud-prevention issue pages.",
+        "The public listing establishes the filing and its scope, but the downloadable letter was not publicly readable through the reviewed route. The available record therefore does not support a claim about the association’s specific legal positions or requested CFPB action.",
+        "For credit unions, the signal is that questions about authorization, errors and liability are moving into the agentic-payments debate. The letter itself does not create a new obligation, deadline or member protection, so existing controls remain the operational baseline."
+      ],
+      "beat": "AI and payments",
+      "audience": "payments, compliance and risk leaders",
+      "takeaway": "Track the underlying CFPB proceeding and the trade group’s detailed asks, but do not change Regulation E, card-dispute or authorization controls based on the filing alone.",
+      "sources": [
+        {
+          "publisher": "America’s Credit Unions",
+          "date": "2026-12-16",
+          "url": "https://www.americascreditunions.org/issue/payments"
+        }
+      ],
+      "path": "/news/acu-agentic-ai-payments-letter.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "risk-compliance",
+        "data-technology": "agents-automation",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "emerging"
+      },
+      "description": "America’s Credit Unions filed a CFPB letter on agentic AI in electronic transfers and card transactions, but the filing alone creates no new obligation.",
+      "topics": [
+        "agentic AI",
+        "payments regulation",
+        "Consumer Financial Protection Bureau"
+      ],
+      "related": [
+        {
+          "path": "/news/mesh-mcp-payment-integration-controls.html",
+          "anchor": "Mesh turns payment integration into a control question"
+        },
+        {
+          "path": "/news/q2-dispute-intake-resolution-insights.html",
+          "anchor": "Q2 adds AI-guided dispute intake"
+        }
+      ],
+      "image": {
+        "sha256": "9e6239bfedf49666e916f7dffae277d1557477f1ea7aef4e356bc0dda7a09eed",
+        "caption": "The filing puts agentic transactions into an existing payments and fraud-control debate.",
+        "alt": "A payments risk team reviews an agent-driven transaction control flow on a monitor.",
+        "credit": "Original CUAI editorial illustration, created with AI assistance."
+      }
+    },
+    {
+      "id": "senate-regulatory-tailoring-capital-access",
+      "event": "senate-regulatory-tailoring-capital-access-act-2026-12-16",
+      "desk": "News",
+      "reviewed": "9498f5c464dc46508d0c7018d6cea3e9e00c65d3c9a6459138f4b35459347325",
+      "headline": "Senate bill would raise BSA thresholds and change several credit union rules",
+      "deck": "Tim Scott’s Regulatory Tailoring and Capital Access Act combines more than 20 proposals, including examination, liquidity, fraud and digital-asset provisions.",
+      "paragraphs": [
+        "Senate Banking Committee Chairman Tim Scott introduced the Regulatory Tailoring and Capital Access Act, a financial-services bill that he said combines language from more than 20 bills and proposals. America’s Credit Unions reported the introduction on December 16.",
+        "For credit unions, the bill would raise the currency transaction report threshold from $10,000 to $30,000 and increase suspicious activity report thresholds. It also addresses examination timing, the Central Liquidity Facility, private-insurance conversion votes, fraud holds, UDAAP authority and the use of digital assets for otherwise permitted activities.",
+        "These are proposed statutory changes, not current operating rules. Compliance teams can identify affected policies now, but thresholds, examination processes and member disclosures should remain unchanged unless legislation is enacted and implementing requirements take effect."
+      ],
+      "beat": "Policy",
+      "audience": "compliance, executive and government affairs leaders",
+      "takeaway": "Map the bill’s provisions to current controls, but treat every change as proposed until Congress acts and agencies implement any enacted language.",
+      "sources": [
+        {
+          "publisher": "America’s Credit Unions",
+          "date": "2026-12-16",
+          "url": "https://www.americascreditunions.org/news-media/news/senate-banking-committee-chair-introduces-regulatory-relief-bill"
+        }
+      ],
+      "path": "/news/senate-regulatory-tailoring-capital-access.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "risk-compliance",
+        "data-technology": "regtech-monitoring",
+        "data-content-format": "reported-news",
+        "data-audience": "executive",
+        "data-maturity": "breaking"
+      },
+      "description": "A Senate bill would raise BSA reporting thresholds and alter examination, liquidity, fraud and digital-asset rules, but none of the proposals is yet effective.",
+      "topics": [
+        "Regulatory Tailoring and Capital Access Act",
+        "Bank Secrecy Act",
+        "credit union regulation"
+      ],
+      "related": [
+        {
+          "path": "/news/ncua-december-board-agenda.html",
+          "anchor": "NCUA schedules its December 17 board meeting"
+        },
+        {
+          "path": "/news/foster-real-time-regulatory-reporting-draft.html",
+          "anchor": "A draft would test real-time regulatory reporting"
+        }
+      ],
+      "image": {
+        "sha256": "0c3e3e75bf0cf5e9502bf87c75cc47b28b2be93451495de9c011f416fd3d5392",
+        "caption": "The bill combines more than 20 proposals; none changes current rules unless enacted.",
+        "alt": "Policy analysts review a legislative bill while watching a Senate committee hearing.",
+        "credit": "Original CUAI editorial illustration, created with AI assistance."
+      }
+    },
+    {
+      "id": "bls-employer-costs-september-2026",
+      "event": "bls-employer-costs-september-2026",
+      "desk": "News",
+      "reviewed": "0fafba7c53e94e297027edf26b88da2b0ad87a5784f58476d49637de5c265060",
+      "headline": "U.S. civilian employers paid $50.10 an hour in wages and benefits",
+      "deck": "September compensation averaged $34.28 in wages and $15.81 in benefits, giving credit unions a current benchmark for labor-cost planning.",
+      "paragraphs": [
+        "U.S. civilian employers paid an average of $50.10 per employee hour worked in September 2026, according to the Bureau of Labor Statistics. Wages and salaries accounted for $34.28 and benefit costs for $15.81.",
+        "Private-industry compensation averaged $47.39 per hour. The national figures combine many occupations, industries and regions, so they do not represent a credit union-specific compensation schedule.",
+        "For credit union planning, the release is most useful as a cost benchmark and a reminder to separate wages from benefits. Finance and human resources teams should compare the figures with local labor markets, role scarcity, turnover and the institution’s actual benefit design."
+      ],
+      "beat": "Workforce",
+      "audience": "finance and human resources leaders",
+      "takeaway": "Use the national figures as a directionally useful benchmark, then compare your own role, region and benefit mix rather than treating the average as a credit union pay target.",
+      "sources": [
+        {
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "date": "2026-12-16",
+          "url": "https://www.bls.gov/news.release/ecec.nr0.htm"
+        }
+      ],
+      "path": "/news/bls-employer-costs-september-2026.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "hr-training",
+        "data-technology": "industry-development",
+        "data-content-format": "data-brief",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "BLS says civilian employer compensation averaged $50.10 an hour in September 2026, including $34.28 in wages and $15.81 in benefits.",
+      "topics": [
+        "employer compensation",
+        "workforce costs",
+        "Bureau of Labor Statistics"
+      ],
+      "related": [
+        {
+          "path": "/news/bls-november-2026-household-inflation.html",
+          "anchor": "Gasoline lowered November inflation as grocery costs rose"
+        },
+        {
+          "path": "/news/financial-firms-ai-skills-pay-promotion.html",
+          "anchor": "Financial firms tie AI skills to pay and promotion"
+        }
+      ],
+      "image": {
+        "sha256": "f1a16ac330d03fb8870f047a8061d194288d635b01e199851dcbed654ef6b834",
+        "caption": "BLS separated September’s average hourly compensation into wages and benefits.",
+        "alt": "A credit union leadership team reviews compensation documents and benefit costs.",
+        "credit": "Original CUAI editorial illustration, created with AI assistance."
+      }
+    },
+    {
+      "id": "fed-industrial-production-november-2026",
+      "event": "fed-industrial-production-november-2026",
+      "desk": "News",
+      "reviewed": "dde075e00af84dfdfbb9541e15a89bdae73273478e493765876d31cfb0bfd474",
+      "headline": "Industrial production slips 0.1% as manufacturing output falls",
+      "deck": "November manufacturing declined 0.2% and capacity utilization eased to 76.7%, a softer backdrop for credit unions serving industrial borrowers.",
+      "paragraphs": [
+        "U.S. industrial production edged down 0.1% in November 2026, while manufacturing output fell 0.2%, the Federal Reserve reported. Mining output increased and utility output was unchanged.",
+        "Capacity utilization for the industrial sector decreased to 76.7%. That was 2.7 percentage points below its long-run average, indicating that the sector was operating with more spare capacity than usual.",
+        "For credit unions with manufacturing and supplier exposure, the release is a macro signal rather than a borrower verdict. Lenders should pair it with company-level orders, inventories, cash flow and covenant performance before changing a risk grade or credit decision."
+      ],
+      "beat": "Economy",
+      "audience": "commercial lending and risk leaders",
+      "takeaway": "Use the broad slowdown as a portfolio-review prompt, not as evidence that any individual manufacturer is weakening; combine it with borrower orders, margins and utilization.",
+      "sources": [
+        {
+          "publisher": "Federal Reserve Board",
+          "date": "2026-12-16",
+          "url": "https://www.federalreserve.gov/releases/g17/current/default.htm"
+        }
+      ],
+      "path": "/news/fed-industrial-production-november-2026.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "data-decisioning",
+        "data-content-format": "data-brief",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Federal Reserve data show industrial production fell 0.1% in November, manufacturing fell 0.2% and capacity utilization eased to 76.7%.",
+      "topics": [
+        "industrial production",
+        "manufacturing",
+        "commercial lending"
+      ],
+      "related": [
+        {
+          "path": "/news/ny-fed-december-factory-prices.html",
+          "anchor": "New York manufacturers report persistent price pressure"
+        },
+        {
+          "path": "/news/dallas-fed-texas-factory-orders-commercial-renewals.html",
+          "anchor": "Texas factory orders flatten in a Dallas Fed survey"
+        }
+      ],
+      "image": {
+        "sha256": "d222014bdf7e5cdb5d423ee6999525b4dc37b42fb17b135d1e147fe91ab2f2b3",
+        "caption": "The Fed reported lower November production and manufacturing output.",
+        "alt": "A lender tours a working machine shop with a manufacturing manager.",
+        "credit": "Original CUAI editorial illustration, created with AI assistance."
+      }
+    },
+    {
+      "id": "fed-household-debt-service-q3-2026",
+      "event": "fed-household-debt-service-q3-2026",
+      "desk": "News",
+      "reviewed": "0ffdca74773324c76eef386724ce674f32330ed3b20a42d4d870541047e833c5",
+      "headline": "Household debt payments took 11.07% of disposable income in the third quarter",
+      "deck": "Mortgage payments accounted for 5.82% and consumer debt for 5.25%, giving credit unions a broad affordability benchmark rather than a member-level risk score.",
+      "paragraphs": [
+        "U.S. household debt-service payments equaled 11.07% of disposable personal income in the third quarter of 2026, according to the Federal Reserve’s December 16 update.",
+        "Mortgage debt payments accounted for 5.82% of disposable income, while consumer debt payments accounted for 5.25%. The release covers households nationally and does not isolate credit union members or show the distribution across income groups.",
+        "For credit unions, the ratio is a broad affordability benchmark. It can inform portfolio monitoring, but underwriting and member outreach still require verified household income, total obligations, delinquency behavior and local living costs."
+      ],
+      "beat": "Household finance",
+      "audience": "consumer lending and risk leaders",
+      "takeaway": "Use the national ratio to frame affordability discussions, then rely on verified member income, obligations and payment behavior for underwriting or intervention.",
+      "sources": [
+        {
+          "publisher": "Federal Reserve Board",
+          "date": "2026-12-16",
+          "url": "https://www.federalreserve.gov/releases/dsr/"
+        }
+      ],
+      "path": "/news/fed-household-debt-service-q3-2026.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "data-decisioning",
+        "data-content-format": "data-brief",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Household debt payments equaled 11.07% of disposable income in Q3 2026, split between 5.82% for mortgages and 5.25% for consumer debt.",
+      "topics": [
+        "household debt service",
+        "consumer lending",
+        "affordability"
+      ],
+      "related": [
+        {
+          "path": "/news/bofa-november-installment-payment-share.html",
+          "anchor": "Bank of America tracks November installment payments"
+        },
+        {
+          "path": "/news/bls-november-2026-household-inflation.html",
+          "anchor": "November inflation showed diverging household costs"
+        }
+      ],
+      "image": {
+        "sha256": "b57742f092fcb75bd70e53d83c1618117267a63a154a81cd988dec30c5c00766",
+        "caption": "The Fed separated the household debt-service ratio into mortgage and consumer components.",
+        "alt": "A household reviews mortgage and consumer debt folders with a financial counselor.",
+        "credit": "Original CUAI editorial illustration, created with AI assistance."
+      }
     }
   ]
 }
