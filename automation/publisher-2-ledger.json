@@ -1198,6 +1198,48 @@
         "alt": "A household reviews mortgage and consumer debt folders with a financial counselor.",
         "caption": "The Fed separated the household debt-service ratio into mortgage and consumer components."
       }
+    },
+    {
+      "id": "barracuda-esg-dec17-active-exploitation",
+      "desk": "Alert",
+      "event": "barracuda-esg-dec17-active-exploitation",
+      "path": "/alerts/#barracuda-esg-dec17-active-exploitation",
+      "source": "https://trust.barracuda.com/security/cve-2026-151754",
+      "headline": "Check the patch on Barracuda email gateways after confirmed attacks",
+      "original": "2026-12-17T20:09:00Z",
+      "modified": "2026-12-17T20:09:00Z",
+      "revision": 1,
+      "reviewed": "0d96b4e6d3eefbce962bf82cdc37d5288d282a57289db9396b50a0190797c581",
+      "corrections": [],
+      "alertLine": "    {\"slug\":\"barracuda-esg-dec17-active-exploitation\",\"label\":\"Email security\",\"headline\":\"Check the patch on Barracuda email gateways after confirmed attacks\",\"summary\":\"Credit unions running Barracuda Email Security Gateway appliances can check the firmware and patch record now, including at a managed email provider. Barracuda identified attacks on a limited number of Email Security Gateway appliances. Its December 16 advisory identifies patch BNSF-40690 for firmware branches 9.2.x through 9.4.x. For version 9.1.x and earlier, the vendor directs customers to upgrade to 9.4.0.033. Patching closes this vulnerability but does not undo changes already made to an appliance. If the team sees signs of compromise, follow the vendor’s incident guidance. The November patches cover separate flaws.\",\"impact\":\"Credit union email administrators and managed email providers · Verify firmware and patch BNSF-40690 against the vendor advisory, and investigate signs of prior compromise. · Confirmed exploitation is the reason to check now.\",\"sourceName\":\"Barracuda Networks\",\"sourceUrl\":\"https://trust.barracuda.com/security/cve-2026-151754\",\"date\":\"2026-12-16\",\"publishedAt\":\"2026-12-17T20:09:00Z\",\"publicationEvidence\":\"https://creditunionainews.com/alerts/#barracuda-esg-dec17-active-exploitation\"},"
+    },
+    {
+      "id": "drupal-json-api-dec17-active-exploitation",
+      "desk": "Alert",
+      "event": "drupal-json-api-dec17-active-exploitation",
+      "path": "/alerts/#drupal-json-api-dec17-active-exploitation",
+      "source": "https://www.drupal.org/sa-core-2026-020",
+      "headline": "Drupal site owners should check whether JSON:API is enabled",
+      "original": "2026-12-17T20:09:00Z",
+      "modified": "2026-12-17T20:09:00Z",
+      "revision": 1,
+      "reviewed": "9e275d7c58392c09c74c6fd2044ba38f79fef608867e7b519debcb52b9c76b19",
+      "corrections": [],
+      "alertLine": "    {\"slug\":\"drupal-json-api-dec17-active-exploitation\",\"label\":\"Website security\",\"headline\":\"Drupal site owners should check whether JSON:API is enabled\",\"summary\":\"A Drupal security advisory reports active exploitation of a data-access flaw. Credit unions with Drupal websites can narrow the review to installations that have the affected module. Drupal says an access check in the core JSON:API module can expose restricted data. Its December 16 advisory says sites without the module installed are unaffected by this issue. Ask the website operator to confirm the installed core version and module status. Apply the supported security update for the affected branch. Drupal identifies uninstalling the module as a temporary option for sites unable to update immediately.\",\"impact\":\"Credit union web teams and their Drupal hosting providers · Confirm module status and obtain evidence of the applicable core update or temporary removal. · Drupal reports exploitation in the wild.\",\"sourceName\":\"Drupal Security Team\",\"sourceUrl\":\"https://www.drupal.org/sa-core-2026-020\",\"date\":\"2026-12-16\",\"publishedAt\":\"2026-12-17T20:09:00Z\",\"publicationEvidence\":\"https://creditunionainews.com/alerts/#drupal-json-api-dec17-active-exploitation\"},"
+    },
+    {
+      "id": "veeam-provider-console-december-kev",
+      "desk": "Alert",
+      "event": "veeam-provider-console-december-kev",
+      "path": "/alerts/#veeam-provider-console-december-kev",
+      "source": "https://www.veeam.com/kb4893",
+      "headline": "Check the Veeam console build at your backup provider",
+      "original": "2026-12-17T20:09:00Z",
+      "modified": "2026-12-17T20:09:00Z",
+      "revision": 1,
+      "reviewed": "f482ac9103f607c61f83be3b8c92d8ed6790a02d31b9b48933a5d74dcf2224a0",
+      "corrections": [],
+      "alertLine": "    {\"slug\":\"veeam-provider-console-december-kev\",\"label\":\"Backup operations\",\"headline\":\"Check the Veeam console build at your backup provider\",\"summary\":\"CISA added two Veeam Service Provider Console flaws to its exploited-vulnerability catalog on December 16. The product to check is the provider’s management console. Credit unions that outsource backup management can ask the provider whether it runs Veeam Service Provider Console and which build is in service. CISA lists CVE-2026-58072 and CVE-2026-58073 separately. Both point to the same Veeam advisory. Veeam identifies 9.3.0.35057 as the first build containing the fixes. Obtain the installed build and, if remediation is still pending, the owner and completion plan. A version number for a different Veeam product does not establish the status of this console.\",\"impact\":\"Credit union backup administrators and managed service providers · Ask the service owner to verify the installed console build against Veeam KB4893. · CISA’s December 16 catalog additions prompt this review.\",\"sourceName\":\"Veeam\",\"sourceUrl\":\"https://www.veeam.com/kb4893\",\"date\":\"2026-08-04\",\"publishedAt\":\"2026-12-17T20:09:00Z\",\"publicationEvidence\":\"https://creditunionainews.com/alerts/#veeam-provider-console-december-kev\"},"
     }
   ],
   "presentation": "site-reader-v2.1"
