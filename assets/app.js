@@ -522,7 +522,7 @@
       label: 'Third-Party Risk',
       headline: 'Regulators Propose New Third-Party Risk Guidance for Credit Unions',
       summary:
-        'Federal banking and credit-union regulators proposed principles-based guidance on September 11 to help banks and credit unions tailor third-party risk management to the risks of individual relationships. The proposal is non-binding, and comments are due 60 days after Federal Register publication.',
+        '<strong>Correction, December 16, 2026.</strong> The agencies extended the public comment period from November 16 to December 16, 2026. <a href="https://www.federalregister.gov/documents/full_text/html/2026/11/18/2026-23416.html">91 FR 74279</a>.<br><br><strong>Original reporting, September 11, 2026.</strong> Federal banking and credit-union regulators proposed principles-based guidance on September 11 to help banks and credit unions tailor third-party risk management to the risks of individual relationships. The proposal is non-binding, and comments are due 60 days after Federal Register publication.',
       impact:
         'Credit unions should compare current vendor and AI/technology-provider due diligence, monitoring, concentration and exit controls with the proposal, focusing effort on the relationships that can cause the most harm. Because the guidance is proposed rather than final, vendor-management, technology, legal and compliance teams should track the Federal Register notice and treat the framework as a comment-and-readiness signal, not a new binding requirement.',
       sourceName: 'FDIC / Federal Reserve / NCUA / OCC',
