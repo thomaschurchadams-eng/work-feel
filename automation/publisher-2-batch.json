@@ -1,6 +1,6 @@
 {
   "base": "5f7649c56159a8bd2bec22f2512b1fc81dd8b7ba",
-  "at": "2026-12-19T20:12:02Z",
+  "at": "2026-12-19T20:17:31Z",
   "edition": "2026-12-19",
   "items": [
     {
@@ -50,37 +50,6 @@
       ],
       "action": "Verify the installed version and build with the hosting provider.",
       "urgency": "The vendor reports active exploitation."
-    },
-    {
-      "id": "fedach-christmas-2026-processing-window",
-      "event": "fedach-christmas-2026-processing-window",
-      "desk": "Alert",
-      "reviewed": "e20065a00cdc11b95d58a6602ee3959efbd64d5e0bd49d613706880dc5c6482e",
-      "headline": "FedACH processing pauses on Christmas Eve",
-      "deck": "The holiday changes the processing schedule for ACH files.",
-      "paragraphs": [
-        "FedACH processing ends at 11:30 p.m. Eastern on Thursday, December 24, and resumes at 5:30 p.m. Eastern on Sunday, December 27.",
-        "Check the processor’s holiday submission deadlines before scheduling payroll or other ACH files. The Fed’s processing window does not establish when a member will receive a deposit."
-      ],
-      "beat": "Payments",
-      "audience": "Credit union ACH operations teams",
-      "takeaway": "FedACH processing pauses on Christmas Eve",
-      "sources": [
-        {
-          "publisher": "Federal Reserve Financial Services",
-          "date": "2025-12-16",
-          "url": "https://www.frbservices.org/news/fed360/issues/2026-holiday-schedule-fedach-services/"
-        }
-      ],
-      "action": "Confirm processor submission deadlines.",
-      "urgency": "Processing pauses December 24 at 11:30 p.m. Eastern.",
-      "timing": {
-        "kind": "service",
-        "date": "2026-12-27",
-        "checkedOn": "2026-12-19",
-        "endsAt": "2026-12-27T17:30:00-05:00",
-        "timeLabel": "Processing resumes at 5:30 p.m. Eastern"
-      }
     }
   ]
 }
