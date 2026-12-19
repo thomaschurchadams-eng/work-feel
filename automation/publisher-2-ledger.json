@@ -1722,6 +1722,48 @@
         "alt": "A builder surveys a timber-framed house and a row of completed homes.",
         "caption": "Builders reported deeper average price reductions among those cutting prices."
       }
+    },
+    {
+      "id": "mitel-micollab-december-active-exploitation",
+      "desk": "Alert",
+      "event": "mitel-micollab-december-active-exploitation",
+      "path": "/alerts/#mitel-micollab-december-active-exploitation",
+      "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+      "headline": "Check Mitel collaboration systems after reports of active exploitation",
+      "original": "2026-12-19T20:12:02Z",
+      "modified": "2026-12-19T20:12:02Z",
+      "revision": 1,
+      "reviewed": "1197ffa57d5cf942cfafd8f77792d2c46915250b937e9efd48ffa4b8ca510512",
+      "corrections": [],
+      "alertLine": "    {\"slug\":\"mitel-micollab-december-active-exploitation\",\"label\":\"Technology operations\",\"headline\":\"Check Mitel collaboration systems after reports of active exploitation\",\"summary\":\"Mitel has issued updates for affected voice and collaboration systems. Credit unions using MiCollab or MiVoice Business Solution Virtual Instance should ask their communications provider to confirm installation of Mitel’s security updates. Mitel reports active exploitation and recommends prompt action, particularly for systems reachable from untrusted networks.\",\"impact\":\"Credit union telecom teams · Verify the applicable updates with the telecom provider. · The vendor reports active exploitation.\",\"sourceName\":\"Mitel\",\"sourceUrl\":\"https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\",\"date\":\"2026-12-17\",\"publishedAt\":\"2026-12-19T20:12:02Z\",\"publicationEvidence\":\"https://creditunionainews.com/alerts/#mitel-micollab-december-active-exploitation\"},"
+    },
+    {
+      "id": "acronis-cpanel-december-backup-plugin",
+      "desk": "Alert",
+      "event": "acronis-cpanel-december-backup-plugin",
+      "path": "/alerts/#acronis-cpanel-december-backup-plugin",
+      "source": "https://security-advisory.acronis.com/advisories/SEC-12765",
+      "headline": "Ask your web host to check its Acronis backup plugin",
+      "original": "2026-12-19T20:12:02Z",
+      "modified": "2026-12-19T20:12:02Z",
+      "revision": 1,
+      "reviewed": "929dfb4e5b3454a1f7ec3d3434455ae6a362ad99dc0f50cae1ed33535001dab1",
+      "corrections": [],
+      "alertLine": "    {\"slug\":\"acronis-cpanel-december-backup-plugin\",\"label\":\"Technology operations\",\"headline\":\"Ask your web host to check its Acronis backup plugin\",\"summary\":\"The vendor gives separate instructions by version. Credit unions whose hosting provider runs the Linux Acronis Backup plugin for cPanel &amp; WHM should ask the provider to verify its installed version and build against Acronis advisory SEC-12765 and the linked update instructions for its version. Acronis reported targeted attacks, and CISA added the vulnerability to its catalog on December 18.\",\"impact\":\"Credit union web teams and hosting providers · Verify the installed version and build with the hosting provider. · The vendor reports active exploitation.\",\"sourceName\":\"Acronis\",\"sourceUrl\":\"https://security-advisory.acronis.com/advisories/SEC-12765\",\"date\":\"2026-12-17\",\"publishedAt\":\"2026-12-19T20:12:02Z\",\"publicationEvidence\":\"https://creditunionainews.com/alerts/#acronis-cpanel-december-backup-plugin\"},"
+    },
+    {
+      "id": "fedach-christmas-2026-processing-window",
+      "desk": "Alert",
+      "event": "fedach-christmas-2026-processing-window",
+      "path": "/alerts/#fedach-christmas-2026-processing-window",
+      "source": "https://www.frbservices.org/news/fed360/issues/2026-holiday-schedule-fedach-services",
+      "headline": "FedACH processing pauses on Christmas Eve",
+      "original": "2026-12-19T20:12:02Z",
+      "modified": "2026-12-19T20:12:02Z",
+      "revision": 1,
+      "reviewed": "e20065a00cdc11b95d58a6602ee3959efbd64d5e0bd49d613706880dc5c6482e",
+      "corrections": [],
+      "alertLine": "    {\"slug\":\"fedach-christmas-2026-processing-window\",\"label\":\"Payments\",\"headline\":\"FedACH processing pauses on Christmas Eve\",\"summary\":\"The holiday changes the processing schedule for ACH files. FedACH processing ends at 11:30 p.m. Eastern on Thursday, December 24, and resumes at 5:30 p.m. Eastern on Sunday, December 27. Check the processor’s holiday submission deadlines before scheduling payroll or other ACH files. The Fed’s processing window does not establish when a member will receive a deposit.\",\"impact\":\"Credit union ACH operations teams · Confirm processor submission deadlines. · Processing pauses December 24 at 11:30 p.m. Eastern.\",\"sourceName\":\"Federal Reserve Financial Services\",\"sourceUrl\":\"https://www.frbservices.org/news/fed360/issues/2026-holiday-schedule-fedach-services/\",\"date\":\"2025-12-16\",\"publishedAt\":\"2026-12-19T20:12:02Z\",\"publicationEvidence\":\"https://creditunionainews.com/alerts/#fedach-christmas-2026-processing-window\",\"notice\":{\"kind\":\"service\",\"date\":\"2026-12-27\",\"checkedOn\":\"2026-12-19\",\"audience\":\"Credit union ACH operations teams\",\"action\":\"Confirm processor submission deadlines.\",\"endsAt\":\"2026-12-27T17:30:00-05:00\",\"timeLabel\":\"Processing resumes at 5:30 p.m. Eastern\"}},"
     }
   ],
   "presentation": "site-reader-v2.1"
