@@ -1,79 +1,527 @@
 {
-  "base": "49c48c4d61323c3c182a9ed2d431729da49a117e",
-  "at": "2026-12-18T20:09:48Z",
-  "edition": "2026-12-18",
+  "base": "0320b76f3d2f52d8004bf2857c8da4271221ff5a",
+  "at": "2026-12-19T10:12:44Z",
+  "edition": "2026-12-19",
   "items": [
     {
-      "id": "ofac-dec18-list-and-license-changes",
-      "event": "ofac-dec18-list-and-license-changes",
-      "desk": "Alert",
-      "reviewed": "77c4cddc5f7cc658644e7a4ad9a0214c849f4fe4023e6adb10e0100aa7a1465e",
-      "headline": "Check December 18 sanctions-list changes and transaction licenses",
-      "deck": "OFAC updated its sanctions list on December 18 and issued licenses concerning specific transactions.",
+      "id": "civic-bright-beginnings-laptop-donation",
+      "event": "civic-bright-beginnings-laptop-donation",
+      "desk": "News",
+      "reviewed": "adf3336bb530392a77f373d86fe3fe068e12884ea921f7271d258cd883ce337f",
+      "headline": "Civic Credit Union donates eight laptops to North Carolina nonprofit",
+      "deck": "The first contribution to Bright Beginnings gives its program for young mothers equipment for coursework, résumés and job applications.",
       "paragraphs": [
-        "OFAC announced additions, updates and removals across several sanctions programs. Check that the latest list reached both the credit union and any screening provider.",
-        "The same notice links to an Iran-related wind-down license involving U M Khona and Co. and a Russia-related license concerning Lukoil International GmbH. Review the applicable text before relying on either authorization."
+        "Civic Credit Union has donated eight laptops to Bright Beginnings International Foundation, a North Carolina nonprofit serving young mothers ages 14 to 26. The partners described the donation as the first step in a new relationship in their December 17 announcement.",
+        "The equipment is intended to give participants a way to complete coursework, prepare résumés and apply for jobs. Those tasks explain the choice of laptops: someone can have access to banking services and still lack a suitable computer for an application or class.",
+        "For credit unions considering a similar contribution, eight devices is a measure of what Civic supplied. The announcement gives no count of participants who have used them or secured work. A follow-up with the program would need to distinguish devices delivered from people reached, particularly if participants share equipment."
       ],
-      "beat": "Sanctions screening",
-      "audience": "Credit union sanctions and payments teams",
-      "takeaway": "Refresh screening data and check the current license terms for any affected transaction.",
+      "beat": "Community development",
+      "audience": "Community investment officers",
+      "takeaway": "A device count establishes the size of Civic’s first contribution. Participant access and longer-term outcomes are separate measures.",
       "sources": [
         {
-          "publisher": "OFAC",
-          "date": "2026-12-18",
-          "url": "https://ofac.treasury.gov/recent-actions/20261218"
-        }
-      ],
-      "action": "Refresh screening data and check the current license terms for any affected transaction.",
-      "urgency": "The December 18 list and license changes are the trigger for review."
-    },
-    {
-      "id": "ofac-dec17-venezuela-entry-removal",
-      "event": "ofac-dec17-venezuela-entry-removal",
-      "desk": "Alert",
-      "reviewed": "63a7ac9c8f9fad1c8d81d5beaeab2a882364dc7004a01ca30afdca6cf45ae2cb",
-      "headline": "OFAC removes one Venezuela entry from its sanctions list",
-      "deck": "OFAC removed Daniella Desiree Cabello Contreras from the Specially Designated Nationals List on December 17.",
-      "paragraphs": [
-        "OFAC identified one individual in its Venezuela-related removal. A screening system using an older file can continue to flag that entry.",
-        "Check the identity and the basis for any existing restriction before resolving a match. The notice addresses one designation and does not clear other parties or restrictions."
-      ],
-      "beat": "Sanctions screening",
-      "audience": "Credit union sanctions compliance teams",
-      "takeaway": "Verify the deletion in your screening system and review alerts tied to that entry.",
-      "sources": [
-        {
-          "publisher": "OFAC",
+          "publisher": "Civic Credit Union via CUInsight",
           "date": "2026-12-17",
-          "url": "https://ofac.treasury.gov/recent-actions/20261217"
+          "url": "https://www.cuinsight.com/press-release/civic-credit-union-and-bright-beginnings-international-foundation-partner-to-expand-digital-access-for-north-carolinas-young-mothers/"
         }
       ],
-      "action": "Verify the deletion in your screening system and review alerts tied to that entry.",
-      "urgency": "The December 17 removal changes how that specific list entry should be screened."
+      "path": "/news/civic-bright-beginnings-laptop-donation.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "member-service",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The first contribution to Bright Beginnings gives its program for young mothers equipment for coursework, résumés and job applications.",
+      "topics": [
+        "Community development"
+      ],
+      "related": [
+        {
+          "path": "/news/ascentra-2027-member-scholarships.html",
+          "anchor": "Ascentra opens three scholarship tracks for its student members"
+        },
+        {
+          "path": "/news/dcuc-military-financial-education-offer.html",
+          "anchor": "Defense credit unions offer to help deliver financial education on base"
+        }
+      ],
+      "image": {
+        "sha256": "42456f5dfe47381e82e106416f5b209cfbba00a912287dccf445c14ec0f43b30",
+        "caption": "Conceptual scene of a community program receiving computers.",
+        "alt": "A participant opens a laptop while a volunteer sets out additional devices.",
+        "credit": "CreditUnionAI News / AI-assisted editorial illustration"
+      }
     },
     {
-      "id": "routeone-january-application-vendor-fee",
-      "event": "routeone-january-application-vendor-fee",
-      "desk": "Alert",
-      "reviewed": "d6f9daa7fc36efe2f187e8007b40dd3ab99a4d2508a964ffc876ebefc1c8bf89",
-      "headline": "RouteOne application vendor fee rises to $3.36 on January 1",
-      "deck": "CU*Answers says the RouteOne vendor fee will rise eight cents per credit application on January 1, 2027.",
+      "id": "nar-pending-sales-november",
+      "event": "nar-pending-sales-november",
+      "desk": "News",
+      "reviewed": "5e6f324e08a96b05ed6c4ac358308619c48aa8993e3eb700759e0827b5889a96",
+      "headline": "November home contracts fell 18.8% from a year earlier",
+      "deck": "Signed contracts dipped just 0.6% from October, but all four U.S. regions lagged last November. The Northeast and West improved on the month.",
       "paragraphs": [
-        "The vendor fee increases from $3.28 to $3.36 per application. CU*Answers announced the change in September and reminded clients in its December lending update.",
-        "At 1,000 applications, the change adds $80 to the vendor fee. Use the number of applications when estimating the increase, including applications that do not result in funded loans."
+        "Contracts to buy existing homes fell 0.6% nationwide in November from October and 18.8% from a year earlier, the National Association of Realtors reported December 17. Its pending-sales measure captures homes under contract, an earlier step than a completed purchase or a funded mortgage.",
+        "The Northeast illustrated why the comparison period matters. Contracts there rose 1.5% from October but fell 10.5% from last November. The West also rose on the month. Contracts declined on both measures in the Midwest and South, and none of the four regions matched its year-earlier level.",
+        "A credit union seeing a monthly increase in local mortgage applications can compare that pipeline with regional contracts before attributing the gain to market share. A signed agreement can still fail to close. A funded-loan count therefore answers a different question and typically comes later."
       ],
-      "beat": "Indirect lending",
-      "audience": "Credit unions using the CU*Answers RouteOne integration",
-      "takeaway": "Update January volume forecasts and check the vendor fee on the first affected invoice.",
+      "beat": "Mortgage lending",
+      "audience": "Mortgage origination managers",
+      "takeaway": "Compare local purchase applications with contract activity in the same region and with the same month a year ago.",
       "sources": [
         {
-          "publisher": "CU*Answers",
-          "date": "2026-09-30",
-          "url": "https://www.cuanswers.com/2026/09/arriving-january-2027-price-increase-routeone-integration-credit-applications/"
+          "publisher": "National Association of Realtors",
+          "date": "2026-12-17",
+          "url": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-0-6-percent-in-november-2026"
         }
       ],
-      "action": "Update January volume forecasts and check the vendor fee on the first affected invoice.",
-      "urgency": "The new price takes effect January 1, 2027, including for current users."
+      "path": "/news/nar-pending-sales-november.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Signed contracts dipped just 0.6% from October, but all four U.S. regions lagged last November. The Northeast and West improved on the month.",
+      "topics": [
+        "Mortgage lending"
+      ],
+      "related": [
+        {
+          "path": "/news/cmhc-november-starts-pipeline.html",
+          "anchor": "Canadian housing starts rose in November while the trend held flat"
+        },
+        {
+          "path": "/news/acu-october-loan-growth-auto-mix.html",
+          "anchor": "Home equity lines led October growth in credit union loan balances"
+        }
+      ],
+      "image": {
+        "sha256": "781dcb62eb93193d8e22921122bec136bf44ce696a74d4b46162bd3d0f602758",
+        "caption": "A purchase contract precedes the mortgage closing.",
+        "alt": "Two people review papers on a porch overlooking a house.",
+        "credit": "CreditUnionAI News / AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "kc-fed-manufacturing-december",
+      "event": "kc-fed-manufacturing-december",
+      "desk": "News",
+      "reviewed": "2253eef603076e0bce286f4d3b7db8af0322f75a690e0015b2c37c4081b2a410",
+      "headline": "Kansas City Fed finds factory growth continuing as export orders lag",
+      "deck": "The district’s factory index eased to 14 in December from 18. Metals supported durable goods activity while new export orders edged below zero.",
+      "paragraphs": [
+        "Factory activity continued to expand in the Kansas City Fed’s district in December, although its monthly composite slipped four points to 14. Metals producers helped drive growth among durable-goods makers. Paper manufacturing was a weaker spot among nondurable industries.",
+        "The December 17 survey found a positive reading for every monthly index except new export orders, which registered minus one. A diffusion index describes the balance of firms reporting increases and decreases. A reading of 14 does not mean regional factory output rose 14%.",
+        "The distinction matters for a credit union financing a plant’s materials before it collects from customers. An expanding regional order book can coexist with weaker export demand at a particular borrower. A lender can compare its outstanding orders by customer destination and expected collection date before extending a seasonal line."
+      ],
+      "beat": "Business lending",
+      "audience": "Commercial loan officers in the Tenth District",
+      "takeaway": "Separate domestic and export order books when reviewing a manufacturer’s need for working capital.",
+      "sources": [
+        {
+          "publisher": "Federal Reserve Bank of Kansas City",
+          "date": "2026-12-17",
+          "url": "https://www.kansascityfed.org/surveys/manufacturing-survey/tenth-district-manufacturing-growth-accelerated-in-december-2026/"
+        }
+      ],
+      "path": "/news/kc-fed-manufacturing-december.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The district’s factory index eased to 14 in December from 18. Metals supported durable goods activity while new export orders edged below zero.",
+      "topics": [
+        "Business lending"
+      ],
+      "related": [
+        {
+          "path": "/news/fed-industrial-production-november-2026.html",
+          "anchor": "Industrial production slips 0.1% as manufacturing output falls"
+        },
+        {
+          "path": "/news/fed-beige-book-credit-demand-november-2026.html",
+          "anchor": "Beige Book Finds Price-Sensitive Consumers and Uneven Credit Demand"
+        }
+      ],
+      "image": {
+        "sha256": "63fa659a7c16c40dc87ce258409d78820433fab384bff6208bdd0c4dd88425af",
+        "caption": "Metals manufacturers helped sustain regional factory growth.",
+        "alt": "A metalworker handles a broad sheet coming off a coil.",
+        "credit": "CreditUnionAI News / AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "michigan-final-sentiment-december",
+      "event": "michigan-final-sentiment-december",
+      "desk": "News",
+      "reviewed": "2737120e6d1657a29ab99d95cb230b7fd297054db4b6b99327fe15fb35f6cbc2",
+      "headline": "Michigan survey finds expectations lifting December consumer sentiment",
+      "deck": "The final sentiment index reached 56.4 from 51.5 in November, while only 8% of consumers expected good national business conditions in the year ahead.",
+      "paragraphs": [
+        "U.S. consumer sentiment rose to 56.4 in December from 51.5 in November, according to the University of Michigan’s final monthly reading. The 4.9-point gain was the second monthly increase. Both households’ assessment of current conditions and their expectations improved.",
+        "Expectations climbed 5.8 points to 58.7 while current conditions rose 3.5 points to 52.9. Only 8% expected good business conditions over the next year, unchanged from November. Michigan reported that more respondents expressed uncertainty about the outlook than expected poor conditions.",
+        "For credit unions planning consumer lending, a shift from pessimism to uncertainty carries a different implication than a surge in buyers prepared to borrow. Applications, approvals and funded purchases can show whether the stronger survey reading is reaching the institution’s own members."
+      ],
+      "beat": "Consumer lending",
+      "audience": "Consumer lending and member insights teams",
+      "takeaway": "Read the improvement alongside the share expecting good business conditions before projecting loan demand.",
+      "sources": [
+        {
+          "publisher": "University of Michigan Surveys of Consumers",
+          "date": "2026-12-18",
+          "url": "https://www.sca.isr.umich.edu/"
+        }
+      ],
+      "path": "/news/michigan-final-sentiment-december.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The final sentiment index reached 56.4 from 51.5 in November, while only 8% of consumers expected good national business conditions in the year ahead.",
+      "topics": [
+        "Consumer lending"
+      ],
+      "related": [
+        {
+          "path": "/news/fed-beige-book-credit-demand-november-2026.html",
+          "anchor": "Beige Book Finds Price-Sensitive Consumers and Uneven Credit Demand"
+        },
+        {
+          "path": "/news/bls-november-2026-household-inflation.html",
+          "anchor": "Gasoline Pulled November Inflation Down as Grocery Costs Rose"
+        }
+      ],
+      "image": {
+        "sha256": "1d8169d7d3eecfc241b06252ae7b99826dac9e5c5366d66c1b049ed84d124b0f",
+        "caption": "Household expectations and actual purchase decisions can move at different speeds.",
+        "alt": "A shopper considers a wall oven with a wallet in hand.",
+        "credit": "CreditUnionAI News / AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "canada-october-retail-sales",
+      "event": "canada-october-retail-sales",
+      "desk": "News",
+      "reviewed": "b59eef81e9e62c4f5d8a1957d7a64d762f210ec2e4ce4b48ebd6e3f682176bf2",
+      "headline": "Canada’s October retail decline extended beyond auto dealers",
+      "deck": "Retail receipts fell 1.0% to C$74.4 billion. A measure excluding vehicle dealers and fuel sellers also fell, and nine provinces reported declines.",
+      "paragraphs": [
+        "Canadian retailers recorded C$74.4 billion in sales in October, down 1.0% from September, Statistics Canada reported December 18. Seven of nine retail subsectors posted declines. Motor vehicle and parts dealers accounted for the largest drop.",
+        "Weakness extended beyond dealership showrooms. Sales excluding both vehicle dealers and fuel sellers fell 0.7%. Across retail as a whole, sales measured in volume fell 1.3%. Fuel sellers showed the opposite pattern: their receipts rose 1.1%, while the volume they sold increased just 0.2%.",
+        "For a credit union reviewing a merchant’s line of credit, that difference helps frame a cash-flow question. A rise in card receipts can reflect higher prices while units sold barely move. Comparing a borrower’s sales with its subsector, unit volumes and inventory gives a more useful test than comparing it only with the national total."
+      ],
+      "beat": "Canadian business lending",
+      "audience": "Canadian credit union commercial lenders",
+      "takeaway": "Distinguish price-driven receipts from the volume of goods sold when assessing merchant cash flow.",
+      "sources": [
+        {
+          "publisher": "Statistics Canada",
+          "date": "2026-12-18",
+          "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261218/dq261218a-eng.htm"
+        }
+      ],
+      "path": "/news/canada-october-retail-sales.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Retail receipts fell 1.0% to C$74.4 billion. A measure excluding vehicle dealers and fuel sellers also fell, and nine provinces reported declines.",
+      "topics": [
+        "Canadian business lending"
+      ],
+      "related": [
+        {
+          "path": "/news/canada-november-cpi-grocery-prices.html",
+          "anchor": "Canadian inflation eased to 2.4% while grocery prices kept rising"
+        },
+        {
+          "path": "/news/cmhc-november-starts-pipeline.html",
+          "anchor": "Canadian housing starts rose in November while the trend held flat"
+        }
+      ],
+      "image": {
+        "sha256": "1ef9f03ca586ebd44cbe14e6ed0eb35875ebf19f5a6e37410ad30b1630250e4a",
+        "caption": "Vehicle dealers led the October decline in Canadian retail sales.",
+        "alt": "A shopper looks at cars inside a Canadian showroom seen through rain.",
+        "credit": "CreditUnionAI News / AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "uk-december-bank-rate",
+      "event": "uk-december-bank-rate",
+      "desk": "News",
+      "reviewed": "6f05dfee92cb7c0537cbd6fb8ceee670cd0bbd04fc99694db9f88e76a099cdf8",
+      "headline": "Bank of England holds at 4% as four members vote for a rise",
+      "deck": "A five-to-four vote kept Bank Rate steady after November’s increase. The committee left a February rise possible as it watches inflation and pay.",
+      "paragraphs": [
+        "The Bank of England held Bank Rate at 4% at its December meeting. Five members voted to hold and four favoured a rise to 4.25%. The decision, published December 17, followed a November increase.",
+        "November consumer price inflation remained at 3.6%, with services inflation at 3.7%. The committee saw limited evidence so far of wider effects from the energy shock but said higher energy costs would feed into utility bills. It left open the possibility of another rise as soon as February.",
+        "For UK credit unions considering the cost of retaining savings, the minority vote provides a specific alternative to model. A quarter-point rise and a continued hold give two scenarios for comparing upcoming deposit maturities with available liquidity. Neither vote determines the return an individual institution will offer members."
+      ],
+      "beat": "UK funding markets",
+      "audience": "UK credit union treasury committees",
+      "takeaway": "Test funding needs under both a hold and a quarter-point rise before renewing maturities.",
+      "sources": [
+        {
+          "publisher": "Bank of England",
+          "date": "2026-12-17",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+        }
+      ],
+      "path": "/news/uk-december-bank-rate.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "finance-treasury",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "A five-to-four vote kept Bank Rate steady after November’s increase. The committee left a February rise possible as it watches inflation and pay.",
+      "topics": [
+        "UK funding markets"
+      ],
+      "related": [
+        {
+          "path": "/news/uk-autumn-labour-market-payroll-survey.html",
+          "anchor": "UK unemployment falls to 4.7% as payroll numbers stay broadly flat"
+        },
+        {
+          "path": "/news/desjardins-december-canadian-us-prime-rates.html",
+          "anchor": "Desjardins raises its Canadian and U.S. prime rates by a quarter point"
+        }
+      ],
+      "image": {
+        "sha256": "5c6a77e3a77b5adf23c7816f5b51eaca30c9c3a463f4cd0ab111b78a96496c88",
+        "caption": "Bank Rate provides context for UK credit unions weighing savings costs.",
+        "alt": "A saver reads a passbook at a kitchen table by a window.",
+        "credit": "CreditUnionAI News / AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "ecb-december-rate-increase",
+      "event": "ecb-december-rate-increase",
+      "desk": "News",
+      "reviewed": "fd0e2bdad8b2074d21274717b319af93ddd7245f868aab79a4959c6df1dfe0a9",
+      "headline": "ECB raises three policy rates, with new levels effective December 23",
+      "deck": "The euro-area deposit facility rate will reach 2.75%. The decision separates the December announcement from the date the new rates take effect.",
+      "paragraphs": [
+        "The European Central Bank announced a quarter-point increase in each of its three policy rates on December 17. From December 23, the deposit facility rate will be 2.75%, the main refinancing rate 2.90% and the marginal lending rate 3.15%.",
+        "The Governing Council cited the persistence of the energy shock. Staff projected average headline inflation of 3.1% in both 2026 and 2027. The council said it would decide policy meeting by meeting, leaving the path beyond this increase open.",
+        "For a euro-area cooperative lender reviewing year-end interest assumptions, the announcement date and effective date are six days apart. A contract linked to a market benchmark may also have its own reset date. Checking that clause is necessary before assigning a December cash-flow change to a borrower or depositor."
+      ],
+      "beat": "European funding markets",
+      "audience": "Euro-area credit union treasury teams",
+      "takeaway": "Use the effective date and the relevant benchmark when reviewing December repricing assumptions.",
+      "sources": [
+        {
+          "publisher": "European Central Bank",
+          "date": "2026-12-17",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+        }
+      ],
+      "path": "/news/ecb-december-rate-increase.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "finance-treasury",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The euro-area deposit facility rate will reach 2.75%. The decision separates the December announcement from the date the new rates take effect.",
+      "topics": [
+        "European funding markets"
+      ],
+      "related": [
+        {
+          "path": "/news/desjardins-december-canadian-us-prime-rates.html",
+          "anchor": "Desjardins raises its Canadian and U.S. prime rates by a quarter point"
+        },
+        {
+          "path": "/news/uk-autumn-labour-market-payroll-survey.html",
+          "anchor": "UK unemployment falls to 4.7% as payroll numbers stay broadly flat"
+        }
+      ],
+      "image": {
+        "sha256": "ea3c2ff85dcf94dba1a48a3d66e44410d73d95347eb9cbce0d5c34e40ef84740",
+        "caption": "Euro-area financing benchmarks will change on December 23.",
+        "alt": "Hands exchange euro coins at a sunlit counter.",
+        "credit": "CreditUnionAI News / AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "bls-state-labor-november",
+      "event": "bls-state-labor-november",
+      "desk": "News",
+      "reviewed": "56292cac953cce9959aa5a7ee92c6b65f14e4efb40172a6671aee86b5b4d409d",
+      "headline": "Arkansas adds payroll jobs as South Carolina sheds them in November",
+      "deck": "BLS found significant monthly payroll changes in only two states. Its separate household measure put Pennsylvania unemployment at a series low.",
+      "paragraphs": [
+        "Arkansas added 6,400 nonfarm payroll jobs in November while South Carolina lost 9,100, the Bureau of Labor Statistics reported December 18. The changes were 0.5% and minus 0.4% respectively. Payroll employment was essentially unchanged in the other 48 states and the District of Columbia.",
+        "Unemployment measures a different population. Pennsylvania’s unemployment rate reached 3.4%, its lowest reading in a state series that began in 1976. South Dakota recorded the lowest November rate, 2.0%, compared with 4.0% nationally.",
+        "For credit unions serving members across state lines, payroll jobs are counted where establishments are located, while unemployment is measured where people live. A lender examining risk tied to a particular employer can start with the workplace state. For a branch’s household exposure, the member’s home state may be the better comparison."
+      ],
+      "beat": "Regional credit risk",
+      "audience": "Credit risk officers with multistate fields of membership",
+      "takeaway": "Match local payroll changes to employer exposure and residence-based unemployment to member geography.",
+      "sources": [
+        {
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "date": "2026-12-18",
+          "url": "https://www.bls.gov/news.release/archives/laus_12182026.htm"
+        }
+      ],
+      "path": "/news/bls-state-labor-november.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "risk-compliance",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "BLS found significant monthly payroll changes in only two states. Its separate household measure put Pennsylvania unemployment at a series low.",
+      "topics": [
+        "Regional credit risk"
+      ],
+      "related": [
+        {
+          "path": "/news/bls-november-2026-payroll-revisions-portfolio.html",
+          "anchor": "November Payrolls Barely Moved, but Prior Months Were Revised Down"
+        },
+        {
+          "path": "/news/initial-claims-december-12.html",
+          "anchor": "New unemployment claims fall to 181,000 as continuing claims rise"
+        }
+      ],
+      "image": {
+        "sha256": "871170cec341a888416904f81f0a6a3e8a1ed0904dbb8f7851d2cff5aa62a74a",
+        "caption": "A workplace illustrates the location used to count payroll jobs.",
+        "alt": "A worker enters a factory beside a South Carolina state flag.",
+        "credit": "CreditUnionAI News / AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "bls-november-import-prices",
+      "event": "bls-november-import-prices",
+      "desk": "News",
+      "reviewed": "3c32acc10d5caf7aa001ead33bfd6b13965ac9a576541e6ee3270ef46fce33f5",
+      "headline": "Nonfuel imports drive November’s rise in U.S. import prices",
+      "deck": "Import prices rose 0.8% in November as fuel import prices fell. Nonfuel goods registered a 0.9% increase after a 0.6% rise in October.",
+      "paragraphs": [
+        "U.S. import prices rose 0.8% in November, following a 1.1% increase in October, the Bureau of Labor Statistics reported December 17. Prices were 9.7% above a year earlier, the largest twelve-month increase since June 2022.",
+        "The November rise came despite a 0.2% decline in imported fuel prices. Nonfuel import prices increased 0.9%, with capital goods, food and automotive products among the categories contributing. Consumer goods excluding autos moved in the other direction.",
+        "An importer that pays for goods before collecting from customers may need credit to cover the gap. The cost of machinery or auto parts can therefore matter more to a borrower’s cash needs than the fuel headline. Purchase orders and the borrower’s ability to pass through a price change are better tests than applying the national index to every inventory line."
+      ],
+      "beat": "Commercial credit",
+      "audience": "Lenders financing import-dependent businesses",
+      "takeaway": "Borrower-specific input mixes can explain why working-capital needs rise even when imported fuel gets cheaper.",
+      "sources": [
+        {
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "date": "2026-12-17",
+          "url": "https://www.bls.gov/news.release/archives/ximpim_12172026.htm"
+        }
+      ],
+      "path": "/news/bls-november-import-prices.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Import prices rose 0.8% in November as fuel import prices fell. Nonfuel goods registered a 0.9% increase after a 0.6% rise in October.",
+      "topics": [
+        "Commercial credit"
+      ],
+      "related": [
+        {
+          "path": "/news/fed-industrial-production-november-2026.html",
+          "anchor": "Industrial production slips 0.1% as manufacturing output falls"
+        },
+        {
+          "path": "/news/bls-november-2026-household-inflation.html",
+          "anchor": "Gasoline Pulled November Inflation Down as Grocery Costs Rose"
+        }
+      ],
+      "image": {
+        "sha256": "0807ac57d0e98dcbf7792e7889e71e3bea9217ce5a07a16e84fbbbbe0d139fda",
+        "caption": "Imported capital goods were among the categories recording price increases.",
+        "alt": "A dock worker scans a crate containing machinery near a container ship.",
+        "credit": "CreditUnionAI News / AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "nahb-december-confidence",
+      "event": "nahb-december-confidence",
+      "desk": "News",
+      "reviewed": "0321894b6abdd1f368ba06c91543d2a0fa18050a1102905a29656556bd097cd8",
+      "headline": "Homebuilder confidence drops to 24 as average price cuts deepen",
+      "deck": "Fewer builders reported price cuts in December, but those cutting prices reported a larger average reduction. Incentives remained widespread.",
+      "paragraphs": [
+        "Confidence among U.S. single-family builders slipped one point to 24 in December, the lowest reading since April 2012, according to the National Association of Home Builders and Wells Fargo survey released December 16.",
+        "The share of builders reporting price reductions fell to 42% from 46% in November, even as the average reduction rose to 7% from 6%. Separately, 64% reported using sales incentives, down from 68%. A price cut and a buyer incentive are different measures and the survey does not make them mutually exclusive.",
+        "For a credit union underwriting a builder’s unsold homes, the distinction affects expected repayment at closing. A smaller share of builders cutting prices gives little assurance about a project already offering discounts. Recent net proceeds after concessions on that project are a closer comparison than its advertised asking prices."
+      ],
+      "beat": "Construction lending",
+      "audience": "Residential construction lenders",
+      "takeaway": "Separate the share of builders discounting from the size of discounts when testing proceeds on unsold homes.",
+      "sources": [
+        {
+          "publisher": "National Association of Home Builders",
+          "date": "2026-12-16",
+          "url": "https://www.nahb.org/news-and-economics/press-releases/2026/12/housing-market-in-deep-freeze-as-2027-approaches"
+        }
+      ],
+      "path": "/news/nahb-december-confidence.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Fewer builders reported price cuts in December, but those cutting prices reported a larger average reduction. Incentives remained widespread.",
+      "topics": [
+        "Construction lending"
+      ],
+      "related": [
+        {
+          "path": "/news/cmhc-november-starts-pipeline.html",
+          "anchor": "Canadian housing starts rose in November while the trend held flat"
+        },
+        {
+          "path": "/news/fhlbank-indianapolis-five-credit-union-housing-awards.html",
+          "anchor": "Five Credit Unions Named in $3.6 Million of FHLBank Housing Awards"
+        }
+      ],
+      "image": {
+        "sha256": "4e8983092317893dfdc8a5689d1d6756769bcb98c9158d3216eec1f59e938c6d",
+        "caption": "Builders reported deeper average price reductions among those cutting prices.",
+        "alt": "A builder surveys a timber-framed house and a row of completed homes.",
+        "credit": "CreditUnionAI News / AI-assisted editorial illustration"
+      }
     }
   ]
 }
