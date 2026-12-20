@@ -1,55 +1,536 @@
 {
-  "base": "5f7649c56159a8bd2bec22f2512b1fc81dd8b7ba",
-  "at": "2026-12-19T20:17:31Z",
-  "edition": "2026-12-19",
+  "base": "bec0c16abd5f0aec3e04e9f759c44da80d218ac5",
+  "at": "2026-12-20T10:12:25Z",
+  "edition": "2026-12-20",
   "items": [
     {
-      "id": "mitel-micollab-december-active-exploitation",
-      "event": "mitel-micollab-december-active-exploitation",
-      "desk": "Alert",
-      "reviewed": "1197ffa57d5cf942cfafd8f77792d2c46915250b937e9efd48ffa4b8ca510512",
-      "headline": "Check Mitel collaboration systems after reports of active exploitation",
-      "deck": "Mitel has issued updates for affected voice and collaboration systems.",
+      "id": "unitus-revises-green-auto-business-targets",
+      "event": "unitus-revises-green-auto-business-targets",
+      "desk": "News",
+      "reviewed": "67a27471b935521556240073e5053358e8885c69029b69235f77f7015fb87a07",
+      "headline": "Unitus doubles green auto and small business lending goals",
+      "deck": "The credit union lifted its three-year targets to $100 million for green auto loans and $10 million for small business loans.",
       "paragraphs": [
-        "Credit unions using MiCollab or MiVoice Business Solution Virtual Instance should ask their communications provider to confirm installation of Mitel’s security updates.",
-        "Mitel reports active exploitation and recommends prompt action, particularly for systems reachable from untrusted networks."
+        "Unitus Community Credit Union raised two lending targets on December 18, 2026, after surpassing both original goals. The changes are part of a three-year commitment that started in 2025.",
+        "Before the second year closed, Unitus had funded $92.8 million in green auto loans, well above its $50 million target. The credit union now aims to fund $100 million in that category.",
+        "For small businesses, Unitus reported $7.7 million in loans against the previous $5 million target. That leaves $2.3 million to meet its new business lending goal and $7.2 million to meet the revised green auto goal.",
+        "The Oregon credit union also raised its employee volunteering target to 5,000 hours after reporting 3,541 hours. All three measures belong to a program that also tracks first-time homeownership and emergency savings."
       ],
-      "beat": "Technology operations",
-      "audience": "Credit union telecom teams",
-      "takeaway": "Check Mitel collaboration systems after reports of active exploitation",
+      "beat": "Lending",
+      "audience": "Lending and community investment leaders",
+      "takeaway": "Unitus is committing to more green auto and small business lending after funding more than it originally targeted in both categories.",
       "sources": [
         {
-          "publisher": "Mitel",
-          "date": "2026-12-17",
-          "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+          "publisher": "Unitus Community Credit Union",
+          "date": "2026-12-18",
+          "url": "https://www.cuinsight.com/press-release/unitus-community-credit-union-exceeds-3-year-social-responsibility-commitments-and-increases-goals/"
         }
       ],
-      "action": "Verify the applicable updates with the telecom provider.",
-      "urgency": "The vendor reports active exploitation."
+      "path": "/news/unitus-revises-green-auto-business-targets.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The credit union lifted its three-year targets to $100 million for green auto loans and $10 million for small business loans.",
+      "topics": [
+        "Lending"
+      ],
+      "related": [
+        {
+          "path": "/news/appli-loan-estimates-2026.html",
+          "anchor": "Appli reports application clicks from 15% of calculator interactions"
+        },
+        {
+          "path": "/news/cocc-baker-hill-commercial-lending.html",
+          "anchor": "COCC adds Baker Hill. Which loan details carry over to booking?"
+        }
+      ],
+      "image": {
+        "sha256": "40add96ba8d3224bac050ff6a18cc7d655a339a2ed77c18b4e0516bc65808245",
+        "caption": "Unitus raised its lending targets for cleaner vehicles and small businesses.",
+        "alt": "An electric car plugs into a curbside charger outside a flower shop.",
+        "credit": "CreditUnionAI News / AI-assisted editorial illustration"
+      }
     },
     {
-      "id": "acronis-cpanel-december-backup-plugin",
-      "event": "acronis-cpanel-december-backup-plugin",
-      "desk": "Alert",
-      "reviewed": "929dfb4e5b3454a1f7ec3d3434455ae6a362ad99dc0f50cae1ed33535001dab1",
-      "headline": "Ask your web host to check its Acronis backup plugin",
-      "deck": "The vendor gives separate instructions by version.",
+      "id": "educational-systems-alkami-platform-launch",
+      "event": "educational-systems-alkami-platform-launch",
+      "desk": "News",
+      "reviewed": "6c88e11d7358a12bf57c65c5daaf83ac7a917edee8202ed37d952a101bba09dc",
+      "headline": "Educational Systems FCU adds MANTL account opening in Alkami expansion",
+      "deck": "The rollout pairs digital account opening with banking services. Alkami says digital banking enrollment rose 18% after launch.",
       "paragraphs": [
-        "Credit unions whose hosting provider runs the Linux Acronis Backup plugin for cPanel & WHM should ask the provider to verify its installed version and build against Acronis advisory SEC-12765 and the linked update instructions for its version.",
-        "Acronis reported targeted attacks, and CISA added the vulnerability to its catalog on December 18."
+        "Educational Systems Federal Credit Union has put an expanded Alkami platform into use, the vendor said December 18, 2026.",
+        "With MANTL now part of the platform, the credit union can offer digital account opening alongside its online banking services. The rollout also brings in tools for data and marketing.",
+        "Alkami said enrollment rose 18% after launch and that 66% of enrolled members use the platform monthly. The first measure tracks growth in sign-ups. The second tells a digital banking team how many enrolled members return in a given month. Alkami did not give the start and end dates for the enrollment comparison.",
+        "The vendor also reported that integrations give members access to credit health information and the ability to send and receive money. It did not break out usage for either service."
       ],
-      "beat": "Technology operations",
-      "audience": "Credit union web teams and hosting providers",
-      "takeaway": "Ask your web host to check its Acronis backup plugin",
+      "beat": "Digital banking",
+      "audience": "Digital banking leaders",
+      "takeaway": "Monthly use reached 66% among enrolled members, giving other credit unions a benchmark with a specific denominator.",
       "sources": [
         {
-          "publisher": "Acronis",
-          "date": "2026-12-17",
-          "url": "https://security-advisory.acronis.com/advisories/SEC-12765"
+          "publisher": "Alkami Technology",
+          "date": "2026-12-18",
+          "url": "https://www.cuinsight.com/press-release/educational-systems-federal-credit-union-goes-live-on-alkamis-digital-sales-service-platform/"
         }
       ],
-      "action": "Verify the installed version and build with the hosting provider.",
-      "urgency": "The vendor reports active exploitation."
+      "path": "/news/educational-systems-alkami-platform-launch.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "it-data-cybersecurity",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The rollout pairs digital account opening with banking services. Alkami says digital banking enrollment rose 18% after launch.",
+      "topics": [
+        "Digital banking"
+      ],
+      "related": [
+        {
+          "path": "/news/metro-community-access-softek.html",
+          "anchor": "Metro Community signs five-year Access Softek digital banking agreement"
+        },
+        {
+          "path": "/news/decatur-earthmover-mahalo-selection.html",
+          "anchor": "Decatur Earthmover picks Mahalo for digital self-service"
+        }
+      ],
+      "image": {
+        "sha256": "e3aa0a1289bf0a32bbc60c14c1bc148c7a67e121c0f747f185765e0fc2624a59",
+        "caption": "Educational Systems brought account opening and digital banking onto the same platform.",
+        "alt": "A member points to a form on a tablet across the desk from a banker.",
+        "credit": "CreditUnionAI News / AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "velera-november-card-spending",
+      "event": "velera-november-card-spending",
+      "desk": "News",
+      "reviewed": "e309cf44d7b671214d767803ac287db83c007f89a936c74518910d7956ccf1a3",
+      "headline": "Debit outpaces credit in November card spending growth, Velera reports",
+      "deck": "Spending and transaction counts rose for both card types from November 2025, with spending growing faster than transaction counts.",
+      "paragraphs": [
+        "Debit card purchase spending rose 7.1% in November 2026 from a year earlier, while credit card purchase spending climbed 6.2%, according to Velera’s December 2026 Payments Index.",
+        "The number of transactions also rose from November 2025, but more slowly than spending. Debit transactions were up 4.5%, compared with a 3.9% increase for credit.",
+        "Goods purchases contributed most to holiday spending growth for both card types, Velera said. The index also recorded a spending high between Thanksgiving and Cyber Monday. For payments teams comparing their own results, the gap between debit spending and transaction growth was 2.6 percentage points. Individual product price changes cannot be read from those totals."
+      ],
+      "beat": "Card payments",
+      "audience": "Card portfolio managers",
+      "takeaway": "Debit led credit in both spending growth and transaction growth in Velera’s November data.",
+      "sources": [
+        {
+          "publisher": "Velera",
+          "date": "2026-12-18",
+          "url": "https://www.cuinsight.com/press-release/the-velera-payments-index-december-2026/"
+        },
+        {
+          "publisher": "Velera",
+          "date": "2026-12-17",
+          "url": "https://www.velera.com/insights/payments-index/december-2026-record-holiday-goods-spending"
+        }
+      ],
+      "path": "/news/velera-november-card-spending.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "payments-deposits",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Spending and transaction counts rose for both card types from November 2025, with spending growing faster than transaction counts.",
+      "topics": [
+        "Card payments"
+      ],
+      "related": [
+        {
+          "path": "/news/fiserv-november-merchant-traffic.html",
+          "anchor": "Fiserv Finds Small-Business Sales Rose as Transactions Fell"
+        },
+        {
+          "path": "/news/velera-money-services-debit-purchase-share.html",
+          "anchor": "Velera Reports a Larger Money-Services Slice of Debit Purchases"
+        }
+      ],
+      "image": {
+        "sha256": "1504c7d3b8787fe2732edffe05487776e3b85a5ea460e42868548d17e0234210",
+        "caption": "Holiday goods purchases helped drive the spending growth Velera recorded.",
+        "alt": "A shopper taps a card at a terminal beside wrapped gifts.",
+        "credit": "CreditUnionAI News / AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "woccu-cooperative-digital-money-framework",
+      "event": "woccu-cooperative-digital-money-framework",
+      "desk": "News",
+      "reviewed": "6b1c5bb8f21ca2c0676200c4070148bd16a023ca0d112763ffa53174ab6187bf",
+      "headline": "WOCCU puts forward draft rules for credit unions in digital money",
+      "deck": "The proposal for national policymakers looks at how credit unions could participate in three forms of digital money across five jurisdictions.",
+      "paragraphs": [
+        "The World Council of Credit Unions published its draft Cooperative Digital Money Act on December 18, 2026, giving national policymakers a starting point for discussing how credit unions could participate in digital money.",
+        "Stablecoins, tokenized deposits and central bank digital currencies are the focus of the final installment in WOCCU’s three-part series. The review spans the United States, the European Union, the United Kingdom, Singapore and Hong Kong.",
+        "WOCCU wants policymakers to spell out whether cooperatives can take part directly or through regulated affiliates. It also calls for oversight that accounts for an institution’s size and risk, and safeguards covering reserves, insurance and members’ access to funds.",
+        "For a credit union evaluating a digital payments project, charter authority and access to the payment system are separate questions. WOCCU offers language advocates can take to national regulators. The draft itself gives a credit union no new authority."
+      ],
+      "beat": "Digital money",
+      "audience": "Credit union policy teams",
+      "takeaway": "The proposal itself does not authorize your credit union to offer any new digital money services.",
+      "sources": [
+        {
+          "publisher": "World Council of Credit Unions",
+          "date": "2026-12-18",
+          "url": "https://www.cuinsight.com/press-release/woccu-proposes-model-framework-for-credit-union-participation-in-digital-money/"
+        }
+      ],
+      "path": "/news/woccu-cooperative-digital-money-framework.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "risk-compliance",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The proposal for national policymakers looks at how credit unions could participate in three forms of digital money across five jurisdictions.",
+      "topics": [
+        "Digital money"
+      ],
+      "related": [
+        {
+          "path": "/news/canada-digital-wallet-tokens-retail-payments-oversight.html",
+          "anchor": "Canada Brings More Digital Wallet Payment Functions Into Its Oversight Regime"
+        },
+        {
+          "path": "/news/jack-henry-google-cloud-tokenized-deposits.html",
+          "anchor": "Jack Henry Plans Tokenized-Deposit Path for Credit Unions"
+        }
+      ],
+      "image": {
+        "sha256": "79f09d0b6b358dd8195db271f04fc6d97a1a3f0446bc44f74d0bb3fde422c76b",
+        "caption": "WOCCU’s proposal gives advocates a starting point for discussions with national policymakers.",
+        "alt": "People discuss draft documents around a table with a tablet and payment terminal.",
+        "credit": "CreditUnionAI News / AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "kc-services-december",
+      "event": "kc-services-december",
+      "desk": "News",
+      "reviewed": "d02a87909c4b6b5cf1bd3674861309ec4f869de7f00dd950a1fe853d6c0fc280",
+      "headline": "Tenth District services growth picked up in December",
+      "deck": "Transportation and real estate helped lift the monthly composite to 7. The employment index stood at zero.",
+      "paragraphs": [
+        "The Federal Reserve Bank of Kansas City reported on December 18, 2026, that its Tenth District services index climbed to 7 in December from 3 in November, though it stayed below October’s 10. The monthly measure combines a revenue or sales reading with readings on jobs and inventories.",
+        "Business services picked up, with modest gains in transportation and real estate. The Fed described consumer services growth as flat. The monthly employment index stood at zero, while the index of expected activity slipped to 15 from 20.",
+        "In a separate question, 37% of respondents said customer price sensitivity had led them to absorb a larger share of their input cost increases over the previous 12 months. For lenders reviewing service businesses, that distinction matters. A higher regional activity reading can coincide with pressure on an individual borrower’s margins."
+      ],
+      "beat": "Business lending",
+      "audience": "Commercial loan officers in the Tenth District",
+      "takeaway": "Price sensitivity led 37% of respondents to absorb more of their input cost increases over the prior 12 months, but that figure does not show how much prices changed for members.",
+      "sources": [
+        {
+          "publisher": "Federal Reserve Bank of Kansas City",
+          "date": "2026-12-18",
+          "url": "https://www.kansascityfed.org/surveys/services-survey/tenth-district-services-activity-increased-further-in-december-2026/"
+        }
+      ],
+      "path": "/news/kc-services-december.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Transportation and real estate helped lift the monthly composite to 7. The employment index stood at zero.",
+      "topics": [
+        "Business lending"
+      ],
+      "related": [
+        {
+          "path": "/news/kc-fed-manufacturing-december.html",
+          "anchor": "Kansas City Fed finds factory growth continuing as export orders lag"
+        },
+        {
+          "path": "/news/philadelphia-manufacturing-december.html",
+          "anchor": "Philadelphia Fed survey shows new orders gaining ground among manufacturers"
+        }
+      ],
+      "image": {
+        "sha256": "77643b644204345f0547328dda2093fae6917fdde968e58fa085abf4441ea6d5",
+        "caption": "Transportation was one of the business services behind the Kansas City Fed’s December reading.",
+        "alt": "A worker moves a carton on a hand truck beside a loading dock and delivery truck.",
+        "credit": "CreditUnionAI News / AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "peoples-fabnewport-financial-education",
+      "event": "peoples-fabnewport-financial-education",
+      "desk": "News",
+      "reviewed": "2627aac2e870a39feb882b5a4d54472f351b85efd2aa8a29fd8b2c2f5f487694",
+      "headline": "People’s Credit Union gives $5,000 to expand youth financial education",
+      "deck": "The Rhode Island partnership with FabNewport supports lessons on how to save, spend and plan ahead.",
+      "paragraphs": [
+        "People’s Credit Union announced on December 18, 2026, that it had teamed up with FabNewport in Rhode Island.",
+        "A $5,000 contribution from the credit union is intended to give young people more opportunities to learn how to save, spend and plan ahead.",
+        "FabNewport will use the contribution to expand access to its financial education work. For other credit unions weighing a similar partnership, the amount provides a budget reference. Neither partner reported how many students the money will reach or how it will assess what they learn."
+      ],
+      "beat": "Community development",
+      "audience": "Financial education program leaders",
+      "takeaway": "The credit union’s donation supports more opportunities for young people to learn about managing money.",
+      "sources": [
+        {
+          "publisher": "People’s Credit Union",
+          "date": "2026-12-18",
+          "url": "https://www.cuinsight.com/press-release/peoples-credit-union-partners-with-fabnewport-to-expand-financial-wellness-opportunities-for-student-learners/"
+        }
+      ],
+      "path": "/news/peoples-fabnewport-financial-education.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "member-service",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The Rhode Island partnership with FabNewport supports lessons on how to save, spend and plan ahead.",
+      "topics": [
+        "Community development"
+      ],
+      "related": [
+        {
+          "path": "/news/dcuc-military-financial-education-offer.html",
+          "anchor": "Defense credit unions offer to help deliver financial education on base"
+        },
+        {
+          "path": "/news/civic-bright-beginnings-laptop-donation.html",
+          "anchor": "Civic Credit Union donates eight laptops to North Carolina nonprofit"
+        }
+      ],
+      "image": {
+        "sha256": "ef4efc83a4481eecc72141072f6f81e0810be08eea20773108f53cbced5bd2af",
+        "caption": "People’s gift supports practical lessons in saving, spending and planning.",
+        "alt": "A learner holds a coin above a green jar, with papers on the table.",
+        "credit": "CreditUnionAI News / AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "interra-north-fort-wayne-land",
+      "event": "interra-north-fort-wayne-land",
+      "desk": "News",
+      "reviewed": "3a110c951a0a8de759d1607cc92e76bebb0b37ef3bc86c85b599046fc3ff5309",
+      "headline": "Interra buys site for its first full-service Fort Wayne branch",
+      "deck": "The credit union has bought property on Provision Parkway, but the branch has yet to open.",
+      "paragraphs": [
+        "Interra Credit Union said December 17, 2026, that it had bought property on Fort Wayne’s north side for its first full-service branch in the Indiana city.",
+        "The site is on Provision Parkway near Parkview Regional Medical Center. Interra expects to serve households, businesses and farms in northern Allen County from the planned office. Its announcement gave no opening date.",
+        "Interra already has branches in Auburn and Grabill, Indiana, through its purchase of The Hicksville Bank. That deal brought in two Ohio locations as well, in Hicksville and Edgerton."
+      ],
+      "beat": "Branch strategy",
+      "audience": "Branch planning teams",
+      "takeaway": "Members now know where Interra plans to put its first full-service Fort Wayne branch, but they cannot use it yet.",
+      "sources": [
+        {
+          "publisher": "Interra Credit Union",
+          "date": "2026-12-17",
+          "url": "https://www.cuinsight.com/press-release/interra-credit-union-purchases-land-in-fort-wayne-expanding-its-ne-indiana-footprint/"
+        }
+      ],
+      "path": "/news/interra-north-fort-wayne-land.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "operations",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The credit union has bought property on Provision Parkway, but the branch has yet to open.",
+      "topics": [
+        "Branch strategy"
+      ],
+      "related": [
+        {
+          "path": "/news/teachers-estero-fourth-florida-branch.html",
+          "anchor": "Teachers opens in Estero, giving Southwest Florida a second branch"
+        },
+        {
+          "path": "/news/metro-credit-union-quincy-branch.html",
+          "anchor": "Metro opens a full-service Quincy branch on the South Shore"
+        }
+      ],
+      "image": {
+        "sha256": "24041cfafa4c69305d74ce667c630deb3e7284f6858ba2cdbe4b8bc8259b0fab",
+        "caption": "Interra bought land near a medical center for its planned Fort Wayne branch.",
+        "alt": "A surveyor looks across a staked grassy parcel toward medical buildings.",
+        "credit": "CreditUnionAI News / AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "centris-debit-card-give-back",
+      "event": "centris-debit-card-give-back",
+      "desk": "News",
+      "reviewed": "e087284beac662b9b7f45dce3d119fb3c9d3aea919c40962c493ad5a0affea83",
+      "headline": "Centris debit campaign raises $13,669.99 for children’s care",
+      "deck": "The credit union tied its donations to eligible Visa debit spending by members.",
+      "paragraphs": [
+        "Centris Federal Credit Union announced on December 18, 2026, that its debit card campaign generated $13,669.99 for Credit Unions for Kids. The money will help fund care for children at Children’s Nebraska.",
+        "From July 13 to December 15, 2026, eligible Visa debit purchases by members triggered donations from Centris.",
+        "Centris said the proceeds will help pay for treatment, equipment, research and family support services at Children’s Nebraska. The credit union funded the contributions on members’ behalf. It disclosed neither the number of qualifying purchases nor the amount it contributed per purchase."
+      ],
+      "beat": "Debit cards",
+      "audience": "Card program managers",
+      "takeaway": "Eligible debit purchases by Centris members helped fund care for children at Children’s Nebraska.",
+      "sources": [
+        {
+          "publisher": "Centris Federal Credit Union",
+          "date": "2026-12-18",
+          "url": "https://www.cuinsight.com/press-release/centris-members-turn-everyday-purchases-into-extraordinary-impact/"
+        }
+      ],
+      "path": "/news/centris-debit-card-give-back.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "payments-deposits",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The credit union tied its donations to eligible Visa debit spending by members.",
+      "topics": [
+        "Debit cards"
+      ],
+      "related": [
+        {
+          "path": "/news/arizona-financial-100-club-debit-grant.html",
+          "anchor": "Arizona Financial Awards More Than $80,000 Through Debit Card Giving"
+        },
+        {
+          "path": "/news/prizeout-cashback-2026.html",
+          "anchor": "Prizeout reports $72 million in credit union member cash back"
+        }
+      ],
+      "image": {
+        "sha256": "6db3330e06031d968ac98b4f174b562f221edf0c2826c0e8b2eaa156e56b7cbd",
+        "caption": "Eligible Centris debit purchases triggered contributions for children’s care.",
+        "alt": "A teddy bear and a card terminal sit next to each other on a counter.",
+        "credit": "CreditUnionAI News / AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "centra-seymour-relocation-groundbreaking",
+      "event": "centra-seymour-relocation-groundbreaking",
+      "desk": "News",
+      "reviewed": "7405a048174034e5608de13d4fb342789147caa72804be41ca241a02d59020d8",
+      "headline": "Centra starts work on replacement branch in Seymour",
+      "deck": "The credit union expects the new Indiana branch to open in the first quarter of 2028.",
+      "paragraphs": [
+        "Centra Credit Union announced on December 18, 2026, that work was underway on a branch to replace its current location in Seymour, Indiana. The credit union broke ground a day earlier, on December 17.",
+        "The future site is at 503 South Burkart Boulevard. Centra expects it to open in the first quarter of 2028, replacing the branch at 520 South Jackson Park Drive. The credit union said accessibility was a reason for the move.",
+        "Centra plans interactive teller machines, a spacious lobby and office space at the new site. Members who visit a branch for mortgage, investment or everyday banking services can continue to use the current Seymour location while the replacement is under construction."
+      ],
+      "beat": "Member service",
+      "audience": "Branch operations managers",
+      "takeaway": "Seymour members did not need to switch branch locations when work began.",
+      "sources": [
+        {
+          "publisher": "Centra Credit Union",
+          "date": "2026-12-18",
+          "url": "https://www.cuinsight.com/press-release/centra-credit-union-breaks-ground-at-site-for-seymour-relocation/"
+        }
+      ],
+      "path": "/news/centra-seymour-relocation-groundbreaking.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "operations",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The credit union expects the new Indiana branch to open in the first quarter of 2028.",
+      "topics": [
+        "Member service"
+      ],
+      "related": [
+        {
+          "path": "/news/metro-credit-union-quincy-branch.html",
+          "anchor": "Metro opens a full-service Quincy branch on the South Shore"
+        },
+        {
+          "path": "/news/teachers-estero-fourth-florida-branch.html",
+          "anchor": "Teachers opens in Estero, giving Southwest Florida a second branch"
+        }
+      ],
+      "image": {
+        "sha256": "5c950e9c2ccd9e41881d862d8e776cd0416824bb37bebc6577b925b015cd23e9",
+        "caption": "Centra broke ground on the replacement Seymour branch on December 17.",
+        "alt": "A shovel and an excavator stand beside earth at a construction site.",
+        "credit": "CreditUnionAI News / AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "uk-november-retail-sales",
+      "event": "uk-november-retail-sales",
+      "desk": "News",
+      "reviewed": "16daf8f2dbefc80bffced976d92779c0e00592b8a324fc606315f3ba4d5cdeb1",
+      "headline": "Great Britain’s retail sales volumes rise 0.3% in November as growth slows",
+      "deck": "Shoppers bought 2.7% more than a year earlier, but sales volumes edged down over the latest three months when automotive fuel was excluded.",
+      "paragraphs": [
+        "Retail sales volumes in Great Britain grew 0.3% from October to November 2026 on a seasonally adjusted basis, half the 0.6% increase recorded in October. The Office for National Statistics released the figures on December 18, 2026.",
+        "Compared with November 2025, shoppers bought 2.7% more. The gain was just 0.1% when the three months through November were compared with the three months through August. Without automotive fuel, volumes fell 0.1% over the same span.",
+        "November’s survey covered November 1 through 28 and included Black Friday. The ONS cited product releases and earlier promotions at non-food stores. It did not attribute the monthly gain to Black Friday alone.",
+        "For credit unions following retailers in Great Britain, the fuel exclusion helps explain why an individual shop’s results may differ from the aggregate. These figures track the quantity bought, so a rise in volume cannot establish how much more money passed through tills."
+      ],
+      "beat": "Retail spending",
+      "audience": "Credit union lending and payments analysts",
+      "takeaway": "Retailers in Great Britain sold more in November than in October, but the figures measure what shoppers bought, not what they paid.",
+      "sources": [
+        {
+          "publisher": "Office for National Statistics",
+          "date": "2026-12-18",
+          "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026"
+        }
+      ],
+      "path": "/news/uk-november-retail-sales.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "payments-deposits",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Shoppers bought 2.7% more than a year earlier, but sales volumes edged down over the latest three months when automotive fuel was excluded.",
+      "topics": [
+        "Retail spending"
+      ],
+      "related": [
+        {
+          "path": "/news/canada-october-retail-sales.html",
+          "anchor": "Canada’s October retail decline extended beyond auto dealers"
+        },
+        {
+          "path": "/news/uk-autumn-labour-market-payroll-survey.html",
+          "anchor": "UK unemployment falls to 4.7% as payroll numbers stay broadly flat"
+        }
+      ],
+      "image": {
+        "sha256": "2f6c3565bd721536cc41f0998d52933be30e5b33e9e7d0c824849af65e7f805c",
+        "caption": "Excluding automotive fuel changed the direction of Great Britain’s three-month volume comparison.",
+        "alt": "Folded sweaters and a grocery basket sit beside an illustration of a petrol pump.",
+        "credit": "CreditUnionAI News / AI-assisted editorial illustration"
+      }
     }
   ]
 }
