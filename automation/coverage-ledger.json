@@ -3,6 +3,246 @@
   "description": "Append one normalized record after each production publication. The scoring engine uses the trailing 28 and 90 days to prevent repetition and identify coverage gaps.",
   "articles": [
     {
+      "id": "us-november-building-permits",
+      "eventKey": "us-november-building-permits",
+      "section": "news",
+      "title": "U.S. housing units authorized by permits fell 8.2% in November",
+      "url": "/news/us-november-building-permits.html",
+      "publishedAt": "2026-12-21",
+      "sourceUrl": "https://www.census.gov/construction/nrc/current/index.html?os=apprefapp",
+      "sourcePublishedAt": "2026-12-17",
+      "beat": "Housing",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/nahb-december-confidence.html",
+        "/news/cmhc-november-starts-pipeline.html"
+      ]
+    },
+    {
+      "id": "bls-2025-year-round-work",
+      "eventKey": "bls-2025-year-round-work",
+      "section": "news",
+      "title": "Share of U.S. workers who worked full time, year-round rose to 70.7% in 2025",
+      "url": "/news/bls-2025-year-round-work.html",
+      "publishedAt": "2026-12-21",
+      "sourceUrl": "https://www.bls.gov/news.release/work.nr0.htm",
+      "sourcePublishedAt": "2026-12-18",
+      "beat": "Employment",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/bls-state-labor-november.html",
+        "/news/bls-employer-costs-september-2026.html"
+      ]
+    },
+    {
+      "id": "teachers-season-of-giving-awards",
+      "eventKey": "teachers-season-of-giving-awards",
+      "section": "news",
+      "title": "Public vote decides $50,000 in Teachers Federal Credit Union donations",
+      "url": "/news/teachers-season-of-giving-awards.html",
+      "publishedAt": "2026-12-21",
+      "sourceUrl": "https://www.cuinsight.com/press-release/teachers-federal-credit-union-awards-50000-to-four-nonprofit-organizations-through-2026-season-of-giving-campaign/",
+      "sourcePublishedAt": "2026-12-17",
+      "beat": "Community investment",
+      "functions": [
+        "member-service"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/directions-classroom-grants-fall-2026.html",
+        "/news/civic-bright-beginnings-laptop-donation.html"
+      ]
+    },
+    {
+      "id": "united-employee-giving-2026",
+      "eventKey": "united-employee-giving-2026",
+      "section": "news",
+      "title": "United Federal employees direct $16,530 in donations across seven states",
+      "url": "/news/united-employee-giving-2026.html",
+      "publishedAt": "2026-12-21",
+      "sourceUrl": "https://www.cuinsight.com/press-release/team-united-spreads-holiday-kindness-through-19th-annual-pay-it-forward-program/",
+      "sourcePublishedAt": "2026-12-18",
+      "beat": "Community investment",
+      "functions": [
+        "hr-training"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/centris-debit-card-give-back.html",
+        "/news/indiana-members-business-development-grants.html"
+      ]
+    },
+    {
+      "id": "ecb-december-negotiated-wages",
+      "eventKey": "ecb-december-negotiated-wages",
+      "section": "news",
+      "title": "ECB tracks 2.7% wage growth for 2027 under agreements already signed",
+      "url": "/news/ecb-december-negotiated-wages.html",
+      "publishedAt": "2026-12-21",
+      "sourceUrl": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "sourcePublishedAt": "2026-12-18",
+      "beat": "International economics",
+      "functions": [
+        "finance-treasury"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/ecb-december-rate-increase.html",
+        "/news/uk-autumn-labour-market-payroll-survey.html"
+      ]
+    },
+    {
+      "id": "canada-november-factory-gate-prices",
+      "eventKey": "canada-november-factory-gate-prices",
+      "section": "news",
+      "title": "Canadian factory prices fell 2.9% in November but remained above year-earlier levels",
+      "url": "/news/canada-november-factory-gate-prices.html",
+      "publishedAt": "2026-12-21",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261217/dq261217b-eng.htm",
+      "sourcePublishedAt": "2026-12-17",
+      "beat": "Canadian economy",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/canada-november-cpi-grocery-prices.html",
+        "/news/canada-october-retail-sales.html"
+      ]
+    },
+    {
+      "id": "uk-november-company-insolvencies",
+      "eventKey": "uk-november-company-insolvencies",
+      "section": "news",
+      "title": "November company insolvencies rise in England and Wales as annual rate falls",
+      "url": "/news/uk-november-company-insolvencies.html",
+      "publishedAt": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/statistics/company-insolvencies-november-2026/commentary-company-insolvency-statistics-november-2026",
+      "sourcePublishedAt": "2026-12-18",
+      "beat": "Business lending",
+      "functions": [
+        "risk-compliance"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/uk-december-bank-rate.html",
+        "/news/uk-autumn-labour-market-payroll-survey.html"
+      ]
+    },
+    {
+      "id": "germany-november-producer-prices",
+      "eventKey": "germany-november-producer-prices",
+      "section": "news",
+      "title": "German industrial producer prices rose 8.5% over the year to November",
+      "url": "/news/germany-november-producer-prices.html",
+      "publishedAt": "2026-12-21",
+      "sourceUrl": "https://www.destatis.de/EN/Press/2026/12/PE26_447_61241.html",
+      "sourcePublishedAt": "2026-12-18",
+      "beat": "International economics",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/bls-november-import-prices.html",
+        "/news/kc-fed-manufacturing-december.html"
+      ]
+    },
+    {
+      "id": "uk-private-rents-november-2026",
+      "eventKey": "uk-private-rents-november-2026",
+      "section": "news",
+      "title": "UK rent and house price growth slow as monthly private rent averages £1,415",
+      "url": "/news/uk-private-rents-november-2026.html",
+      "publishedAt": "2026-12-21",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "sourcePublishedAt": "2026-12-16",
+      "beat": "Housing",
+      "functions": [
+        "member-service"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/uk-december-bank-rate.html",
+        "/news/freddie-mortgage-rates-december-17.html"
+      ]
+    },
+    {
+      "id": "muncy-financial-reality-fair",
+      "eventKey": "muncy-financial-reality-fair",
+      "section": "news",
+      "title": "Horizon fair gives Muncy juniors practice budgeting for life on their own",
+      "url": "/news/muncy-financial-reality-fair.html",
+      "publishedAt": "2026-12-21",
+      "sourceUrl": "https://www.cuinsight.com/press-release/horizon-federal-credit-union-brings-real-world-financial-experience-to-muncy-high-school/",
+      "sourcePublishedAt": "2026-12-16",
+      "beat": "Financial education",
+      "functions": [
+        "member-service"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/peoples-fabnewport-financial-education.html",
+        "/news/dcuc-military-financial-education-offer.html"
+      ]
+    },
+    {
       "id": "unitus-revises-green-auto-business-targets",
       "eventKey": "unitus-revises-green-auto-business-targets",
       "section": "news",
