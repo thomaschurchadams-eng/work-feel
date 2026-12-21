@@ -1,38 +1,31 @@
 {
-  "base": "d6ab55233e05b692a2dd62f0c792ad857dcebf14",
-  "at": "2026-12-21T20:08:59Z",
+  "base": "6d2bcbe22c0479c94418861bdc91f3a48951e1ce",
+  "at": "2026-12-21T22:02:38Z",
   "edition": "2026-12-21",
   "items": [
     {
-      "id": "fedcash-new-york-christmas-currency-orders",
-      "event": "fedcash-new-york-christmas-currency-orders",
+      "id": "cuanswers-edoc-answerbook-member-notifications",
+      "event": "cuanswers-edoc-answerbook-member-notifications",
       "desk": "Alert",
-      "reviewed": "4c5e1be7987a81af257ed6964fe503a6e56502dff5ca63b855ba7c9b4596bac6",
-      "headline": "New York Fed cash orders placed before noon December 24 qualify for Monday pickup",
-      "deck": "For New York office customers, orders placed after noon Eastern on Christmas Eve will be ready Tuesday, December 29.",
+      "reviewed": "e4a7d6133ab28184b4a018e0c51a4dd2f174465feb566fb862293aaace7928cb",
+      "headline": "CU*Answers says affected credit unions received member information through AnswerBook tickets",
+      "deck": "CU*Answers says it has notified all affected clients and provided each credit union with information identifying members who may have been affected.",
       "paragraphs": [
-        "The Federal Reserve Bank of New York lists Monday, December 28, as the armored-carrier pickup date for currency and coin orders placed before noon Eastern on Thursday, December 24. Orders placed after noon will be ready Tuesday, December 29.",
-        "The instructions specify pickup from the Reserve Bank. Credit unions should check holiday delivery arrangements with their armored carrier."
+        "CU*Answers said December 21 that documents being viewed by staff or members in CU*Spy could have been visible to an unauthorized party before the affected servers were taken offline. The provider says it installed updated software and that the investigation continues.",
+        "Each credit union is responsible for its own member and regulatory notifications. CU*Answers says the information it provided should support those filings."
       ],
-      "beat": "Cash operations",
-      "audience": "Credit unions ordering cash through the New York Fed office",
-      "takeaway": "The pickup date and the delivery date can differ.",
+      "beat": "Incident response",
+      "audience": "Credit unions notified by CU*Answers about the eDOC incident",
+      "takeaway": "Use your institution’s ticket to identify potentially affected members.",
       "sources": [
         {
-          "publisher": "Federal Reserve Financial Services",
-          "date": "2026-12-11",
-          "url": "https://www.frbservices.org/about/holiday-schedules/2026-christmas-day-holiday-instructions/"
+          "publisher": "CU*Answers",
+          "date": "2026-12-21",
+          "url": "https://www.cuanswers.com/2026/12/edoc-security-incident-questions-and-answers-for-credit-unions/"
         }
       ],
-      "action": "Place orders before noon Eastern December 24 for Monday pickup and confirm delivery with your carrier.",
-      "urgency": "The cutoff for Monday pickup is before noon Eastern on December 24.",
-      "timing": {
-        "kind": "deadline",
-        "date": "2026-12-24",
-        "checkedOn": "2026-12-21",
-        "endsAt": "2026-12-24T12:00:00-05:00",
-        "timeLabel": "Before noon Eastern"
-      }
+      "action": "Review the secure AnswerBook ticket and assess which member and regulatory notifications your credit union needs to make.",
+      "urgency": "Receipt of the credit union’s incident notification and AnswerBook ticket."
     }
   ]
 }
