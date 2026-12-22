@@ -1,44 +1,42 @@
 {
-  "base": "696ea0f281ae198aa71ee9a510d4b725b3634d7b",
-  "at": "2026-12-22T20:04:38Z",
+  "base": "c28d0745902b80881b0536f6c7fd2746ae35e34a",
+  "at": "2026-12-22T20:16:18Z",
   "edition": "2026-12-22",
   "items": [
     {
-      "id": "fedcash-philadelphia-atlanta-december-23-ordering",
-      "event": "fedcash-philadelphia-atlanta-december-23-ordering",
+      "id": "cisa-december-22-servicenow-apple-remediation",
+      "event": "cisa-december-22-servicenow-apple-remediation",
       "desk": "Alert",
-      "reviewed": "96cf1c3c50b14490f24b8019a21b9a0b5bc48812eddcb8f9f92b2f7a3f9d37c2",
-      "headline": "Philadelphia and Atlanta Fed cash customers have December 23 ordering dates",
-      "deck": "The Wednesday ordering date applies to different customers at the two Reserve Banks.",
+      "reviewed": "8042e552ba449e717ba8439ab4758c49314c94c38027f1e23418a3344abe9577",
+      "headline": "Check ServiceNow fixes and managed Apple devices after CISA flags two vulnerabilities",
+      "deck": "CISA added both issues to its known exploited vulnerabilities catalog on December 22.",
       "paragraphs": [
-        "For Philadelphia Fed cash customers that normally order on Friday, December 25, the holiday ordering day is Wednesday, December 23. The Philadelphia Fed lists Thursday, December 24 for payout to armored carriers.",
-        "For Atlanta Fed cash customers that normally order on Thursday, December 24, the order moves to Wednesday, December 23, with carrier payout on December 24. Customers that normally order on Friday, December 25 instead order on Thursday, December 24, with carrier payout on Monday, December 28.",
-        "Both calendars give the day the Reserve Bank pays out cash to the armored carrier. Credit unions should confirm their own delivery arrangements with the carrier."
+        "Credit unions that use the ServiceNow AI Platform should confirm with their service owner that the fix for CVE-2026-138442 is in place. ServiceNow says it updated hosted instances and supplied the update to partners and self-hosted customers. It reported limited exploitation before remediation.",
+        "For managed iPhones and iPads, check which devices are covered by Apple’s December 21 security release and verify installation of the applicable update. Apple lists the MobileBackup fix for CVE-2026-145459 in iOS 27.3.1 and iPadOS 27.3.1. Apple reports possible exploitation against specific individuals on versions of iOS earlier than 27.3.",
+        "CISA lists December 25 for both entries under its federal remediation directive. That date applies to covered federal agencies. For credit unions, the catalog additions are a prompt to verify fixes now and follow up on any device or instance whose update status is unknown."
       ],
-      "beat": "Cash operations",
-      "audience": "Credit unions ordering cash through the Philadelphia or Atlanta Fed",
-      "takeaway": "Carrier payout and delivery to the credit union are separate events.",
+      "beat": "Security",
+      "audience": "Credit union technology teams managing Apple mobile devices or ServiceNow instances",
+      "takeaway": "Check managed devices and hosted or self-hosted instances separately.",
       "sources": [
         {
-          "publisher": "Federal Reserve Financial Services",
-          "date": "2026-01-30",
-          "url": "https://www.frbservices.org/about/holiday-schedules/2026-philadelphia-schedule/"
+          "publisher": "Cybersecurity and Infrastructure Security Agency",
+          "date": "2026-12-22",
+          "url": "https://github.com/cisagov/kev-data/commit/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5"
         },
         {
-          "publisher": "Federal Reserve Financial Services",
-          "date": "2026-01-30",
-          "url": "https://www.frbservices.org/about/holiday-schedules/2026-atlanta-schedule/"
+          "publisher": "Apple",
+          "date": "2026-12-21",
+          "url": "https://support.apple.com/en-us/150281"
+        },
+        {
+          "publisher": "ServiceNow",
+          "date": "2026-12-17",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-138442"
         }
       ],
-      "action": "Match your usual ordering day to your Reserve Bank’s holiday calendar and confirm delivery with your armored carrier.",
-      "urgency": "The first ordering date covered here is Wednesday, December 23. Neither calendar specifies a cutoff time.",
-      "timing": {
-        "kind": "deadline",
-        "date": "2026-12-23",
-        "checkedOn": "2026-12-22",
-        "timeLabel": "Time not specified",
-        "sourceIndex": 1
-      }
+      "action": "Verify the applicable vendor update with the device or platform owner.",
+      "urgency": "CISA added both vulnerabilities on December 22. The December 25 remediation date applies to covered federal agencies."
     }
   ]
 }
