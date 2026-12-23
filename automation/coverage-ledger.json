@@ -3,6 +3,246 @@
   "description": "Append one normalized record after each production publication. The scoring engine uses the trailing 28 and 90 days to prevent repetition and identify coverage gaps.",
   "articles": [
     {
+      "id": "patelco-debit-installment-launch",
+      "eventKey": "patelco-debit-installment-launch",
+      "section": "news",
+      "title": "Patelco adds installment plans for upcoming purchases and posted debit transactions",
+      "url": "/news/patelco-debit-installment-launch.html",
+      "publishedAt": "2026-12-23",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/patelco-credit-union-launches-buy-now-pay-later-302973139.html",
+      "sourcePublishedAt": "2026-12-21",
+      "beat": "Consumer lending",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "core-api-cloud"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/velera-november-card-spending.html",
+        "/news/3rivers-equipifi-debit-installments.html"
+      ]
+    },
+    {
+      "id": "conference-board-december-consumer-confidence",
+      "eventKey": "conference-board-december-consumer-confidence",
+      "section": "news",
+      "title": "U.S. consumer confidence falls 10.2 points in December",
+      "url": "/news/conference-board-december-consumer-confidence.html",
+      "publishedAt": "2026-12-23",
+      "sourceUrl": "https://www.conference-board.org/topics/consumer-confidence",
+      "sourcePublishedAt": "2026-12-22",
+      "beat": "Household finances",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "data-decisioning"
+      ],
+      "format": "data-brief",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/michigan-final-sentiment-december.html",
+        "/news/velera-november-card-spending.html"
+      ]
+    },
+    {
+      "id": "canada-november-manufacturing-sales-advance",
+      "eventKey": "canada-november-manufacturing-sales-advance",
+      "section": "news",
+      "title": "Early estimate puts Canadian factory sales up 0.3 percent in November",
+      "url": "/news/canada-november-manufacturing-sales-advance.html",
+      "publishedAt": "2026-12-23",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261222/dq261222e-eng.htm",
+      "sourcePublishedAt": "2026-12-22",
+      "beat": "Commercial lending",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "data-decisioning"
+      ],
+      "format": "data-brief",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/canada-october-retail-sales.html",
+        "/news/canada-november-factory-gate-prices.html"
+      ]
+    },
+    {
+      "id": "richmond-fed-december-manufacturing-orders",
+      "eventKey": "richmond-fed-december-manufacturing-orders",
+      "section": "news",
+      "title": "Fifth District factory index edges up as new orders turn negative",
+      "url": "/news/richmond-fed-december-manufacturing-orders.html",
+      "publishedAt": "2026-12-23",
+      "sourceUrl": "https://www.richmondfed.org/region_communities/regional_data_analysis/business_surveys/manufacturing",
+      "sourcePublishedAt": "2026-12-22",
+      "beat": "Regional economy",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "data-brief",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/philadelphia-manufacturing-december.html",
+        "/news/kc-fed-manufacturing-december.html"
+      ]
+    },
+    {
+      "id": "philadelphia-fed-december-nonmanufacturing",
+      "eventKey": "philadelphia-fed-december-nonmanufacturing",
+      "section": "news",
+      "title": "Philadelphia Fed’s gauge of activity at nonmanufacturing firms turns negative in December",
+      "url": "/news/philadelphia-fed-december-nonmanufacturing.html",
+      "publishedAt": "2026-12-23",
+      "sourceUrl": "https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/nbos-2026-12",
+      "sourcePublishedAt": "2026-12-22",
+      "beat": "Regional economy",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "data-brief",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/philadelphia-manufacturing-december.html",
+        "/news/kc-services-december.html"
+      ]
+    },
+    {
+      "id": "uk-november-public-borrowing-interest",
+      "eventKey": "uk-november-public-borrowing-interest",
+      "section": "news",
+      "title": "UK borrowing fell to £8.7 billion in November despite higher debt interest",
+      "url": "/news/uk-november-public-borrowing-interest.html",
+      "publishedAt": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/november2026",
+      "sourcePublishedAt": "2026-12-22",
+      "beat": "Public finance",
+      "functions": [
+        "finance-treasury"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "data-brief",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/uk-private-rents-november-2026.html",
+        "/news/uk-q3-real-disposable-income-per-head.html"
+      ]
+    },
+    {
+      "id": "richmond-fed-december-service-sector",
+      "eventKey": "richmond-fed-december-service-sector",
+      "section": "news",
+      "title": "Richmond Fed finds demand weakening at Fifth District nonmanufacturing firms",
+      "url": "/news/richmond-fed-december-service-sector.html",
+      "publishedAt": "2026-12-23",
+      "sourceUrl": "https://www.richmondfed.org/region_communities/regional_data_analysis/business_surveys/non-manufacturing",
+      "sourcePublishedAt": "2026-12-22",
+      "beat": "Regional economy",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "data-brief",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/kc-fed-manufacturing-december.html",
+        "/news/kc-services-december.html"
+      ]
+    },
+    {
+      "id": "texans-credit-union-hopekids-richardson",
+      "eventKey": "texans-credit-union-hopekids-richardson",
+      "section": "news",
+      "title": "Texans Credit Union hosts 100 HopeKids children and their families",
+      "url": "/news/texans-credit-union-hopekids-richardson.html",
+      "publishedAt": "2026-12-23",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/texans-credit-union-brings-gifts-and-holiday-cheer-to-hopekids-families-302973305.html",
+      "sourcePublishedAt": "2026-12-22",
+      "beat": "Member community",
+      "functions": [
+        "member-service"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/centris-debit-card-give-back.html",
+        "/news/united-employee-giving-2026.html"
+      ]
+    },
+    {
+      "id": "canada-new-housing-prices-november",
+      "eventKey": "canada-new-housing-prices-november",
+      "section": "news",
+      "title": "Canada’s new-home price index slipped 0.2 percent in November",
+      "url": "/news/canada-new-housing-prices-november.html",
+      "publishedAt": "2026-12-23",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261222/dq261222d-eng.htm",
+      "sourcePublishedAt": "2026-12-22",
+      "beat": "Housing",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "data-decisioning"
+      ],
+      "format": "data-brief",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/nahb-december-confidence.html",
+        "/news/us-november-building-permits.html"
+      ]
+    },
+    {
+      "id": "lumin-eight-digital-banking-launches",
+      "eventKey": "lumin-eight-digital-banking-launches",
+      "section": "news",
+      "title": "Lumin Digital reports eight platform rollouts in under two months",
+      "url": "/news/lumin-eight-digital-banking-launches.html",
+      "publishedAt": "2026-12-23",
+      "sourceUrl": "https://lumindigital.com/news/eight-financial-institutions-go-live-on-lumin-digital-platform-in-under-two-months/",
+      "sourcePublishedAt": "2026-12-17",
+      "beat": "Digital banking",
+      "functions": [
+        "vendor-management"
+      ],
+      "technologies": [
+        "core-api-cloud"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/switchthink-2026-client-additions.html",
+        "/news/educational-systems-alkami-platform-launch.html"
+      ]
+    },
+    {
       "id": "goldenwest-december-31-loyalty-bonus",
       "eventKey": "goldenwest-december-31-loyalty-bonus",
       "section": "news",
