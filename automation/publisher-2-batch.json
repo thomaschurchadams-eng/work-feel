@@ -1,6 +1,6 @@
 {
   "base": "3d5c95c4374ada372e01ea40f19143a22e604a4b",
-  "at": "2026-12-26T20:10:40Z",
+  "at": "2026-12-26T20:14:11Z",
   "edition": "2026-12-26",
   "items": [
     {
@@ -33,6 +33,69 @@
         "endsAt": "2026-12-31T12:00:00-05:00",
         "timeLabel": "Before noon Eastern"
       }
+    },
+    {
+      "id": "fedcash-philadelphia-atlanta-new-year-ordering",
+      "event": "fedcash-philadelphia-atlanta-new-year-ordering",
+      "desk": "Alert",
+      "reviewed": "7137bbf8dd0444d02e5acbde10dba77c46f736f211c9017af30fe08493ffaee0",
+      "headline": "Philadelphia Fed cash customers with Tuesday orders need to order Monday",
+      "deck": "The Philadelphia and Atlanta Fed offices have separate cash-order schedules for New Year's week.",
+      "paragraphs": [
+        "In Philadelphia, orders normally placed December 29, 30 or 31 move to December 28, 29 or 30, respectively. The Philadelphia Fed lists December 29, 30 and 31 as the respective armored-carrier payout dates.",
+        "In Atlanta, a normal December 31 order moves to December 30 for payout to the carrier on December 31. Carrier payout is separate from delivery to the credit union."
+      ],
+      "beat": "Cash operations",
+      "audience": "Credit unions ordering currency through the Philadelphia or Atlanta Fed office",
+      "takeaway": "Use the office-specific ordering day and confirm delivery separately with the carrier.",
+      "sources": [
+        {
+          "publisher": "Federal Reserve Financial Services",
+          "date": "2026-12-14",
+          "url": "https://www.frbservices.org/about/holiday-schedules/2027-philadelphia-schedule/"
+        },
+        {
+          "publisher": "Federal Reserve Financial Services",
+          "date": "2026-12-14",
+          "url": "https://www.frbservices.org/about/holiday-schedules/2027-atlanta-schedule/"
+        }
+      ],
+      "action": "Match the normal ordering day to the holiday ordering day for your office.",
+      "urgency": "The first remaining Philadelphia ordering change falls Monday, December 28.",
+      "timing": {
+        "kind": "deadline",
+        "date": "2026-12-28",
+        "checkedOn": "2026-12-26"
+      }
+    },
+    {
+      "id": "movable-type-december-security-update-websites",
+      "event": "movable-type-december-security-update-websites",
+      "desk": "Alert",
+      "reviewed": "8e233359f631502f3d8eb4ea3bb7a53f14c439ce1512284b1762b540afd134e8",
+      "headline": "Check credit union websites running Movable Type for the December security update",
+      "deck": "Six Apart issued security updates for Movable Type and Movable Type Premium on December 22.",
+      "paragraphs": [
+        "JPCERT advises operators of affected versions to apply the necessary security updates as soon as possible. The notice covers the publishing software used to manage a website.",
+        "If a vendor manages the site, ask whether it runs an affected version and request confirmation of the update."
+      ],
+      "beat": "Website security",
+      "audience": "Credit union website owners and their hosting providers using Movable Type",
+      "takeaway": "Confirm the update with the team that manages the publishing software.",
+      "sources": [
+        {
+          "publisher": "Six Apart",
+          "date": "2026-12-22",
+          "url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html"
+        },
+        {
+          "publisher": "JPCERT/CC",
+          "date": "2026-12-22",
+          "url": "https://www.jpcert.or.jp/english/at/2026/at260042.html"
+        }
+      ],
+      "action": "Check the installed edition and version, then update affected installations to a fixed version listed by Six Apart.",
+      "urgency": "Act as soon as possible if the website runs an affected version."
     }
   ]
 }
