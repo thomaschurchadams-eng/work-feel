@@ -1,84 +1,96 @@
 {
-  "base": "612064f5dba073174b07a4dbc9f190806cab4c5f",
-  "at": "2026-12-23T10:18:38Z",
-  "edition": "2026-12-23",
+  "base": "d1353105e7b901247b7aedd49f4496f99c39239a",
+  "at": "2026-12-26T10:24:29Z",
+  "edition": "2026-12-26",
   "items": [
     {
-      "id": "patelco-debit-installment-launch",
-      "event": "patelco-debit-installment-launch",
+      "id": "treasury-stablecoin-state-safe-harbor",
+      "event": "treasury-stablecoin-state-safe-harbor",
       "desk": "News",
-      "reviewed": "8b09a398a10ad5f6d102fc704c4bf8dd86498af819e9fd32a8affff692ca3430",
-      "headline": "Patelco adds installment plans for upcoming purchases and posted debit transactions",
-      "deck": "Eligible members can arrange installments through Patelco’s app or banking website using their current debit card and checking account.",
+      "reviewed": "03cbd31fdfc5bcd61ae1296487f7687e907503602b93b4f7619becdaaa13c62f",
+      "headline": "Treasury offers a transition for eligible state stablecoin issuers",
+      "deck": "The final GENIUS Act rule gives some existing state-approved issuers temporary room to operate while states pursue federal certification.",
       "paragraphs": [
-        "Patelco Credit Union and equipifi announced a buy now, pay later service on December 21, 2026. Eligible members can finance a purchase in advance or split a debit transaction into installments after it goes through.",
-        "With Patelco doing the lending, members can set up a plan in the credit union’s app or on its banking website using the debit card and checking account they already have.",
-        "Members repay Patelco from their Patelco account and can see their plans alongside their balances. That gives Patelco two opportunities to lend on a purchase: when the member budgets for it and after the debit transaction has posted."
+        "Credit unions considering a stablecoin partner have a new question to ask before signing: which authority lets the issuer keep operating through January? The Treasury Department announced a final rule on December 23 that sets the standard for state oversight and gives a limited transition to certain existing state-approved issuers.",
+        "The GENIUS Act allows issuers with up to $10 billion in consolidated outstanding payment stablecoins to choose state oversight if that regime is substantially similar to the federal framework. A state submits its certification to the Stablecoin Certification Review Committee. Treasury said it would announce when the committee starts accepting certifications.",
+        "The separate transition provision takes effect January 18, 2027, according to Treasury’s released rule text. It can give eligible issuers up to 12 months of relief. Among the conditions, an issuer must already have issued payment stablecoins under its state approval before December 1, 2026, remain under state supervision and restrict new issuance.",
+        "That creates two dates for a partner review: when the issuer says its relief begins, and when it could lose the ability to issue under that relief. A credit union can ask who would handle member redemptions in a transition and what evidence would trigger a pause on new transactions."
       ],
-      "beat": "Consumer lending",
-      "audience": "consumer lending and digital banking teams",
-      "takeaway": "Eligible members can finance a planned purchase or split a completed debit transaction into installments without changing debit cards or checking accounts.",
+      "beat": "Payments policy",
+      "audience": "Credit union payments and compliance leaders",
+      "takeaway": "Ask a prospective issuer to document its current state approval, its basis for transition eligibility and how it would keep redemptions available if that eligibility ends.",
       "sources": [
         {
-          "publisher": "Patelco Credit Union and equipifi",
-          "date": "2026-12-21",
-          "url": "https://www.prnewswire.com/news-releases/patelco-credit-union-launches-buy-now-pay-later-302973139.html"
+          "publisher": "U.S. Department of the Treasury",
+          "date": "2026-12-23",
+          "url": "https://home.treasury.gov/news/press-releases/sb0721/"
+        },
+        {
+          "publisher": "U.S. Department of the Treasury",
+          "date": "2026-12-23",
+          "url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf"
         }
       ],
-      "path": "/news/patelco-debit-installment-launch.html",
+      "path": "/news/treasury-stablecoin-state-safe-harbor.html",
       "attributes": {
         "data-section": "news",
-        "data-editorial-function": "lending-collections",
-        "data-technology": "core-api-cloud",
+        "data-editorial-function": "risk-compliance",
+        "data-technology": "realtime-embedded-finance",
         "data-content-format": "reported-news",
         "data-audience": "functional-leader",
         "data-maturity": "practical-now"
       },
-      "description": "Eligible members can arrange installments through Patelco’s app or banking website using their current debit card and checking account.",
+      "description": "The final GENIUS Act rule gives some existing state-approved issuers temporary room to operate while states pursue federal certification.",
       "topics": [
-        "Consumer lending",
-        "Patelco Credit Union and equipifi"
+        "Stablecoins",
+        "Third-party due diligence"
       ],
       "related": [
         {
-          "path": "/news/velera-november-card-spending.html",
-          "anchor": "Debit outpaces credit in November card spending growth, Velera reports"
+          "path": "/news/ncua-stablecoin-standards-oira.html",
+          "anchor": "NCUA’s Stablecoin Standards Reach White House Review"
         },
         {
-          "path": "/news/3rivers-equipifi-debit-installments.html",
-          "anchor": "3Rivers adds installment plans for posted debit purchases"
+          "path": "/news/treasury-stablecoin-rule-credit-union-shares.html",
+          "anchor": "Treasury Asks Where Credit Union Shares Fit in Stablecoin Rules"
         }
       ],
       "image": {
-        "sha256": "c6c5586665f85bf166a58c4da944cd0500a3f73aa731eb82a2d0e94df433903b",
-        "caption": "Eligible Patelco members can arrange financing before a purchase or after a debit transaction posts.",
-        "alt": "A shopper looks at headphones on a phone, with a card and shopping bag on the kitchen table.",
-        "credit": "Original editorial illustration by CreditUnionAI News."
+        "sha256": "5d5a59a1ab86a4a4c1817e9d5cd6a35738858c5abdf2200ecc9d120fa7a380cf",
+        "caption": "Treasury set conditions for existing state-approved issuers to use temporary relief while states seek certification.",
+        "alt": "Two colleagues compare folders at a table with the Capitol visible through the window.",
+        "credit": "AI-assisted editorial illustration by CreditUnionAI News."
       }
     },
     {
-      "id": "conference-board-december-consumer-confidence",
-      "event": "conference-board-december-consumer-confidence",
+      "id": "freddie-december-24-mortgage-benchmark",
+      "event": "freddie-december-24-mortgage-benchmark",
       "desk": "News",
-      "reviewed": "c141ae042f7eed7e0a7b9ea9c620d2a467c2b78b0b69dde4f1670f3bef30f795",
-      "headline": "U.S. consumer confidence falls 10.2 points in December",
-      "deck": "Americans rated current conditions and the outlook less favorably, but their six-month household income expectations held steady.",
+      "reviewed": "309a63d413337e4a846f700b495eef04701b96e213af0b0062fbed0f26f0c6e2",
+      "headline": "Freddie Mac’s 30-year mortgage benchmark rises to 7.21%",
+      "deck": "The benchmark rose six basis points in the December 24 survey. The 15-year fixed average rose four, to 6.59%.",
       "paragraphs": [
-        "U.S. consumer confidence slid to 92.2 in December 2026 from 102.4 in November, the Conference Board said in preliminary results released December 22. The 10.2-point drop reflects responses gathered December 1–16. The index uses 1985 as its benchmark of 100.",
-        "Views of current conditions deteriorated more than the outlook did: The Present Situation Index lost 11.4 points, landing at 119.9, while the Expectations Index dropped 9.2 points to 73.8. Respondents who saw jobs as plentiful still outnumbered those who thought jobs were hard to find, but that margin shrank by 6.3 percentage points to 5.9 percentage points.",
-        "The household income measure told a different story. The balance of consumers expecting higher rather than lower income over the next six months held at 6.2 percentage points. For a credit union assessing consumer demand, the weaker headline chiefly signals a change in sentiment; it does not measure a drop in household earnings."
+        "Freddie Mac’s December 24 survey put the average 30-year fixed mortgage rate at 7.21%, up from 7.15% a week earlier. The 15-year fixed average rose to 6.59% from 6.55%.",
+        "On a $300,000 loan with a 30-year term, a change from 7.15% to 7.21% adds about $12 a month in principal and interest. The illustration keeps the amount and term fixed and excludes points, fees, taxes and insurance.",
+        "Freddie Mac uses applications submitted through its Loan Product Advisor from credit unions, banks and mortgage companies. Its national figures reflect a defined conventional purchase profile. They give lending teams a reference point for their own offers and no evidence of a particular member’s actual rate.",
+        "For a pricing review, pull your own quotes and locks for comparable conforming purchase loans. A national move of six basis points may be smaller than the difference between offers with different points or lock periods."
       ],
-      "beat": "Household finances",
-      "audience": "consumer lending and planning teams",
-      "takeaway": "The jobs gap narrowed while the balance of households expecting income growth held steady.",
+      "beat": "Mortgage lending",
+      "audience": "Credit union mortgage teams",
+      "takeaway": "Use the national survey for context, then compare your own rate locks with equivalent terms, fees and borrower profiles.",
       "sources": [
         {
-          "publisher": "The Conference Board",
-          "date": "2026-12-22",
-          "url": "https://www.conference-board.org/topics/consumer-confidence"
+          "publisher": "Freddie Mac",
+          "date": "2026-12-24",
+          "url": "https://www.freddiemac.com/pmms/pmms_archives"
+        },
+        {
+          "publisher": "Freddie Mac",
+          "date": "2026-12-24",
+          "url": "https://www.freddiemac.com/pmms"
         }
       ],
-      "path": "/news/conference-board-december-consumer-confidence.html",
+      "path": "/news/freddie-december-24-mortgage-benchmark.html",
       "attributes": {
         "data-section": "news",
         "data-editorial-function": "lending-collections",
@@ -87,386 +99,15 @@
         "data-audience": "functional-leader",
         "data-maturity": "practical-now"
       },
-      "description": "Americans rated current conditions and the outlook less favorably, but their six-month household income expectations held steady.",
+      "description": "The benchmark rose six basis points in the December 24 survey. The 15-year fixed average rose four, to 6.59%.",
       "topics": [
-        "Household finances",
-        "The Conference Board"
+        "Mortgage pricing",
+        "Freddie Mac"
       ],
       "related": [
         {
-          "path": "/news/michigan-final-sentiment-december.html",
-          "anchor": "Michigan survey finds expectations lifting December consumer sentiment"
-        },
-        {
-          "path": "/news/velera-november-card-spending.html",
-          "anchor": "Debit outpaces credit in November card spending growth, Velera reports"
-        }
-      ],
-      "image": {
-        "sha256": "2695cf5a538309d0a9b8609ca90e1e892e16cee706808afbf5a07d34bb8e094d",
-        "caption": "The Conference Board found confidence falling while six-month household income expectations held steady.",
-        "alt": "Two people read paperwork at a breakfast table with a newspaper and mugs.",
-        "credit": "Original editorial illustration by CreditUnionAI News."
-      }
-    },
-    {
-      "id": "canada-november-manufacturing-sales-advance",
-      "event": "canada-november-manufacturing-sales-advance",
-      "desk": "News",
-      "reviewed": "a8b304a6fcad67c60547ab4e31b2981a1a72a5d49e496a162f853f72dc35bba4",
-      "headline": "Early estimate puts Canadian factory sales up 0.3 percent in November",
-      "deck": "Transportation equipment and fabricated metal products led the gains in Statistics Canada’s preliminary estimate.",
-      "paragraphs": [
-        "Canadian manufacturing sales rose an estimated 0.3% in November from October, Statistics Canada reported December 22. Its advance estimate adjusts for seasonal patterns and measures sales in current dollars.",
-        "Transportation equipment and fabricated metal products recorded the largest increases. A commercial lender comparing those industries with its portfolio can use this release to track the value of sales. It takes a volume measure to tell whether factories shipped more goods.",
-        "The next estimate is due January 15, 2027. The early reading reflects a weighted response rate of 74.5 percent, below the 92.3 percent average for final estimates over the preceding 12 months."
-      ],
-      "beat": "Commercial lending",
-      "audience": "commercial lending teams",
-      "takeaway": "The preliminary figures show a rise in factory sales dollars, not necessarily in production volume.",
-      "sources": [
-        {
-          "publisher": "Statistics Canada",
-          "date": "2026-12-22",
-          "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261222/dq261222e-eng.htm"
-        }
-      ],
-      "path": "/news/canada-november-manufacturing-sales-advance.html",
-      "attributes": {
-        "data-section": "news",
-        "data-editorial-function": "lending-collections",
-        "data-technology": "data-decisioning",
-        "data-content-format": "data-brief",
-        "data-audience": "functional-leader",
-        "data-maturity": "practical-now"
-      },
-      "description": "Transportation equipment and fabricated metal products led the gains in Statistics Canada’s preliminary estimate.",
-      "topics": [
-        "Commercial lending",
-        "Statistics Canada"
-      ],
-      "related": [
-        {
-          "path": "/news/canada-october-retail-sales.html",
-          "anchor": "Canada’s October retail decline extended beyond auto dealers"
-        },
-        {
-          "path": "/news/canada-november-factory-gate-prices.html",
-          "anchor": "Canadian factory prices fell 2.9% in November but remained above year-earlier levels"
-        }
-      ],
-      "image": {
-        "sha256": "e88974ba90b4c6f5e3dcf6d7ed8f829e86372b97b4441a8dad8633447424b7d4",
-        "caption": "Transportation equipment was among the largest contributors to Canada’s preliminary manufacturing sales increase.",
-        "alt": "A robotic arm reaches toward a car body on a factory conveyor beneath tall windows.",
-        "credit": "Original editorial illustration by CreditUnionAI News."
-      }
-    },
-    {
-      "id": "richmond-fed-december-manufacturing-orders",
-      "event": "richmond-fed-december-manufacturing-orders",
-      "desk": "News",
-      "reviewed": "a1139afa0cfe15f70b74cb1358f755bd90c2898235522434c06991cab53541fa",
-      "headline": "Fifth District factory index edges up as new orders turn negative",
-      "deck": "Richmond Fed survey readings for shipments and employment rose in December, while the new orders index fell below zero.",
-      "paragraphs": [
-        "The Federal Reserve Bank of Richmond’s Fifth District manufacturing survey, released December 22, 2026, put the December composite diffusion index at 4, up from 3 in November.",
-        "The month’s readings diverged: shipments climbed from 2 to 7 and employment moved from 6 to 10, but new orders slipped from 2 to −3.",
-        "Factories were more optimistic about staffing six months ahead: the employment expectations index rose from 13 to 18. For lenders following a manufacturer’s order book, the current split matters. Shipments can advance even as more respondents report falling orders than rising orders. The readings measure balances of responses, not percentage growth in output or jobs."
-      ],
-      "beat": "Regional economy",
-      "audience": "commercial lenders in the Fifth District",
-      "takeaway": "The shipment and employment indexes rose in December while the new orders index turned negative.",
-      "sources": [
-        {
-          "publisher": "Federal Reserve Bank of Richmond",
-          "date": "2026-12-22",
-          "url": "https://www.richmondfed.org/region_communities/regional_data_analysis/business_surveys/manufacturing"
-        }
-      ],
-      "path": "/news/richmond-fed-december-manufacturing-orders.html",
-      "attributes": {
-        "data-section": "news",
-        "data-editorial-function": "lending-collections",
-        "data-technology": "industry-development",
-        "data-content-format": "data-brief",
-        "data-audience": "functional-leader",
-        "data-maturity": "practical-now"
-      },
-      "description": "Richmond Fed survey readings for shipments and employment rose in December, while the new orders index fell below zero.",
-      "topics": [
-        "Regional economy",
-        "Federal Reserve Bank of Richmond"
-      ],
-      "related": [
-        {
-          "path": "/news/philadelphia-manufacturing-december.html",
-          "anchor": "Philadelphia Fed survey shows new orders gaining ground among manufacturers"
-        },
-        {
-          "path": "/news/kc-fed-manufacturing-december.html",
-          "anchor": "Kansas City Fed finds factory growth continuing as export orders lag"
-        }
-      ],
-      "image": {
-        "sha256": "a53e33b077ac1fa6822ccac3c51c673fade21f8205cad822bc269e88fd869379",
-        "caption": "The Richmond Fed’s shipments index rose even as its new orders index turned negative.",
-        "alt": "A worker reaches toward boxes on a conveyor inside a factory with a wide window.",
-        "credit": "Original editorial illustration by CreditUnionAI News."
-      }
-    },
-    {
-      "id": "philadelphia-fed-december-nonmanufacturing",
-      "event": "philadelphia-fed-december-nonmanufacturing",
-      "desk": "News",
-      "reviewed": "2f33dbb61e6be9ebbc42068f497d18ea733371f1df31043466deb2bf02b32a9d",
-      "headline": "Philadelphia Fed’s gauge of activity at nonmanufacturing firms turns negative in December",
-      "deck": "Measures of orders and sales fell, but the full-time employment index rose and businesses continued to anticipate growth.",
-      "paragraphs": [
-        "For the first time since August, the Philadelphia Fed’s measure of activity at individual nonmanufacturing businesses turned negative. The diffusion index dropped 17 points to −2.4 in the December 22, 2026, release, which drew on responses collected December 7–17.",
-        "Orders and sales weakened, but the employment measure moved in the opposite direction. The new-orders index dropped 6 points to −6.7 and the sales and revenue index slipped 10 points to −4.3. The full-time employment index gained 7 points to 10.2, with 79% of businesses reporting no change in full-time staffing.",
-        "The six-month outlook remained positive, although optimism narrowed. The index of firms expecting growth in their own business slipped four points to 16.9. For business lenders, the distinction is timing: respondents reported weaker activity now while more firms still expected expansion than contraction ahead."
-      ],
-      "beat": "Regional economy",
-      "audience": "Mid-Atlantic business lenders",
-      "takeaway": "December’s weaker order and sales readings came alongside stable full-time staffing at 79% of surveyed businesses.",
-      "sources": [
-        {
-          "publisher": "Federal Reserve Bank of Philadelphia",
-          "date": "2026-12-22",
-          "url": "https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/nbos-2026-12"
-        }
-      ],
-      "path": "/news/philadelphia-fed-december-nonmanufacturing.html",
-      "attributes": {
-        "data-section": "news",
-        "data-editorial-function": "lending-collections",
-        "data-technology": "industry-development",
-        "data-content-format": "data-brief",
-        "data-audience": "functional-leader",
-        "data-maturity": "practical-now"
-      },
-      "description": "Measures of orders and sales fell, but the full-time employment index rose and businesses continued to anticipate growth.",
-      "topics": [
-        "Regional economy",
-        "Federal Reserve Bank of Philadelphia"
-      ],
-      "related": [
-        {
-          "path": "/news/philadelphia-manufacturing-december.html",
-          "anchor": "Philadelphia Fed survey shows new orders gaining ground among manufacturers"
-        },
-        {
-          "path": "/news/kc-services-december.html",
-          "anchor": "Tenth District services growth picked up in December"
-        }
-      ],
-      "image": {
-        "sha256": "7a428b5f90a4113da283c70eca4b55c502f2f689d6d7ce68229ee6c4262f918d",
-        "caption": "Among Philadelphia Fed respondents, the orders index fell while most firms kept full-time staffing steady.",
-        "alt": "Two people in aprons study an appointment book at a salon counter.",
-        "credit": "Original editorial illustration by CreditUnionAI News."
-      }
-    },
-    {
-      "id": "uk-november-public-borrowing-interest",
-      "event": "uk-november-public-borrowing-interest",
-      "desk": "News",
-      "reviewed": "9a44aa8b51f32aa60eb4109b3840e91e7a50dc31528cc2adad457272a41b75ff",
-      "headline": "UK borrowing fell to £8.7 billion in November despite higher debt interest",
-      "deck": "The accounting effect of a freeze on the student loan repayment threshold outweighed a £5.0 billion rise in central government debt interest.",
-      "paragraphs": [
-        "The UK public sector borrowed £8.7 billion in November 2026, £1.1 billion below the same month in 2025, according to estimates the Office for National Statistics published on December 22.",
-        "Interest payable on central government debt rose to £8.1 billion, up £5.0 billion from November 2025. A separate accounting entry lowered estimated November borrowing by £5.9 billion. It reflected a previously announced freeze in England’s Plan 2 student loan repayment threshold.",
-        "The freeze holds the threshold at £29,385 from April 2027 to April 2030. For a credit union advising members with Plan 2 loans, those are the dates that matter to repayments. The November entry records the government’s estimate before the freeze takes effect."
-      ],
-      "beat": "Public finance",
-      "audience": "credit union treasury teams",
-      "takeaway": "The £5.9 billion accounting adjustment preceded the April 2027 start of the repayment threshold freeze.",
-      "sources": [
-        {
-          "publisher": "Office for National Statistics",
-          "date": "2026-12-22",
-          "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/november2026"
-        }
-      ],
-      "path": "/news/uk-november-public-borrowing-interest.html",
-      "attributes": {
-        "data-section": "news",
-        "data-editorial-function": "finance-treasury",
-        "data-technology": "industry-development",
-        "data-content-format": "data-brief",
-        "data-audience": "functional-leader",
-        "data-maturity": "practical-now"
-      },
-      "description": "The accounting effect of a freeze on the student loan repayment threshold outweighed a £5.0 billion rise in central government debt interest.",
-      "topics": [
-        "Public finance",
-        "Office for National Statistics"
-      ],
-      "related": [
-        {
-          "path": "/news/uk-private-rents-november-2026.html",
-          "anchor": "UK rent and house price growth slow as monthly private rent averages £1,415"
-        },
-        {
-          "path": "/news/uk-q3-real-disposable-income-per-head.html",
-          "anchor": "UK real disposable household income per person holds at £6,547 in third quarter"
-        }
-      ],
-      "image": {
-        "sha256": "075bae3755c6c717f90ba4df1eb18a29c9bfa24fa11325273a9d23db0c62ac02",
-        "caption": "A student loan accounting adjustment lowered recorded UK borrowing before the repayment threshold freeze took effect.",
-        "alt": "A ledger, calculator and graduation cap sit before a view of the Houses of Parliament.",
-        "credit": "Original editorial illustration by CreditUnionAI News."
-      }
-    },
-    {
-      "id": "richmond-fed-december-service-sector",
-      "event": "richmond-fed-december-service-sector",
-      "desk": "News",
-      "reviewed": "4787043df62078fddb68330301b3c406b8be7779dae62615eb4d2830ddeb4d18",
-      "headline": "Richmond Fed finds demand weakening at Fifth District nonmanufacturing firms",
-      "deck": "Fifth District nonmanufacturing businesses reported weaker demand and a lower revenue reading, but expectations for both stayed positive.",
-      "paragraphs": [
-        "Demand at Fifth District nonmanufacturing businesses weakened in December, with the index swinging from +3 in November to −2, according to the Richmond Fed’s December 22, 2026, release. The revenue index slipped from −7 to −8 over the same period.",
-        "At 1, down from 6, the employment index stayed just above zero. Businesses still reported a positive outlook for their own revenue and demand, even as the index for expected local business conditions fell from zero to −5.",
-        "The survey separates a firm’s expectations for its own business from its view of the local economy. That gives credit unions serving these businesses two different signals to compare with a borrower’s plans. The indexes measure the balance of responses, so a revenue reading of −8 does not mean receipts fell 8%."
-      ],
-      "beat": "Regional economy",
-      "audience": "Fifth District business lenders",
-      "takeaway": "More surveyed nonmanufacturing firms reported weaker demand than stronger demand in December, even as expectations for future demand stayed positive.",
-      "sources": [
-        {
-          "publisher": "Federal Reserve Bank of Richmond",
-          "date": "2026-12-22",
-          "url": "https://www.richmondfed.org/region_communities/regional_data_analysis/business_surveys/non-manufacturing"
-        }
-      ],
-      "path": "/news/richmond-fed-december-service-sector.html",
-      "attributes": {
-        "data-section": "news",
-        "data-editorial-function": "lending-collections",
-        "data-technology": "industry-development",
-        "data-content-format": "data-brief",
-        "data-audience": "functional-leader",
-        "data-maturity": "practical-now"
-      },
-      "description": "Fifth District nonmanufacturing businesses reported weaker demand and a lower revenue reading, but expectations for both stayed positive.",
-      "topics": [
-        "Regional economy",
-        "Federal Reserve Bank of Richmond"
-      ],
-      "related": [
-        {
-          "path": "/news/kc-fed-manufacturing-december.html",
-          "anchor": "Kansas City Fed finds factory growth continuing as export orders lag"
-        },
-        {
-          "path": "/news/kc-services-december.html",
-          "anchor": "Tenth District services growth picked up in December"
-        }
-      ],
-      "image": {
-        "sha256": "9f02b00e52b07e348aa3c732377f31099fbf61c9432070da5a8e95d3dbd790f6",
-        "caption": "The Richmond Fed’s nonmanufacturing respondents saw demand weaken in December but expected stronger demand ahead.",
-        "alt": "A worker leans over a bicycle beside a workbench and a window.",
-        "credit": "Original editorial illustration by CreditUnionAI News."
-      }
-    },
-    {
-      "id": "texans-credit-union-hopekids-richardson",
-      "event": "texans-credit-union-hopekids-richardson",
-      "desk": "News",
-      "reviewed": "69009ffd2c8c410fd51b3068480745ccc0237b2c89e72ffe504542a60330c771",
-      "headline": "Texans Credit Union hosts 100 HopeKids children and their families",
-      "deck": "Members donated toys, and staff volunteers welcomed HopeKids North Texas families in Richardson.",
-      "paragraphs": [
-        "Texans Credit Union said on December 22 that employee volunteers hosted 100 children from HopeKids North Texas and their families at its Richardson headquarters for the credit union’s annual Christmas celebration.",
-        "Members supplied presents through a toy drive. Employees organized holiday crafts, family photos and a visit from Santa, giving caregivers time to meet other families while the children took part.",
-        "The credit union has supported HopeKids for more than ten years. For credit unions planning a similar event, the division of work is concrete: members provided gifts, while employee volunteers provided the venue activities for children and caregivers."
-      ],
-      "beat": "Member community",
-      "audience": "community engagement teams",
-      "takeaway": "The toy drive gave Texans Credit Union members a way to contribute presents to the HopeKids gathering.",
-      "sources": [
-        {
-          "publisher": "Texans Credit Union",
-          "date": "2026-12-22",
-          "url": "https://www.prnewswire.com/news-releases/texans-credit-union-brings-gifts-and-holiday-cheer-to-hopekids-families-302973305.html"
-        }
-      ],
-      "path": "/news/texans-credit-union-hopekids-richardson.html",
-      "attributes": {
-        "data-section": "news",
-        "data-editorial-function": "member-service",
-        "data-technology": "industry-development",
-        "data-content-format": "reported-news",
-        "data-audience": "functional-leader",
-        "data-maturity": "practical-now"
-      },
-      "description": "Members donated toys, and staff volunteers welcomed HopeKids North Texas families in Richardson.",
-      "topics": [
-        "Member community",
-        "Texans Credit Union"
-      ],
-      "related": [
-        {
-          "path": "/news/centris-debit-card-give-back.html",
-          "anchor": "Centris debit campaign raises $13,669.99 for children’s care"
-        },
-        {
-          "path": "/news/united-employee-giving-2026.html",
-          "anchor": "United Federal employees direct $16,530 in donations across seven states"
-        }
-      ],
-      "image": {
-        "sha256": "f86dabb090727e3021e22b01566dd7abb94d6f1214705888dab05215ae61c0cf",
-        "caption": "Texans Credit Union members provided gifts, and employee volunteers organized activities for HopeKids families.",
-        "alt": "An adult and a child lean over paper on a table beside a wrapped gift.",
-        "credit": "Original editorial illustration by CreditUnionAI News."
-      }
-    },
-    {
-      "id": "canada-new-housing-prices-november",
-      "event": "canada-new-housing-prices-november",
-      "desk": "News",
-      "reviewed": "4c33d132c50415a2c459807d52aee031d5109e8baec37acd601fe6c90f1da26d",
-      "headline": "Canada’s new-home price index slipped 0.2 percent in November",
-      "deck": "Statistics Canada’s December 22 release showed a small national decline from October in a measure spanning 27 metropolitan areas.",
-      "paragraphs": [
-        "Canada’s new-home price index edged down 0.2 percent in November 2026 compared with October, Statistics Canada reported December 22. The national figure is neither adjusted for seasonal patterns nor revised after release.",
-        "Across 27 census metropolitan areas, the index tracks newly built single houses, semis and townhouses. To compare prices month to month, Statistics Canada keeps the detailed home specifications the same.",
-        "For credit union members buying a newly built home, the dip describes a change in the national index, not the change in price for a particular property. The measure reflects what buyers and builders agree to at signing, before value-added taxes."
-      ],
-      "beat": "Housing",
-      "audience": "Canadian mortgage lending teams",
-      "takeaway": "Because the index holds home specifications constant, it can track changes in agreed prices without a shift toward larger or smaller homes driving the comparison.",
-      "sources": [
-        {
-          "publisher": "Statistics Canada",
-          "date": "2026-12-22",
-          "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261222/dq261222d-eng.htm"
-        }
-      ],
-      "path": "/news/canada-new-housing-prices-november.html",
-      "attributes": {
-        "data-section": "news",
-        "data-editorial-function": "lending-collections",
-        "data-technology": "data-decisioning",
-        "data-content-format": "data-brief",
-        "data-audience": "functional-leader",
-        "data-maturity": "practical-now"
-      },
-      "description": "Statistics Canada’s December 22 release showed a small national decline from October in a measure spanning 27 metropolitan areas.",
-      "topics": [
-        "Housing",
-        "Statistics Canada"
-      ],
-      "related": [
-        {
-          "path": "/news/nahb-december-confidence.html",
-          "anchor": "Homebuilder confidence drops to 24 as average price cuts deepen"
+          "path": "/news/freddie-mortgage-rates-december-17.html",
+          "anchor": "Average 30-year mortgage rate falls eight basis points to 7.15%"
         },
         {
           "path": "/news/us-november-building-permits.html",
@@ -474,63 +115,447 @@
         }
       ],
       "image": {
-        "sha256": "6d2ab3c4f71e86519d5a5763221035ea0064e51351f8347b9b50cffe2b0000b4",
-        "caption": "Canada’s new-home index measures prices at contract signing, before value-added taxes.",
-        "alt": "A builder points to paperwork as a buyer holds a pen, with new homes visible outside.",
-        "credit": "Original editorial illustration by CreditUnionAI News."
+        "sha256": "a22470ad64a070086479972b8884a5f9a5bf1b3333ebe9f4a98a81b9bea71ba3",
+        "caption": "Freddie Mac’s average 30-year fixed mortgage rate rose six basis points in its December 24 survey.",
+        "alt": "A hand presses a calculator key beside a house key and pencil.",
+        "credit": "AI-assisted editorial illustration by CreditUnionAI News."
       }
     },
     {
-      "id": "lumin-eight-digital-banking-launches",
-      "event": "lumin-eight-digital-banking-launches",
+      "id": "census-november-new-home-sales",
+      "event": "census-november-new-home-sales",
       "desk": "News",
-      "reviewed": "ba277dbd1492d1fb8e0fdf3040969903810a7ad00d4188b6c2920178496d16b2",
-      "headline": "Lumin Digital reports eight platform rollouts in under two months",
-      "deck": "Eight institutions launched across three core systems. Lumin says one paired its digital banking rollout with a broader core conversion.",
+      "reviewed": "40f9daabc82e6e11a23efaa43873a3e2de56a3bfd50d8eaf0693bc38e85d5a96",
+      "headline": "U.S. new-home supply reached 10.1 months in November",
+      "deck": "Census and HUD estimated 562,000 new single-family sales at an annual rate. The decline from a year earlier was clearer than the monthly move.",
       "paragraphs": [
-        "Eight financial institutions put Lumin Digital’s banking platform into service in under two months, the vendor reported on December 17, 2026. Lumin said each institution met its launch schedule.",
-        "The group included Elements Financial Credit Union, WSECU, FIG Credit Union, Maps Credit Union, EFCU Financial, First City Credit Union, Arise Financial and 1st Northern California Credit Union. Lumin identified three core environments across the group: Jack Henry’s Symitar, Corelation Keystone and Fiserv DNA.",
-        "Across the launches, the institutions implemented 12 modules, including account opening, payments, fraud protection and analytics. One institution paired the digital rollout with a broader core conversion. For a credit union comparing implementation schedules, that combined project differs in scope from a digital launch on an existing core."
+        "The supply of newly built U.S. single-family homes reached an estimated 10.1 months in November, according to the December 23 release from the Census Bureau and Department of Housing and Urban Development. The figure measures how long the available inventory would last at November’s sales pace.",
+        "The agencies estimated 562,000 sales at a seasonally adjusted annual rate, 25.8% below a year earlier. Their 11.1% estimated drop from October came with an uncertainty margin of 11.5 percentage points, leaving the direction of the monthly change uncertain. The annual decline had a narrower margin relative to its size.",
+        "The agencies put the seasonally adjusted inventory at 471,000 homes. Its monthly change was also within the published margin of error. A slowdown in sales can leave more months of supply even when the number of homes available changes little.",
+        "For credit union construction lenders, the useful comparison is between a builder’s actual closings and the pace assumed when the loan was underwritten. The national figure can help decide where to look. The project’s contracts, cancellations and local inventory should drive the review."
       ],
-      "beat": "Digital banking",
-      "audience": "credit union technology and vendor management teams",
-      "takeaway": "Lumin’s figures cover eight implementations together. One included a broader core conversion, a distinction for credit unions assessing comparable projects.",
+      "beat": "Housing and lending",
+      "audience": "Credit union mortgage and construction lending teams",
+      "takeaway": "Use local inventory and closings to reassess builder exposure before drawing conclusions from the national monthly estimate.",
       "sources": [
         {
-          "publisher": "Lumin Digital",
-          "date": "2026-12-17",
-          "url": "https://lumindigital.com/news/eight-financial-institutions-go-live-on-lumin-digital-platform-in-under-two-months/"
+          "publisher": "U.S. Census Bureau and HUD",
+          "date": "2026-12-23",
+          "url": "https://www.census.gov/construction/nrs/pdf/newressales_202611.pdf"
         }
       ],
-      "path": "/news/lumin-eight-digital-banking-launches.html",
+      "path": "/news/census-november-new-home-sales.html",
       "attributes": {
         "data-section": "news",
-        "data-editorial-function": "vendor-management",
-        "data-technology": "core-api-cloud",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "data-decisioning",
+        "data-content-format": "data-brief",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Census and HUD estimated 562,000 new single-family sales at an annual rate. The decline from a year earlier was clearer than the monthly move.",
+      "topics": [
+        "New-home sales",
+        "Construction lending"
+      ],
+      "related": [
+        {
+          "path": "/news/us-november-building-permits.html",
+          "anchor": "U.S. housing units authorized by permits fell 8.2% in November"
+        },
+        {
+          "path": "/news/nar-pending-sales-november.html",
+          "anchor": "November home contracts fell 18.8% from a year earlier"
+        }
+      ],
+      "image": {
+        "sha256": "a33f5df576a8586f1cd1e786f29e2d490e2e1dce0a048f9cf20f7b59d6a738a4",
+        "caption": "Census and HUD estimate 10.1 months of new-home supply at November’s sales pace.",
+        "alt": "A worker carrying a clipboard walks past new homes at dusk.",
+        "credit": "AI-assisted editorial illustration by CreditUnionAI News."
+      }
+    },
+    {
+      "id": "bea-november-income-spending",
+      "event": "bea-november-income-spending",
+      "desk": "News",
+      "reviewed": "dde88b0a54589bbf95d58a79c6d5c31146225c89aea2b5aae69334b16e6e7257",
+      "headline": "U.S. consumer spending rose faster than take-home income",
+      "deck": "The November BEA release shows spending up 0.4% and disposable income up 0.3%. The personal saving rate was 4.2%.",
+      "paragraphs": [
+        "U.S. personal consumption expenditures rose 0.4% in November while disposable personal income rose 0.3%, the Bureau of Economic Analysis reported December 23. The national personal saving rate was 4.2%.",
+        "Services accounted for about four-fifths of the increase in dollar spending: $70.4 billion of $89.2 billion. After adjusting for prices, total spending rose 0.3%. The spending price index rose 0.1% over the month and 3.8% from a year earlier.",
+        "Credit unions may see a different mix in member accounts. National spending on services includes items that do not necessarily appear in a credit union’s card data. Card activity, deposit withdrawals and loan payments can also move on different days.",
+        "A useful December review is to compare seasonal balance patterns across similar member groups before treating November’s spending growth as evidence of additional repayment capacity."
+      ],
+      "beat": "Household finances",
+      "audience": "Credit union consumer lending and deposit teams",
+      "takeaway": "Compare local deposit balances and payment performance with the national spending data before changing lending or collections assumptions.",
+      "sources": [
+        {
+          "publisher": "U.S. Bureau of Economic Analysis",
+          "date": "2026-12-23",
+          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026/"
+        }
+      ],
+      "path": "/news/bea-november-income-spending.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "data-decisioning",
+        "data-content-format": "data-brief",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The November BEA release shows spending up 0.4% and disposable income up 0.3%. The personal saving rate was 4.2%.",
+      "topics": [
+        "Consumer spending",
+        "Credit union deposits"
+      ],
+      "related": [
+        {
+          "path": "/news/conference-board-december-consumer-confidence.html",
+          "anchor": "U.S. consumer confidence falls 10.2 points in December"
+        },
+        {
+          "path": "/news/velera-november-card-spending.html",
+          "anchor": "Debit outpaces credit in November card spending growth, Velera reports"
+        }
+      ],
+      "image": {
+        "sha256": "d5a1c832b754fff96df66d9da887273ac25ba56b898649c94fc6a2fe3d20d8d6",
+        "caption": "BEA reported that November consumer spending rose 0.4% and disposable income rose 0.3%.",
+        "alt": "One person looks over receipts while another puts away groceries in a kitchen.",
+        "credit": "AI-assisted editorial illustration by CreditUnionAI News."
+      }
+    },
+    {
+      "id": "census-november-durable-goods-orders",
+      "event": "census-november-durable-goods-orders",
+      "desk": "News",
+      "reviewed": "8c6d69e7a8814883941bfa6888fb45e95ae444888e632f204acd0a539cdd58a8",
+      "headline": "Transportation led November’s decline in U.S. durable-goods orders",
+      "deck": "Census put overall orders down 1.6% and orders excluding transportation down 0.2%. The split matters for lenders reviewing manufacturers.",
+      "paragraphs": [
+        "New orders for U.S. durable goods fell 1.6% in November to $340.6 billion, the Census Bureau reported December 23. The decline followed five consecutive monthly increases.",
+        "Transportation equipment orders fell $5.1 billion to $114.3 billion. That accounts for most of the $5.7 billion overall decline. Orders outside transportation declined 0.2%, while orders excluding defense declined 2.1%.",
+        "Manufacturers’ new orders can run ahead of production and payment. For a credit union that lends to local suppliers, the composition of the change is more useful than applying the national headline equally across borrowers.",
+        "A portfolio team can check whether a borrower with transportation exposure saw an actual order cancellation, a later expected delivery or no change in the backlog. Those developments have different implications for inventory financing and cash receipts."
+      ],
+      "beat": "Business lending",
+      "audience": "Credit union commercial lending and portfolio teams",
+      "takeaway": "Review borrower backlogs and sector exposure before applying the headline decline to expected cash flow.",
+      "sources": [
+        {
+          "publisher": "U.S. Census Bureau",
+          "date": "2026-12-23",
+          "url": "https://www.census.gov/manufacturing/m3/adv/current/index.html"
+        }
+      ],
+      "path": "/news/census-november-durable-goods-orders.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "data-decisioning",
+        "data-content-format": "data-brief",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Census put overall orders down 1.6% and orders excluding transportation down 0.2%. The split matters for lenders reviewing manufacturers.",
+      "topics": [
+        "Manufacturer orders",
+        "Commercial lending"
+      ],
+      "related": [
+        {
+          "path": "/news/richmond-fed-december-manufacturing-orders.html",
+          "anchor": "Fifth District factory index edges up as new orders turn negative"
+        },
+        {
+          "path": "/news/canada-november-manufacturing-sales-advance.html",
+          "anchor": "Early estimate puts Canadian factory sales up 0.3 percent in November"
+        }
+      ],
+      "image": {
+        "sha256": "2c1bdc8ac476678acd56426a16cd91408fbea6887e05e6f0022958d0a294dfa1",
+        "caption": "Transportation equipment accounted for most of November’s decline in durable-goods orders.",
+        "alt": "Two workers stand beside a partially assembled aircraft in a factory hangar.",
+        "credit": "AI-assisted editorial illustration by CreditUnionAI News."
+      }
+    },
+    {
+      "id": "bank-canada-december-rate-deliberations",
+      "event": "bank-canada-december-rate-deliberations",
+      "desk": "News",
+      "reviewed": "b41c93c961900d2a2d6a7cb396e8766b6964081470bf3d18a5d0910700f54801",
+      "headline": "Bank of Canada minutes show why council raised its rate to 2.75%",
+      "deck": "December deliberations describe a choice between moving immediately and waiting for two more inflation reports.",
+      "paragraphs": [
+        "The Bank of Canada’s December 23 account of its December 9 meeting says policymakers considered keeping the rate at 2.5% until they had more information. They instead reached consensus on an increase to 2.75%. The publication explains the earlier increase and contains no new rate decision.",
+        "The council said relatively little slack remained in the economy and that cost pressures had built up even as energy prices fell. Members differed on how much of those costs would reach consumers. The argument for waiting was that two incoming inflation readings would help clarify the extent of the pass-through.",
+        "That distinction matters for credit unions setting prices for term deposits and renewable loans. The December move sets the current reference point. The minutes highlight one uncertainty that could matter for the next adjustment: whether firms can keep passing higher costs on to customers.",
+        "Treasury teams can compare the next inflation readings with their own deposit renewal and funding costs. The result gives a better basis for updating rate scenarios than treating the December decision as a commitment to a fixed path."
+      ],
+      "beat": "Monetary policy",
+      "audience": "Canadian credit union treasury and lending leaders",
+      "takeaway": "Use the January data releases to update a range of funding-cost assumptions before committing to a single rate path.",
+      "sources": [
+        {
+          "publisher": "Bank of Canada",
+          "date": "2026-12-23",
+          "url": "https://www.bankofcanada.ca/2026/12/summary-of-governing-council-deliberations-fixed-announcement-date-of-december-9-2026/"
+        }
+      ],
+      "path": "/news/bank-canada-december-rate-deliberations.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "finance-treasury",
+        "data-technology": "data-decisioning",
         "data-content-format": "reported-news",
         "data-audience": "functional-leader",
         "data-maturity": "practical-now"
       },
-      "description": "Eight institutions launched across three core systems. Lumin says one paired its digital banking rollout with a broader core conversion.",
+      "description": "December deliberations describe a choice between moving immediately and waiting for two more inflation reports.",
       "topics": [
-        "Digital banking",
-        "Lumin Digital"
+        "Bank of Canada",
+        "Funding costs"
       ],
       "related": [
         {
-          "path": "/news/switchthink-2026-client-additions.html",
-          "anchor": "SwitchThink signs 23 credit unions and reports 14 core go-lives"
+          "path": "/news/canada-november-cpi-grocery-prices.html",
+          "anchor": "Canadian inflation eased to 2.4% while grocery prices kept rising"
         },
         {
-          "path": "/news/educational-systems-alkami-platform-launch.html",
-          "anchor": "Educational Systems FCU adds MANTL account opening in Alkami expansion"
+          "path": "/news/desjardins-december-canadian-us-prime-rates.html",
+          "anchor": "Desjardins raises its Canadian and U.S. prime rates by a quarter point"
         }
       ],
       "image": {
-        "sha256": "3798edbd88a51f1334b4a1a122a58fd9f3a6725f831453161230af1f95ff6bfa",
-        "caption": "Lumin said all eight institutions in its latest group had launched the platform.",
-        "alt": "A person holds a phone as a branch employee points to its screen.",
-        "credit": "Original editorial illustration by CreditUnionAI News."
+        "sha256": "f6b559b2ea3b3ab2acbef9185a9be6a7cda1edc9fd3fc8bb767e24b279c89652",
+        "caption": "The December 23 minutes describe why the Bank of Canada acted at its December 9 meeting.",
+        "alt": "An office worker passes a snow-covered city block with a Canadian flag reflected in the window.",
+        "credit": "AI-assisted editorial illustration by CreditUnionAI News."
+      }
+    },
+    {
+      "id": "statcan-october-gdp-goods-services-split",
+      "event": "statcan-october-gdp-goods-services-split",
+      "desk": "News",
+      "reviewed": "9ceec0868a57f6ed067a60b0afeb9df4ee816028aead84f16592113189e3b7fd",
+      "headline": "Canada’s October GDP rose as services activity slipped",
+      "deck": "Output rose 0.2% overall, with goods up 1.2% and services down 0.2%. The first November estimate points to a small decline.",
+      "paragraphs": [
+        "Canadian output rose 0.2% in October, Statistics Canada reported December 23. Goods-producing industries grew 1.2%, while services-producing industries contracted 0.2%.",
+        "Mining, oil and gas extraction, and manufacturing contributed to the gain in goods. Manufacturing rose 1.3%, with machinery production up 10.3%. Wholesale and retail trade contributed to the decline in services.",
+        "The first estimate for November shows a 0.1% decline in total GDP. That estimate is preliminary. The agency scheduled its November industry release for January 29, 2027, when the figure can change.",
+        "The October split offers a more useful check for lenders than the national growth rate alone. A manufacturer rebuilding a backlog and a retailer managing softer sales can face different needs for working capital even when both borrow in the same province."
+      ],
+      "beat": "Canadian economy",
+      "audience": "Canadian credit union commercial lending teams",
+      "takeaway": "Separate manufacturing exposures from retail and wholesale exposures when reviewing borrowers’ latest performance.",
+      "sources": [
+        {
+          "publisher": "Statistics Canada",
+          "date": "2026-12-23",
+          "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-eng.htm"
+        }
+      ],
+      "path": "/news/statcan-october-gdp-goods-services-split.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "data-decisioning",
+        "data-content-format": "data-brief",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Output rose 0.2% overall, with goods up 1.2% and services down 0.2%. The first November estimate points to a small decline.",
+      "topics": [
+        "Canadian GDP",
+        "Business lending"
+      ],
+      "related": [
+        {
+          "path": "/news/canada-november-manufacturing-sales-advance.html",
+          "anchor": "Early estimate puts Canadian factory sales up 0.3 percent in November"
+        },
+        {
+          "path": "/news/canada-october-retail-sales.html",
+          "anchor": "Canada’s October retail decline extended beyond auto dealers"
+        }
+      ],
+      "image": {
+        "sha256": "aecdd481127d48072decfd92b0de5dba835021058bf2bfc264c044245a412211",
+        "caption": "Canadian goods output rose in October as services output slipped.",
+        "alt": "A forklift moves a wood pallet opposite a row of shops.",
+        "credit": "AI-assisted editorial illustration by CreditUnionAI News."
+      }
+    },
+    {
+      "id": "mba-december-18-mortgage-applications",
+      "event": "mba-december-18-mortgage-applications",
+      "desk": "News",
+      "reviewed": "7a6ef31f3b5e0dcb46338c1c99a615a5228252f67861ae32e4a11e6cb4b905ef",
+      "headline": "Mortgage applications fell 6% in the week before Christmas",
+      "deck": "The MBA’s December 23 survey shows a weekly drop in both purchase and refinance activity. Its next two weeks of results come out together on January 6.",
+      "paragraphs": [
+        "U.S. mortgage applications fell 6% on a seasonally adjusted basis in the week ended December 18, according to the Mortgage Bankers Association’s December 23 release. The seasonally adjusted purchase index fell 6%. The refinance index declined 5% from the prior week and was down 56% from the same week a year earlier.",
+        "Refinancing’s share of all applications nevertheless rose from 42.8% to 43.6%. The share increased while refinance volume fell because it measures refinancing relative to the rest of the market.",
+        "MBA said it would release results for the weeks ending December 25 and January 1 together on January 6. That leaves lenders without a fresh weekly survey during the holiday week.",
+        "For a credit union setting processing capacity, its own applications, lock activity and scheduled closings give the most direct view. Keep purchase and refinance counts separate so the mix of work does not obscure a fall in total applications."
+      ],
+      "beat": "Mortgage operations",
+      "audience": "Credit union mortgage operations teams",
+      "takeaway": "Review purchase and refinance pipelines separately and note the temporary gap in MBA reporting when comparing the holidays.",
+      "sources": [
+        {
+          "publisher": "Mortgage Bankers Association",
+          "date": "2026-12-23",
+          "url": "https://www.mba.org/news-and-research/newsroom/news/2026/12/23/mortgage-applications-decrease-in-latest-mba-weekly-survey"
+        }
+      ],
+      "path": "/news/mba-december-18-mortgage-applications.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "data-decisioning",
+        "data-content-format": "data-brief",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The MBA’s December 23 survey shows a weekly drop in both purchase and refinance activity. Its next two weeks of results come out together on January 6.",
+      "topics": [
+        "Applications",
+        "Mortgage operations"
+      ],
+      "related": [
+        {
+          "path": "/news/fannie-december-11-mortgage-applications.html",
+          "anchor": "Purchase and refinance applications moved apart in Fannie Mae’s data"
+        },
+        {
+          "path": "/news/freddie-mortgage-rates-december-17.html",
+          "anchor": "Average 30-year mortgage rate falls eight basis points to 7.15%"
+        }
+      ],
+      "image": {
+        "sha256": "040da5b2de5c24c38c5b91092478fcf018896dbd6b6874dbf9b1c4b0a161420b",
+        "caption": "MBA reported fewer applications in the week ending December 18.",
+        "alt": "A hand holds a sheet beside a laptop with a stylized home icon.",
+        "credit": "AI-assisted editorial illustration by CreditUnionAI News."
+      }
+    },
+    {
+      "id": "create-credit-union-lighthouse-ahead-grant",
+      "event": "create-credit-union-lighthouse-ahead-grant",
+      "desk": "News",
+      "reviewed": "dfd9e20ef1bb5a3d0d700ac7ee6d270cdfd2942007abed27309b6133de287e0f",
+      "headline": "Create Credit Union helps secure $100,000 for Nevada apprenticeships",
+      "deck": "The Las Vegas credit union partnered with Lighthouse Charities to apply for an AHEAD grant from FHLBank San Francisco.",
+      "paragraphs": [
+        "Create Credit Union helped Lighthouse Charities secure a $100,000 grant from FHLBank San Francisco’s AHEAD program, the Nevada credit union announced on December 23. The grant supports a yearlong agricultural apprenticeship that Lighthouse launched in 2026.",
+        "Create and Lighthouse applied in partnership. The nonprofit says the program offers about 1,481 hours of practical training in tasks including soil preparation, propagation and harvesting. The purpose is to connect participants to employment opportunities after training.",
+        "The 2026 AHEAD program made $10 million available and lifted the maximum award to $200,000 per project, according to the announcement. The funding in this case came from the regional program, with the credit union helping the community organization apply.",
+        "For other credit unions, the replicable part is the partnership structure. Start with a program the nonprofit can deliver and a way to measure participation and job transitions, then check which projects are eligible in the next funding cycle."
+      ],
+      "beat": "Community development",
+      "audience": "Credit union community development and FHLBank member relations teams",
+      "takeaway": "If considering a similar partnership, verify the regional funding program and document how the nonprofit will track training and employment outcomes.",
+      "sources": [
+        {
+          "publisher": "Create Credit Union",
+          "date": "2026-12-23",
+          "url": "https://www.einpresswire.com/article/964606241/create-credit-union-supports-lighthouse-charities-with-100-000-ahead-grant-for-agricultural-apprenticeships"
+        }
+      ],
+      "path": "/news/create-credit-union-lighthouse-ahead-grant.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "operations",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The Las Vegas credit union partnered with Lighthouse Charities to apply for an AHEAD grant from FHLBank San Francisco.",
+      "topics": [
+        "Workforce development",
+        "FHLBank AHEAD"
+      ],
+      "related": [
+        {
+          "path": "/news/virginia-cu-roanoke-career-center-commitment.html",
+          "anchor": "Virginia Credit Union pledges $100,000 to Roanoke County school campaign"
+        },
+        {
+          "path": "/news/peoples-fabnewport-financial-education.html",
+          "anchor": "People’s Credit Union gives $5,000 to expand youth financial education"
+        }
+      ],
+      "image": {
+        "sha256": "c800ba2e266e252b0a32518041944072ce82aafa35cb7575ef217e3613b8982f",
+        "caption": "The grant supports agricultural apprenticeships run by Lighthouse Charities.",
+        "alt": "Two people work together to position a seedling over a planting tray.",
+        "credit": "AI-assisted editorial illustration by CreditUnionAI News."
+      }
+    },
+    {
+      "id": "independent-fcu-lambertson-ceo-succession",
+      "event": "independent-fcu-lambertson-ceo-succession",
+      "desk": "News",
+      "reviewed": "185be323f9cd81f6f24ab9491498d746d9325b28543adf51b32577d5fb50b7bd",
+      "headline": "Independent Federal names Angela Lambertson CEO for January 1",
+      "deck": "The finance executive succeeds Connie Lodde, who will stay as president through March 30 to help with the handoff.",
+      "paragraphs": [
+        "Independent Federal Credit Union’s board named Angela Lambertson chief executive officer effective January 1, 2027. Lambertson succeeds Connie Lodde, who will remain president through March 30 to help with the transition before retiring.",
+        "The Anderson, Indiana, credit union announced the succession in a December 22 release and also posted the transition on its website. Lambertson is an internal appointment from the credit union’s finance leadership.",
+        "The dates create a nearly three-month overlap with different titles. The announcement leaves detailed decision rights and approval arrangements during that overlap unspecified.",
+        "The practical check for other credit union boards planning a similar succession is to agree on which decisions change hands on the CEO start date, who handles escalations during the overlap and what ends when the outgoing leader leaves."
+      ],
+      "beat": "Credit union governance",
+      "audience": "Credit union board members and executive teams",
+      "takeaway": "For a staggered executive transition, document who holds each decision right during the overlap and when those assignments end.",
+      "sources": [
+        {
+          "publisher": "Independent Federal Credit Union",
+          "date": "2026-12-22",
+          "url": "https://www.cuinsight.com/press-release/independent-federal-credit-union-announces-ceo-succession-as-connie-lodde-prepares-to-retire/"
+        },
+        {
+          "publisher": "Independent Federal Credit Union",
+          "date": "2026-12-22",
+          "url": "https://www.independentfcu.org/new-credit-union-ceo-announced"
+        }
+      ],
+      "path": "/news/independent-fcu-lambertson-ceo-succession.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "board-strategy",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "board",
+        "data-maturity": "practical-now"
+      },
+      "description": "The finance executive succeeds Connie Lodde, who will stay as president through March 30 to help with the handoff.",
+      "topics": [
+        "CEO succession",
+        "Board governance"
+      ],
+      "related": [
+        {
+          "path": "/news/old-hickory-amy-harris-ceo.html",
+          "anchor": "Old Hickory names finance chief Amy Harris to succeed retiring CEO Bonnette Dawson"
+        },
+        {
+          "path": "/news/bcu-names-bill-lang-digital-information-chief.html",
+          "anchor": "BCU gives one executive responsibility for digital, data and technology"
+        }
+      ],
+      "image": {
+        "sha256": "89abc8e3afea42bae172605d5a7c39c0dc51352dcdc8f87227cb93978546baa5",
+        "caption": "Lambertson starts January 1 while Lodde stays through March 30 to support the transition.",
+        "alt": "Two different chairs sit at a boardroom table beside a pair of folios.",
+        "credit": "AI-assisted editorial illustration by CreditUnionAI News."
       }
     }
   ]
