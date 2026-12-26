@@ -3,6 +3,126 @@
   "description": "Append one normalized record after each production publication. The scoring engine uses the trailing 28 and 90 days to prevent repetition and identify coverage gaps.",
   "articles": [
     {
+      "id": "treasury-stablecoin-state-safe-harbor",
+      "eventKey": "treasury-stablecoin-state-safe-harbor",
+      "section": "news",
+      "title": "Treasury offers a transition for eligible state stablecoin issuers",
+      "url": "/news/treasury-stablecoin-state-safe-harbor.html",
+      "publishedAt": "2026-12-26",
+      "sourceUrl": "https://home.treasury.gov/news/press-releases/sb0721/",
+      "sourcePublishedAt": "2026-12-23",
+      "beat": "Payments policy",
+      "functions": [
+        "risk-compliance"
+      ],
+      "technologies": [
+        "realtime-embedded-finance"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/ncua-stablecoin-standards-oira.html",
+        "/news/treasury-stablecoin-rule-credit-union-shares.html"
+      ]
+    },
+    {
+      "id": "freddie-december-24-mortgage-benchmark",
+      "eventKey": "freddie-december-24-mortgage-benchmark",
+      "section": "news",
+      "title": "Freddie Mac’s 30-year mortgage benchmark rises to 7.21%",
+      "url": "/news/freddie-december-24-mortgage-benchmark.html",
+      "publishedAt": "2026-12-26",
+      "sourceUrl": "https://www.freddiemac.com/pmms/pmms_archives",
+      "sourcePublishedAt": "2026-12-24",
+      "beat": "Mortgage lending",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "data-decisioning"
+      ],
+      "format": "data-brief",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/freddie-mortgage-rates-december-17.html",
+        "/news/us-november-building-permits.html"
+      ]
+    },
+    {
+      "id": "census-november-new-home-sales",
+      "eventKey": "census-november-new-home-sales",
+      "section": "news",
+      "title": "U.S. new-home supply reached 10.1 months in November",
+      "url": "/news/census-november-new-home-sales.html",
+      "publishedAt": "2026-12-26",
+      "sourceUrl": "https://www.census.gov/construction/nrs/pdf/newressales_202611.pdf",
+      "sourcePublishedAt": "2026-12-23",
+      "beat": "Housing and lending",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "data-decisioning"
+      ],
+      "format": "data-brief",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/us-november-building-permits.html",
+        "/news/nar-pending-sales-november.html"
+      ]
+    },
+    {
+      "id": "bea-november-income-spending",
+      "eventKey": "bea-november-income-spending",
+      "section": "news",
+      "title": "U.S. consumer spending rose faster than take-home income",
+      "url": "/news/bea-november-income-spending.html",
+      "publishedAt": "2026-12-26",
+      "sourceUrl": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026/",
+      "sourcePublishedAt": "2026-12-23",
+      "beat": "Household finances",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "data-decisioning"
+      ],
+      "format": "data-brief",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/conference-board-december-consumer-confidence.html",
+        "/news/velera-november-card-spending.html"
+      ]
+    },
+    {
+      "id": "census-november-durable-goods-orders",
+      "eventKey": "census-november-durable-goods-orders",
+      "section": "news",
+      "title": "Transportation led November’s decline in U.S. durable-goods orders",
+      "url": "/news/census-november-durable-goods-orders.html",
+      "publishedAt": "2026-12-26",
+      "sourceUrl": "https://www.census.gov/manufacturing/m3/adv/current/index.html",
+      "sourcePublishedAt": "2026-12-23",
+      "beat": "Business lending",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "data-decisioning"
+      ],
+      "format": "data-brief",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/richmond-fed-december-manufacturing-orders.html",
+        "/news/canada-november-manufacturing-sales-advance.html"
+      ]
+    },
+    {
       "id": "patelco-debit-installment-launch",
       "eventKey": "patelco-debit-installment-launch",
       "section": "news",
