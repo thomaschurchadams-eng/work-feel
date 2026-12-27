@@ -3,6 +3,30 @@
   "description": "Append one normalized record after each production publication. The scoring engine uses the trailing 28 and 90 days to prevent repetition and identify coverage gaps.",
   "articles": [
     {
+      "id": "bea-third-quarter-state-output",
+      "eventKey": "bea-third-quarter-state-output",
+      "section": "news",
+      "title": "State GDP grew at annual rates ranging from 1.3% to 8.8%",
+      "url": "/news/bea-third-quarter-state-output.html",
+      "publishedAt": "2026-12-27",
+      "sourceUrl": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "sourcePublishedAt": "2026-12-23",
+      "beat": "Regional economy",
+      "functions": [
+        "board-strategy"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "executive",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/bea-november-income-spending.html",
+        "/news/richmond-fed-december-manufacturing-orders.html"
+      ]
+    },
+    {
       "id": "treasury-stablecoin-state-safe-harbor",
       "eventKey": "treasury-stablecoin-state-safe-harbor",
       "section": "news",
