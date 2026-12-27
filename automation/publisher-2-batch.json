@@ -1,70 +1,61 @@
 {
-  "base": "3d5c95c4374ada372e01ea40f19143a22e604a4b",
-  "at": "2026-12-26T20:29:14Z",
-  "edition": "2026-12-26",
+  "base": "2ffc39d3177e035d6223efed88f4410fba286530",
+  "at": "2026-12-27T10:08:05Z",
+  "edition": "2026-12-27",
   "items": [
     {
-      "id": "fedcash-philadelphia-atlanta-new-year-ordering",
-      "event": "fedcash-philadelphia-atlanta-new-year-ordering",
-      "desk": "Alert",
-      "reviewed": "7137bbf8dd0444d02e5acbde10dba77c46f736f211c9017af30fe08493ffaee0",
-      "headline": "Philadelphia Fed cash customers with Tuesday orders need to order Monday",
-      "deck": "The Philadelphia and Atlanta Fed offices have separate cash-order schedules for New Year's week.",
+      "id": "bea-third-quarter-state-output",
+      "event": "bea-third-quarter-state-output",
+      "desk": "News",
+      "reviewed": "f2813afa50e0e0ba97581fddc92a89df7dfbef70bd73d22d0c4551ab751af56a",
+      "headline": "State GDP grew at annual rates ranging from 1.3% to 8.8%",
+      "deck": "North Dakota and Kansas marked opposite ends of the state GDP range in the third quarter, even as the national estimate stayed steady.",
       "paragraphs": [
-        "In Philadelphia, orders normally placed December 29, 30 or 31 move to December 28, 29 or 30, respectively. The Philadelphia Fed lists December 29, 30 and 31 as the respective armored-carrier payout dates.",
-        "In Atlanta, a normal December 31 order moves to December 30 for payout to the carrier on December 31. Carrier payout is separate from delivery to the credit union."
+        "The U.S. economy grew at a 4.3% annual rate in the third quarter, but a credit union using that figure as a benchmark for its market could miss a wide spread. In its December 23 release, the Bureau of Economic Analysis put real output growth at 8.8% in North Dakota and 1.3% in Kansas. Output rose in every state and the District of Columbia.",
+        "Two industry groups led North Dakota’s growth: agriculture, forestry, fishing and hunting, and mining, quarrying, and oil and gas extraction. In Kansas, the agriculture, forestry, fishing and hunting group was the biggest offset to growth. For a lender comparing agricultural portfolios across state lines, even the direction of that industry group’s contribution differed between the two states.",
+        "Output and household resources tell different stories. BEA put growth in current-dollar personal income at 0.1% in Kansas and 6.8% in South Carolina, the low and high for the quarter. Those are annualized changes in income before adjusting for inflation. The state GDP figures measure inflation-adjusted production. Neither series measures the repayment capacity of an individual borrower.",
+        "Nationally, real GDP accelerated from a 2.2% annual rate in the second quarter. The third estimate kept the headline growth rate where the second estimate had put it, even after BEA lowered its estimate of consumer spending and raised its estimates of investment and exports. For a credit union updating a forecast, the state and industry figures offer a way to check which parts of the national picture fit its field of membership."
       ],
-      "beat": "Cash operations",
-      "audience": "Credit unions ordering currency through the Philadelphia or Atlanta Fed office",
-      "takeaway": "Use the office-specific ordering day and confirm delivery separately with the carrier.",
+      "beat": "Regional economy",
+      "audience": "Credit union lending and planning teams",
+      "takeaway": "Compare output with income and the industries represented in your loan book before using the national growth rate in a local forecast.",
       "sources": [
         {
-          "publisher": "Federal Reserve Financial Services",
-          "date": "2026-12-14",
-          "url": "https://www.frbservices.org/about/holiday-schedules/2027-philadelphia-schedule/"
-        },
-        {
-          "publisher": "Federal Reserve Financial Services",
-          "date": "2026-12-14",
-          "url": "https://www.frbservices.org/about/holiday-schedules/2027-atlanta-schedule/"
+          "publisher": "U.S. Bureau of Economic Analysis",
+          "date": "2026-12-23",
+          "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
         }
       ],
-      "action": "Match the normal ordering day to the holiday ordering day for your office.",
-      "urgency": "The first remaining Philadelphia ordering change falls Monday, December 28.",
-      "timing": {
-        "kind": "deadline",
-        "date": "2026-12-28",
-        "checkedOn": "2026-12-26"
+      "path": "/news/bea-third-quarter-state-output.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "board-strategy",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "executive",
+        "data-maturity": "practical-now"
+      },
+      "description": "North Dakota and Kansas marked opposite ends of the state GDP range in the third quarter, even as the national estimate stayed steady.",
+      "topics": [
+        "Regional economy",
+        "Field of membership"
+      ],
+      "related": [
+        {
+          "path": "/news/bea-november-income-spending.html",
+          "anchor": "U.S. consumer spending rose faster than take-home income"
+        },
+        {
+          "path": "/news/richmond-fed-december-manufacturing-orders.html",
+          "anchor": "Fifth District factory index edges up as new orders turn negative"
+        }
+      ],
+      "image": {
+        "sha256": "5020f8258979b91b9e01de90bd1e81fcb7a57bd6b107c0d548da51c84c82ed2d",
+        "caption": "The industry groups that include agriculture and oil extraction helped drive North Dakota’s third-quarter growth, according to BEA.",
+        "alt": "Trucks at a grain elevator, with an oil pumpjack across the fields.",
+        "credit": "AI-assisted editorial illustration by CreditUnionAI News."
       }
-    },
-    {
-      "id": "movable-type-december-security-update-websites",
-      "event": "movable-type-december-security-update-websites",
-      "desk": "Alert",
-      "reviewed": "8e233359f631502f3d8eb4ea3bb7a53f14c439ce1512284b1762b540afd134e8",
-      "headline": "Check credit union websites running Movable Type for the December security update",
-      "deck": "Six Apart issued security updates for Movable Type and Movable Type Premium on December 22.",
-      "paragraphs": [
-        "JPCERT advises operators of affected versions to apply the necessary security updates as soon as possible. The notice covers the publishing software used to manage a website.",
-        "If a vendor manages the site, ask whether it runs an affected version and request confirmation of the update."
-      ],
-      "beat": "Website security",
-      "audience": "Credit union website owners and their hosting providers using Movable Type",
-      "takeaway": "Confirm the update with the team that manages the publishing software.",
-      "sources": [
-        {
-          "publisher": "Six Apart",
-          "date": "2026-12-22",
-          "url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html"
-        },
-        {
-          "publisher": "JPCERT/CC",
-          "date": "2026-12-22",
-          "url": "https://www.jpcert.or.jp/english/at/2026/at260042.html"
-        }
-      ],
-      "action": "Check the installed edition and version, then update affected installations to a fixed version listed by Six Apart.",
-      "urgency": "Act as soon as possible if the website runs an affected version."
     }
   ]
 }
