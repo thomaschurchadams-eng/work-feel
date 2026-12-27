@@ -1,32 +1,32 @@
 {
-  "base": "2ffc39d3177e035d6223efed88f4410fba286530",
-  "at": "2026-12-27T10:08:05Z",
+  "base": "519d4b94bd56df42fcff1f1dd2e7c623f1279e94",
+  "at": "2026-12-27T10:37:00Z",
   "edition": "2026-12-27",
   "items": [
     {
-      "id": "bea-third-quarter-state-output",
-      "event": "bea-third-quarter-state-output",
+      "id": "canada-october-payroll-health-retail",
+      "event": "canada-october-payroll-health-retail",
       "desk": "News",
-      "reviewed": "f2813afa50e0e0ba97581fddc92a89df7dfbef70bd73d22d0c4551ab751af56a",
-      "headline": "State GDP grew at annual rates ranging from 1.3% to 8.8%",
-      "deck": "North Dakota and Kansas marked opposite ends of the state GDP range in the third quarter, even as the national estimate stayed steady.",
+      "reviewed": "2458d02664b812eba4c7aae068f15371bed6b9058e55b3cd6381e081cdcbd957",
+      "headline": "Canadian health care and social assistance payrolls rose as retail jobs fell",
+      "deck": "Canada added 14,400 payroll jobs in October. Health care and social assistance accounted for more than half the net gain, while retail lost 3,300.",
       "paragraphs": [
-        "The U.S. economy grew at a 4.3% annual rate in the third quarter, but a credit union using that figure as a benchmark for its market could miss a wide spread. In its December 23 release, the Bureau of Economic Analysis put real output growth at 8.8% in North Dakota and 1.3% in Kansas. Output rose in every state and the District of Columbia.",
-        "Two industry groups led North Dakota’s growth: agriculture, forestry, fishing and hunting, and mining, quarrying, and oil and gas extraction. In Kansas, the agriculture, forestry, fishing and hunting group was the biggest offset to growth. For a lender comparing agricultural portfolios across state lines, even the direction of that industry group’s contribution differed between the two states.",
-        "Output and household resources tell different stories. BEA put growth in current-dollar personal income at 0.1% in Kansas and 6.8% in South Carolina, the low and high for the quarter. Those are annualized changes in income before adjusting for inflation. The state GDP figures measure inflation-adjusted production. Neither series measures the repayment capacity of an individual borrower.",
-        "Nationally, real GDP accelerated from a 2.2% annual rate in the second quarter. The third estimate kept the headline growth rate where the second estimate had put it, even after BEA lowered its estimate of consumer spending and raised its estimates of investment and exports. For a credit union updating a forecast, the state and industry figures offer a way to check which parts of the national picture fit its field of membership."
+        "Health care and social assistance added 7,800 payroll jobs in Canada in October, while retail trade lost 3,300, Statistics Canada reported on December 23. Together those employers illustrate how little the national increase of 0.1% says about the industries where a credit union’s members work.",
+        "Retail’s decline followed an increase of 8,800 jobs in September. General merchandise retailers lost 1,800 payroll jobs in October, while health and personal care retailers added 1,800. Even a retail-only comparison can conceal employers moving in opposite directions.",
+        "Vacancies and payroll jobs tell different parts of the story. Employers had 515,300 vacant positions in October, little changed from September but up 33,100 from a year earlier. An opening represents a position an employer seeks to fill. It does not put someone on payroll.",
+        "Average weekly earnings rose 3.8% over the year and were little changed from September. Statistics Canada says wages, hours and changes in the mix of jobs can all move the average. For a credit union reviewing an income assumption, an individual member’s paid hours and earnings history are more informative than applying the national increase to last year’s pay."
       ],
-      "beat": "Regional economy",
-      "audience": "Credit union lending and planning teams",
-      "takeaway": "Compare output with income and the industries represented in your loan book before using the national growth rate in a local forecast.",
+      "beat": "Canadian economy",
+      "audience": "Credit union lending teams",
+      "takeaway": "Compare a member’s income with their own pay history and hours before using national earnings growth in a lending decision.",
       "sources": [
         {
-          "publisher": "U.S. Bureau of Economic Analysis",
+          "publisher": "Statistics Canada",
           "date": "2026-12-23",
-          "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+          "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223b-eng.htm"
         }
       ],
-      "path": "/news/bea-third-quarter-state-output.html",
+      "path": "/news/canada-october-payroll-health-retail.html",
       "attributes": {
         "data-section": "news",
         "data-editorial-function": "board-strategy",
@@ -35,25 +35,462 @@
         "data-audience": "executive",
         "data-maturity": "practical-now"
       },
-      "description": "North Dakota and Kansas marked opposite ends of the state GDP range in the third quarter, even as the national estimate stayed steady.",
+      "description": "Canada added 14,400 payroll jobs in October. Health care and social assistance accounted for more than half the net gain, while retail lost 3,300.",
       "topics": [
-        "Regional economy",
-        "Field of membership"
+        "Canadian economy",
+        "Lending"
       ],
       "related": [
         {
-          "path": "/news/bea-november-income-spending.html",
-          "anchor": "U.S. consumer spending rose faster than take-home income"
+          "path": "/news/statcan-october-gdp-goods-services-split.html",
+          "anchor": "Canada’s October GDP rose as services activity slipped"
         },
         {
-          "path": "/news/richmond-fed-december-manufacturing-orders.html",
-          "anchor": "Fifth District factory index edges up as new orders turn negative"
+          "path": "/news/canada-october-retail-sales.html",
+          "anchor": "Canada’s October retail decline extended beyond auto dealers"
         }
       ],
       "image": {
-        "sha256": "5020f8258979b91b9e01de90bd1e81fcb7a57bd6b107c0d548da51c84c82ed2d",
-        "caption": "The industry groups that include agriculture and oil extraction helped drive North Dakota’s third-quarter growth, according to BEA.",
-        "alt": "Trucks at a grain elevator, with an oil pumpjack across the fields.",
+        "sha256": "cd56d76d8f7ab2241e2e5a217b3b990748f48fc1b2f9c61744116db313ab5c23",
+        "caption": "Health care and social assistance added 7,800 payroll jobs in October, Statistics Canada reported.",
+        "alt": "Two health care workers pass folded blankets beside a hospital bed.",
+        "credit": "AI-assisted editorial illustration by CreditUnionAI News."
+      }
+    },
+    {
+      "id": "fourleaf-queens-branch-openings",
+      "event": "fourleaf-queens-branch-openings",
+      "desk": "News",
+      "reviewed": "6aa4ff6c5fdae52be0029704659ac43023e8bf8e5b633903200479556cfbd1f0",
+      "headline": "FourLeaf doubles its Queens network to eight branches",
+      "deck": "Three new offices offer loan centers and video tellers. A fourth location opened earlier in the year.",
+      "paragraphs": [
+        "A member visiting one of FourLeaf Federal Credit Union’s three new Queens branches can use its teller machine at any hour. A live representative on the other end of the video link is available during business hours. The distinction matters to credit unions evaluating what an extended-hours branch can deliver.",
+        "FourLeaf announced the openings in Fresh Meadows, Long Island City and Little Neck on December 21. It had already opened in Jackson Heights earlier in 2026. The four additions doubled its Queens network from four branches to eight.",
+        "Each of the three most recent offices has a dedicated loan center and a concierge desk. FourLeaf lists staffed hours of 9 a.m. to 5 p.m. Monday through Thursday, 9 a.m. to 6 p.m. Friday and 9 a.m. to 1 p.m. Saturday. That gives members a Saturday window for a loan conversation and leaves the machines available for routine self-service outside those hours."
+      ],
+      "beat": "Branch operations",
+      "audience": "Credit union branch planners",
+      "takeaway": "Count staffed hours separately from machine availability when comparing the access a new branch provides.",
+      "sources": [
+        {
+          "publisher": "FourLeaf Federal Credit Union",
+          "date": "2026-12-21",
+          "url": "https://docs.fourleaffcu.com/press/2026/FourLeaf-Queens-Expansion-2026.pdf"
+        }
+      ],
+      "path": "/news/fourleaf-queens-branch-openings.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "operations",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "executive",
+        "data-maturity": "practical-now"
+      },
+      "description": "Three new offices offer loan centers and video tellers. A fourth location opened earlier in the year.",
+      "topics": [
+        "Branch operations",
+        "Credit union branch planners"
+      ],
+      "related": [
+        {
+          "path": "/news/consumers-north-muskegon-video-teller.html",
+          "anchor": "Consumers pairs a 24-hour ATM with video tellers in North Muskegon"
+        },
+        {
+          "path": "/news/metro-credit-union-quincy-branch.html",
+          "anchor": "Metro opens a full-service Quincy branch on the South Shore"
+        }
+      ],
+      "image": {
+        "sha256": "90ca764fb9af7f74d8018cf74342a2c8810910fa03867ce1499cea586b2d3cb0",
+        "caption": "FourLeaf offers live video assistance during business hours and self-service around the clock.",
+        "alt": "A visitor taps a video teller machine showing a representative in a headset.",
+        "credit": "AI-assisted editorial illustration by CreditUnionAI News."
+      }
+    },
+    {
+      "id": "home4good-three-state-housing-awards",
+      "event": "home4good-three-state-housing-awards",
+      "desk": "News",
+      "reviewed": "e9f4e999933474d34654698721cada803b457a9be669f32c151f069bb50d47b9",
+      "headline": "Home4Good awards $7.25 million for 119 housing projects",
+      "deck": "FHLBank Pittsburgh supplied $5 million. State partners added $2.25 million for projects in Delaware, Pennsylvania and West Virginia.",
+      "paragraphs": [
+        "Credit unions that belong to FHLBank Pittsburgh have a specific role in its homelessness grant program. Local service organizations apply, member financial institutions support the applications, and regional Continuums of Care identify needs and recommend projects. The December 23 awards show how that division of work translates into grants.",
+        "FHLBank Pittsburgh and its housing finance partners in Delaware, Pennsylvania and West Virginia awarded a combined $7.25 million for 119 projects this year. The bank contributed $5 million. The three partners together accounted for the other $2.25 million.",
+        "In Chester County, Pennsylvania, the list includes $13,000 for street outreach by the county’s Department of Community Development and $70,000 for housing stability case management by Kennett Area Community Service. Both address housing insecurity, but they fund different work. A credit union considering which application to support can use the project descriptions to identify a local partner with the relevant service experience."
+      ],
+      "beat": "Community development",
+      "audience": "Credit union community development teams",
+      "takeaway": "Start with the service organization and its local housing priorities when assessing a potential Home4Good partnership.",
+      "sources": [
+        {
+          "publisher": "Federal Home Loan Bank of Pittsburgh",
+          "date": "2026-12-23",
+          "url": "https://www.fhlb-pgh.com/files/resources/892/fhlbank-pittsburgh-announces--7.25-million-in-grants-to-address-homelessness.pdf"
+        }
+      ],
+      "path": "/news/home4good-three-state-housing-awards.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "board-strategy",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "executive",
+        "data-maturity": "practical-now"
+      },
+      "description": "FHLBank Pittsburgh supplied $5 million. State partners added $2.25 million for projects in Delaware, Pennsylvania and West Virginia.",
+      "topics": [
+        "Community development",
+        "Credit union community development teams"
+      ],
+      "related": [
+        {
+          "path": "/news/create-credit-union-lighthouse-ahead-grant.html",
+          "anchor": "Create Credit Union helps secure $100,000 for Nevada apprenticeships"
+        },
+        {
+          "path": "/news/virginia-cu-roanoke-career-center-commitment.html",
+          "anchor": "Virginia Credit Union pledges $100,000 to Roanoke County school campaign"
+        }
+      ],
+      "image": {
+        "sha256": "31e3a607da481c0cfe242df828d3eeeeb5d4881401c4db3b4e6adc47c6990fa0",
+        "caption": "Home4Good awards support local service organizations working with people facing housing instability.",
+        "alt": "Two people examine a floor plan at a desk with tagged keys behind them.",
+        "credit": "AI-assisted editorial illustration by CreditUnionAI News."
+      }
+    },
+    {
+      "id": "agency-mbs-score-disclosure-february",
+      "event": "agency-mbs-score-disclosure-february",
+      "desk": "News",
+      "reviewed": "a778067ee0c4665b08609d96bd51ceaefb0580b3adcbcfbea6e05f0fddb24ce4",
+      "headline": "Fannie Mae and Freddie Mac move score disclosures to February",
+      "deck": "Credit score changes in single-family mortgage securities files move to February 22. Separate Freddie Mac changes remain scheduled for January 25.",
+      "paragraphs": [
+        "A credit union that imports agency mortgage securities data has two dates to prepare for. In separate December 21 notices, Fannie Mae and Freddie Mac moved credit score disclosures in their single-family mortgage-backed securities files from January to February 22, 2027. Other Freddie Mac file changes still take effect January 25.",
+        "Fannie Mae says its PoolTalk disclosures will identify which credit score model was used in pricing and add quartiles for Fannie Score and Freddie Score. For modified and reinstated securities, the changes include updated and origination scores and weighted averages. The agency has released sample files for testing.",
+        "Freddie Mac’s January work includes changing its Loan Level Directed Collateral issuance files from one scheduled publication a day to four. That change can affect a processing schedule even when a team has no use for the new score fields. Holding every file change until February would miss the earlier release.",
+        "For credit unions that hold agency securities, the distinction is between when data arrive and what those data describe. The announcements cover disclosure files. A change to a disclosure field alone tells a lender nothing about whether a member qualifies for a mortgage."
+      ],
+      "beat": "Mortgage operations",
+      "audience": "Credit union mortgage and investment teams",
+      "takeaway": "Test the January and February file changes separately before relying on the new fields in a portfolio report.",
+      "sources": [
+        {
+          "publisher": "Fannie Mae",
+          "date": "2026-12-21",
+          "url": "https://capitalmarkets.fanniemae.com/mortgage-backed-securities/single-family-mbs/fannie-mae-provides-update-mbs-disclosure-enhancements"
+        },
+        {
+          "publisher": "Freddie Mac",
+          "date": "2026-12-21",
+          "url": "https://capitalmarkets.freddiemac.com/mbs/docs/f515news.pdf"
+        }
+      ],
+      "path": "/news/agency-mbs-score-disclosure-february.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "finance-treasury",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "executive",
+        "data-maturity": "practical-now"
+      },
+      "description": "Credit score changes in single-family mortgage securities files move to February 22. Separate Freddie Mac changes remain scheduled for January 25.",
+      "topics": [
+        "Mortgage operations",
+        "Credit union mortgage and investment teams"
+      ],
+      "related": [
+        {
+          "path": "/news/freddie-december-24-mortgage-benchmark.html",
+          "anchor": "Freddie Mac’s 30-year mortgage benchmark rises to 7.21%"
+        },
+        {
+          "path": "/news/fannie-2027-rpl1-sale.html",
+          "anchor": "Fannie Mae offers $838.3 million in mortgages that returned to payment"
+        }
+      ],
+      "image": {
+        "sha256": "dbfd82abc82a3a3e8489d6c70277262dbe161a6e27e158e9b71df135e0f09ff8",
+        "caption": "The agencies have moved their credit score disclosure changes to February.",
+        "alt": "Two analysts compare a file layout on paper and on screen beside a model row of homes.",
+        "credit": "AI-assisted editorial illustration by CreditUnionAI News."
+      }
+    },
+    {
+      "id": "labor-ira-relationship-pricing-proposal",
+      "event": "labor-ira-relationship-pricing-proposal",
+      "desk": "News",
+      "reviewed": "1332b5f11397a00b0c4b40fac9b468272e67092852bd155515a60edf4645ae5f",
+      "headline": "Labor proposes IRA relief for relationship pricing programs",
+      "deck": "The proposal includes insured credit unions and sets February 22 as the deadline for comments and hearing requests.",
+      "paragraphs": [
+        "A credit union considering whether to count an IRA toward a member’s relationship benefits has a new proposal to review. The Labor Department’s Employee Benefits Security Administration published a proposed class exemption on December 23. Its definition of a bank includes an insured credit union.",
+        "The proposal addresses benefits whose amount or type depends on an individual’s IRA or similar account. It would allow an individual and certain family members to receive qualifying benefits from a bank or broker-dealer that meets the conditions. The department says three financial institutions already rely on individual exemptions for this kind of arrangement.",
+        "For a product team, the first question is whether the retirement balance changes the benefit someone receives. A proposed class exemption offers a basis for reviewing that design and commenting on its conditions. Publication of the proposal does not put the exemption into effect.",
+        "The department must receive written comments or requests for a hearing by February 22, 2027. Its notice directs submissions to the federal rulemaking portal under application D-12128."
+      ],
+      "beat": "Retirement accounts",
+      "audience": "Credit union product and compliance teams",
+      "takeaway": "Identify which benefits depend on a retirement balance when reviewing the proposal with compliance staff.",
+      "sources": [
+        {
+          "publisher": "Employee Benefits Security Administration",
+          "date": "2026-12-23",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/html/2026-26192.htm"
+        }
+      ],
+      "path": "/news/labor-ira-relationship-pricing-proposal.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "payments-deposits",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "executive",
+        "data-maturity": "practical-now"
+      },
+      "description": "The proposal includes insured credit unions and sets February 22 as the deadline for comments and hearing requests.",
+      "topics": [
+        "Retirement accounts",
+        "Credit union product and compliance teams"
+      ],
+      "related": [
+        {
+          "path": "/news/goldenwest-december-31-loyalty-bonus.html",
+          "anchor": "Goldenwest sets year-end date for record $4.5 million loyalty payout"
+        },
+        {
+          "path": "/news/commonwealth-75th-loyalty-payment.html",
+          "anchor": "Commonwealth deposits more than $2.5 million in member loyalty payments"
+        }
+      ],
+      "image": {
+        "sha256": "2e012a9ffa7216769d703d41b1c52dc3af910e085549f2b176e45c522c5e0721",
+        "caption": "The proposed exemption describes how retirement account balances could count toward relationship benefits.",
+        "alt": "Four colleagues examine two brochures and a worksheet, with one pointing to a savings illustration.",
+        "credit": "AI-assisted editorial illustration by CreditUnionAI News."
+      }
+    },
+    {
+      "id": "dol-december-19-weekly-claims",
+      "event": "dol-december-19-weekly-claims",
+      "desk": "News",
+      "reviewed": "a03eafc6895c22e2f4cc7cb3fcc61cbf76138466abba80f40a30c0ee26b07329",
+      "headline": "Seasonally adjusted new jobless claims hold at 181,000",
+      "deck": "Initial claims were steady in the week ending December 19, while their four-week average fell. Continuing claims cover an earlier week.",
+      "paragraphs": [
+        "Seasonally adjusted new U.S. unemployment insurance claims held at 181,000 in the week ending December 19, the Labor Department reported December 23. The seasonally adjusted four-week average nevertheless dropped by 2,500 to 184,500. One flat weekly reading and a falling average describe different comparisons.",
+        "The department’s separate measure of insured unemployment stood at 1,652,000 for the week ending December 12. That was 19,000 below the revised prior week. The department reduced that earlier estimate from 1,683,000 to 1,671,000. Comparing the latest figure with the old estimate would overstate the decline by 12,000.",
+        "A credit union using the release to monitor household stress can keep the two series on separate lines. Initial claims describe new filings, while the insured unemployment count tracks continuing claims and arrives for an earlier week. Neither measures how many members of a particular credit union have lost income."
+      ],
+      "beat": "Household employment",
+      "audience": "Credit union credit risk teams",
+      "takeaway": "Keep the reference weeks and revisions visible when comparing new claims with continuing claims in a credit report.",
+      "sources": [
+        {
+          "publisher": "U.S. Department of Labor",
+          "date": "2026-12-23",
+          "url": "https://oui.doleta.gov/press/2026/122326.pdf"
+        }
+      ],
+      "path": "/news/dol-december-19-weekly-claims.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "board-strategy",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "executive",
+        "data-maturity": "practical-now"
+      },
+      "description": "Initial claims were steady in the week ending December 19, while their four-week average fell. Continuing claims cover an earlier week.",
+      "topics": [
+        "Household employment",
+        "Credit union credit risk teams"
+      ],
+      "related": [
+        {
+          "path": "/news/initial-claims-december-12.html",
+          "anchor": "New unemployment claims fall to 181,000 as continuing claims rise"
+        },
+        {
+          "path": "/news/bls-state-labor-november.html",
+          "anchor": "Arkansas adds payroll jobs as South Carolina sheds them in November"
+        }
+      ],
+      "image": {
+        "sha256": "59450f259f4c3e6ac86ef11a7ef3f76b8743190ed6f1191ae4d41a455576b100",
+        "caption": "Seasonally adjusted initial claims held steady in the week ending December 19.",
+        "alt": "A woman looks between a paper and an online form at a kitchen table.",
+        "credit": "AI-assisted editorial illustration by CreditUnionAI News."
+      }
+    },
+    {
+      "id": "cfpb-2027-mortgage-escrow-asset-tests",
+      "event": "cfpb-2027-mortgage-escrow-asset-tests",
+      "desk": "News",
+      "reviewed": "80e76484761bf672e3fee2b07fe939f1bd6c33bd0e42bbea85efa5312bbeab42",
+      "headline": "Two asset tests change for mortgage escrow exemptions in 2027",
+      "deck": "The CFPB set separate $2.882 billion and $12.921 billion thresholds. A credit union’s year-end assets answer only part of the eligibility question.",
+      "paragraphs": [
+        "The Consumer Financial Protection Bureau has updated two asset tests used to determine whether certain creditors must establish escrow accounts for higher-priced mortgages. The final rule, published December 22, takes effect January 1, 2027. It makes December 31 balance-sheet figures relevant to the coming year’s review.",
+        "One test looks at the creditor together with affiliates that regularly extended covered first-lien transactions. For 2027, those combined assets must be below $2.882 billion to meet that size criterion. A separate test for certain insured depository institutions and insured credit unions uses the institution’s own assets. Its limit rises from $12.485 billion for 2026 to $12.921 billion for 2027, with institutions at the limit meeting the size condition.",
+        "The larger threshold also comes with an origination test. The institution and its affiliates must have originated no more than 1,000 loans secured by a first lien on a principal dwelling during the preceding calendar year. Other escrow exemption conditions still apply. A mortgage team that checks the balance sheet alone has answered only one part of the question. For loans consummated in 2027 on applications received before April 1, 2027, a creditor may still satisfy the asset criterion under the prior year’s test."
+      ],
+      "beat": "Mortgage compliance",
+      "audience": "Credit union mortgage compliance teams",
+      "takeaway": "Identify the applicable exemption before comparing year-end assets, affiliate activity and origination volume with its conditions.",
+      "sources": [
+        {
+          "publisher": "Consumer Financial Protection Bureau",
+          "date": "2026-12-22",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26045.htm"
+        }
+      ],
+      "path": "/news/cfpb-2027-mortgage-escrow-asset-tests.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "risk-compliance",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "executive",
+        "data-maturity": "practical-now"
+      },
+      "description": "The CFPB set separate $2.882 billion and $12.921 billion thresholds. A credit union’s year-end assets answer only part of the eligibility question.",
+      "topics": [
+        "Mortgage compliance",
+        "Credit union mortgage compliance teams"
+      ],
+      "related": [
+        {
+          "path": "/news/fed-dollar-threshold-proposal.html",
+          "anchor": "Fed proposes five-year indexing for bank regulatory thresholds"
+        },
+        {
+          "path": "/news/mba-december-18-mortgage-applications.html",
+          "anchor": "Mortgage applications fell 6% in the week before Christmas"
+        }
+      ],
+      "image": {
+        "sha256": "065e76f3924e6365a288a6c69410db89c977366c091b22fac62f218ac4db960d",
+        "caption": "The CFPB’s final rule updates two asset thresholds used in mortgage escrow exemption tests.",
+        "alt": "A person compares two documents at a desk with mortgage files and house keys.",
+        "credit": "AI-assisted editorial illustration by CreditUnionAI News."
+      }
+    },
+    {
+      "id": "dupage-parent-education-match",
+      "event": "dupage-parent-education-match",
+      "desk": "News",
+      "reviewed": "ec6bde2507bc86844c8f19ac45ea2e6384d7efe4006fa2a67ebc500e6f9a868b",
+      "headline": "DuPage’s contribution took a family support campaign beyond its match",
+      "deck": "DuPage reported a $10,589 campaign total. Members and community donors raised $3,853, and the credit union said it matched their gifts and gave more.",
+      "paragraphs": [
+        "DuPage Credit Union reported December 23 that its month-long campaign for a local parent education program raised $10,589. Members and community donors supplied $3,853 during the drive, held as part of the credit union’s 70th anniversary.",
+        "DuPage said it matched those donations dollar for dollar and contributed additional funds. For a community relations team weighing a similar campaign, that distinction matters. The credit union committed to matching what its donors gave and then chose to go beyond that commitment.",
+        "The DuPage Regional Office of Education’s Parents as Teachers program offers home visits and parent education from pregnancy through age three. According to the credit union, the donations will purchase items based on each family’s needs. The total raised measures funds available for that purpose. The release gives no count of families already served with those funds."
+      ],
+      "beat": "Community programs",
+      "audience": "Credit union community relations teams",
+      "takeaway": "The campaign paired a dollar-for-dollar match with an additional credit union gift. Its reported total describes fundraising, while family outcomes have yet to be reported.",
+      "sources": [
+        {
+          "publisher": "DuPage Credit Union",
+          "date": "2026-12-23",
+          "url": "https://www.cuinsight.com/press-release/dupage-credit-union-donation-match-raises-10589-to-support-local-families-during-the-holidays/"
+        }
+      ],
+      "path": "/news/dupage-parent-education-match.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "member-service",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "executive",
+        "data-maturity": "practical-now"
+      },
+      "description": "DuPage reported a $10,589 campaign total. Members and community donors raised $3,853, and the credit union said it matched their gifts and gave more.",
+      "topics": [
+        "Community programs",
+        "Credit union community relations teams"
+      ],
+      "related": [
+        {
+          "path": "/news/blue-eagle-staff-funded-teacher-grants.html",
+          "anchor": "Blue Eagle awards $5,475 in classroom grants to 12 teachers"
+        },
+        {
+          "path": "/news/directions-classroom-grants-fall-2026.html",
+          "anchor": "Directions Credit Union spreads $16,400 across 43 classroom projects"
+        }
+      ],
+      "image": {
+        "sha256": "92c1ac8535689c53800a381f7d92e623775cb177955b861384c56649bb539dcd",
+        "caption": "The DuPage campaign supports a home visiting program for families with young children.",
+        "alt": "An educator stacks wooden blocks beside a toddler as another adult looks on.",
+        "credit": "AI-assisted editorial illustration by CreditUnionAI News."
+      }
+    },
+    {
+      "id": "irs-coverdell-school-expense-guidance",
+      "event": "irs-coverdell-school-expense-guidance",
+      "desk": "News",
+      "reviewed": "41fb64e2600059f088cc907614ada0dece10771d07980124296b36f9e02ccb76",
+      "headline": "IRS notice explains school expenses for Coverdell accounts",
+      "deck": "Treasury and the IRS are preparing proposed regulations. Their interim guidance distinguishes a student’s school needs from general household spending.",
+      "paragraphs": [
+        "A computer or a bus ride can have an educational purpose, but its label alone does not establish how it was used. A December 23 Treasury and IRS notice explains how the agencies approach qualified elementary and secondary education expenses under the rules for Coverdell Education Savings Accounts.",
+        "The agencies distinguish purchases that primarily support a student’s instruction, tutoring, school activities or technology needs from spending for general household use or family enrichment. The notice also addresses when homeschools and other arrangements may qualify as schools under state law. For credit union staff fielding an account question, the useful starting point is the expense and the student’s use of it.",
+        "The same definitions feed into a separate federal tax credit for contributions to scholarship-granting organizations. The IRS says states may choose to participate in that program beginning in 2027. A withdrawal from a member’s Coverdell account and a contribution to a scholarship organization are different transactions.",
+        "Treasury and the IRS announced plans for proposed regulations. Until those proposals appear in the Federal Register, the notice permits reliance on its guidance when all applicable conditions are satisfied. It also says anyone relying on the notice must keep records sufficient to establish that an expense meets those requirements."
+      ],
+      "beat": "Education savings",
+      "audience": "Credit union deposit and member service teams",
+      "takeaway": "When a member asks about a school purchase, distinguish the purpose of the expense, the type of account and the need for supporting records.",
+      "sources": [
+        {
+          "publisher": "Internal Revenue Service",
+          "date": "2026-12-23",
+          "url": "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-for-the-education-freedom-tax-credit"
+        },
+        {
+          "publisher": "U.S. Treasury and Internal Revenue Service",
+          "date": "2026-12-23",
+          "url": "https://www.irs.gov/pub/irs-drop/n-27-03.pdf"
+        }
+      ],
+      "path": "/news/irs-coverdell-school-expense-guidance.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "member-service",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "executive",
+        "data-maturity": "practical-now"
+      },
+      "description": "Treasury and the IRS are preparing proposed regulations. Their interim guidance distinguishes a student’s school needs from general household spending.",
+      "topics": [
+        "Education savings",
+        "Credit union deposit and member service teams"
+      ],
+      "related": [
+        {
+          "path": "/news/ascentra-2027-member-scholarships.html",
+          "anchor": "Ascentra opens three scholarship tracks for its student members"
+        },
+        {
+          "path": "/news/dcuc-military-financial-education-offer.html",
+          "anchor": "Defense credit unions offer to help deliver financial education on base"
+        }
+      ],
+      "image": {
+        "sha256": "168374397bc4b303dbf4c3adf28b6f38b6c2c1021ad22ff23a06681b41fafa68",
+        "caption": "The IRS notice addresses how elementary and secondary school expenses qualify under education savings rules.",
+        "alt": "A student and an adult sort books at a table with a pencil case and a bus pass.",
         "credit": "AI-assisted editorial illustration by CreditUnionAI News."
       }
     }

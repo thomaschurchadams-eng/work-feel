@@ -3,6 +3,222 @@
   "description": "Append one normalized record after each production publication. The scoring engine uses the trailing 28 and 90 days to prevent repetition and identify coverage gaps.",
   "articles": [
     {
+      "id": "canada-october-payroll-health-retail",
+      "eventKey": "canada-october-payroll-health-retail",
+      "section": "news",
+      "title": "Canadian health care and social assistance payrolls rose as retail jobs fell",
+      "url": "/news/canada-october-payroll-health-retail.html",
+      "publishedAt": "2026-12-27",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223b-eng.htm",
+      "sourcePublishedAt": "2026-12-23",
+      "beat": "Canadian economy",
+      "functions": [
+        "board-strategy"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "executive",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/statcan-october-gdp-goods-services-split.html",
+        "/news/canada-october-retail-sales.html"
+      ]
+    },
+    {
+      "id": "fourleaf-queens-branch-openings",
+      "eventKey": "fourleaf-queens-branch-openings",
+      "section": "news",
+      "title": "FourLeaf doubles its Queens network to eight branches",
+      "url": "/news/fourleaf-queens-branch-openings.html",
+      "publishedAt": "2026-12-27",
+      "sourceUrl": "https://docs.fourleaffcu.com/press/2026/FourLeaf-Queens-Expansion-2026.pdf",
+      "sourcePublishedAt": "2026-12-21",
+      "beat": "Branch operations",
+      "functions": [
+        "operations"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "executive",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/consumers-north-muskegon-video-teller.html",
+        "/news/metro-credit-union-quincy-branch.html"
+      ]
+    },
+    {
+      "id": "home4good-three-state-housing-awards",
+      "eventKey": "home4good-three-state-housing-awards",
+      "section": "news",
+      "title": "Home4Good awards $7.25 million for 119 housing projects",
+      "url": "/news/home4good-three-state-housing-awards.html",
+      "publishedAt": "2026-12-27",
+      "sourceUrl": "https://www.fhlb-pgh.com/files/resources/892/fhlbank-pittsburgh-announces--7.25-million-in-grants-to-address-homelessness.pdf",
+      "sourcePublishedAt": "2026-12-23",
+      "beat": "Community development",
+      "functions": [
+        "board-strategy"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "executive",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/create-credit-union-lighthouse-ahead-grant.html",
+        "/news/virginia-cu-roanoke-career-center-commitment.html"
+      ]
+    },
+    {
+      "id": "agency-mbs-score-disclosure-february",
+      "eventKey": "agency-mbs-score-disclosure-february",
+      "section": "news",
+      "title": "Fannie Mae and Freddie Mac move score disclosures to February",
+      "url": "/news/agency-mbs-score-disclosure-february.html",
+      "publishedAt": "2026-12-27",
+      "sourceUrl": "https://capitalmarkets.fanniemae.com/mortgage-backed-securities/single-family-mbs/fannie-mae-provides-update-mbs-disclosure-enhancements",
+      "sourcePublishedAt": "2026-12-21",
+      "beat": "Mortgage operations",
+      "functions": [
+        "finance-treasury"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "executive",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/freddie-december-24-mortgage-benchmark.html",
+        "/news/fannie-2027-rpl1-sale.html"
+      ]
+    },
+    {
+      "id": "labor-ira-relationship-pricing-proposal",
+      "eventKey": "labor-ira-relationship-pricing-proposal",
+      "section": "news",
+      "title": "Labor proposes IRA relief for relationship pricing programs",
+      "url": "/news/labor-ira-relationship-pricing-proposal.html",
+      "publishedAt": "2026-12-27",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/html/2026-26192.htm",
+      "sourcePublishedAt": "2026-12-23",
+      "beat": "Retirement accounts",
+      "functions": [
+        "payments-deposits"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "executive",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/goldenwest-december-31-loyalty-bonus.html",
+        "/news/commonwealth-75th-loyalty-payment.html"
+      ]
+    },
+    {
+      "id": "dol-december-19-weekly-claims",
+      "eventKey": "dol-december-19-weekly-claims",
+      "section": "news",
+      "title": "Seasonally adjusted new jobless claims hold at 181,000",
+      "url": "/news/dol-december-19-weekly-claims.html",
+      "publishedAt": "2026-12-27",
+      "sourceUrl": "https://oui.doleta.gov/press/2026/122326.pdf",
+      "sourcePublishedAt": "2026-12-23",
+      "beat": "Household employment",
+      "functions": [
+        "board-strategy"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "executive",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/initial-claims-december-12.html",
+        "/news/bls-state-labor-november.html"
+      ]
+    },
+    {
+      "id": "cfpb-2027-mortgage-escrow-asset-tests",
+      "eventKey": "cfpb-2027-mortgage-escrow-asset-tests",
+      "section": "news",
+      "title": "Two asset tests change for mortgage escrow exemptions in 2027",
+      "url": "/news/cfpb-2027-mortgage-escrow-asset-tests.html",
+      "publishedAt": "2026-12-27",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26045.htm",
+      "sourcePublishedAt": "2026-12-22",
+      "beat": "Mortgage compliance",
+      "functions": [
+        "risk-compliance"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "executive",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/fed-dollar-threshold-proposal.html",
+        "/news/mba-december-18-mortgage-applications.html"
+      ]
+    },
+    {
+      "id": "dupage-parent-education-match",
+      "eventKey": "dupage-parent-education-match",
+      "section": "news",
+      "title": "DuPage’s contribution took a family support campaign beyond its match",
+      "url": "/news/dupage-parent-education-match.html",
+      "publishedAt": "2026-12-27",
+      "sourceUrl": "https://www.cuinsight.com/press-release/dupage-credit-union-donation-match-raises-10589-to-support-local-families-during-the-holidays/",
+      "sourcePublishedAt": "2026-12-23",
+      "beat": "Community programs",
+      "functions": [
+        "member-service"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "executive",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/blue-eagle-staff-funded-teacher-grants.html",
+        "/news/directions-classroom-grants-fall-2026.html"
+      ]
+    },
+    {
+      "id": "irs-coverdell-school-expense-guidance",
+      "eventKey": "irs-coverdell-school-expense-guidance",
+      "section": "news",
+      "title": "IRS notice explains school expenses for Coverdell accounts",
+      "url": "/news/irs-coverdell-school-expense-guidance.html",
+      "publishedAt": "2026-12-27",
+      "sourceUrl": "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-for-the-education-freedom-tax-credit",
+      "sourcePublishedAt": "2026-12-23",
+      "beat": "Education savings",
+      "functions": [
+        "member-service"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "executive",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/ascentra-2027-member-scholarships.html",
+        "/news/dcuc-military-financial-education-offer.html"
+      ]
+    },
+    {
       "id": "bea-third-quarter-state-output",
       "eventKey": "bea-third-quarter-state-output",
       "section": "news",
