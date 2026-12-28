@@ -1,34 +1,63 @@
 {
-  "base": "8598cc5843c9c65db5a867fcc709e12cb94b72bd",
-  "at": "2026-12-28T20:04:43Z",
+  "base": "e61f1460fc4914976cbc52f88edd9a2d4483eff9",
+  "at": "2026-12-28T20:24:11Z",
   "edition": "2026-12-28",
   "items": [
     {
-      "id": "cuanswers-december-28-sage-direct-statement-inserts",
-      "event": "cuanswers-december-28-sage-direct-statement-inserts",
+      "id": "fedcash-richmond-december-29-ordering",
+      "event": "fedcash-richmond-december-29-ordering",
       "desk": "Alert",
-      "reviewed": "765dbbe6bbc930dd6aea733d97239a5a1142c2191defd8bbe332954bbde4430d",
-      "headline": "December 28 is the Sage Direct deadline for year-end statement inserts",
-      "deck": "CU*Answers says inserts for December statements must reach Sage Direct by December 28, including any special inserts requested by an auditor.",
+      "reviewed": "34961d8320582f8ab7985c037221233be54d9f66d629064f9d93916d54c2207b",
+      "headline": "Richmond Fed cash orders for December 30 carrier release are due December 29",
+      "deck": "The Richmond Fed’s New Year schedule moves the order date to Tuesday, December 29, for cash scheduled for release to a carrier on Wednesday, December 30.",
       "paragraphs": [
-        "The CU*Answers year-end guide sets December 28 as the delivery date for statement inserts at Sage Direct. Credit unions using a different statement printer should follow that printer’s instructions.",
-        "When a credit union uses year-end statements as substitute 1099-INT forms, the guide directs it to leave the insert instructions blank. Sage supplies the tax instructions, and the credit union cannot include marketing inserts such as newsletters."
+        "For a regular Thursday, December 31 order, the Richmond Fed lists Wednesday, December 30 as the last order day and Thursday, December 31 for release to the carrier.",
+        "For a regular Friday, January 1 order, the last order day is Thursday, December 31. Release to the carrier is scheduled for Monday, January 4. The published dates describe release to the carrier, which can differ from delivery to a branch."
       ],
-      "beat": "Member statements",
-      "audience": "Statement operations teams at CU*Answers online credit unions using Sage Direct",
-      "takeaway": "Check whether the statement doubles as a tax form before including inserts.",
+      "beat": "Cash operations",
+      "audience": "Credit union cash operations teams served by the Richmond Fed’s Richmond, Baltimore or Charlotte offices",
+      "takeaway": "Use the carrier release date to plan the order.",
       "sources": [
         {
-          "publisher": "CU*Answers · Year-End Processing Guide for Online Credit Unions, pp. 24 and 43",
-          "date": "2026-12-14",
-          "url": "https://www.cuanswers.com/wp-content/uploads/YearEndGuideOnline.pdf"
+          "publisher": "Federal Reserve Financial Services · Richmond holiday ordering schedule",
+          "date": "2026-02-11",
+          "url": "https://www.frbservices.org/about/holiday-schedules/2026-richmond-schedule/"
         }
       ],
-      "action": "Confirm delivery of any permitted December inserts with the statement team today.",
-      "urgency": "The issuer lists December 28, 2026, without a cutoff hour.",
+      "action": "Check the regular order day and submit the order by the corresponding holiday order date.",
+      "urgency": "The first listed order deadline is December 29, 2026.",
       "timing": {
         "kind": "deadline",
-        "date": "2026-12-28",
+        "date": "2026-12-29",
+        "checkedOn": "2026-12-28"
+      }
+    },
+    {
+      "id": "cuanswers-1098-vli-december-31-collateral-cutoff",
+      "event": "cuanswers-1098-vli-december-31-collateral-cutoff",
+      "desk": "Alert",
+      "reviewed": "ba605909ae3aaac635f5918f1f5d13625f0ab8fd493cf44a802aabf19544cac5",
+      "headline": "CU*Answers sets December 31 cutoff for vehicle collateral on 1098-VLI forms",
+      "deck": "CU*Answers captures vehicle collateral on December 31. Before the snapshot, check vehicle identification numbers and clear duplicate records. For closed loans, run the batch update in Tool #1210 before December 31.",
+      "paragraphs": [
+        "CU*Answers says CBX captures collateral in its December historical files. A later collateral edit will not appear on the 2026 form. On January 1, the system creates tax records for loans with eligible collateral flagged at year-end.",
+        "From January 1 through January 6, staff can review tax records in Tool #1014 and use Tool #899 to add a missing record or adjust an amount. January 6 is the deadline for adjustments before forms are printed."
+      ],
+      "beat": "Lending operations",
+      "audience": "Lending operations and tax reporting teams using CBX for Form 1098-VLI",
+      "takeaway": "Verify the collateral before the December snapshot and the tax record after it.",
+      "sources": [
+        {
+          "publisher": "CU*Answers · Year-End Bulletin and 1098-VLI FAQ",
+          "date": "2026-12-16",
+          "url": "https://www.cuanswers.com/2026/12/2026-year-end-bulletin-1098-faq/"
+        }
+      ],
+      "action": "Check eligible vehicle records before year-end, then review the generated tax records from January 1 through January 6.",
+      "urgency": "The collateral cutoff is December 31, 2026.",
+      "timing": {
+        "kind": "deadline",
+        "date": "2026-12-31",
         "checkedOn": "2026-12-28"
       }
     }
