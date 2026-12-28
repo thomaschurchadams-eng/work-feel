@@ -46,6 +46,13 @@ body main #daily-edition .edition-card h2 {font-size:clamp(1.4rem,2vw,1.8rem)}
 body main .edition-full header h2 {font:500 clamp(2.05rem,4.5vw,3.7rem)/1.08 var(--font-display);letter-spacing:-.035em;margin:.5rem 0 .75rem}
 .edition-full a {color:#006650;text-decoration:underline;text-underline-offset:.2em}
 .edition-full .article-summary {font:1.28rem/1.5 var(--font-display)}
+/* Preserve the opening word boundary in the expanded edition reader. */
+body main .edition-full .article-body > p:first-child::first-letter {
+  font: inherit;
+  color: inherit;
+  float: none;
+  margin: 0;
+}
 .edition-full .article-body p {font:1.13rem/1.67 var(--font-display);margin:.9rem 0}
 .edition-full figure {margin:1.4rem 0}
 /* Inline and standalone readers use the text column, even outside a .section.
