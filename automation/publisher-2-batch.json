@@ -1,91 +1,38 @@
 {
-  "base": "2dbcdeb6b4c5dfae6e8394f3b6d670125dc17b70",
-  "at": "2026-12-27T20:10:22Z",
-  "edition": "2026-12-27",
+  "base": "520b008ea5938e8e5459ab794eae95ea936d8d7a",
+  "at": "2026-12-28T10:09:51Z",
+  "edition": "2026-12-28",
   "items": [
     {
-      "id": "fedcash-new-york-new-year-2027-order-cutoff",
-      "event": "fedcash-new-york-new-year-2027-order-cutoff",
+      "id": "cuanswers-january-6-integrations-test",
+      "event": "cuanswers-january-6-integrations-test",
       "desk": "Alert",
-      "reviewed": "89fa1aa7e884af8de99f8907f9a7f56402073ca92b34aeece7aa01872951e66d",
-      "headline": "New York Fed cash orders placed before noon December 31 qualify for January 4 pickup",
-      "deck": "The New York Fed lists Tuesday, January 5, for orders placed after noon Eastern on New Year's Eve.",
+      "reviewed": "7d62a2ea31efc325e6a4df42296e2506d8eded27e63d378d180884a16f8465f8",
+      "headline": "January 6 test may briefly interrupt lending and remote deposits for CU*Answers clients",
+      "deck": "CU*Answers plans to run its integrations systems on secondary servers from 7 to 8 a.m. Eastern on Wednesday, January 6, 2027.",
       "paragraphs": [
-        "The schedule applies to armored-carrier pickup at the New York Fed.",
-        "Credit unions should confirm their carrier's delivery date separately."
+        "CU*Answers says credit unions across its network may see temporary interruptions as it tests its backup integrations systems. The notice covers lending systems, remote deposit capture, payment vendors, the AutenticateMe service and instant issuance.",
+        "The hour is the scheduled test window. CU*Answers describes interruptions as possible and asks clients to report any issues during the exercise to Client Services."
       ],
-      "beat": "Cash operations",
-      "audience": "Credit unions that order currency from the New York Fed",
-      "takeaway": "Confirm the pickup date and the delivery date separately.",
+      "beat": "Member service",
+      "audience": "CU*Answers Online, Self-Processor, CUaxis and Site-Four credit unions",
+      "takeaway": "Brief the opening shift on the test window and how to report problems.",
       "sources": [
         {
-          "publisher": "Federal Reserve Financial Services",
-          "date": "2026-12-14",
-          "url": "https://www.frbservices.org/about/holiday-schedules/2027-new-years-day-holiday-instructions/"
+          "publisher": "CU*Answers",
+          "date": "2026-12-18",
+          "url": "https://www.cuanswers.com/2026/12/mark-your-calendar-ha-rollover-for-integrationsweb-occurring-1-6-27/"
         }
       ],
-      "action": "Place the order before noon Eastern on December 31 for Monday pickup.",
-      "urgency": "Noon Eastern on Thursday, December 31, 2026.",
+      "action": "Brief lending, deposit and card staff before the window. Report issues during the test to CU*Answers Client Services.",
+      "urgency": "Wednesday, January 6, 2027, from 7 to 8 a.m. Eastern.",
       "timing": {
-        "kind": "deadline",
-        "date": "2026-12-31",
-        "checkedOn": "2026-12-26",
-        "endsAt": "2026-12-31T12:00:00-05:00",
-        "timeLabel": "Before noon Eastern"
+        "kind": "service",
+        "date": "2027-01-06",
+        "checkedOn": "2026-12-28",
+        "endsAt": "2027-01-06T08:00:00-05:00",
+        "timeLabel": "7–8 a.m. Eastern"
       }
-    },
-    {
-      "id": "ncua-mbl-transition-rule-january-4",
-      "event": "ncua-mbl-transition-rule-january-4",
-      "desk": "Alert",
-      "reviewed": "9469c95dcc4081b4e9bc3d737ece20e4911f3df69e3fa4f5db57017c5bce63e6",
-      "headline": "Comments on NCUA’s commercial lending transition rule are due January 4",
-      "deck": "NCUA is accepting comments on the removal of a transition provision in its commercial lending regulation.",
-      "paragraphs": [
-        "Section 723.9 dealt with certain credit unions operating under NCUA-approved waivers or supervisory actions when the agency changed its commercial lending framework in 2016.",
-        "The interim final rule took effect November 4, 2026. January 4 is the comment deadline."
-      ],
-      "beat": "Commercial lending",
-      "audience": "Credit union commercial lending and compliance teams considering a comment",
-      "takeaway": "The comment period concerns the old transition provision.",
-      "sources": [
-        {
-          "publisher": "National Credit Union Administration",
-          "date": "2026-11-05",
-          "url": "https://ncua.gov/news/events/2027/comments-mbl-interim-final-rule-due-january-4"
-        }
-      ],
-      "action": "Use the Regulations.gov link on NCUA’s event page and allow time for NCUA to receive the submission by January 4.",
-      "urgency": "Comments must be received by January 4, 2027.",
-      "timing": {
-        "kind": "deadline",
-        "date": "2027-01-04",
-        "checkedOn": "2026-12-27"
-      }
-    },
-    {
-      "id": "nacha-iat-contact-registration-january-1",
-      "event": "nacha-iat-contact-registration-january-1",
-      "desk": "Alert",
-      "reviewed": "e20d582e664b2eefde747c1c41d29f27a3fc28c94daabe6526f146001d6371fd",
-      "headline": "Nacha requires international ACH contacts in its registry starting January 1",
-      "deck": "Credit unions that participate in the ACH Network must register a contact for handling international ACH transactions starting January 1, 2027.",
-      "paragraphs": [
-        "Participating institutions can list a primary and a secondary contact, with each person’s name, title, email address and phone number. They can instead list a department email address and working phone number.",
-        "The listed email and phone must be monitored and answered during normal business hours for inquiries from other financial institutions."
-      ],
-      "beat": "ACH operations",
-      "audience": "ACH operations teams at participating credit unions",
-      "takeaway": "An existing ACH operations contact can also serve as the international contact if that person handles both functions.",
-      "sources": [
-        {
-          "publisher": "Nacha",
-          "date": "2026-08-14",
-          "url": "https://www.nacha.org/rules/registration-iat-contacts-ach-contact-registry"
-        }
-      ],
-      "action": "Check the international ACH transaction entry in Nacha’s ACH Contact Registry and add the required contact details.",
-      "urgency": "The registration requirement takes effect January 1, 2027."
     }
   ]
 }
