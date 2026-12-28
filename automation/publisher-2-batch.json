@@ -1,91 +1,572 @@
 {
-  "base": "2dbcdeb6b4c5dfae6e8394f3b6d670125dc17b70",
-  "at": "2026-12-27T20:10:22Z",
-  "edition": "2026-12-27",
+  "base": "520b008ea5938e8e5459ab794eae95ea936d8d7a",
+  "at": "2026-12-28T10:23:30Z",
+  "edition": "2026-12-28",
   "items": [
     {
-      "id": "fedcash-new-york-new-year-2027-order-cutoff",
-      "event": "fedcash-new-york-new-year-2027-order-cutoff",
-      "desk": "Alert",
-      "reviewed": "89fa1aa7e884af8de99f8907f9a7f56402073ca92b34aeece7aa01872951e66d",
-      "headline": "New York Fed cash orders placed before noon December 31 qualify for January 4 pickup",
-      "deck": "The New York Fed lists Tuesday, January 5, for orders placed after noon Eastern on New Year's Eve.",
+      "id": "farm-operating-loans-commercial-fishing",
+      "event": "farm-operating-loans-commercial-fishing",
+      "desk": "News",
+      "reviewed": "b85030282aaad518d895ae2ab0aa44ade520e12a7ea514eda82864ce77e48969",
+      "headline": "New farm law brings commercial fishing vessels into USDA operating loans",
+      "deck": "The signed law covers direct and guaranteed operating loans for specified vessel costs and gives USDA a year to integrate eligible fishing businesses.",
       "paragraphs": [
-        "The schedule applies to armored-carrier pickup at the New York Fed.",
-        "Credit unions should confirm their carrier's delivery date separately."
-      ],
-      "beat": "Cash operations",
-      "audience": "Credit unions that order currency from the New York Fed",
-      "takeaway": "Confirm the pickup date and the delivery date separately.",
-      "sources": [
-        {
-          "publisher": "Federal Reserve Financial Services",
-          "date": "2026-12-14",
-          "url": "https://www.frbservices.org/about/holiday-schedules/2027-new-years-day-holiday-instructions/"
-        }
-      ],
-      "action": "Place the order before noon Eastern on December 31 for Monday pickup.",
-      "urgency": "Noon Eastern on Thursday, December 31, 2026.",
-      "timing": {
-        "kind": "deadline",
-        "date": "2026-12-31",
-        "checkedOn": "2026-12-26",
-        "endsAt": "2026-12-31T12:00:00-05:00",
-        "timeLabel": "Before noon Eastern"
-      }
-    },
-    {
-      "id": "ncua-mbl-transition-rule-january-4",
-      "event": "ncua-mbl-transition-rule-january-4",
-      "desk": "Alert",
-      "reviewed": "9469c95dcc4081b4e9bc3d737ece20e4911f3df69e3fa4f5db57017c5bce63e6",
-      "headline": "Comments on NCUA’s commercial lending transition rule are due January 4",
-      "deck": "NCUA is accepting comments on the removal of a transition provision in its commercial lending regulation.",
-      "paragraphs": [
-        "Section 723.9 dealt with certain credit unions operating under NCUA-approved waivers or supervisory actions when the agency changed its commercial lending framework in 2016.",
-        "The interim final rule took effect November 4, 2026. January 4 is the comment deadline."
+        "A commercial fishing vessel can qualify as a farm for a defined part of the federal operating-loan program under the farm law signed December 23. Section 5221 brings individuals and entities engaged in commercial fishing within the relevant definitions for direct and guaranteed loans. For a credit union that works with fishing businesses, the loan purpose is the first distinction to check.",
+        "The text limits the permitted use for these borrowers to acquiring, operating or maintaining a commercial fishing vessel. Its commercial-fishing definition covers catch intended for commerce or entering commerce through sale, barter or trade. It does not extend the provision to recreational boat purchases.",
+        "The law gives the agriculture secretary up to one year after enactment to take the steps needed to integrate eligible participants. That is a deadline for the agency. It supplies neither an application opening date nor an approval for a particular vessel. The secretary must also consult the administrator of the National Oceanic and Atmospheric Administration before making a vessel loan under this provision. Lenders can identify potentially eligible costs while checking the current USDA process separately."
       ],
       "beat": "Commercial lending",
-      "audience": "Credit union commercial lending and compliance teams considering a comment",
-      "takeaway": "The comment period concerns the old transition provision.",
+      "audience": "agricultural and coastal business lenders",
+      "takeaway": "Identify vessel costs and check current USDA implementation instructions before promising a borrower financing.",
       "sources": [
         {
-          "publisher": "National Credit Union Administration",
-          "date": "2026-11-05",
-          "url": "https://ncua.gov/news/events/2027/comments-mbl-interim-final-rule-due-january-4"
+          "publisher": "The White House",
+          "date": "2026-12-23",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/"
+        },
+        {
+          "publisher": "U.S. Congress, enrolled H.R. 11270, section 5221",
+          "date": "2026-12-23",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/pdf/BILLS-119hr11270enr.pdf"
+        },
+        {
+          "publisher": "The White House",
+          "date": "2026-12-23",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/"
         }
       ],
-      "action": "Use the Regulations.gov link on NCUA’s event page and allow time for NCUA to receive the submission by January 4.",
-      "urgency": "Comments must be received by January 4, 2027.",
-      "timing": {
-        "kind": "deadline",
-        "date": "2027-01-04",
-        "checkedOn": "2026-12-27"
+      "path": "/news/farm-operating-loans-commercial-fishing.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The signed law covers direct and guaranteed operating loans for specified vessel costs and gives USDA a year to integrate eligible fishing businesses.",
+      "topics": [
+        "lending-collections"
+      ],
+      "related": [
+        {
+          "path": "/news/indiana-members-business-development-grants.html",
+          "anchor": "Indiana Members routes two business grants through its wholesale bank"
+        },
+        {
+          "path": "/news/senate-regulatory-tailoring-capital-access.html",
+          "anchor": "Senate bill would raise BSA thresholds and change several credit union rules"
+        }
+      ],
+      "image": {
+        "sha256": "73315b3940fa919a140965da4982eb32f0a7c5ceafa97acacbe0d17fd20d9acb",
+        "caption": "The law limits these operating loans for commercial fishing to vessel acquisition, operation or maintenance.",
+        "alt": "A fishing vessel with a raised boom and net lies off a dock.",
+        "credit": "CreditUnionAI News · AI-assisted editorial illustration"
       }
     },
     {
-      "id": "nacha-iat-contact-registration-january-1",
-      "event": "nacha-iat-contact-registration-january-1",
-      "desk": "Alert",
-      "reviewed": "e20d582e664b2eefde747c1c41d29f27a3fc28c94daabe6526f146001d6371fd",
-      "headline": "Nacha requires international ACH contacts in its registry starting January 1",
-      "deck": "Credit unions that participate in the ACH Network must register a contact for handling international ACH transactions starting January 1, 2027.",
+      "id": "cuanswers-november-core-rollover-results",
+      "event": "cuanswers-november-core-rollover-results",
+      "desk": "News",
+      "reviewed": "864da17bc872b1467de861716ae122c605f50dce5280cb14f66502c4a80da032",
+      "headline": "CU*Answers reports different recovery outcomes for two core systems",
+      "deck": "Both backup environments carried live transactions. One switch ran past its planned window, and three credit unions that had joined that system needed fixes.",
       "paragraphs": [
-        "Participating institutions can list a primary and a secondary contact, with each person’s name, title, email address and phone number. They can instead list a department email address and working phone number.",
-        "The listed email and phone must be monitored and answered during normal business hours for inquiries from other financial institutions."
+        "A backup core can carry a week of transactions and still leave individual credit unions with gaps. CU*Answers’ December 24 release on two November exercises documents both outcomes. The first environment handled production for the week, but the initial switch ran past its planned window. Online and mobile banking returned at about 9:48 a.m. Eastern on November 8, according to the detailed report.",
+        "Two credit unions that joined since the previous exercise had some transaction history missing on the backup. CU*Answers says it copied the records and confirmed replication. A third credit union, converting that week, had a separate card-processing issue. Its debit cards were processing live by 1:30 p.m. Eastern on November 9.",
+        "The second environment met its test objectives. Its report records a print-queue problem that affected back-office staff and was addressed the same morning. For a conversion team, a useful acceptance check is to retrieve a recent transaction and verify card processing for its own institution after the switch. A platform-wide recovery time cannot answer either question."
       ],
-      "beat": "ACH operations",
-      "audience": "ACH operations teams at participating credit unions",
-      "takeaway": "An existing ACH operations contact can also serve as the international contact if that person handles both functions.",
+      "beat": "Technology",
+      "audience": "core conversion and business continuity teams",
+      "takeaway": "Ask for evidence that each newly converted credit union’s records and card services work on the backup system.",
       "sources": [
         {
-          "publisher": "Nacha",
-          "date": "2026-08-14",
-          "url": "https://www.nacha.org/rules/registration-iat-contacts-ach-contact-registry"
+          "publisher": "CU*Answers",
+          "date": "2026-12-24",
+          "url": "https://www.cuanswers.com/2026/12/the-pulse-ha-rollover-results-now-available-3/"
+        },
+        {
+          "publisher": "CU*Answers",
+          "date": "2026-12-24",
+          "url": "https://www.cuanswers.com/wp-content/uploads/2026_11_CUAPROD_HA_Rollover_Gap_Analysis_Report_FINAL.pdf"
+        },
+        {
+          "publisher": "CU*Answers",
+          "date": "2026-12-24",
+          "url": "https://www.cuanswers.com/wp-content/uploads/2026_11_CUAPROD2_HA_Rollover_Gap_Analysis_Report_FINAL.pdf.pdf"
         }
       ],
-      "action": "Check the international ACH transaction entry in Nacha’s ACH Contact Registry and add the required contact details.",
-      "urgency": "The registration requirement takes effect January 1, 2027."
+      "path": "/news/cuanswers-november-core-rollover-results.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "vendor-management",
+        "data-technology": "core-api-cloud",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Both backup environments carried live transactions. One switch ran past its planned window, and three credit unions that had joined that system needed fixes.",
+      "topics": [
+        "vendor-management"
+      ],
+      "related": [
+        {
+          "path": "/news/switchthink-2026-client-additions.html",
+          "anchor": "SwitchThink signs 23 credit unions and reports 14 core go-lives"
+        },
+        {
+          "path": "/news/navy-federal-verizon-campus-wireless.html",
+          "anchor": "Verizon to upgrade indoor wireless across 24 Navy Federal buildings"
+        }
+      ],
+      "image": {
+        "sha256": "39e4627e95592acb665ab53a839111872d0c9066009e6a7b11e337e19bbdc978",
+        "caption": "CU*Answers found that a backup environment could process transactions while individual credit unions still needed fixes.",
+        "alt": "A technician holds a sheet marked with a check between three server racks.",
+        "credit": "CreditUnionAI News · AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "fed-research-ai-forecast-errors",
+      "event": "fed-research-ai-forecast-errors",
+      "desk": "News",
+      "reviewed": "262e0d301c15ebcc49a277ef3f07792990a41812b9b138304fcfb37ed91bfe4b",
+      "headline": "AI research links forecasting accuracy to how firms expected to use the technology",
+      "deck": "A new Federal Reserve discussion paper separates AI used to improve decisions from AI used to carry out tasks more efficiently.",
+      "paragraphs": [
+        "A preliminary paper distributed by the Federal Reserve Board on December 22 finds that firms more exposed to AI as a source of information subsequently reduced their revenue forecast errors by more. The researchers used earnings-call transcripts from before ChatGPT’s November 2022 release to distinguish decision-making uses from tools that make tasks more efficient.",
+        "From 2023 to 2025, companies one standard deviation higher on the information-exposure measure recorded a 1.62-percentage-point larger decline in management’s revenue-guidance error. Greater exposure to task execution also predicted faster growth in sales per worker, but showed little change in forecast accuracy. The exposure measures come from firms’ language, rather than a randomized technology rollout.",
+        "For a credit union weighing a forecasting assistant against a document-processing tool, that distinction suggests different tests. A forecasting pilot can compare estimates recorded in advance with realized outcomes. A processing pilot can measure time per completed file alongside errors. The authors studied companies issuing earnings guidance, and their estimates establish no expected return for a credit union pilot."
+      ],
+      "beat": "AI and operations",
+      "audience": "credit union executives assessing AI projects",
+      "takeaway": "Track forecast misses for decision tools and time or cost per task for execution tools.",
+      "sources": [
+        {
+          "publisher": "Federal Reserve Board, International Finance Discussion Papers",
+          "date": "2026-12-22",
+          "url": "https://www.federalreserve.gov/econres/ifdp/the-information-value-of-artificial-intelligence-evidence-from-firm-growth-and-labor-allocation.htm"
+        },
+        {
+          "publisher": "Federal Reserve Board, International Finance Discussion Papers",
+          "date": "2026-12-22",
+          "url": "https://www.federalreserve.gov/econres/ifdp/files/ifdp1453.pdf"
+        }
+      ],
+      "path": "/news/fed-research-ai-forecast-errors.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "it-data-cybersecurity",
+        "data-technology": "data-decisioning",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "A new Federal Reserve discussion paper separates AI used to improve decisions from AI used to carry out tasks more efficiently.",
+      "topics": [
+        "it-data-cybersecurity"
+      ],
+      "related": [
+        {
+          "path": "/news/appli-loan-estimates-2026.html",
+          "anchor": "Appli reports application clicks from 15% of calculator interactions"
+        },
+        {
+          "path": "/news/jack-henry-sar-narrative-assistance.html",
+          "anchor": "Jack Henry adds a first-draft tool for suspicious activity reports"
+        }
+      ],
+      "image": {
+        "sha256": "bb178d24b5b914e9d1caf17cb8ed58f8a4298bc1ab7ac072071051882262d427",
+        "caption": "Comparing a forecast with the outcome tests a different use of AI from timing how long a task takes.",
+        "alt": "One person points to a page while another holds a pen beside a second page. Three sheets hang on the wall.",
+        "credit": "CreditUnionAI News · AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "freddie-november-portfolio-liquidations",
+      "event": "freddie-november-portfolio-liquidations",
+      "desk": "News",
+      "reviewed": "6eab81657d2a96ff286cd3d29403a1266ee401b9626bbac0cc9994dd6638103f",
+      "headline": "Freddie Mac’s November mortgage portfolio shrank as liquidations exceeded new volume",
+      "deck": "Purchases and issuances totaled $25.54 billion, while liquidations reached $26.81 billion in the company’s unaudited monthly figures.",
+      "paragraphs": [
+        "Freddie Mac’s total mortgage portfolio fell by $1.268 billion in November, its December 22 release shows. Purchases or issuances totaled $25.540 billion and liquidations totaled $26.808 billion. The table records no sales for the month. Those flows reconcile to the decline in the ending balance.",
+        "The balance moved from $3.710535 trillion at the end of October to $3.709267 trillion at the end of November. Freddie Mac reports the November growth rate as negative 0.4% on an annualized basis. Applying that percentage as a one-month fall would substantially overstate the change.",
+        "For a lender selling mortgages, the gross inflow and net change answer different questions. New activity continued even as runoff exceeded it. This unaudited company portfolio measure excludes Fannie Mae securities guaranteed by Freddie Mac. It does not identify how much new business came from credit unions or establish a change in members’ loan demand."
+      ],
+      "beat": "Mortgage markets",
+      "audience": "secondary marketing and treasury teams",
+      "takeaway": "Compare gross activity with runoff before drawing a conclusion about the change in the portfolio balance.",
+      "sources": [
+        {
+          "publisher": "Freddie Mac",
+          "date": "2026-12-22",
+          "url": "https://www.globenewswire.com/news-release/2026/12/22/3426473/0/en/freddie-mac-issues-monthly-volume-summary-for-november-2026.html"
+        },
+        {
+          "publisher": "Freddie Mac",
+          "date": "2026-12-22",
+          "url": "https://www.freddiemac.com/investors/financials/pdf/1126mvs.pdf"
+        }
+      ],
+      "path": "/news/freddie-november-portfolio-liquidations.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "finance-treasury",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Purchases and issuances totaled $25.54 billion, while liquidations reached $26.81 billion in the company’s unaudited monthly figures.",
+      "topics": [
+        "finance-treasury"
+      ],
+      "related": [
+        {
+          "path": "/news/freddie-december-24-mortgage-benchmark.html",
+          "anchor": "Freddie Mac’s 30-year mortgage benchmark rises to 7.21%"
+        },
+        {
+          "path": "/news/fannie-2027-rpl1-sale.html",
+          "anchor": "Fannie Mae offers $838.3 million in mortgages that returned to payment"
+        }
+      ],
+      "image": {
+        "sha256": "a354ce7b75e935ab7a51ec96508998bcd61e7b8db5c180d68be692dd04ebc0a3",
+        "caption": "Freddie Mac recorded new purchases or issuances in November even as liquidations reduced its mortgage portfolio.",
+        "alt": "A hand reaches toward two trays of paperwork with houses visible behind them.",
+        "credit": "CreditUnionAI News · AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "boj-december-rate-debate-yen-exposure",
+      "event": "boj-december-rate-debate-yen-exposure",
+      "desk": "News",
+      "reviewed": "94cb5e126367b010e2f05293d2c43b12f1f2028de19ea6f39effc9825fe3d4b7",
+      "headline": "Bank of Japan opinions show why the December rate vote divided policymakers",
+      "deck": "The newly published views explain the competing cases for tightening and waiting after the board voted 7–2 for an overnight rate around 1.5%.",
+      "paragraphs": [
+        "The Bank of Japan’s December 28 summary shows why its policy debate remained open even after the December 17–18 meeting. One opinion argued that financing remained accommodative and supported further increases as conditions warranted. Another favored waiting for clearer evidence of sustained wage increases and improving consumption.",
+        "The decision itself came on December 18. The board voted 7–2 to guide the uncollateralized overnight call rate to around 1.5%. The target applies to Japan’s overnight money market. It is distinct from the rate a cooperative lender charges on a mortgage or pays on a deposit.",
+        "For a treasury team with yen-denominated positions, the distinction changes what belongs in its base case. The adopted rate is an observed policy input. Additional tightening or a pause are scenarios to test against the maturity and repricing dates of actual positions. The summary supplies arguments for those scenarios without setting another rate or meeting outcome."
+      ],
+      "beat": "International finance",
+      "audience": "treasury teams with yen exposures",
+      "takeaway": "Separate the adopted overnight rate from the competing scenarios in the meeting summary.",
+      "sources": [
+        {
+          "publisher": "Bank of Japan",
+          "date": "2026-12-28",
+          "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
+        },
+        {
+          "publisher": "Bank of Japan",
+          "date": "2026-12-18",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+        }
+      ],
+      "path": "/news/boj-december-rate-debate-yen-exposure.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "finance-treasury",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The newly published views explain the competing cases for tightening and waiting after the board voted 7–2 for an overnight rate around 1.5%.",
+      "topics": [
+        "finance-treasury"
+      ],
+      "related": [
+        {
+          "path": "/news/uk-december-bank-rate.html",
+          "anchor": "Bank of England holds at 4% as four members vote for a rise"
+        },
+        {
+          "path": "/news/ecb-december-rate-increase.html",
+          "anchor": "ECB raises three policy rates, with new levels effective December 23"
+        }
+      ],
+      "image": {
+        "sha256": "331eee7e9a02cd5f95b93b54d649d589c5156f45db9d90acd1801127a296ae83",
+        "caption": "The December 28 summary explains competing views behind the Bank of Japan’s earlier interest-rate decision.",
+        "alt": "A stylized yen note lies beside a calculator and papers overlooking a skyline.",
+        "credit": "CreditUnionAI News · AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "import-tariffs-order-size-discounts",
+      "event": "import-tariffs-order-size-discounts",
+      "desk": "News",
+      "reviewed": "ad67d6fc15f3e5e25c13614503b11eb04a7988921c39dd58e20d63800b024fa1",
+      "headline": "Import study finds order-size discounts matter when estimating tariff costs",
+      "deck": "Researchers studying the 2018–19 U.S. tariffs found that importers’ duty-inclusive prices rose more than prices compared at a fixed order size.",
+      "paragraphs": [
+        "When a business buys a smaller shipment, it can lose a volume discount at the same time that a tariff raises its costs. A December Federal Reserve discussion paper uses U.S. import transactions from the 2018–19 tariff episode to separate those effects. For a lender reviewing an importer’s margins, last year’s invoice is an incomplete comparison if the order quantity changed.",
+        "Researchers Sharat Ganapati and Colin Hottman found that the duty-inclusive prices U.S. importers paid per unit rose in line with the tariffs. But the schedule of prices available to a buyer across order sizes shifted upward by about 60% of the tariff. The price realized on one order and the price offered for a fixed quantity are different measurements.",
+        "The authors estimate that domestic buyers bore about 64 cents per additional dollar of tariff revenue in that episode. This is an estimate of the loss to buyers across the market, not a reimbursement rate or a forecast for a particular importer. A lender can ask a business for quotes at comparable quantities, then examine duties, financing needs and gross margins separately."
+      ],
+      "beat": "Commercial lending",
+      "audience": "lenders reviewing import-dependent businesses",
+      "takeaway": "Ask for supplier prices at the same order size before attributing a change in unit cost entirely to a duty.",
+      "sources": [
+        {
+          "publisher": "Federal Reserve Board, International Finance Discussion Papers",
+          "date": "2026-12-21",
+          "url": "https://www.federalreserve.gov/econres/ifdp/did-foreigners-pay-americas-tariffs-quantity-discounts-buyer-welfare-and-incomplete-pass-through.htm"
+        },
+        {
+          "publisher": "Sharat Ganapati and Colin Hottman, IFDP 1452",
+          "date": "2026-12-21",
+          "url": "https://www.federalreserve.gov/econres/ifdp/files/ifdp1452.pdf"
+        }
+      ],
+      "path": "/news/import-tariffs-order-size-discounts.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Researchers studying the 2018–19 U.S. tariffs found that importers’ duty-inclusive prices rose more than prices compared at a fixed order size.",
+      "topics": [
+        "lending-collections"
+      ],
+      "related": [
+        {
+          "path": "/news/bls-november-import-prices.html",
+          "anchor": "Nonfuel imports drive November’s rise in U.S. import prices"
+        },
+        {
+          "path": "/news/richmond-fed-december-manufacturing-orders.html",
+          "anchor": "Fifth District factory index edges up as new orders turn negative"
+        }
+      ],
+      "image": {
+        "sha256": "8a52569fe2668102869bfb440e7e695878ff417dc197b46194edd6aca4e838c2",
+        "caption": "Comparing prices at the same order quantity helps separate a tariff from a lost volume discount.",
+        "alt": "A clipboard and crates at a dock where a crane lifts a shipping container.",
+        "credit": "CreditUnionAI News · AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "fannie-november-serious-delinquency",
+      "event": "fannie-november-serious-delinquency",
+      "desk": "News",
+      "reviewed": "d15866ed78c7b972362fda6cbe46d6ce1c40d3b03bfde5940157eb50afde6814",
+      "headline": "Fannie Mae reports higher serious delinquency in both mortgage books",
+      "deck": "November’s conventional single-family rate reached 0.65%. The multifamily measure rose to 0.70% under a different definition.",
+      "paragraphs": [
+        "Fannie Mae reported a two-basis-point rise in its conventional single-family serious delinquency rate in November, to 0.65%. The multifamily measure rose five basis points to 0.70%. Both figures appear in the November monthly summary released December 21.",
+        "The monthly movements imply October readings of 0.63% and 0.65%, respectively. They are changes in rates, not counts of newly delinquent loans. The single-family measure covers conventional mortgages Fannie Mae owns or that back its mortgage-backed securities, with an exclusion for Freddie Mac-acquired loans underlying securities Fannie Mae has resecuritized. Fannie Mae counts single-family loans at least 90 days past due or in foreclosure. Its multifamily threshold is 60 days past due.",
+        "For a credit union’s collections team, the immediate comparison is each series against its own prior month on the same basis. Comparing the two November levels directly, or applying either rate to the credit union’s entire portfolio, would obscure differences in the loans and how the measures are constructed."
+      ],
+      "beat": "Mortgage servicing",
+      "audience": "mortgage risk and collections teams",
+      "takeaway": "Match the loan population and delinquency definition before comparing a credit union’s results with either series.",
+      "sources": [
+        {
+          "publisher": "Fannie Mae",
+          "date": "2026-12-21",
+          "url": "https://www.fanniemae.com/newsroom/fannie-mae-news/fannie-mae-releases-november-2026-monthly-summary"
+        },
+        {
+          "publisher": "Fannie Mae",
+          "date": "2026-12-21",
+          "url": "https://www.fanniemae.com/media/58756/display"
+        }
+      ],
+      "path": "/news/fannie-november-serious-delinquency.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "November’s conventional single-family rate reached 0.65%. The multifamily measure rose to 0.70% under a different definition.",
+      "topics": [
+        "lending-collections"
+      ],
+      "related": [
+        {
+          "path": "/news/cfpb-reg-x-december-servicing.html",
+          "anchor": "Mortgage servicing rule gives credit unions two dates and a scope test"
+        },
+        {
+          "path": "/news/fannie-2027-rpl1-sale.html",
+          "anchor": "Fannie Mae offers $838.3 million in mortgages that returned to payment"
+        }
+      ],
+      "image": {
+        "sha256": "904b7a31e2136c4b5517f1aa51ee0e14a0e139fa01afead8311112b76048d7e7",
+        "caption": "Fannie Mae applies different past-due thresholds to its single-family and multifamily measures.",
+        "alt": "A detached house and a multistory apartment building face the same street.",
+        "credit": "CreditUnionAI News · AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "covantage-branch-partners-giving-tuesday",
+      "event": "covantage-branch-partners-giving-tuesday",
+      "desk": "News",
+      "reviewed": "eae63cda6143f844610d907502e105bacd6bb06e9bd9e6776ff2e74a386265dc",
+      "headline": "CoVantage’s $200,000 foundation match helps raise $441,500 for local partners",
+      "deck": "The credit union paired branches with nonprofits across three states and reported the combined proceeds by recipient.",
+      "paragraphs": [
+        "CoVantage Cares Foundation says its December 1–15 campaign raised $441,500 for nonprofits serving its credit union’s communities in Wisconsin, Michigan and Illinois. Employees, members and community participants contributed more than $241,000. The foundation supplied $200,000 in matching funds.",
+        "The branches worked with different partners. The combined total for Elcho Area Community Food Pantry was $67,500, compared with $57,400 for United Way of Langlade County through Antigo. The recipient table reports what each organization received. It does not break each payment into foundation dollars and locally raised dollars.",
+        "That distinction matters for a board considering a matching budget. The foundation supplied about 45% of the overall proceeds. A branch manager trying to reproduce one community’s result would also need its local collections and its share of the match. Neither can be inferred from the final check."
+      ],
+      "beat": "Community finance",
+      "audience": "foundation and branch leaders",
+      "takeaway": "Publish the foundation contribution separately from local collections and combined recipient totals.",
+      "sources": [
+        {
+          "publisher": "CoVantage Cares Foundation",
+          "date": "2026-12-22",
+          "url": "https://www.cuinsight.com/press-release/covantage-cares-foundation-raises-over-441000-for-local-nonprofits/"
+        }
+      ],
+      "path": "/news/covantage-branch-partners-giving-tuesday.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "member-service",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The credit union paired branches with nonprofits across three states and reported the combined proceeds by recipient.",
+      "topics": [
+        "member-service"
+      ],
+      "related": [
+        {
+          "path": "/news/teachers-season-of-giving-awards.html",
+          "anchor": "Public vote decides $50,000 in Teachers Federal Credit Union donations"
+        },
+        {
+          "path": "/news/united-employee-giving-2026.html",
+          "anchor": "United Federal employees direct $16,530 in donations across seven states"
+        }
+      ],
+      "image": {
+        "sha256": "068b55b39b64aaf497bd3d7dd030095e4e4e74cf38da0f8629125c2f0053c380",
+        "caption": "Elcho Area Community Food Pantry was one of the local partners funded by the CoVantage campaign.",
+        "alt": "A volunteer holds a can beside two boxes and stocked pantry shelves.",
+        "credit": "CreditUnionAI News · AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "kids-n-hope-lehigh-valley-music-therapy",
+      "event": "kids-n-hope-lehigh-valley-music-therapy",
+      "desk": "News",
+      "reviewed": "14d98a6f3cd388bf46e6c52ac1f6afdaa5c5b564513abc832b789819646c3562",
+      "headline": "Kids-N-Hope funding will start a pediatric music therapy program in the Lehigh Valley",
+      "deck": "American Heritage’s foundation reports $660,000 in annual giving, including $500,000 for its longtime Philadelphia hospital partner.",
+      "paragraphs": [
+        "American Heritage Credit Union’s Kids-N-Hope Foundation says a donation to Jefferson Lehigh Valley Reilly Children’s Hospital will help it start its first music therapy program. The new program is part of a year in which the foundation donated $660,000 to hospitals and community organizations.",
+        "The largest disclosed gift went to an established partner. Children’s Hospital of Philadelphia received $500,000, presented in November. That leaves $160,000 across the other recipients combined. The December 22 announcement does not specify the size of the Jefferson grant or a first treatment date.",
+        "For credit union foundations, the two gifts call for different follow-up questions. An established program can report what continued funding supported. For a first program, the next observable milestone is when it can serve patients. The announcement establishes the funding commitment, while that operating milestone is still ahead."
+      ],
+      "beat": "Community finance",
+      "audience": "credit union foundation leaders",
+      "takeaway": "Track the launch of the new program separately from dollars awarded to the established one.",
+      "sources": [
+        {
+          "publisher": "Kids-N-Hope Foundation",
+          "date": "2026-12-22",
+          "url": "https://www.cuinsight.com/press-release/the-kids-n-hope-foundation-closes-its-30th-anniversary-by-donating-660000-to-local-hospitals-and-community-organizations-in-2026/"
+        }
+      ],
+      "path": "/news/kids-n-hope-lehigh-valley-music-therapy.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "member-service",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "American Heritage’s foundation reports $660,000 in annual giving, including $500,000 for its longtime Philadelphia hospital partner.",
+      "topics": [
+        "member-service"
+      ],
+      "related": [
+        {
+          "path": "/news/centris-debit-card-give-back.html",
+          "anchor": "Centris debit campaign raises $13,669.99 for children’s care"
+        },
+        {
+          "path": "/news/map-client-conference-putting-fundraiser.html",
+          "anchor": "Member Access Processing raises $49,082 for Credit Unions for Kids"
+        }
+      ],
+      "image": {
+        "sha256": "f2ffe60fa23e2d8ac6139c926d2588d645158465238153d543475d88d9f032aa",
+        "caption": "The Kids-N-Hope grant will help Jefferson Lehigh Valley Reilly Children’s Hospital start a pediatric music therapy program. The December 22 announcement gives no start date.",
+        "alt": "A guitar and small drum sit beside an empty seat beneath a window.",
+        "credit": "CreditUnionAI News · AI-assisted editorial illustration"
+      }
+    },
+    {
+      "id": "centra-holiday-giving-community-allocations",
+      "event": "centra-holiday-giving-community-allocations",
+      "desk": "News",
+      "reviewed": "95bf6bdecfa65e2998c3586fe7e59da70507888367b1a15ad801d8db9e02575c",
+      "headline": "Centra reports how $64,490 in holiday giving reached 16 organizations",
+      "deck": "Community-by-community figures show how the credit union’s fundraising translated into local payments across its service area.",
+      "paragraphs": [
+        "Centra’s holiday giving program collected $64,490 for 16 organizations this season, the foundation reported December 23. Members, employees and people in the surrounding communities contributed money. Local nonprofits use the donations to purchase gifts for children.",
+        "The distribution varied by community. Shop with a Sheriff in Scott County received $10,560.75 and Holidays with Heroes in Carmel received $431.08. The organization list also includes food and family-support groups. An equal split of the overall figure would misstate what individual partners received.",
+        "The foundation also reports helping more than 5,000 families over 14 years. That is a cumulative program measure. The announcement gives this season’s dollars and recipients, but no count of families served this year. A branch reporting to its board can document the payment now and seek a current-year reach figure from the recipient."
+      ],
+      "beat": "Community finance",
+      "audience": "community impact and branch managers",
+      "takeaway": "Use the recipient payments to describe local support and keep the multiyear family count separate.",
+      "sources": [
+        {
+          "publisher": "Centra Foundation",
+          "date": "2026-12-23",
+          "url": "https://www.cuinsight.com/press-release/centra-members-and-communities-raise-more-than-64000-for-local-organizations/"
+        }
+      ],
+      "path": "/news/centra-holiday-giving-community-allocations.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "member-service",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Community-by-community figures show how the credit union’s fundraising translated into local payments across its service area.",
+      "topics": [
+        "member-service"
+      ],
+      "related": [
+        {
+          "path": "/news/centra-seymour-relocation-groundbreaking.html",
+          "anchor": "Centra starts work on replacement branch in Seymour"
+        },
+        {
+          "path": "/news/teachers-season-of-giving-awards.html",
+          "anchor": "Public vote decides $50,000 in Teachers Federal Credit Union donations"
+        }
+      ],
+      "image": {
+        "sha256": "a7a0086a064fde352f53569e760313442b6d7d9269d810a6c7a44e686042593d",
+        "caption": "Centra collected money that local nonprofits use to buy gifts for children.",
+        "alt": "Hands pass a red gift box across a worktable.",
+        "credit": "CreditUnionAI News · AI-assisted editorial illustration"
+      }
     }
   ]
 }
