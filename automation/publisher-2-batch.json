@@ -1,64 +1,214 @@
 {
-  "base": "e61f1460fc4914976cbc52f88edd9a2d4483eff9",
-  "at": "2026-12-28T20:24:11Z",
-  "edition": "2026-12-28",
+  "base": "f7b4457c6d0c1ad4232847a9cf20288653218a87",
+  "at": "2026-12-29T10:13:07Z",
+  "edition": "2026-12-29",
   "items": [
     {
-      "id": "fedcash-richmond-december-29-ordering",
-      "event": "fedcash-richmond-december-29-ordering",
-      "desk": "Alert",
-      "reviewed": "34961d8320582f8ab7985c037221233be54d9f66d629064f9d93916d54c2207b",
-      "headline": "Richmond Fed cash orders for December 30 carrier release are due December 29",
-      "deck": "The Richmond Fed’s New Year schedule moves the order date to Tuesday, December 29, for cash scheduled for release to a carrier on Wednesday, December 30.",
+      "id": "november-retail-wholesale-inventory-estimates",
+      "event": "november-retail-wholesale-inventory-estimates",
+      "desk": "News",
+      "reviewed": "5bc6dad3cfc8ad4fc935ba7ede37e84c61a1f81c3f9aeba5eeac0689add56da5",
+      "headline": "November inventory estimates leave the monthly direction uncertain",
+      "deck": "The Census Bureau’s advance estimates show higher inventory values than a year earlier, while both monthly changes fall within their margins of error.",
       "paragraphs": [
-        "For a regular Thursday, December 31 order, the Richmond Fed lists Wednesday, December 30 as the last order day and Thursday, December 31 for release to the carrier.",
-        "For a regular Friday, January 1 order, the last order day is Thursday, December 31. Release to the carrier is scheduled for Monday, January 4. The published dates describe release to the carrier, which can differ from delivery to a branch."
+        "Retailers and wholesalers held more inventory by dollar value in November than they had a year earlier, according to the Census Bureau’s December 28 advance report. Its estimates provide much less certainty about the change from October.",
+        "Wholesale inventories were estimated at $1.028 trillion at month-end, up 8.5 percent from November 2025. Retail inventories were estimated at $891.6 billion, up 4.6 percent over the same period. The estimates account for seasonal and trading-day differences. They do not remove the effect of price changes.",
+        "Month to month, the wholesale estimate rose 0.2 percent with a margin of 0.4 percentage points. The retail estimate declined 0.1 percent with a margin of 0.2 points. Both 90 percent confidence intervals include zero. The advance figures therefore cannot establish that wholesalers built stock or retailers drew it down in November.",
+        "For credit unions financing inventory, that distinction matters at renewal. A higher dollar balance could reflect prices, quantities or a different product mix. A borrower’s unit counts, aging schedule and recent sales can help a lender tell those possibilities apart."
       ],
-      "beat": "Cash operations",
-      "audience": "Credit union cash operations teams served by the Richmond Fed’s Richmond, Baltimore or Charlotte offices",
-      "takeaway": "Use the carrier release date to plan the order.",
+      "beat": "Business lending",
+      "audience": "Inventory lenders",
+      "takeaway": "Ask for stock aging and quantities before interpreting a rise in the dollar value of collateral.",
       "sources": [
         {
-          "publisher": "Federal Reserve Financial Services · Richmond holiday ordering schedule",
-          "date": "2026-02-11",
-          "url": "https://www.frbservices.org/about/holiday-schedules/2026-richmond-schedule/"
+          "publisher": "U.S. Census Bureau",
+          "date": "2026-12-28",
+          "url": "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf"
         }
       ],
-      "action": "Check the regular order day and submit the order by the corresponding holiday order date.",
-      "urgency": "The first listed order deadline is December 29, 2026.",
-      "timing": {
-        "kind": "deadline",
-        "date": "2026-12-29",
-        "checkedOn": "2026-12-28"
+      "path": "/news/november-retail-wholesale-inventory-estimates.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The Census Bureau’s advance estimates show higher inventory values than a year earlier, while both monthly changes fall within their margins of error.",
+      "topics": [
+        "Business lending",
+        "U.S. Census Bureau"
+      ],
+      "related": [
+        {
+          "path": "/news/import-tariffs-order-size-discounts.html",
+          "anchor": "Import study finds order-size discounts matter when estimating tariff costs"
+        },
+        {
+          "path": "/news/philadelphia-manufacturing-december.html",
+          "anchor": "Philadelphia Fed survey shows new orders gaining ground among manufacturers"
+        }
+      ],
+      "image": {
+        "sha256": "9e699459d2dd11b746962cbad61cce30bd18f20965accccf227e4fec2199affd",
+        "caption": "Merchandise moves through the Army & Air Force Exchange Service’s Waco distribution center in this 2014 file photograph.",
+        "alt": "Archive photograph of conveyors and cartons inside the Exchange’s distribution center in Waco, Texas.",
+        "credit": "Julie Mitchell / Army & Air Force Exchange Service, via DVIDS"
       }
     },
     {
-      "id": "cuanswers-1098-vli-december-31-collateral-cutoff",
-      "event": "cuanswers-1098-vli-december-31-collateral-cutoff",
-      "desk": "Alert",
-      "reviewed": "ba605909ae3aaac635f5918f1f5d13625f0ab8fd493cf44a802aabf19544cac5",
-      "headline": "CU*Answers sets December 31 cutoff for vehicle collateral on 1098-VLI forms",
-      "deck": "CU*Answers captures vehicle collateral on December 31. Before the snapshot, check vehicle identification numbers and clear duplicate records. For closed loans, run the batch update in Tool #1210 before December 31.",
+      "id": "texas-factory-output-orders-december",
+      "event": "texas-factory-output-orders-december",
+      "desk": "News",
+      "reviewed": "29c3c7efef7601729b5b39f0b03b2998ae7758d8780c2b795b3b6413b3216bcc",
+      "headline": "More Texas factories report rising output as views of business conditions weaken",
+      "deck": "More Texas manufacturers reported higher production in December, even as their assessment of general business conditions weakened.",
       "paragraphs": [
-        "CU*Answers says CBX captures collateral in its December historical files. A later collateral edit will not appear on the 2026 form. On January 1, the system creates tax records for loans with eligible collateral flagged at year-end.",
-        "From January 1 through January 6, staff can review tax records in Tool #1014 and use Tool #899 to add a missing record or adjust an amount. January 6 is the deadline for adjustments before forms are printed."
+        "Texas manufacturers gave two different answers about December. More reported expanding output than cutting it, but slightly more saw general business activity deteriorate than improve. The Dallas Fed published the survey on December 28.",
+        "The production index rose from 4.4 in November to 20.2 in December. The bank’s table shows how to read that figure. Of respondents, 32.3 percent reported higher production and 12.1 percent reported lower production. The difference is 20.2 points. It measures how widespread the change was, rather than how many more units factories made.",
+        "New orders also moved into positive territory, from minus 1.0 to 5.1. Yet the broader business activity index slipped to minus 1.9. A manufacturer can have a busy production line this month and still be uneasy about the market in which it sells.",
+        "For a credit union renewing a line of credit, an order backlog and a cash forecast answer different questions. The first shows work a company expects to ship. The second shows when it expects to collect. The regional survey can frame those questions, but its 62 responses, collected December 14 through 22, cannot answer either for an individual borrower."
       ],
-      "beat": "Lending operations",
-      "audience": "Lending operations and tax reporting teams using CBX for Form 1098-VLI",
-      "takeaway": "Verify the collateral before the December snapshot and the tax record after it.",
+      "beat": "Commercial lending",
+      "audience": "Commercial lenders",
+      "takeaway": "Separate orders already on the books from management’s expectations when reviewing a factory borrower’s working-capital line.",
       "sources": [
         {
-          "publisher": "CU*Answers · Year-End Bulletin and 1098-VLI FAQ",
-          "date": "2026-12-16",
-          "url": "https://www.cuanswers.com/2026/12/2026-year-end-bulletin-1098-faq/"
+          "publisher": "Federal Reserve Bank of Dallas",
+          "date": "2026-12-28",
+          "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612"
         }
       ],
-      "action": "Check eligible vehicle records before year-end, then review the generated tax records from January 1 through January 6.",
-      "urgency": "The collateral cutoff is December 31, 2026.",
-      "timing": {
-        "kind": "deadline",
-        "date": "2026-12-31",
-        "checkedOn": "2026-12-28"
+      "path": "/news/texas-factory-output-orders-december.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "More Texas manufacturers reported higher production in December, even as their assessment of general business conditions weakened.",
+      "topics": [
+        "Commercial lending",
+        "Federal Reserve Bank of Dallas"
+      ],
+      "related": [
+        {
+          "path": "/news/dallas-fed-texas-factory-orders-commercial-renewals.html",
+          "anchor": "Texas Factory Orders Flatten, Dallas Fed Survey Finds"
+        },
+        {
+          "path": "/news/philadelphia-manufacturing-december.html",
+          "anchor": "Philadelphia Fed survey shows new orders gaining ground among manufacturers"
+        }
+      ],
+      "image": {
+        "sha256": "3fd6fabdbc981156b6017fa133d0e51c3b906eb2567265b8fe3a965a12296c47",
+        "caption": "A worker repairs sheet metal at Corpus Christi Army Depot in 2022. The Dallas Fed survey measures manufacturers’ current assessments across Texas.",
+        "alt": "A worker leans over a metal work surface on a production line in Corpus Christi, Texas.",
+        "credit": "Jerry Duenes / Corpus Christi Army Depot, via DVIDS"
+      }
+    },
+    {
+      "id": "sikorsky-holiday-partner-toy-drives",
+      "event": "sikorsky-holiday-partner-toy-drives",
+      "desk": "News",
+      "reviewed": "aa3212fa482aeb106edacee6166a9ee2ab61488134adae4da4bf8bd88988b7b3",
+      "headline": "Sikorsky pairs branch toy drives with giving to 11 nonprofits",
+      "deck": "Six Connecticut organizations received gifts collected at branches. Those six and five other organizations also received holiday donations.",
+      "paragraphs": [
+        "Sikorsky Credit Union’s December 28 announcement puts a $31,500 figure on its holiday giving and names the Connecticut organizations that received donations and toys. Its account identifies two overlapping groups of partners, a distinction that matters when a credit union reports the reach of a campaign.",
+        "Six organizations received gifts collected at branches. They included the Sterling Community Center, the Boys & Girls Club of Milford and the McGivney Community Center. All six also received a holiday donation. Five additional organizations received donations, among them the Beth-El Center and the Yale New Haven Hospital Auxiliary Toy Closet.",
+        "That puts the total at eleven distinct donation recipients. Adding the six toy-drive partners again would overstate the number served. Sikorsky gives no recipient-level amounts and does not say whether the $31,500 includes a value for the toys. A board reviewing the distribution would need the underlying campaign records."
+      ],
+      "beat": "Community partnerships",
+      "audience": "Community partnership teams",
+      "takeaway": "Track the number of organizations receiving gifts separately from the number receiving a holiday donation so recipients are counted once.",
+      "sources": [
+        {
+          "publisher": "Sikorsky Credit Union",
+          "date": "2026-12-28",
+          "url": "https://www.cuinsight.com/press-release/sikorsky-credit-union-marks-the-holiday-season-with-donations-to-local-nonprofits/"
+        }
+      ],
+      "path": "/news/sikorsky-holiday-partner-toy-drives.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "member-service",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Six Connecticut organizations received gifts collected at branches. Those six and five other organizations also received holiday donations.",
+      "topics": [
+        "Community partnerships",
+        "Sikorsky Credit Union"
+      ],
+      "related": [
+        {
+          "path": "/news/centra-holiday-giving-community-allocations.html",
+          "anchor": "Centra reports how $64,490 in holiday giving reached 16 organizations"
+        },
+        {
+          "path": "/news/teachers-season-of-giving-awards.html",
+          "anchor": "Public vote decides $50,000 in Teachers Federal Credit Union donations"
+        }
+      ]
+    },
+    {
+      "id": "onpoint-united-way-employee-campaign",
+      "event": "onpoint-united-way-employee-campaign",
+      "desk": "News",
+      "reviewed": "a349de1fee4d1ed208f8fc5344f78188c13d89e69cabe7a77503a15d628f05d0",
+      "headline": "OnPoint employees raised $40,681 in four-chapter United Way campaign",
+      "deck": "OnPoint added $15,000 to the employee fundraising total in its twentieth annual United Way campaign across Oregon and southwest Washington.",
+      "paragraphs": [
+        "OnPoint Community Credit Union traced most of its $55,681 United Way contribution to its employees. In its December 22 account of the annual campaign, OnPoint said employees raised $40,681 and the credit union contributed another $15,000. Four United Way chapters in Oregon and southwest Washington benefited.",
+        "The two amounts add to the reported total. That split gives another credit union a way to compare the size of its proposed corporate contribution with the full proceeds of a staff-led drive. Applying a dollar-for-dollar matching assumption would give the wrong corporate cost for OnPoint’s program.",
+        "The participating chapters serve different needs. OnPoint cited housing stability work in the Columbia-Willamette area and transportation assistance in Central Oregon, along with literacy and enrichment programs at the other chapters. It did not report how much each chapter received. Those examples identify the work partners do, without assigning any share of this donation to a particular service."
+      ],
+      "beat": "Community partnerships",
+      "audience": "Credit union boards",
+      "takeaway": "Report the employee and institutional contributions separately when assessing what a workplace giving program costs the credit union.",
+      "sources": [
+        {
+          "publisher": "OnPoint Community Credit Union",
+          "date": "2026-12-22",
+          "url": "https://www.cuinsight.com/press-release/onpoint-community-credit-union-and-employees-mark-20-years-of-supporting-united-way-with-55681-donation/"
+        }
+      ],
+      "path": "/news/onpoint-united-way-employee-campaign.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "member-service",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "OnPoint added $15,000 to the employee fundraising total in its twentieth annual United Way campaign across Oregon and southwest Washington.",
+      "topics": [
+        "Community partnerships",
+        "OnPoint Community Credit Union"
+      ],
+      "related": [
+        {
+          "path": "/news/united-employee-giving-2026.html",
+          "anchor": "United Federal employees direct $16,530 in donations across seven states"
+        },
+        {
+          "path": "/news/centra-holiday-giving-community-allocations.html",
+          "anchor": "Centra reports how $64,490 in holiday giving reached 16 organizations"
+        }
+      ],
+      "image": {
+        "sha256": "a049e7eedee631c00fa7414e768249000293eb1a8065116889fcfd14500215ef",
+        "caption": "OnPoint supplied this photograph with its December 21 announcement of its employee-led United Way campaign.",
+        "alt": "Three people stand together outdoors, two wearing teal OnPoint shirts.",
+        "credit": "Courtesy of OnPoint Community Credit Union"
       }
     }
   ]
