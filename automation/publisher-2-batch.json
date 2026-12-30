@@ -1,31 +1,36 @@
 {
-  "base": "cb0f923ffe3e75f2b98fbcf6d3a605a7d537fdc3",
-  "at": "2026-12-30T20:10:05Z",
+  "base": "34e29f12baa3424396355b58ab82630ea2097b7a",
+  "at": "2026-12-30T22:03:35Z",
   "edition": "2026-12-30",
   "items": [
     {
-      "id": "fha-january-case-credit-score-method",
-      "event": "fha-january-case-credit-score-method",
+      "id": "fincen-fi-portal-restored-january-8",
+      "event": "fincen-fi-portal-restored-january-8",
       "desk": "Alert",
-      "reviewed": "4ece2fb8e397fc39cd5cbbc44ee21c40f3a88e99b227235e2f4a1e68fb4d971f",
-      "headline": "FHA lenders must match credit score models across borrowers on the same loan",
-      "deck": "For FHA forward mortgages that require a minimum decision credit score, the change applies to case numbers assigned on or after January 1, 2027. Lenders may submit one or more accepted model types, using the same types for all borrowers on that loan.",
+      "reviewed": "f678b92b270ec964ca33920acb103e8a235ce945ff0dd0ba088dd2e9426f7d13",
+      "headline": "FinCEN reopens FI Portal ahead of January 8 filing deadline",
+      "deck": "FinCEN restored its FI Portal on December 30. Affected filers have until January 8 for covered reports originally due November 18 through January 7.",
       "paragraphs": [
-        "HUD’s October 8 mortgagee letter adds FICO 10T and VantageScore 4.0 alongside Classic FICO. Lenders can continue using a single accepted model. FHA retains its tri-merge credit report requirement and its existing minimum score thresholds.",
-        "Within each model, use the middle of three differing scores, the lower of two differing scores, or the sole score reported. Take the lowest of those model selections for each borrower, then the lowest borrower-level score among borrowers with scores. FHA addresses borrowers without scores separately."
+        "FinCEN says it notified affected filers directly about the extension for responses to section 314(a) requests, geographic targeting orders and Foreign Financial Agency requirements submitted through the FI Portal.",
+        "Credit unions participating in section 314(b) information sharing should also submit an annual registration by January 8 if it came due while the portal was unavailable. FinCEN’s separate order for institutions using Secure Data Transfer Mode sets a December 30 filing deadline for covered reports."
       ],
-      "beat": "Mortgage underwriting",
-      "audience": "Credit union underwriting teams originating FHA-insured forward mortgages",
-      "takeaway": "Before the final TOTAL submission, match the model types across borrowers and check that every submitted model appears on the credit report retained in the case binder.",
+      "beat": "BSA filing operations",
+      "audience": "Credit union compliance teams handling FI Portal requests or section 314(b) registrations",
+      "takeaway": "Check the filing channel before applying an extension. The January 8 date covers specified FI Portal obligations.",
       "sources": [
         {
-          "publisher": "U.S. Department of Housing and Urban Development",
-          "date": "2026-10-08",
-          "url": "https://www.hud.gov/sites/default/files/hudclips/documents/2026-11hsgml.pdf"
+          "publisher": "Financial Crimes Enforcement Network",
+          "date": "2026-12-30",
+          "url": "https://www.fincen.gov/sites/default/files/100/FAQs-Regarding-Service-Disruption.pdf"
         }
       ],
-      "action": "Use consistent model types for all borrowers and retain the report covering every model submitted to TOTAL.",
-      "urgency": "The change applies to FHA case numbers assigned on or after January 1, 2027."
+      "action": "Check the institution’s FinCEN notice and submit covered FI Portal reports and any affected annual registration by January 8.",
+      "urgency": "The applicable filing date is January 8, 2027.",
+      "timing": {
+        "kind": "deadline",
+        "date": "2027-01-08",
+        "checkedOn": "2026-12-30"
+      }
     }
   ]
 }
