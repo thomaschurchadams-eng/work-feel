@@ -1,36 +1,514 @@
 {
-  "base": "e86af047a85da907ce3848150719e507cce34efd",
-  "at": "2026-12-31T10:03:02Z",
+  "base": "b04c8d10f699af17ba307908eafa7f0cb46b8cd8",
+  "at": "2026-12-31T10:19:37Z",
   "edition": "2026-12-31",
   "items": [
     {
-      "id": "usda-retires-form-3555-21",
-      "event": "usda-retires-form-3555-21",
-      "desk": "Alert",
-      "reviewed": "f47d14bf2029757b49bca4585edb36b12974a4c5bf6ea055cd788e3bfadd1f90",
-      "headline": "USDA drops Form RD 3555-21 from rural mortgage commitment requests",
-      "deck": "Lenders in USDA’s Single Family Housing Guaranteed Loan Program can remove the retired form from their conditional commitment checklist immediately.",
+      "id": "november-metro-unemployment-payrolls",
+      "event": "november-metro-unemployment-payrolls",
+      "desk": "News",
+      "reviewed": "4e65c15f6bd894462fd2530fc7b368226ae309d17c67e546e49c7eddc1997af1",
+      "headline": "Jobless rates fell in 296 metros, while 14 had statistically significant payroll gains",
+      "deck": "Two November labor measures tell different stories for lenders comparing the places where members live with the places where they work.",
       "paragraphs": [
-        "USDA Rural Development says lenders no longer need to complete or submit Form RD 3555-21 when requesting a conditional commitment. The December 28 notice identifies the retired document as the Request for Single Family Housing Loan Guarantee.",
-        "Procedure Notice 665 removes references to the form from the program handbook, including the guidance on informing applicants and obtaining credit. Lenders reviewing their documentation should distinguish removal of that form from the separate requirements governing the loan package."
+        "Unemployment rates fell from November 2025 to November 2026 in 296 of 387 U.S. metropolitan areas, the Bureau of Labor Statistics reported December 30. Rates rose in 72 areas and held steady in 19. The comparisons use data unadjusted for seasonal patterns.",
+        "A separate BLS measure found that nonfarm payroll employment increased over the year in 14 metros and was essentially unchanged in 373. A commuter counts where they live in the labor-force figures, while their job counts where the employer operates in the payroll series.",
+        "For a credit union serving an employer and its workers, the choice of geography matters. A branch near a workplace can draw members from several residential markets. A drop in the local unemployment rate alone does not establish that a particular employer added jobs or that member repayments improved."
       ],
-      "beat": "Mortgage origination",
-      "audience": "Credit unions originating USDA-guaranteed single-family housing loans",
-      "takeaway": "Update the conditional commitment checklist for this program and consult Procedure Notice 665 for the accompanying handbook changes.",
+      "beat": "Member employment",
+      "audience": "Credit union consumer and commercial lending teams",
+      "takeaway": "Choose the local series that matches the exposure: residents for household labor conditions, workplaces for employer payrolls.",
       "sources": [
         {
-          "publisher": "USDA Rural Development",
-          "date": "2026-12-28",
-          "url": "https://content.govdelivery.com/accounts/USDARD/bulletins/437ce2f"
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "date": "2026-12-30",
+          "url": "https://www.bls.gov/news.release/metro.nr0.htm"
         },
         {
-          "publisher": "USDA Rural Development",
-          "date": "2026-12-28",
-          "url": "https://www.rd.usda.gov/media/file/download/pn665.pdf"
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "date": "2026-12-30",
+          "url": "https://www.bls.gov/news.release/metro.t01.htm"
         }
       ],
-      "action": "Remove Form RD 3555-21 from the conditional commitment request checklist.",
-      "urgency": "USDA made the change effective immediately on December 28."
+      "path": "/news/november-metro-unemployment-payrolls.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Two November labor measures tell different stories for lenders comparing the places where members live with the places where they work.",
+      "topics": [
+        "Member employment",
+        "Credit unions"
+      ],
+      "related": [
+        {
+          "path": "/news/bls-state-labor-november.html",
+          "anchor": "November state labor measures"
+        },
+        {
+          "path": "/news/initial-claims-december-12.html",
+          "anchor": "How initial unemployment claims are counted"
+        }
+      ],
+      "image": {
+        "sha256": "fe31cdd2b81c14055a0d9487989a74f62680dd36838b3d107af48ac81d879be1",
+        "caption": "A career fair at the D.C. Armory on April 26, 2025. The federal report compares November employment across metropolitan areas.",
+        "alt": "A uniformed soldier gestures while two people listen at a career fair.",
+        "credit": "U.S. Air National Guard / Master Sgt. Arthur M. Wright"
+      }
+    },
+    {
+      "id": "fomc-december-credit-conditions",
+      "event": "fomc-december-credit-conditions",
+      "desk": "News",
+      "reviewed": "29897b1e13c27a663fc93e6bf121774ffa2e604917177dd294442d6bc8b9fa51",
+      "headline": "Fed minutes show mortgage activity falling even as credit stayed available",
+      "deck": "At its December meeting, Federal Reserve staff described a mortgage slowdown dating to early September. Auto loan balances, meanwhile, continued to grow.",
+      "paragraphs": [
+        "Mortgage credit remained broadly available, yet mortgage activity had fallen sharply since early September, according to the staff review in the Federal Reserve’s December 8–9 meeting minutes. Released December 30, the minutes describe what staff knew at the meeting.",
+        "The contrast extended beyond mortgages. Staff reported little net change in mortgage rates over the interval between meetings, while auto loan rates edged higher and auto loan balances grew moderately. Household delinquency rates remained elevated but broadly stable.",
+        "A credit union can separate demand from access in its own pipeline by comparing applications, approvals and funded loans by product. The national observations do not establish which stage explains a change at an individual lender."
+      ],
+      "beat": "Consumer lending",
+      "audience": "Credit union lending and asset-liability teams",
+      "takeaway": "Compare mortgage application volume with approval rates before attributing a thinner pipeline to credit tightening.",
+      "sources": [
+        {
+          "publisher": "Federal Reserve Board",
+          "date": "2026-12-30",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+        },
+        {
+          "publisher": "Federal Open Market Committee",
+          "date": "2026-12-30",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+        }
+      ],
+      "path": "/news/fomc-december-credit-conditions.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "finance-treasury",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "At its December meeting, Federal Reserve staff described a mortgage slowdown dating to early September. Auto loan balances, meanwhile, continued to grow.",
+      "topics": [
+        "Consumer lending",
+        "Credit unions"
+      ],
+      "related": [
+        {
+          "path": "/news/freddie-december-24-mortgage-benchmark.html",
+          "anchor": "Freddie Mac’s December mortgage rate benchmark"
+        },
+        {
+          "path": "/news/mba-december-18-mortgage-applications.html",
+          "anchor": "December mortgage application volumes"
+        }
+      ]
+    },
+    {
+      "id": "dark-matter-salesforce-empower-mortgages",
+      "event": "dark-matter-salesforce-empower-mortgages",
+      "desk": "News",
+      "reviewed": "c364412e6d42654b66a23d6db0d1994f5ffedd31cb752851ba7531f947ece93e",
+      "headline": "Empower lenders can now start a mortgage in Salesforce",
+      "deck": "Dark Matter says its new connection sends a loan record into Empower, opens the borrower intake process and sends subsequent changes back to Salesforce.",
+      "paragraphs": [
+        "Dark Matter Technologies announced a connection on December 29 that lets mortgage lenders turn a lead or sales opportunity in Salesforce into a loan in Empower. A loan officer can initiate that step from the customer relationship management system.",
+        "Creating the loan also starts the borrower’s application experience in Empower’s point-of-sale system. Dark Matter says the platforms exchange changes in near real time using Empower’s published interfaces. A change in Empower travels back to Salesforce.",
+        "For a credit union testing the handoff, the distinction is between creating a loan record and obtaining a credit decision. The announcement describes how staff and borrowers enter the process. It gives no approval-rate or closing-time results."
+      ],
+      "beat": "Mortgage technology",
+      "audience": "Mortgage operations teams using Empower and Salesforce",
+      "takeaway": "Test what happens when staff update the same file in both systems. Dark Matter identifies Empower as the authoritative loan record.",
+      "sources": [
+        {
+          "publisher": "Dark Matter Technologies",
+          "date": "2026-12-29",
+          "url": "https://www.cuinsight.com/press-release/dark-matter-technologies-connects-salesforce-and-empower-to-move-mortgage-leads-to-loans-without-rekeying/"
+        }
+      ],
+      "path": "/news/dark-matter-salesforce-empower-mortgages.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "core-api-cloud",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Dark Matter says its new connection sends a loan record into Empower, opens the borrower intake process and sends subsequent changes back to Salesforce.",
+      "topics": [
+        "Mortgage technology",
+        "Credit unions"
+      ],
+      "related": [
+        {
+          "path": "/news/dark-matter-agentic-ai-mortgage-platform.html",
+          "anchor": "Dark Matter’s acquisition of a mortgage workflow platform"
+        },
+        {
+          "path": "/news/appli-loan-estimates-2026.html",
+          "anchor": "How mortgage calculator activity translates into application clicks"
+        }
+      ]
+    },
+    {
+      "id": "cobank-special-patronage-2026",
+      "event": "cobank-special-patronage-2026",
+      "desk": "News",
+      "reviewed": "1bc7c13a42389297964d815214855ed6aece06153e764326919867f6de3e4989",
+      "headline": "CoBank sets a March cash payout tied to average loan balances",
+      "deck": "The cooperative bank projects $83 million in extra patronage for eligible customer-owners. The amount depends on the borrower’s pool and balances over the year.",
+      "paragraphs": [
+        "CoBank’s board approved a special cash distribution that the cooperative bank expects to pay in March 2027 alongside its regular target patronage. Its December 29 announcement estimates the extra payment at about $83 million across eligible customer-owners.",
+        "CoBank bases the payment on average daily loan balances held during the year. Its published special rates include 10 basis points for agribusiness, communications and project finance, and eight for electric and water borrowers. On a $1 million average balance, those rates imply $1,000 and $800 respectively.",
+        "For a lender reviewing a rural business, the year-end balance alone cannot reproduce the expected payment. The example also assumes eligibility in the specified pool. CoBank’s announcement does not establish a distribution for members of an unrelated credit union."
+      ],
+      "beat": "Agricultural lending",
+      "audience": "Credit union lenders reviewing rural business cash flow",
+      "takeaway": "For an eligible farm-sector borrower, establish its patronage pool and average balance before including a March receipt in a cash-flow projection.",
+      "sources": [
+        {
+          "publisher": "CoBank",
+          "date": "2026-12-29",
+          "url": "https://www.cobank.com/news/2026/cobank-board-approves-special-all-cash-patronage-distribution-of-83-million-for-2026"
+        }
+      ],
+      "path": "/news/cobank-special-patronage-2026.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "finance-treasury",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The cooperative bank projects $83 million in extra patronage for eligible customer-owners. The amount depends on the borrower’s pool and balances over the year.",
+      "topics": [
+        "Agricultural lending",
+        "Credit unions"
+      ],
+      "related": [
+        {
+          "path": "/news/velera-2026-patronage.html",
+          "anchor": "How Velera structures cooperative patronage"
+        },
+        {
+          "path": "/news/farm-operating-loans-commercial-fishing.html",
+          "anchor": "Operating loans and commercial fishing borrowers"
+        }
+      ]
+    },
+    {
+      "id": "credit-union-payout-methods-december",
+      "event": "credit-union-payout-methods-december",
+      "desk": "News",
+      "reviewed": "78ab46901315934b939db2e0cebd1a43bc9f8e279b4207bbe77e336c3cce49cb",
+      "headline": "Year-end credit union payouts top $140 million in trade group tally",
+      "deck": "A December 22 snapshot tracks announced rewards. Different formulas make the size of a payout a poor guide to what an individual member receives.",
+      "paragraphs": [
+        "America’s Credit Unions said on December 28 that the year-end member payouts it had tracked through December 22 exceeded $140 million. The total covers announcements identified by the association. More announcements can follow after its cutoff.",
+        "Western Division Federal Credit Union illustrates why the formula matters. The association reports that its November 25 payout applied a 25.5% rebate to eligible loan interest, a 25% bonus to dividends on several savings categories and a 20% bonus to certificate dividends, using activity from January through September.",
+        "At Western Division, $100 in eligible certificate dividends contributed $20 to the formula. The credit union limited total payouts to $89 through $2,500 per eligible member and required active membership in good standing. For a board comparing programs, both the calculation base and the payout limits matter."
+      ],
+      "beat": "Member ownership",
+      "audience": "Credit union directors and product leaders",
+      "takeaway": "When comparing programs, match the eligible accounts, calculation period and payment base before comparing percentages.",
+      "sources": [
+        {
+          "publisher": "America’s Credit Unions",
+          "date": "2026-12-28",
+          "url": "https://www.americascreditunions.org/blogs/americas-credit-unions/credit-unions-return-140-million-plus-members-each-its-own-way"
+        },
+        {
+          "publisher": "Western Division Federal Credit Union",
+          "date": "2026-11-25",
+          "url": "https://www.westerndivision.org/patronage-dividend/"
+        }
+      ],
+      "path": "/news/credit-union-payout-methods-december.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "payments-deposits",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "A December 22 snapshot tracks announced rewards. Different formulas make the size of a payout a poor guide to what an individual member receives.",
+      "topics": [
+        "Member ownership",
+        "Credit unions"
+      ],
+      "related": [
+        {
+          "path": "/news/cefcu-58-million-member-dividend-2026.html",
+          "anchor": "How CEFCU divides its member dividend"
+        },
+        {
+          "path": "/news/velera-2026-patronage.html",
+          "anchor": "Velera’s separate cooperative patronage program"
+        }
+      ]
+    },
+    {
+      "id": "two-harbors-ruberg-january",
+      "event": "two-harbors-ruberg-january",
+      "desk": "News",
+      "reviewed": "c0647893973d1b7e3bff15cc09f88b3e23f03a6516aab556a840ee49a0cdb387",
+      "headline": "Two Harbors Federal chooses a longtime director to succeed its retiring CEO",
+      "deck": "Greg Ruberg, a local hospital executive who has served on the credit union’s board for 13 years, is due to become president and CEO on January 25.",
+      "paragraphs": [
+        "Two Harbors Federal Credit Union has named Greg Ruberg its next president and chief executive. Cornerstone Resources, the recruiting partner, announced the appointment December 30. Ruberg is scheduled to start January 25, 2027, succeeding retiring CEO Randy Willert.",
+        "Ruberg served on the credit union’s board for 13 years. His recent executive responsibilities included leading Aspirus Lake View Hospital in Two Harbors, Minnesota, and serving as a vice president of Aspirus St. Luke’s Hospital.",
+        "For boards considering succession, the appointment illustrates a distinction that an internal-versus-external label can obscure. Ruberg brings firsthand knowledge of the credit union from governance, while his recent responsibility for day-to-day operations comes from health care. Willert is retiring after nearly 15 years with the cooperative."
+      ],
+      "beat": "Credit union governance",
+      "audience": "Credit union directors planning executive succession",
+      "takeaway": "Two Harbors selected a candidate with governance experience inside the cooperative and operating experience outside financial services.",
+      "sources": [
+        {
+          "publisher": "Cornerstone Resources",
+          "date": "2026-12-30",
+          "url": "https://www.cornerstoneleague.coop/about-us/media-relations/news-details/2026/12/30/cornerstone-resources--executive-search-division-places-new-ceo-at-two-harbors-federal-credit-union"
+        },
+        {
+          "publisher": "Cornerstone Resources",
+          "date": "2026-12-30",
+          "url": "https://www.cuinsight.com/press-release/cornerstone-resources-executive-search-division-places-new-ceo-at-two-harbors-federal-credit-union/"
+        }
+      ],
+      "path": "/news/two-harbors-ruberg-january.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "board-strategy",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Greg Ruberg, a local hospital executive who has served on the credit union’s board for 13 years, is due to become president and CEO on January 25.",
+      "topics": [
+        "Credit union governance",
+        "Credit unions"
+      ],
+      "related": [
+        {
+          "path": "/news/independent-fcu-lambertson-ceo-succession.html",
+          "anchor": "CEO succession at Independent Federal"
+        },
+        {
+          "path": "/news/cues-credit-union-ceo-succession-survey.html",
+          "anchor": "CUES survey on succession planning"
+        }
+      ]
+    },
+    {
+      "id": "atlanta-fed-ai-budget-expectations",
+      "event": "atlanta-fed-ai-budget-expectations",
+      "desk": "News",
+      "reviewed": "6e6a301d9a9c4cd58633f948e05bfacfe3ddc74b55b6e6984e73ce1c3af98a8d",
+      "headline": "Atlanta Fed survey separates AI spending plans from this year’s costs",
+      "deck": "Responding firms reported average 2026 AI spending of $1,500 per employee and expected nearly $4,000 for 2027. The figures are employment-weighted averages.",
+      "paragraphs": [
+        "Businesses in the Atlanta Fed’s December Survey of Business Uncertainty reported spending an average of $1,500 per employee on AI in 2026 and expected nearly $4,000 in 2027. The survey draws on U.S. firms across industries. It does not give a typical credit union budget.",
+        "The spending estimates come from questions fielded in September and November. The researchers weighted the results by employment, excluded observations above $1 million in AI spending per employee and limited the influence of remaining extreme values. The 2027 figure is a forecast by respondents.",
+        "A separate November question asked firms that spent money on AI how they used it. About 42% of the spending went to tokens and subscriptions, and about 56% went toward developing the capacity to use AI. Those shares were weighted by AI spending. A credit union comparing vendor quotes with the survey should therefore account for its own implementation costs separately from subscriptions."
+      ],
+      "beat": "AI investment",
+      "audience": "Credit union finance and technology leaders",
+      "takeaway": "Compare the same spending categories when budgeting. Firms supplied their 2026 figures before year-end and their 2027 figures as forecasts.",
+      "sources": [
+        {
+          "publisher": "Federal Reserve Bank of Atlanta",
+          "date": "2026-12-30",
+          "url": "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/surveys/business-uncertainty/monthly-report/2026/2026-12.pdf"
+        },
+        {
+          "publisher": "Federal Reserve Bank of Atlanta",
+          "date": "2026-12-30",
+          "url": "https://www.atlantafed.org/research-and-data/surveys/business-uncertainty"
+        }
+      ],
+      "path": "/news/atlanta-fed-ai-budget-expectations.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "vendor-management",
+        "data-technology": "generative-ai",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "Responding firms reported average 2026 AI spending of $1,500 per employee and expected nearly $4,000 for 2027. The figures are employment-weighted averages.",
+      "topics": [
+        "AI investment",
+        "Credit unions"
+      ],
+      "related": [
+        {
+          "path": "/news/openai-astra-sol-token-price-review-cost.html",
+          "anchor": "Token pricing and review costs in AI budgets"
+        },
+        {
+          "path": "/news/vantage-west-ai-navigator-business-member-research.html",
+          "anchor": "How Vantage West is testing business-member research"
+        }
+      ]
+    },
+    {
+      "id": "bay-federal-card-purchase-food-banks",
+      "event": "bay-federal-card-purchase-food-banks",
+      "desk": "News",
+      "reviewed": "5a7ea321737c1efacce3bbec168c26ff6123620729c6a39d23b535d43e47e4f5",
+      "headline": "Bay Federal links local card purchases to a three-county food drive",
+      "deck": "The credit union raised $37,506.79 through a purchase promotion, member gifts and employee contributions across three California counties.",
+      "paragraphs": [
+        "Bay Federal Credit Union reported December 29 that its campaign raised $37,506.79 for food banks in Santa Cruz, San Benito and Monterey counties. The credit union combined a card promotion with donations from members and employees.",
+        "From November 27 through December 1, Bay Federal contributed one dollar for each eligible purchase on a Bay Federal Visa credit card at a local business in the three counties. Its volunteer committee also organized donations in branches and contributions from employees.",
+        "The proceeds went to Second Harvest Food Bank of Santa Cruz County, the Food Bank for Monterey County and the Community FoodBank of San Benito County. The credit union gave a combined total. It did not break out the number of eligible purchases or each recipient’s share."
+      ],
+      "beat": "Card programs",
+      "audience": "Credit union card and community partnership teams",
+      "takeaway": "Track qualifying purchases and additional gifts separately when reporting the results of a card promotion.",
+      "sources": [
+        {
+          "publisher": "Bay Federal Credit Union",
+          "date": "2026-12-29",
+          "url": "https://www.cuinsight.com/press-release/bay-federal-credit-union-raised-more-than-37000-for-local-food-banks/"
+        }
+      ],
+      "path": "/news/bay-federal-card-purchase-food-banks.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "marketing-growth",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The credit union raised $37,506.79 through a purchase promotion, member gifts and employee contributions across three California counties.",
+      "topics": [
+        "Card programs",
+        "Credit unions"
+      ],
+      "related": [
+        {
+          "path": "/news/veridian-giving-tuesday-ten-food-assistance-organizations.html",
+          "anchor": "Veridian’s Giving Tuesday food assistance partners"
+        },
+        {
+          "path": "/news/centra-holiday-giving-community-allocations.html",
+          "anchor": "How Centra reports holiday fundraising allocations"
+        }
+      ],
+      "image": {
+        "sha256": "7b7e3a17b2577bbb2fffaa8667a2a23ec043253364541b0d025b411f5e4e5b3f",
+        "caption": "A California National Guard soldier packages produce at the Food Bank for Monterey County in March 2020. The food bank is one of three recipients of Bay Federal’s 2026 campaign.",
+        "alt": "A soldier holds open clear plastic bags beside carrots and broccoli, with boxes stacked behind him.",
+        "credit": "California National Guard / Jason Sweeney"
+      }
+    },
+    {
+      "id": "reliant-williamson-atm-plan",
+      "event": "reliant-williamson-atm-plan",
+      "desk": "News",
+      "reviewed": "16773ccca86d5e312bf2eb268d979b8882a220b1426f8bcac13b1a0c929a208f",
+      "headline": "Reliant plans a roadside ATM for Williamson in early 2027",
+      "deck": "The credit union picked a Quicklee’s location on New York State Route 104 to serve members already traveling through the area.",
+      "paragraphs": [
+        "Reliant Credit Union announced December 29 that it plans to install an ATM at Quicklee’s in Williamson, New York, in early 2027. The credit union said it chose a site along State Route 104 where members already stop for gas or pass through on their commutes.",
+        "Reliant lists ATMs in Newark and Victor and operates branches in several communities in its field of membership. The Williamson plan adds a cash access point at a retailer. The announcement describes an ATM installation and makes no commitment to a staffed branch.",
+        "For teams mapping their own cash networks, the site choice illustrates a different question from where members live: where do they already stop? Reliant said it will provide further details as installation approaches. It has yet to give a specific opening day."
+      ],
+      "beat": "Cash access",
+      "audience": "Credit union branch and ATM network planners",
+      "takeaway": "Treat the Williamson location as planned until Reliant confirms its installation and opening.",
+      "sources": [
+        {
+          "publisher": "Reliant Credit Union",
+          "date": "2026-12-29",
+          "url": "https://www.cuinsight.com/press-release/reliant-credit-union-to-expand-member-convenience-with-new-atm-in-williamson/"
+        }
+      ],
+      "path": "/news/reliant-williamson-atm-plan.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "member-service",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The credit union picked a Quicklee’s location on New York State Route 104 to serve members already traveling through the area.",
+      "topics": [
+        "Cash access",
+        "Credit unions"
+      ],
+      "related": [
+        {
+          "path": "/news/mpd-community-credit-union-dolphin-atm-service.html",
+          "anchor": "How MPD Community Credit Union organizes ATM service"
+        },
+        {
+          "path": "/news/uccu-suu-campus-branch-partnership.html",
+          "anchor": "Selecting a service location on a university campus"
+        }
+      ]
+    },
+    {
+      "id": "fort-worth-city-profit-sharing",
+      "event": "fort-worth-city-profit-sharing",
+      "desk": "News",
+      "reviewed": "30a88b5751c823281d7c91020a49922c24c07cd9d8717f57508a777625ba7392",
+      "headline": "Fort Worth City sets two formulas for its $1.7 million member payout",
+      "deck": "The credit union plans December 31 deposits based on savings dividends earned and interest paid on eligible loans it services.",
+      "paragraphs": [
+        "Fort Worth City Credit Union says its 2026 profit-sharing program will return $1.7 million to members, its largest distribution to date. Its program page, updated December 29, lists December 31 as the scheduled deposit date for both payments to members’ share or savings accounts.",
+        "The savings bonus is 45% of the dividends earned on share or savings accounts in 2026. A member who earned $100 in dividends would receive $45. The percentage applies to dividend earnings, rather than the account balance.",
+        "The second calculation rebates 12% of interest paid in 2026 on eligible loans serviced by the credit union, including credit cards. A borrower who paid $500 of eligible interest would receive $60. Fort Worth City says it calculates the rebate for each eligible loan even when the borrower paid it off during the year."
+      ],
+      "beat": "Member ownership",
+      "audience": "Credit union deposit and loan operations teams",
+      "takeaway": "A paid-off loan can still qualify. The loan calculation uses interest the member paid during the year.",
+      "sources": [
+        {
+          "publisher": "Fort Worth City Credit Union",
+          "date": "2026-12-29",
+          "url": "https://fwccu.org/profit-sharing"
+        }
+      ],
+      "path": "/news/fort-worth-city-profit-sharing.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "payments-deposits",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The credit union plans December 31 deposits based on savings dividends earned and interest paid on eligible loans it services.",
+      "topics": [
+        "Member ownership",
+        "Credit unions"
+      ],
+      "related": [
+        {
+          "path": "/news/cefcu-58-million-member-dividend-2026.html",
+          "anchor": "CEFCU’s member dividend formula"
+        },
+        {
+          "path": "/news/velera-2026-patronage.html",
+          "anchor": "A different basis for cooperative patronage"
+        }
+      ]
     }
   ]
 }

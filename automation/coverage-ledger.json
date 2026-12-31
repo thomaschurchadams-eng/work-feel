@@ -3,6 +3,246 @@
   "description": "Append one normalized record after each production publication. The scoring engine uses the trailing 28 and 90 days to prevent repetition and identify coverage gaps.",
   "articles": [
     {
+      "id": "november-metro-unemployment-payrolls",
+      "eventKey": "november-metro-unemployment-payrolls",
+      "section": "news",
+      "title": "Jobless rates fell in 296 metros, while 14 had statistically significant payroll gains",
+      "url": "/news/november-metro-unemployment-payrolls.html",
+      "publishedAt": "2026-12-31",
+      "sourceUrl": "https://www.bls.gov/news.release/metro.nr0.htm",
+      "sourcePublishedAt": "2026-12-30",
+      "beat": "Member employment",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/bls-state-labor-november.html",
+        "/news/initial-claims-december-12.html"
+      ]
+    },
+    {
+      "id": "fomc-december-credit-conditions",
+      "eventKey": "fomc-december-credit-conditions",
+      "section": "news",
+      "title": "Fed minutes show mortgage activity falling even as credit stayed available",
+      "url": "/news/fomc-december-credit-conditions.html",
+      "publishedAt": "2026-12-31",
+      "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "sourcePublishedAt": "2026-12-30",
+      "beat": "Consumer lending",
+      "functions": [
+        "finance-treasury"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/freddie-december-24-mortgage-benchmark.html",
+        "/news/mba-december-18-mortgage-applications.html"
+      ]
+    },
+    {
+      "id": "dark-matter-salesforce-empower-mortgages",
+      "eventKey": "dark-matter-salesforce-empower-mortgages",
+      "section": "news",
+      "title": "Empower lenders can now start a mortgage in Salesforce",
+      "url": "/news/dark-matter-salesforce-empower-mortgages.html",
+      "publishedAt": "2026-12-31",
+      "sourceUrl": "https://www.cuinsight.com/press-release/dark-matter-technologies-connects-salesforce-and-empower-to-move-mortgage-leads-to-loans-without-rekeying/",
+      "sourcePublishedAt": "2026-12-29",
+      "beat": "Mortgage technology",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "core-api-cloud"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/dark-matter-agentic-ai-mortgage-platform.html",
+        "/news/appli-loan-estimates-2026.html"
+      ]
+    },
+    {
+      "id": "cobank-special-patronage-2026",
+      "eventKey": "cobank-special-patronage-2026",
+      "section": "news",
+      "title": "CoBank sets a March cash payout tied to average loan balances",
+      "url": "/news/cobank-special-patronage-2026.html",
+      "publishedAt": "2026-12-31",
+      "sourceUrl": "https://www.cobank.com/news/2026/cobank-board-approves-special-all-cash-patronage-distribution-of-83-million-for-2026",
+      "sourcePublishedAt": "2026-12-29",
+      "beat": "Agricultural lending",
+      "functions": [
+        "finance-treasury"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/velera-2026-patronage.html",
+        "/news/farm-operating-loans-commercial-fishing.html"
+      ]
+    },
+    {
+      "id": "credit-union-payout-methods-december",
+      "eventKey": "credit-union-payout-methods-december",
+      "section": "news",
+      "title": "Year-end credit union payouts top $140 million in trade group tally",
+      "url": "/news/credit-union-payout-methods-december.html",
+      "publishedAt": "2026-12-31",
+      "sourceUrl": "https://www.americascreditunions.org/blogs/americas-credit-unions/credit-unions-return-140-million-plus-members-each-its-own-way",
+      "sourcePublishedAt": "2026-12-28",
+      "beat": "Member ownership",
+      "functions": [
+        "payments-deposits"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/cefcu-58-million-member-dividend-2026.html",
+        "/news/velera-2026-patronage.html"
+      ]
+    },
+    {
+      "id": "two-harbors-ruberg-january",
+      "eventKey": "two-harbors-ruberg-january",
+      "section": "news",
+      "title": "Two Harbors Federal chooses a longtime director to succeed its retiring CEO",
+      "url": "/news/two-harbors-ruberg-january.html",
+      "publishedAt": "2026-12-31",
+      "sourceUrl": "https://www.cornerstoneleague.coop/about-us/media-relations/news-details/2026/12/30/cornerstone-resources--executive-search-division-places-new-ceo-at-two-harbors-federal-credit-union",
+      "sourcePublishedAt": "2026-12-30",
+      "beat": "Credit union governance",
+      "functions": [
+        "board-strategy"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/independent-fcu-lambertson-ceo-succession.html",
+        "/news/cues-credit-union-ceo-succession-survey.html"
+      ]
+    },
+    {
+      "id": "atlanta-fed-ai-budget-expectations",
+      "eventKey": "atlanta-fed-ai-budget-expectations",
+      "section": "news",
+      "title": "Atlanta Fed survey separates AI spending plans from this year’s costs",
+      "url": "/news/atlanta-fed-ai-budget-expectations.html",
+      "publishedAt": "2026-12-31",
+      "sourceUrl": "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/surveys/business-uncertainty/monthly-report/2026/2026-12.pdf",
+      "sourcePublishedAt": "2026-12-30",
+      "beat": "AI investment",
+      "functions": [
+        "vendor-management"
+      ],
+      "technologies": [
+        "generative-ai"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/openai-astra-sol-token-price-review-cost.html",
+        "/news/vantage-west-ai-navigator-business-member-research.html"
+      ]
+    },
+    {
+      "id": "bay-federal-card-purchase-food-banks",
+      "eventKey": "bay-federal-card-purchase-food-banks",
+      "section": "news",
+      "title": "Bay Federal links local card purchases to a three-county food drive",
+      "url": "/news/bay-federal-card-purchase-food-banks.html",
+      "publishedAt": "2026-12-31",
+      "sourceUrl": "https://www.cuinsight.com/press-release/bay-federal-credit-union-raised-more-than-37000-for-local-food-banks/",
+      "sourcePublishedAt": "2026-12-29",
+      "beat": "Card programs",
+      "functions": [
+        "marketing-growth"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/veridian-giving-tuesday-ten-food-assistance-organizations.html",
+        "/news/centra-holiday-giving-community-allocations.html"
+      ]
+    },
+    {
+      "id": "reliant-williamson-atm-plan",
+      "eventKey": "reliant-williamson-atm-plan",
+      "section": "news",
+      "title": "Reliant plans a roadside ATM for Williamson in early 2027",
+      "url": "/news/reliant-williamson-atm-plan.html",
+      "publishedAt": "2026-12-31",
+      "sourceUrl": "https://www.cuinsight.com/press-release/reliant-credit-union-to-expand-member-convenience-with-new-atm-in-williamson/",
+      "sourcePublishedAt": "2026-12-29",
+      "beat": "Cash access",
+      "functions": [
+        "member-service"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/mpd-community-credit-union-dolphin-atm-service.html",
+        "/news/uccu-suu-campus-branch-partnership.html"
+      ]
+    },
+    {
+      "id": "fort-worth-city-profit-sharing",
+      "eventKey": "fort-worth-city-profit-sharing",
+      "section": "news",
+      "title": "Fort Worth City sets two formulas for its $1.7 million member payout",
+      "url": "/news/fort-worth-city-profit-sharing.html",
+      "publishedAt": "2026-12-31",
+      "sourceUrl": "https://fwccu.org/profit-sharing",
+      "sourcePublishedAt": "2026-12-29",
+      "beat": "Member ownership",
+      "functions": [
+        "payments-deposits"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/cefcu-58-million-member-dividend-2026.html",
+        "/news/velera-2026-patronage.html"
+      ]
+    },
+    {
       "id": "great-falls-january-deferrals",
       "eventKey": "great-falls-january-deferrals",
       "section": "news",
