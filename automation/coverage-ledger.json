@@ -3,6 +3,246 @@
   "description": "Append one normalized record after each production publication. The scoring engine uses the trailing 28 and 90 days to prevent repetition and identify coverage gaps.",
   "articles": [
     {
+      "id": "usda-november-crop-livestock-receipts",
+      "eventKey": "usda-november-crop-livestock-receipts",
+      "section": "news",
+      "title": "USDA’s crop and livestock price indexes moved in opposite directions in November",
+      "url": "/news/usda-november-crop-livestock-receipts.html",
+      "publishedAt": "2027-01-01",
+      "sourceUrl": "https://esmis.nal.usda.gov/sites/default/release-files/796212/agpr1226.pdf",
+      "sourcePublishedAt": "2026-12-30",
+      "beat": "Agricultural lending",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/farm-operating-loans-commercial-fishing.html",
+        "/news/usda-december-hog-inventory-farrowing-intentions.html"
+      ]
+    },
+    {
+      "id": "dol-december-26-initial-claims",
+      "eventKey": "dol-december-26-initial-claims",
+      "section": "news",
+      "title": "New unemployment claims rise to 188,000 after the prior week’s estimate is revised",
+      "url": "/news/dol-december-26-initial-claims.html",
+      "publishedAt": "2027-01-01",
+      "sourceUrl": "https://oui.doleta.gov/press/2026/123126.pdf",
+      "sourcePublishedAt": "2026-12-31",
+      "beat": "Member employment",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/dol-december-19-weekly-claims.html",
+        "/news/november-metro-unemployment-payrolls.html"
+      ]
+    },
+    {
+      "id": "freddie-december-31-mortgage-benchmark",
+      "eventKey": "freddie-december-31-mortgage-benchmark",
+      "section": "news",
+      "title": "Freddie Mac’s 30-year mortgage average ends 2026 at 7.25%",
+      "url": "/news/freddie-december-31-mortgage-benchmark.html",
+      "publishedAt": "2027-01-01",
+      "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/31/3428921/0/en/mortgage-rates-average-7-25.html",
+      "sourcePublishedAt": "2026-12-31",
+      "beat": "Mortgage lending",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/freddie-december-24-mortgage-benchmark.html",
+        "/news/october-purchase-only-home-prices.html"
+      ]
+    },
+    {
+      "id": "ny-fed-december-31-repo",
+      "eventKey": "ny-fed-december-31-repo",
+      "section": "news",
+      "title": "New York Fed accepted $20.5 billion in its year-end morning repo operation",
+      "url": "/news/ny-fed-december-31-repo.html",
+      "publishedAt": "2027-01-01",
+      "sourceUrl": "https://markets.newyorkfed.org/api/rp/repo/all/results/lastTwoWeeks.json",
+      "sourcePublishedAt": "2026-12-31",
+      "beat": "Liquidity management",
+      "functions": [
+        "finance-treasury"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/dcuc-small-cu-agent-liquidity-bill.html",
+        "/news/cobank-special-patronage-2026.html"
+      ]
+    },
+    {
+      "id": "treasury-year-end-par-curve-2026",
+      "eventKey": "treasury-year-end-par-curve-2026",
+      "section": "news",
+      "title": "Treasury’s two- and ten-year yields each rose 15 basis points on December 31",
+      "url": "/news/treasury-year-end-par-curve-2026.html",
+      "publishedAt": "2027-01-01",
+      "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+      "sourcePublishedAt": "2026-12-31",
+      "beat": "Interest-rate risk",
+      "functions": [
+        "finance-treasury"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/treasury-seven-year-december-yield.html",
+        "/news/treasury-two-year-december-auction-price.html"
+      ]
+    },
+    {
+      "id": "fed-december-30-reserve-balances",
+      "eventKey": "fed-december-30-reserve-balances",
+      "section": "news",
+      "title": "Reserve balances rose $11.6 billion on a weekly-average basis",
+      "url": "/news/fed-december-30-reserve-balances.html",
+      "publishedAt": "2027-01-01",
+      "sourceUrl": "https://www.federalreserve.gov/releases/h41/20261231/",
+      "sourcePublishedAt": "2026-12-31",
+      "beat": "Liquidity management",
+      "functions": [
+        "finance-treasury"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/dcuc-small-cu-agent-liquidity-bill.html",
+        "/news/ecb-releasable-capital-buffer-strategy.html"
+      ]
+    },
+    {
+      "id": "eia-december-25-working-gas",
+      "eventKey": "eia-december-25-working-gas",
+      "section": "news",
+      "title": "U.S. natural gas stocks fell 79 billion cubic feet and remained above the five-year range",
+      "url": "/news/eia-december-25-working-gas.html",
+      "publishedAt": "2027-01-01",
+      "sourceUrl": "https://ir.eia.gov/ngs/ngs.html",
+      "sourcePublishedAt": "2026-12-31",
+      "beat": "Energy lending",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/diesel-prices-december-28.html",
+        "/news/sugar-feedstock-outlook.html"
+      ]
+    },
+    {
+      "id": "del-one-foundation-2026-grants",
+      "eventKey": "del-one-foundation-2026-grants",
+      "section": "news",
+      "title": "Del-One Foundation reports $75,000 in donations to Delaware nonprofits",
+      "url": "/news/del-one-foundation-2026-grants.html",
+      "publishedAt": "2027-01-01",
+      "sourceUrl": "https://www.cuinsight.com/press-release/del-one-foundation-donates-75000-to-local-charities/",
+      "sourcePublishedAt": "2026-12-31",
+      "beat": "Community finance",
+      "functions": [
+        "marketing-growth"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/covantage-branch-partners-giving-tuesday.html",
+        "/news/centra-holiday-giving-community-allocations.html"
+      ]
+    },
+    {
+      "id": "american-1-department-holiday-giving",
+      "eventKey": "american-1-department-holiday-giving",
+      "section": "news",
+      "title": "American 1 departments chose recipients for $8,250 in holiday giving",
+      "url": "/news/american-1-department-holiday-giving.html",
+      "publishedAt": "2027-01-01",
+      "sourceUrl": "https://www.cuinsight.com/press-release/american-1-credit-union-supports-19-organizations-through-2026-holiday-giving-initiative/",
+      "sourcePublishedAt": "2026-12-29",
+      "beat": "Community partnerships",
+      "functions": [
+        "marketing-growth"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/united-employee-giving-2026.html",
+        "/news/centra-holiday-giving-community-allocations.html"
+      ]
+    },
+    {
+      "id": "switchthink-parker-evp",
+      "eventKey": "switchthink-parker-evp",
+      "section": "news",
+      "title": "SwitchThink gives operations chief Ron Parker a broader role in growth",
+      "url": "/news/switchthink-parker-evp.html",
+      "publishedAt": "2027-01-01",
+      "sourceUrl": "https://www.cuinsight.com/press-release/switchthink-solutions-expands-role-of-coo/",
+      "sourcePublishedAt": "2026-12-29",
+      "beat": "Core technology",
+      "functions": [
+        "vendor-management"
+      ],
+      "technologies": [
+        "core-api-cloud"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/cuanswers-november-core-rollover-results.html",
+        "/news/metro-community-access-softek.html"
+      ]
+    },
+    {
       "id": "november-metro-unemployment-payrolls",
       "eventKey": "november-metro-unemployment-payrolls",
       "section": "news",
