@@ -13,3 +13,30 @@ test('CUAI reporting rejects accidental use of the CAI property without attempti
 test('scoped tag bootstrap never loads automatic GA on private or internal previews',()=>{const code=fs.readFileSync('assets/measurement-bootstrap.js','utf8');for(const scenario of [{host:'127.0.0.1',internal:false},{host:'preview.example',internal:false},{host:'www.creditunionainews.com',internal:true},{host:'www.creditunionainews.com',internal:false}]){const scripts=[],calls=[],root={navigator:{webdriver:scenario.internal},location:{hostname:scenario.host},localStorage:{getItem:()=>null},gtag:(...args)=>calls.push(args)};vm.runInNewContext(code,{window:root,document:{createElement:()=>({}),head:{appendChild:s=>scripts.push(s)}}});assert.equal(scripts.length,scenario.host==='www.creditunionainews.com'&&!scenario.internal?1:0);assert.equal(calls.length,scripts.length?2:0);if(scripts.length)assert.equal(scripts[0].src,'https://www.googletagmanager.com/gtag/js?id=G-RF6EFK06G5');}});
 
 test('explicit export dates take precedence over generatedAt; mismatched windows are not joined',()=>{const c=source(),d=destination();d.windows.sevenDay.startDate='2026-10-01';d.windows.sevenDay.endDate='2026-10-07';assert.equal(reconcile({cuai:c,cai:d}).rawObserved.attributedDestinationSessions,null);});
+
+test('legacy incident article and reusable template use only the guarded measurement bootstrap',()=>{
+  for(const path of ['news/ncua-q3-2026-loans-outpace-shares.html','news/article-template.html']){
+    const html=fs.readFileSync(path,'utf8');
+    assert.equal((html.match(/<script src="\/assets\/measurement-bootstrap\.js"><\/script>/g)||[]).length,1,path);
+    assert.doesNotMatch(html,/googletagmanager\.com\/gtag\/js|gtag\(\s*['"]config['"]/i,path);
+  }
+});
+test('measurement bootstrap excludes internal markers, privacy requests, previews and webdriver; production config stays single',()=>{
+  const code=fs.readFileSync('assets/measurement-bootstrap.js','utf8');
+  for(const scenario of [
+    {host:'localhost'}, {host:'preview.example'}, {host:'creditunionainews.com',webdriver:true},
+    {host:'creditunionainews.com',marker:true}, {host:'creditunionainews.com',storage:true},
+    {host:'creditunionainews.com',privacy:true}, {host:'creditunionainews.com',disabled:true},
+    {host:'creditunionainews.com',expected:true},{host:'www.creditunionainews.com',expected:true}
+  ]){
+    const scripts=[],calls=[];
+    const root={navigator:{webdriver:!!scenario.webdriver,globalPrivacyControl:!!scenario.privacy},
+      CUAIInternalTraffic:!!scenario.marker,location:{hostname:scenario.host},
+      localStorage:{getItem:()=>scenario.storage?'true':null},'ga-disable-G-RF6EFK06G5':!!scenario.disabled,
+      gtag:(...args)=>calls.push(args)};
+    const ctx=vm.createContext({window:root,document:{createElement:()=>({}),head:{appendChild:s=>scripts.push(s)}}});
+    vm.runInContext(code,ctx);vm.runInContext(code,ctx);
+    assert.equal(scripts.length,scenario.expected?1:0,JSON.stringify(scenario));
+    assert.equal(calls.filter(c=>c[0]==='config').length,scenario.expected?1:0);
+  }
+});
