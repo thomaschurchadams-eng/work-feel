@@ -4093,6 +4093,20 @@
       "card": "<article class=\"card\" data-publisher-story=\"fort-worth-city-profit-sharing\" data-archive-topics=\"payments-deposits\" data-tags=\"reporting payments-deposits\"><span class=\"label-tag label-reporting\">Reporting</span><div class=\"meta\"><span class=\"tag\">Member ownership</span></div><time class=\"story-date\" datetime=\"2026-12-31\">December 31, 2026</time><h3 class=\"card-title\"><a href=\"/news/fort-worth-city-profit-sharing.html\">Fort Worth City sets two formulas for its $1.7 million member payout</a></h3><p>The credit union plans December 31 deposits based on savings dividends earned and interest paid on eligible loans it services.</p></article>",
       "deck": "The credit union plans December 31 deposits based on savings dividends earned and interest paid on eligible loans it services.",
       "beat": "Member ownership"
+    },
+    {
+      "id": "papercut-december-29-upgrade",
+      "desk": "Alert",
+      "event": "papercut-december-29-upgrade",
+      "path": "/alerts/#papercut-december-29-upgrade",
+      "source": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026",
+      "headline": "PaperCut asks NG and MF operators to install another security update",
+      "original": "2027-01-01T11:12:30Z",
+      "modified": "2027-01-01T11:12:30Z",
+      "revision": 1,
+      "reviewed": "8f3697ed120f71e209064ea97d05f8d9a03422af3fe630f11aaae1e1a27c002b",
+      "corrections": [],
+      "alertLine": "    {\"slug\":\"papercut-december-29-upgrade\",\"label\":\"Security operations\",\"headline\":\"PaperCut asks NG and MF operators to install another security update\",\"summary\":\"The vendor’s December 31 update to its bulletin covers NG and MF, including systems patched earlier in the month. PaperCut directs operators on the 26 branch through 26.0.7 to install 26.0.8. Operators staying on the 25 branch can install 25.0.15 for the issues in this bulletin. PaperCut recommends 26.0.8 or later for Linux and macOS because 25.0.15 omits the Print Provider fixes from the December 10 bulletin. Operators on 24 or earlier should check the upgrade requirements for 26.0.8. PaperCut Hive, Pocket, Mobility Print and Print Deploy are outside the December 29 bulletin. Ask the team or provider operating the print server to confirm the installed build and review the configuration changes in the checklist. CISA lists January 2 for federal remediation of CVE-2026-160619. For credit unions with an affected installation, the vendor’s instruction to update supplies the immediate trigger.\",\"impact\":\"Credit unions and service providers running PaperCut NG or MF · Confirm the installed NG/MF build and follow PaperCut’s upgrade checklist for that branch. · PaperCut calls for affected deployments to update as soon as possible. January 2 is CISA’s federal remediation date.\",\"sourceName\":\"PaperCut\",\"sourceUrl\":\"https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\",\"date\":\"2026-12-31\",\"publishedAt\":\"2027-01-01T11:12:30Z\",\"publicationEvidence\":\"https://creditunionainews.com/alerts/#papercut-december-29-upgrade\"},"
     }
   ],
   "presentation": "site-reader-v2.1"
