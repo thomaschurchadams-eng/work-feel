@@ -1,36 +1,503 @@
 {
-  "base": "ba69521dc0e42d628281c7469a7f7b326147ec0a",
-  "at": "2027-01-02T11:11:06Z",
+  "base": "6cfd25e5096ea813f6c95b2b74c168cb85055f2a",
+  "at": "2027-01-02T11:22:41Z",
   "edition": "2027-01-02",
   "items": [
     {
-      "id": "halopsa-keep-unauthenticated-features-off",
-      "event": "halopsa-keep-unauthenticated-features-off",
-      "desk": "Alert",
-      "reviewed": "3d6cedf4eded6cf84b059c97f67ae3ee7d5b64a0870a29133b874efc85c9455e",
-      "headline": "Halo advises customers to keep unauthenticated features disabled",
-      "deck": "For credit unions using Halo, the near-term decision is whether a vendor-managed feature or integration should stay disabled while the company continues security work.",
+      "id": "reg-z-2027-credit-exemption",
+      "event": "reg-z-2027-credit-exemption",
+      "desk": "News",
+      "reviewed": "c1d6c6461c575efeca727c21a24b4dc38786622c3432a195a059e78a7e00d714",
+      "headline": "The 2027 Truth in Lending exemption moves to $76,300",
+      "deck": "A $75,000 consumer loan illustrates which files cross the new threshold and which still require a separate coverage test.",
       "paragraphs": [
-        "In its December 31 status update, Halo said it was still seeing widespread automated scanning and that anonymous and unauthenticated functionality remained disabled while it hardened the service. The vendor recommended single sign-on or multifactor authentication for support agents. It also asked customers to review connected applications and remove unused ones.",
-        "A credit union that depends on an affected self-service workflow can confirm with its provider which functions are off and arrange a temporary support channel. CISA gives federal agencies a January 3, 2027 remediation date for CVE-2026-160777. The vendor’s ongoing restriction is the immediate reason for other affected operators to make the access and continuity checks now."
+        "The Federal Reserve and CFPB raised the general dollar threshold for exempt consumer credit transactions from $73,400 in 2026 to $76,300 for 2027. The change took effect January 1. The threshold is an amount above which certain transactions are exempt, so an increase brings a band of credit transactions within the general dollar test.",
+        "Consider a new, closed-end, unsecured consumer loan with $75,000 financed. In 2026 that amount was above the threshold. In 2027 it falls below it. A lender testing its origination system can use that same amount on either side of year-end to see whether the system applies the correct year’s rule. Other coverage requirements still apply.",
+        "The agencies identify exceptions that matter more than the size of the balance. Loans secured by real property, loans secured by personal property used or expected to be used as the borrower’s principal dwelling, and private education loans remain covered regardless of amount. A threshold change for this rule is a separate issue from appraisal or mortgage escrow exemptions."
       ],
-      "beat": "Third-party technology risk",
-      "audience": "Credit union IT teams and service providers using HaloPSA",
-      "takeaway": "Confirm which Halo features remain disabled and arrange a temporary workflow for any affected member-support function.",
+      "beat": "Consumer lending",
+      "audience": "Consumer compliance teams",
+      "takeaway": "Test the original amount financed and the transaction category separately. The general dollar threshold does not exempt a covered dwelling-secured or private education loan.",
       "sources": [
         {
-          "publisher": "Halo Service Solutions",
-          "date": "2026-12-31",
-          "url": "https://status.haloservicesolutions.com/"
-        },
-        {
-          "publisher": "Cybersecurity and Infrastructure Security Agency",
-          "date": "2026-12-31",
-          "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+          "publisher": "Federal Reserve Board and Consumer Financial Protection Bureau",
+          "date": "2026-11-30",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24346.pdf"
         }
       ],
-      "action": "Ask the Halo operator to keep unused unauthenticated features disabled, require single sign-on or multifactor authentication for agents, and check whether integrations still need their current access.",
-      "urgency": "Halo says anonymous and unauthenticated functionality remains disabled while hardening continues. CISA lists January 3, 2027 as the federal remediation date for the separate HaloPSA catalog entry."
+      "path": "/news/reg-z-2027-credit-exemption.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "risk-compliance",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "A $75,000 consumer loan illustrates which files cross the new threshold and which still require a separate coverage test.",
+      "topics": [
+        "Consumer lending",
+        "Consumer-credit rule applied at year-end"
+      ],
+      "related": [
+        {
+          "path": "/news/credit-union-colorado-ai-auto-loan-pricing.html",
+          "anchor": "How a credit union changes auto loan pricing"
+        },
+        {
+          "path": "/news/hpml-appraisal-exemption-threshold-2027.html",
+          "anchor": "A separate threshold for mortgage appraisals"
+        }
+      ],
+      "image": {
+        "sha256": "f6c636fc5ed50bdcbb40d5307a4085c0fb9345e887015e53794e4804df6c7c91",
+        "caption": "An archival scene at a Cincinnati auto dealership. The new consumer-credit threshold changes one coverage test for an eligible loan.",
+        "alt": "Several parked cars outside a Cincinnati dealership across a wide street, with a tall sign and overhead wires.",
+        "credit": "Warren LeMay / Wikimedia Commons (CC0 1.0)"
+      }
+    },
+    {
+      "id": "westreet-communityamerica-legal-day",
+      "event": "westreet-communityamerica-legal-day",
+      "desk": "News",
+      "reviewed": "0d47f7af931bec6ab1a67b99f254875788639cd6e89a6b8e00b4eeba557f9d28",
+      "headline": "WeStreet members join CommunityAmerica with their cards and logins intact",
+      "deck": "The January 1 merger opens eligibility for CommunityAmerica’s Profit Payout program while existing banking channels continue.",
+      "paragraphs": [
+        "WeStreet confirmed that its members became members of CommunityAmerica Credit Union on January 1. For someone about to pay a bill, the practical answer is simpler than the change of institution: the same cards, accounts and online or mobile banking access continue. WeStreet says members need take no action at this stage.",
+        "One financial benefit has a different timeline. Former WeStreet members are eligible starting January 1 for CommunityAmerica’s Profit Payout program, which rewards members who do most of their banking there. Eligibility alone tells a member neither the amount nor the date of a future payment.",
+        "WeStreet says the merger will not close any of its branches and directs members to continue using its staff, website and CARE Center. Those are the appropriate channels for questions about an existing account while the organizations communicate subsequent changes."
+      ],
+      "beat": "Member transitions",
+      "audience": "Branch and contact-center teams",
+      "takeaway": "Members can keep using WeStreet channels. Payout eligibility begins at merger, but the notice gives no individual award.",
+      "sources": [
+        {
+          "publisher": "WeStreet Credit Union",
+          "date": "2026-12-31",
+          "url": "https://westreet.org/brightertogether/"
+        },
+        {
+          "publisher": "CommunityAmerica Credit Union",
+          "date": "2026-12-10",
+          "url": "https://www.communityamerica.com/news/westreet-members-approve-merger"
+        }
+      ],
+      "path": "/news/westreet-communityamerica-legal-day.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "member-service",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The January 1 merger opens eligibility for CommunityAmerica’s Profit Payout program while existing banking channels continue.",
+      "topics": [
+        "Member transitions",
+        "Legal close and distinct new payout eligibility January 1"
+      ],
+      "related": [
+        {
+          "path": "/news/fort-worth-city-profit-sharing.html",
+          "anchor": "How another credit union calculated member payouts"
+        },
+        {
+          "path": "/news/ascend-lge-credit-union-merger-approvals-systems.html",
+          "anchor": "Legal approval and systems integration at Ascend and LGE"
+        }
+      ]
+    },
+    {
+      "id": "baker-hughes-cy-fair-account-transition",
+      "event": "baker-hughes-cy-fair-account-transition",
+      "desk": "News",
+      "reviewed": "af9d32078242b9f0ce38179354ae6ace74ee02560a26a64ec894b6a67ebe9172",
+      "headline": "Baker Hughes members keep existing routing until Cy-Fair conversion",
+      "deck": "The December 31 legal merger leaves account servicing on the Baker Hughes system until a conversion scheduled for April 1.",
+      "paragraphs": [
+        "Cy-Fair Federal Credit Union set December 31 as the legal effective date for its merger with Baker Hughes Federal Credit Union. The account and system conversion is scheduled for April 1, 2027. The two dates mean a merger can be legally effective while members still need the same routing number and banking channels.",
+        "Cy-Fair’s transition guide tells Baker Hughes members to use their current routing number, debit card and checks before conversion. Members should continue to use the Baker Hughes branch during the transition. Cy-Fair online and mobile banking are due to become available to those members after the systems are integrated.",
+        "The guide says Baker Hughes account numbers will need adjustment to avoid duplication when the records are combined. It tells members to wait for individual instructions before changing direct deposit information. That makes the timing of account notices a separate operational step from the legal merger."
+      ],
+      "beat": "Member transitions",
+      "audience": "Credit union branch, payments and contact-center teams",
+      "takeaway": "Keep using the current Baker Hughes routing instructions until the credit union communicates account changes at conversion.",
+      "sources": [
+        {
+          "publisher": "Cy-Fair Federal Credit Union",
+          "date": "2026-12-09",
+          "url": "https://www.cyfairfcu.org/news-events/bhfcu-merger"
+        }
+      ],
+      "path": "/news/baker-hughes-cy-fair-account-transition.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "operations",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The December 31 legal merger leaves account servicing on the Baker Hughes system until a conversion scheduled for April 1.",
+      "topics": [
+        "Member transitions",
+        "December 31 legal change and surviving routing and check channels"
+      ],
+      "related": [
+        {
+          "path": "/news/ascend-lge-credit-union-merger-approvals-systems.html",
+          "anchor": "Why legal day and a core conversion differ"
+        },
+        {
+          "path": "/news/first-tech-temenos-loan-origination.html",
+          "anchor": "A separate post-merger system decision at First Tech"
+        }
+      ]
+    },
+    {
+      "id": "bc-2027-credit-union-returns",
+      "event": "bc-2027-credit-union-returns",
+      "desk": "News",
+      "reviewed": "81c3d06d5ff3049c27ae5adc8bc88045f94a28d1e83d8eff83e5f99b699e4894",
+      "headline": "Two reporting calendars begin for British Columbia credit unions",
+      "deck": "The revised financial return starts monthly in January. Asset size determines when the first regular capital return is due.",
+      "paragraphs": [
+        "British Columbia’s revised financial and capital returns took effect January 1. The financial and statistical return starts with the January reporting period and is due within 20 days of month-end. Quarter-end submissions add sections. The regulator includes Central 1 Credit Union and excludes Stabilization Central Credit Union.",
+        "The capital return follows a different schedule. Credit unions with more than C$500 million in assets generally report monthly, beginning with January. Those at or below C$500 million generally report quarterly, beginning with March. The regulator can request more frequent returns. Classification uses assets reported at the most recent fiscal year-end, and crossing the threshold carries a one-fiscal-year implementation period.",
+        "Both returns also require annual filings within 90 days of fiscal year-end, using audited consolidated information. A smaller institution that calendars only its quarterly capital filing would miss the monthly financial return. The regulator expects differences between the two reports to be explainable."
+      ],
+      "beat": "Canadian supervision",
+      "audience": "Finance and regulatory reporting teams",
+      "takeaway": "Use the prior fiscal year-end asset figure for the capital reporting tier. Keep the monthly financial return on the calendar in either tier.",
+      "sources": [
+        {
+          "publisher": "BC Financial Services Authority",
+          "date": "2026-07-09",
+          "url": "https://www.bcfsa.ca/regulatory-statement/financial-and-statistical-return-fsr"
+        },
+        {
+          "publisher": "BC Financial Services Authority",
+          "date": "2026-07-09",
+          "url": "https://www.bcfsa.ca/regulatory-statement/capital-adequacy-return-car"
+        }
+      ],
+      "path": "/news/bc-2027-credit-union-returns.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "risk-compliance",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The revised financial return starts monthly in January. Asset size determines when the first regular capital return is due.",
+      "topics": [
+        "Canadian supervision",
+        "British Columbia’s new filing calendar starts"
+      ],
+      "related": [
+        {
+          "path": "/news/ecb-releasable-capital-buffer-strategy.html",
+          "anchor": "A distinct capital buffer approach in Europe"
+        },
+        {
+          "path": "/news/bcfsa-2027-deposit-insurance-score-ranges.html",
+          "anchor": "B.C.’s 2027 deposit insurance scoring ranges"
+        }
+      ]
+    },
+    {
+      "id": "osfi-2027-low-rise-insurer-capital",
+      "event": "osfi-2027-low-rise-insurer-capital",
+      "desk": "News",
+      "reviewed": "94cdce9876e1f2a71058e9e95b8a6e6800c13b5d9dd09a5dfcd4e57feb19dde0",
+      "headline": "Canada changes mortgage insurers’ capital treatment for low-rise construction",
+      "deck": "The new 130% base risk weight depends on project size, underwriting and lien position.",
+      "paragraphs": [
+        "Canada’s federal financial regulator introduced a low-rise multi-unit construction category in its mortgage insurer capital test effective January 1. The category requires both fewer than seven storeys and fewer than 200 units. A six-storey, 200-unit project misses the size test even though its height qualifies.",
+        "Under the guideline, qualifying low-rise exposures carry a 130% risk weight with prudential underwriting and a senior mortgage lien. The comparable base weight for high-rise construction remains 150%. Either category can qualify for 100% if the senior-lien and underwriting conditions are met and the borrower has contributed equity at risk of at least 25% of appraised as-completed value. Without the underwriting standards or with a junior lien, the weight is 150%.",
+        "For lenders preparing an insured construction file, the relevant value is the appraisal on completion and the equity the borrower has actually put at risk. The 20 percentage-point change in the base risk weight does not set a new member down payment or interest rate. The guideline separately phases older policies into the revised rules. In 2027, policies effective by the end of 2021 are covered by the newer section."
+      ],
+      "beat": "Insured construction lending",
+      "audience": "Canadian commercial lending teams",
+      "takeaway": "Document both size limits, lien position and borrower equity. The rule measures insurer capital and establishes no borrowing rate or loan approval.",
+      "sources": [
+        {
+          "publisher": "Office of the Superintendent of Financial Institutions",
+          "date": "2026-09-10",
+          "url": "https://www.osfi-bsif.gc.ca/en/news/backgrounder-final-mortgage-insurer-capital-adequacy-test-micat-2027"
+        },
+        {
+          "publisher": "Office of the Superintendent of Financial Institutions",
+          "date": "2026-09-10",
+          "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/mortgage-insurer-capital-adequacy-test-guideline-2027"
+        }
+      ],
+      "path": "/news/osfi-2027-low-rise-insurer-capital.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "lending-collections",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The new 130% base risk weight depends on project size, underwriting and lien position.",
+      "topics": [
+        "Insured construction lending",
+        "Final capital rule took effect January 1"
+      ],
+      "related": [
+        {
+          "path": "/news/canada-new-housing-prices-november.html",
+          "anchor": "Canada’s new-home price index"
+        },
+        {
+          "path": "/news/fhfa-mortgage-insurance-cancellation-pilot.html",
+          "anchor": "A U.S. mortgage insurance policy change"
+        }
+      ]
+    },
+    {
+      "id": "california-2027-minimum-payroll-tests",
+      "event": "california-2027-minimum-payroll-tests",
+      "desk": "News",
+      "reviewed": "e701cfb9598057e89316c2e3774611c5401d652db3b743734f160825bd3db49a",
+      "headline": "California’s new $17.40 minimum changes two payroll checks",
+      "deck": "California employers should check hourly pay and the salary threshold for certain exemptions as separate calculations.",
+      "paragraphs": [
+        "California’s statewide minimum wage rose from $16.90 to $17.40 an hour on January 1. The Department of Industrial Relations says some local jurisdictions and industries have higher requirements. A California credit union reviewing its January payroll should compare each covered employee’s rate with the applicable wage floor.",
+        "A separate calculation uses the statewide rate to determine the salary threshold for certain overtime exemptions. Twice $17.40 for 40 hours a week and 52 weeks is $72,384 per year. Meeting that figure covers only the salary portion of the applicable exemption. The employee must also meet the relevant duties and other requirements.",
+        "A payroll review can therefore ask two different questions. For covered hourly employees, check the applicable rate for the work location. For employees treated as exempt, verify the salary threshold and the duties supporting the classification. A change in one record does not establish compliance in the other."
+      ],
+      "beat": "Employer operations",
+      "audience": "Credit union payroll leaders and managers with California staff",
+      "takeaway": "Check the applicable hourly rate and evaluate exempt salary and duties separately on the first January payroll.",
+      "sources": [
+        {
+          "publisher": "California Department of Industrial Relations",
+          "date": "2026-12-28",
+          "url": "https://dir.ca.gov/DIRNews/2026/2026-106.html"
+        }
+      ],
+      "path": "/news/california-2027-minimum-payroll-tests.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "hr-training",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "California employers should check hourly pay and the salary threshold for certain exemptions as separate calculations.",
+      "topics": [
+        "Employer operations",
+        "Minimum-wage changes applied January 1"
+      ],
+      "related": [
+        {
+          "path": "/news/bls-employer-costs-september-2026.html",
+          "anchor": "Labor costs include wages and benefits"
+        },
+        {
+          "path": "/news/november-metro-unemployment-payrolls.html",
+          "anchor": "How local labor and payroll measures differ"
+        }
+      ]
+    },
+    {
+      "id": "ny-state-payroll-family-leave-2027",
+      "event": "ny-state-payroll-family-leave-2027",
+      "desk": "News",
+      "reviewed": "600f29f5dd670291a234e5f31ef964e833f2b18db0b65109c378367874d5b829",
+      "headline": "New York’s first 2027 state paychecks carry a revised family-leave deduction",
+      "deck": "The comptroller identifies January 7 and January 13 as the first affected check dates on two state payrolls.",
+      "paragraphs": [
+        "New York’s comptroller says the 2027 employee premium for Paid Family Leave is 0.452% of weekly wages for covered employees, with an annual deduction limit of $451.81. For state agencies, the first affected checks are dated January 7 on the Institution payroll and January 13 on the Administration payroll.",
+        "A member asking about a smaller direct deposit may therefore be comparing checks from different payroll years. At $1,000 of weekly wages, 0.452% works out to $4.52 before the annual cap is reached. That illustrates the total premium at the new rate; it does not measure the change from the previous deduction or establish what any individual owes.",
+        "The comptroller will update deductions for eligible employees and directs state agencies to notify them. A credit union can point a member to the pay stub for the actual deduction. The two state paycheck dates do not establish a pay schedule for private employers."
+      ],
+      "beat": "Member payroll",
+      "audience": "Credit unions serving New York state employees",
+      "takeaway": "Use the member’s payroll group and pay stub when explaining a change in net deposit. The annual premium cap is separate from any leave benefit.",
+      "sources": [
+        {
+          "publisher": "New York State Comptroller",
+          "date": "2026-12-29",
+          "url": "https://www.osc.ny.gov/state-agencies/payroll-bulletins/state-agencies/2514-2027-new-york-state-paid-family-leave-rate-increase"
+        }
+      ],
+      "path": "/news/ny-state-payroll-family-leave-2027.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "member-service",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The comptroller identifies January 7 and January 13 as the first affected check dates on two state payrolls.",
+      "topics": [
+        "Member payroll",
+        "First state checks under the updated rate"
+      ],
+      "related": [
+        {
+          "path": "/news/bls-state-labor-november.html",
+          "anchor": "State employment and payroll changes"
+        },
+        {
+          "path": "/news/bls-employer-costs-september-2026.html",
+          "anchor": "Employer wage and benefit costs"
+        }
+      ]
+    },
+    {
+      "id": "ssi-january-2027-holiday-payment",
+      "event": "ssi-january-2027-holiday-payment",
+      "desk": "News",
+      "reviewed": "d251a990002ccc25e85fb4befcf53c5dc3006ac1249fc77dedbac74fefb1b43d",
+      "headline": "Why January’s SSI payment was scheduled for December 31",
+      "deck": "The 3.6% benefit adjustment reaches SSI and Social Security recipients on different payment schedules.",
+      "paragraphs": [
+        "January 1 was a federal holiday. The Social Security Administration scheduled January’s Supplemental Security Income payment for December 31, with the new 3.6% cost-of-living adjustment. A December-dated payment can therefore represent the January benefit.",
+        "Social Security retirement and disability benefits follow a different timetable. SSA says the increased amounts begin with benefits received in January. A credit union checking a deposit inquiry needs the program name as well as the date: two payments described by members as Social Security can belong to different schedules.",
+        "SSA makes individual adjustment notices available through eligible beneficiaries’ online accounts or by mail. The published percentage and schedule can explain the timing, but only the member’s notice and actual account activity can establish the amount and whether a particular deposit arrived."
+      ],
+      "beat": "Member deposits",
+      "audience": "Deposit operations and member-service teams",
+      "takeaway": "Identify the benefit program and payment month before treating a December deposit as an extra payment or opening a missing-payment inquiry.",
+      "sources": [
+        {
+          "publisher": "Social Security Administration",
+          "date": "2026-10-14",
+          "url": "https://www.ssa.gov/faqs/en/questions/KA-01951.html"
+        }
+      ],
+      "path": "/news/ssi-january-2027-holiday-payment.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "payments-deposits",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The 3.6% benefit adjustment reaches SSI and Social Security recipients on different payment schedules.",
+      "topics": [
+        "Member deposits",
+        "December 31 early payment and January inquiries"
+      ],
+      "related": [
+        {
+          "path": "/news/starlight-seed-financial-assistance.html",
+          "anchor": "How credit unions connect members with benefits"
+        },
+        {
+          "path": "/news/afc-nacha-first-party-fraud-evidence.html",
+          "anchor": "How payment teams document a disputed transaction"
+        }
+      ]
+    },
+    {
+      "id": "canada-2027-tfsa-new-room",
+      "event": "canada-2027-tfsa-new-room",
+      "desk": "News",
+      "reviewed": "54dbd564bb43f49370ca1472c554d894fa0877ad3a595ba75a77c504274cd0c6",
+      "headline": "Canada adds C$7,500 in annual TFSA room for 2027",
+      "deck": "For eligible residents, prior withdrawals and unused room can make the personal figure different from the annual limit.",
+      "paragraphs": [
+        "Canada’s annual tax-free savings account dollar limit rose to C$7,500 for 2027 from C$7,000 in 2026. The C$500 increase is only one part of an eligible resident’s available room. The Canada Revenue Agency also carries forward unused room and generally restores an ordinary withdrawal on January 1 of the following calendar year.",
+        "For example, an eligible resident who used all available room and then made an ordinary C$2,000 withdrawal in 2026 would generally begin 2027 with C$9,500 of room, assuming no other transactions. A withdrawal made instead in January 2027 does not return to available room until January 2028. An immediate redeposit would require room the member already has.",
+        "For credit unions accepting contributions, the balance at one institution cannot establish how much room remains across the member’s accounts. CRA recommends reconciling its information with financial-institution records. Non-residents also face separate restrictions on contributions, even when a previous withdrawal has restored room."
+      ],
+      "beat": "Canadian deposits",
+      "audience": "Registered-account teams",
+      "takeaway": "Reconcile all contributions and withdrawals before accepting a redeposit. Opening another TFSA does not create another annual allowance.",
+      "sources": [
+        {
+          "publisher": "Canada Revenue Agency",
+          "date": "2026-12-01",
+          "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html"
+        },
+        {
+          "publisher": "Canada Revenue Agency",
+          "date": "2026-02-20",
+          "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/withdraw.html"
+        }
+      ],
+      "path": "/news/canada-2027-tfsa-new-room.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "payments-deposits",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "For eligible residents, prior withdrawals and unused room can make the personal figure different from the annual limit.",
+      "topics": [
+        "Canadian deposits",
+        "Annual contribution room resets January 1"
+      ],
+      "related": [
+        {
+          "path": "/news/bank-canada-december-rate-deliberations.html",
+          "anchor": "Bank of Canada’s December rate decision"
+        },
+        {
+          "path": "/news/commonwealth-personalized-offers-business-deposits.html",
+          "anchor": "How a credit union uses deposit data in member offers"
+        }
+      ]
+    },
+    {
+      "id": "canada-public-service-2027-pension-payroll",
+      "event": "canada-public-service-2027-pension-payroll",
+      "desk": "News",
+      "reviewed": "d1a40dee3f223580eb9853fdaf75d5ad634ccbc2407257d9617908a16fb2d012",
+      "headline": "Canada’s federal pension deductions change at the new C$76,700 earnings threshold",
+      "deck": "The 2027 rates depend on the plan and when a public servant began contributing.",
+      "paragraphs": [
+        "Canada’s Treasury Board raised the earnings breakpoint used for contributions to three federal public-sector pension plans to C$76,700 in 2027, from C$74,600 in 2026. The new rates took effect January 1. A salary crossing that line has a portion in each band.",
+        "For Group 1, the rates are 9.15% up to the breakpoint and 11.75% above it. This group includes public servants who began contributing before 2013, specified Correctional Service operational members, Regular Force plan members and RCMP plan members. For Group 2 public servants who began contributing after 2012, the respective rates are 8.04% and 10.63%.",
+        "A single salary figure is therefore insufficient to explain a payroll deduction. The Treasury Board also specifies a 1% contribution after the maximum 35 years of pensionable service and an additional 0.62% of salary for deemed operational service. These are occupational pension contributions, distinct from universal assumptions about what a Canadian worker takes home."
+      ],
+      "beat": "Canadian member payroll",
+      "audience": "Credit unions serving federal workers",
+      "takeaway": "Check the plan group and pensionable service before applying a rate to a member’s salary. The upper rate applies only above the earnings threshold.",
+      "sources": [
+        {
+          "publisher": "Treasury Board of Canada Secretariat",
+          "date": "2026-12-18",
+          "url": "https://www.canada.ca/en/treasury-board-secretariat/services/pension-plan/active-members/pension-contribution-rates-major-public-sector-pension-plans.html"
+        }
+      ],
+      "path": "/news/canada-public-service-2027-pension-payroll.html",
+      "attributes": {
+        "data-section": "news",
+        "data-editorial-function": "member-service",
+        "data-technology": "industry-development",
+        "data-content-format": "reported-news",
+        "data-audience": "functional-leader",
+        "data-maturity": "practical-now"
+      },
+      "description": "The 2027 rates depend on the plan and when a public servant began contributing.",
+      "topics": [
+        "Canadian member payroll",
+        "New pension payroll rates applied January 1"
+      ],
+      "related": [
+        {
+          "path": "/news/canada-october-payroll-health-retail.html",
+          "anchor": "Canadian payroll by industry"
+        },
+        {
+          "path": "/news/canada-november-cpi-grocery-prices.html",
+          "anchor": "Canada’s November inflation and household costs"
+        }
+      ]
     }
   ]
 }
