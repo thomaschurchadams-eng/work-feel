@@ -3,6 +3,246 @@
   "description": "Append one normalized record after each production publication. The scoring engine uses the trailing 28 and 90 days to prevent repetition and identify coverage gaps.",
   "articles": [
     {
+      "id": "reg-z-2027-credit-exemption",
+      "eventKey": "reg-z-2027-credit-exemption",
+      "section": "news",
+      "title": "The 2027 Truth in Lending exemption moves to $76,300",
+      "url": "/news/reg-z-2027-credit-exemption.html",
+      "publishedAt": "2027-01-02",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24346.pdf",
+      "sourcePublishedAt": "2026-11-30",
+      "beat": "Consumer lending",
+      "functions": [
+        "risk-compliance"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/credit-union-colorado-ai-auto-loan-pricing.html",
+        "/news/hpml-appraisal-exemption-threshold-2027.html"
+      ]
+    },
+    {
+      "id": "westreet-communityamerica-legal-day",
+      "eventKey": "westreet-communityamerica-legal-day",
+      "section": "news",
+      "title": "WeStreet members join CommunityAmerica with their cards and logins intact",
+      "url": "/news/westreet-communityamerica-legal-day.html",
+      "publishedAt": "2027-01-02",
+      "sourceUrl": "https://westreet.org/brightertogether/",
+      "sourcePublishedAt": "2026-12-31",
+      "beat": "Member transitions",
+      "functions": [
+        "member-service"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/fort-worth-city-profit-sharing.html",
+        "/news/ascend-lge-credit-union-merger-approvals-systems.html"
+      ]
+    },
+    {
+      "id": "baker-hughes-cy-fair-account-transition",
+      "eventKey": "baker-hughes-cy-fair-account-transition",
+      "section": "news",
+      "title": "Baker Hughes members keep existing routing until Cy-Fair conversion",
+      "url": "/news/baker-hughes-cy-fair-account-transition.html",
+      "publishedAt": "2027-01-02",
+      "sourceUrl": "https://www.cyfairfcu.org/news-events/bhfcu-merger",
+      "sourcePublishedAt": "2026-12-09",
+      "beat": "Member transitions",
+      "functions": [
+        "operations"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/ascend-lge-credit-union-merger-approvals-systems.html",
+        "/news/first-tech-temenos-loan-origination.html"
+      ]
+    },
+    {
+      "id": "bc-2027-credit-union-returns",
+      "eventKey": "bc-2027-credit-union-returns",
+      "section": "news",
+      "title": "Two reporting calendars begin for British Columbia credit unions",
+      "url": "/news/bc-2027-credit-union-returns.html",
+      "publishedAt": "2027-01-02",
+      "sourceUrl": "https://www.bcfsa.ca/regulatory-statement/financial-and-statistical-return-fsr",
+      "sourcePublishedAt": "2026-07-09",
+      "beat": "Canadian supervision",
+      "functions": [
+        "risk-compliance"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/ecb-releasable-capital-buffer-strategy.html",
+        "/news/bcfsa-2027-deposit-insurance-score-ranges.html"
+      ]
+    },
+    {
+      "id": "osfi-2027-low-rise-insurer-capital",
+      "eventKey": "osfi-2027-low-rise-insurer-capital",
+      "section": "news",
+      "title": "Canada changes mortgage insurers’ capital treatment for low-rise construction",
+      "url": "/news/osfi-2027-low-rise-insurer-capital.html",
+      "publishedAt": "2027-01-02",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/news/backgrounder-final-mortgage-insurer-capital-adequacy-test-micat-2027",
+      "sourcePublishedAt": "2026-09-10",
+      "beat": "Insured construction lending",
+      "functions": [
+        "lending-collections"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/canada-new-housing-prices-november.html",
+        "/news/fhfa-mortgage-insurance-cancellation-pilot.html"
+      ]
+    },
+    {
+      "id": "california-2027-minimum-payroll-tests",
+      "eventKey": "california-2027-minimum-payroll-tests",
+      "section": "news",
+      "title": "California’s new $17.40 minimum changes two payroll checks",
+      "url": "/news/california-2027-minimum-payroll-tests.html",
+      "publishedAt": "2027-01-02",
+      "sourceUrl": "https://dir.ca.gov/DIRNews/2026/2026-106.html",
+      "sourcePublishedAt": "2026-12-28",
+      "beat": "Employer operations",
+      "functions": [
+        "hr-training"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/bls-employer-costs-september-2026.html",
+        "/news/november-metro-unemployment-payrolls.html"
+      ]
+    },
+    {
+      "id": "ny-state-payroll-family-leave-2027",
+      "eventKey": "ny-state-payroll-family-leave-2027",
+      "section": "news",
+      "title": "New York’s first 2027 state paychecks carry a revised family-leave deduction",
+      "url": "/news/ny-state-payroll-family-leave-2027.html",
+      "publishedAt": "2027-01-02",
+      "sourceUrl": "https://www.osc.ny.gov/state-agencies/payroll-bulletins/state-agencies/2514-2027-new-york-state-paid-family-leave-rate-increase",
+      "sourcePublishedAt": "2026-12-29",
+      "beat": "Member payroll",
+      "functions": [
+        "member-service"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/bls-state-labor-november.html",
+        "/news/bls-employer-costs-september-2026.html"
+      ]
+    },
+    {
+      "id": "ssi-january-2027-holiday-payment",
+      "eventKey": "ssi-january-2027-holiday-payment",
+      "section": "news",
+      "title": "Why January’s SSI payment was scheduled for December 31",
+      "url": "/news/ssi-january-2027-holiday-payment.html",
+      "publishedAt": "2027-01-02",
+      "sourceUrl": "https://www.ssa.gov/faqs/en/questions/KA-01951.html",
+      "sourcePublishedAt": "2026-10-14",
+      "beat": "Member deposits",
+      "functions": [
+        "payments-deposits"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/starlight-seed-financial-assistance.html",
+        "/news/afc-nacha-first-party-fraud-evidence.html"
+      ]
+    },
+    {
+      "id": "canada-2027-tfsa-new-room",
+      "eventKey": "canada-2027-tfsa-new-room",
+      "section": "news",
+      "title": "Canada adds C$7,500 in annual TFSA room for 2027",
+      "url": "/news/canada-2027-tfsa-new-room.html",
+      "publishedAt": "2027-01-02",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "sourcePublishedAt": "2026-12-01",
+      "beat": "Canadian deposits",
+      "functions": [
+        "payments-deposits"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/bank-canada-december-rate-deliberations.html",
+        "/news/commonwealth-personalized-offers-business-deposits.html"
+      ]
+    },
+    {
+      "id": "canada-public-service-2027-pension-payroll",
+      "eventKey": "canada-public-service-2027-pension-payroll",
+      "section": "news",
+      "title": "Canada’s federal pension deductions change at the new C$76,700 earnings threshold",
+      "url": "/news/canada-public-service-2027-pension-payroll.html",
+      "publishedAt": "2027-01-02",
+      "sourceUrl": "https://www.canada.ca/en/treasury-board-secretariat/services/pension-plan/active-members/pension-contribution-rates-major-public-sector-pension-plans.html",
+      "sourcePublishedAt": "2026-12-18",
+      "beat": "Canadian member payroll",
+      "functions": [
+        "member-service"
+      ],
+      "technologies": [
+        "industry-development"
+      ],
+      "format": "reported-news",
+      "audience": "functional-leader",
+      "maturity": "practical-now",
+      "internalLinkTargets": [
+        "/news/canada-october-payroll-health-retail.html",
+        "/news/canada-november-cpi-grocery-prices.html"
+      ]
+    },
+    {
       "id": "usda-november-crop-livestock-receipts",
       "eventKey": "usda-november-crop-livestock-receipts",
       "section": "news",
