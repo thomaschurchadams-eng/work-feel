@@ -4282,6 +4282,20 @@
       "card": "<article class=\"card\" data-publisher-story=\"switchthink-parker-evp\" data-archive-topics=\"vendor-management\" data-tags=\"reporting vendor-management\"><span class=\"label-tag label-reporting\">Reporting</span><div class=\"meta\"><span class=\"tag\">Core technology</span></div><time class=\"story-date\" datetime=\"2027-01-01\">January 1, 2027</time><h3 class=\"card-title\"><a href=\"/news/switchthink-parker-evp.html\">SwitchThink gives operations chief Ron Parker a broader role in growth</a></h3><p>The provider of services for credit unions on KeyStone promoted Parker to executive vice president.</p></article>",
       "deck": "The provider of services for credit unions on KeyStone promoted Parker to executive vice president.",
       "beat": "Core technology"
+    },
+    {
+      "id": "halopsa-keep-unauthenticated-features-off",
+      "desk": "Alert",
+      "event": "halopsa-keep-unauthenticated-features-off",
+      "path": "/alerts/#halopsa-keep-unauthenticated-features-off",
+      "source": "https://status.haloservicesolutions.com",
+      "headline": "Halo advises customers to keep unauthenticated features disabled",
+      "original": "2027-01-02T11:11:06Z",
+      "modified": "2027-01-02T11:11:06Z",
+      "revision": 1,
+      "reviewed": "3d6cedf4eded6cf84b059c97f67ae3ee7d5b64a0870a29133b874efc85c9455e",
+      "corrections": [],
+      "alertLine": "    {\"slug\":\"halopsa-keep-unauthenticated-features-off\",\"label\":\"Third-party technology risk\",\"headline\":\"Halo advises customers to keep unauthenticated features disabled\",\"summary\":\"For credit unions using Halo, the near-term decision is whether a vendor-managed feature or integration should stay disabled while the company continues security work. In its December 31 status update, Halo said it was still seeing widespread automated scanning and that anonymous and unauthenticated functionality remained disabled while it hardened the service. The vendor recommended single sign-on or multifactor authentication for support agents. It also asked customers to review connected applications and remove unused ones. A credit union that depends on an affected self-service workflow can confirm with its provider which functions are off and arrange a temporary support channel. CISA gives federal agencies a January 3, 2027 remediation date for CVE-2026-160777. The vendor’s ongoing restriction is the immediate reason for other affected operators to make the access and continuity checks now.\",\"impact\":\"Credit union IT teams and service providers using HaloPSA · Ask the Halo operator to keep unused unauthenticated features disabled, require single sign-on or multifactor authentication for agents, and check whether integrations still need their current access. · Halo says anonymous and unauthenticated functionality remains disabled while hardening continues. CISA lists January 3, 2027 as the federal remediation date for the separate HaloPSA catalog entry.\",\"sourceName\":\"Halo Service Solutions\",\"sourceUrl\":\"https://status.haloservicesolutions.com/\",\"date\":\"2026-12-31\",\"publishedAt\":\"2027-01-02T11:11:06Z\",\"publicationEvidence\":\"https://creditunionainews.com/alerts/#halopsa-keep-unauthenticated-features-off\"},"
     }
   ],
   "presentation": "site-reader-v2.1"
